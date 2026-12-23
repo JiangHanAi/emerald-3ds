@@ -1,0 +1,17 @@
+[RustboroCity_House1_Text_IllTradeIfYouWant] c0cde28d73
+嗯？我的宝可梦很可爱？\n当然，我知道。\p不过如果你真的想要，\n我愿意和你交换。\p你愿意的话，我用我的{STR_VAR_2}\n换一只{STR_VAR_1}。$
+
+[RustboroCity_House1_Text_PleaseBeGoodToMyPokemon] d20b9e23bf
+嘻嘻……\n请好好对待我的宝可梦。$
+
+[RustboroCity_House1_Text_DoesntLookLikeMonToMe] 92aa4faa42
+嗯？在我看来那完全不像\n一只{STR_VAR_1}。$
+
+[RustboroCity_House1_Text_YouDontWantToThatsOkay] 67eb391c78
+哦，如果你不想换，那也没关系。\n可我的宝可梦真的很可爱，你知道……$
+
+[RustboroCity_House1_Text_AnyPokemonCanBeCute] a0a5b38ed6
+只要用心和善意去培育，\n任何宝可梦都会变得可爱。$
+
+[RustboroCity_House1_Text_AllSortsOfPlaces] d15cb9b5e2
+在各种各样的地方，有着各种各样\n的宝可梦和人。\p我觉得那很迷人，所以我会去\n各种各样的地方。$

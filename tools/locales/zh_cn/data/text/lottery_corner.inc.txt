@@ -1,0 +1,44 @@
+[LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket] 5878e021dc
+这里是宝可梦抽奖角。\p凡是在我们百货商店购物的顾客\n都能抽一张宝可梦抽奖券。\p如果抽奖券的号码与你任何一只\n宝可梦的ID号码相符，\l你就能获得一份精美的礼物。\p你要抽一张宝可梦\n抽奖券吗？$
+
+[LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow] 004e7478d6
+请明天再来。$
+
+[LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain] dca5d477be
+请再来。$
+
+[LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket] 508060a7b4
+请抽一张抽奖券。\n…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait] 92feccdb60
+抽奖券的号码是{STR_VAR_1}。\p我需要核对这个号码\n是否与你宝可梦的\lID号码相符。请稍等。$
+
+[LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon] 88eaa9dbea
+恭喜！\p你队伍里{STR_VAR_1}的\nID号码与你\l抽奖券的号码相符！$
+
+[LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon] 1f4ddc60ed
+恭喜！\p你电脑盒子里{STR_VAR_1}的\nID号码与你\l抽奖券的号码相符！$
+
+[LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched] a442bb33e3
+很抱歉。\n没有任何号码相符。$
+
+[LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched] f1cf10beb8
+有两位数相符，所以你获得\n三等奖！\l你赢得了{STR_VAR_1}！$
+
+[LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched] 28719cd112
+有三位数相符，所以你获得\n二等奖！\l你赢得了{STR_VAR_1}！$
+
+[LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched] b23d39b166
+有四位相符，所以你获得\n一等奖！\l你赢得了{STR_VAR_1}！$
+
+[LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched] 73bac6b32e
+哦，天哪，全部五位数\n都相符！\p你赢得了头奖！\n你赢得了{STR_VAR_1}！$
+
+[LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis] 87f9cbdde0
+哦？\n你似乎没有空间放这个。\p请在背包里腾出空间，\n再告诉我。$
+
+[LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding] 5fda4a1ea7
+{PLAYER}？\n是的，我一直在等你。\p这是替你保管的奖品。$
+
+[LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2] dca5d477be
+请再来。$

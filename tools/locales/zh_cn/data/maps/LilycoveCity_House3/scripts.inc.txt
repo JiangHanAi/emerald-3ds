@@ -1,0 +1,23 @@
+[LilycoveCity_House3_Text_LearnFromMasterOfPokeblocks] 51ca768490
+哦，天哪！你一个人旅行？\n可你这么年轻！真是了不起！\p我敢说我的孩子们\n能向你学一两招！\p我？我可是{POKEBLOCK}的大师。\p只要我稍微认真一点，\n就能调出很棒的宝可梦方块。\p你愿意向我这位宝可梦方块大师\n学习吗？$
+
+[LilycoveCity_House3_Text_OhAreYouSure] 398b54dccd
+哦？你确定吗？\p亲爱的，你不该总是想\n一个人做所有事！$
+
+[LilycoveCity_House3_Text_ExplainPokeblocks] 89bc46174f
+哦，太好了！你是个聪明的孩子！\n这个有点长，你听好！\p准备好了吗？\p你看{POKEBLOCK}时，应该会\n注意到它们有口感评级。\p口感评级越低，\n就越好。别忘了这一点！\p好的宝可梦方块口感评级低，\n等级高。\p宝可梦也能比普通方块\n吃下更多好的宝可梦方块。\p还有一点很重要。\p如果你想做出顺滑的宝可梦方块，\n就用不同种类的树果。\p别小气——树果的种类\n会影响宝可梦方块的顺滑度。\p还有一点。\p参与搅拌树果的人越多，\n宝可梦方块就越顺滑。\p所以你应该多和别人交谈，\n一起做宝可梦方块。\p做出好宝可梦方块的要点\n大概就这些。\p如果每个人都有心爱的宝可梦、\n顺滑的宝可梦方块，还有\l相爱的家人，\l世界会更幸福。\p别放弃，亲爱的！$
+
+[LilycoveCity_House3_Text_HappyToHaveQuadruplets] 6897a3db35
+我妻子生下四胞胎的时候，\n你可想而知我有多震惊。\p可现在，看着他们一起玩，\n我觉得很幸福。$
+
+[LilycoveCity_House3_Text_GoingToWinMultiBattles] 1d35b9baaa
+我们在进行多人对战，\n可我知道我会赢。$
+
+[LilycoveCity_House3_Text_LikeMixingAtRecordCorner] 5e9bb528ab
+我们喜欢在记录角\n混合东西。\p可混出来的到底是什么？$
+
+[LilycoveCity_House3_Text_MakePokeblocksWithBerryBlender] c8dcc42b75
+我们要用树果搅拌机\n做出超棒的{POKEBLOCK}！$
+
+[LilycoveCity_House3_Text_GoingToEnterContest] 20e77ddcbe
+我想炫耀我的宝可梦有多强，\n所以我们要一起\l参加华丽大赛。$

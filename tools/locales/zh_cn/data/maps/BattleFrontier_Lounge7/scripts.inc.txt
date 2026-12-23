@@ -1,0 +1,95 @@
+[BattleFrontier_Lounge7_Text_LeftTutorIntro] 48a372b0a8
+哇哈哈哈！\p现在看不出来，不过\n我以前是个很厉害的训练家。\p我告诉你，我曾经被称作\n最硬朗的大姐姐！\p………………\p怎么了？\n你不相信我。\p我可不像那边那个吹牛的女人。\n我是真有本事的！\p让我证明给你看。\n我能教你的宝可梦一些\l又特别又可爱的招式。\p不过我的课可不是免费的。\n用来支付我教的招式，\l收一点对战点数怎么样？$
+
+[BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack] ccb1adff4b
+哇哈哈哈！\p你是回来学又特别又可爱的\n宝可梦招式的吗？$
+
+[BattleFrontier_Lounge7_Text_TeachWhichMove] 2e5eb59d49
+好，好，看这里！\n我该教哪个招式？$
+
+[BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints] c51b321876
+招式{STR_VAR_1}，是吗？\n那要收{STR_VAR_2}点对战点数，可以吗？$
+
+[BattleFrontier_Lounge7_Text_TeachMoveToWhichMon] bdd0f7fe2e
+好，好，现在选一只\n我要教招式的宝可梦。$
+
+[BattleFrontier_Lounge7_Text_HaventGotEnoughPoints] eb30f81bc8
+什么……\n你的对战点数不够！$
+
+[BattleFrontier_Lounge7_Text_IllTakeBattlePoints] 1c4f6facfb
+现在看到我有多熟练了吗？\n那我就收下你的对战点数了，谢谢！$
+
+[BattleFrontier_Lounge7_Text_YouDontWantTo] ebb947ffe7
+什么？\n你不想学……\p如果你想看看我有多熟练，\n随时来找我！$
+
+[BattleFrontier_Lounge7_Text_RightTutorIntro] ee619ba94c
+嘻嘻嘻！\p我知道现在看不出来，不过\n我以前是个了不起的训练家。\p我告诉你，我曾经被称作\n最强无敌的游泳选手！\p………………\p怎么？\n你不相信我。\p我可不像那边那个滑稽的女人。\n我是真有经验的！\p让我证明给你看。\n我能教你的宝可梦一些\l又硬派又漂亮的招式。\p不过我的课可不是免费的。\n用来支付我教的招式，\l收一点对战点数怎么样？$
+
+[BattleFrontier_Lounge7_Text_RightTutorWelcomeBack] 2756096e51
+嘻嘻嘻！\p你是来学又硬派又漂亮的\n宝可梦招式的吗？$
+
+[BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong] 556a11f094
+那些大姐姐互相说坏话，\n你大概会以为\l她们关系不好吧。\p但如果真是那样，她们也不会\n一起待在这儿了，对吧？$
+
+[BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful] cd290fefcf
+当我还只是个小孩子时，\n那些大姐姐就又强又美。\p她们是我们训练家中的偶像。\p即使现在，岁月也没有\n磨钝她们的本事。\p事实上，她们的宝可梦招式\n变得更加精炼了。\p不过……不知为何，我忍不住\n会有这种感受……\p时间真是残酷……$
+
+[BattleFrontier_Lounge7_Text_SoftboiledDesc] 66fa79fb7a
+回复使用者\n最大ＨＰ的一半。$
+
+[BattleFrontier_Lounge7_Text_SeismicTossDesc] a412844b68
+造成与使用者\n等级相同的伤害。$
+
+[BattleFrontier_Lounge7_Text_DreamEaterDesc] 1cad60daea
+回复对睡着的对手\n造成伤害的一半。$
+
+[BattleFrontier_Lounge7_Text_MegaPunchDesc] 714fffa4eb
+以惊人的力量\n打出的强拳。$
+
+[BattleFrontier_Lounge7_Text_MegaKickDesc] 8dab66cd29
+用猛烈的力量\n使出的极强踢击。$
+
+[BattleFrontier_Lounge7_Text_BodySlamDesc] d8081474c3
+全身猛撞，\n可能造成麻痹。$
+
+[BattleFrontier_Lounge7_Text_RockSlideDesc] ae5f267fc2
+投掷巨石。\n可能使对手畏缩。$
+
+[BattleFrontier_Lounge7_Text_CounterDesc] bbb3320afb
+以两倍威力反击\n任何物理攻击。$
+
+[BattleFrontier_Lounge7_Text_ThunderWaveDesc] 1b15c7bfc2
+微弱的电流，\n使对手麻痹。$
+
+[BattleFrontier_Lounge7_Text_SwordsDanceDesc] fd0818fa87
+让人斗志高昂的战舞，\n大幅提高攻击。$
+
+[BattleFrontier_Lounge7_Text_DefenseCurlDesc] aea93d6e72
+蜷缩身体掩盖弱点，\n提高防御。$
+
+[BattleFrontier_Lounge7_Text_SnoreDesc] 12882ad43f
+睡梦中才能使用的\n大声攻击。$
+
+[BattleFrontier_Lounge7_Text_MudSlapDesc] db838a4a29
+向对手脸上投泥，\n降低其命中率。$
+
+[BattleFrontier_Lounge7_Text_SwiftDesc] 7a099afd5e
+喷射星形光线，\n必定命中。$
+
+[BattleFrontier_Lounge7_Text_IcyWindDesc] db039a785d
+令人胆寒的攻击，\n降低对手的速度。$
+
+[BattleFrontier_Lounge7_Text_EndureDesc] b754817b81
+忍耐任何攻击一回合，\n留下1点HP。$
+
+[BattleFrontier_Lounge7_Text_PsychUpDesc] 4499ec2c5f
+复制对手的效果\n并施加给自己。$
+
+[BattleFrontier_Lounge7_Text_IcePunchDesc] 7e9a3a04f6
+带冰的拳击，\n可能使对手冰冻。$
+
+[BattleFrontier_Lounge7_Text_ThunderPunchDesc] 5e99d5aee8
+带电的拳击，\n可能使对手麻痹。$
+
+[BattleFrontier_Lounge7_Text_FirePunchDesc] b0468e068b
+带火的拳击，\n可能使对手灼伤。$

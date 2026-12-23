@@ -1,0 +1,8 @@
+[PetalburgCity_Mart_Text_WeakWillGrowStronger] db8ae541bc
+就算宝可梦现在很弱，\n它也会慢慢变强的。\p最重要的是爱！\n爱你的宝可梦！$
+
+[PetalburgCity_Mart_Text_RepelIsUseful] 13f58834cf
+你用驱虫喷雾吗？\n它能把宝可梦赶走，\l赶路的时候很方便。$
+
+[PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou] 441e3c4000
+你带着解毒药吗？\p带着中毒的宝可梦走路，\n它会一直掉HP直到倒下。\l还是备一些解毒药吧。$

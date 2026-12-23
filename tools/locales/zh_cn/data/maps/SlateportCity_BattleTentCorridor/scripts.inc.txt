@@ -1,0 +1,44 @@
+[SlateportCity_ContestHall_Text_AdviceForContests] 0cd8ce8db0
+想听一点关于华丽大赛的\n有用小建议吗？\p在某种招式之后使用\n特定的招式，有时会\l得到额外的关注。\p如果你懂门道，\n就能拿到很高的表演分。\p当然，对手也可能来\n打扰你宝可梦的表演。$
+
+[SlateportCity_ContestHall_Text_MyPapaIsContestJudge] 5b2432a80c
+我爸爸是华丽大赛的评审。\p我长大了该当什么好呢，\n评审还是道馆馆主？$
+
+[SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed] 78b57e209f
+嘿，老兄，我可是相当不爽，\n你知道吧。就是，那个，\l我只想知道我的宝可梦\l为什么从来赢不了，懂吗？\p于是我把我的看法\n告诉了评审，反正不要钱。\p可他不肯听我说完，真是的！\n所以，真是糟透了，老兄！\p嘿，你！闭嘴吧！\n就，那个，收下这个！$
+
+[SlateportCity_ContestHall_Text_ExplainTorment] ea690dafd6
+那是TM41，懂吗？\n嘿，是无理取闹，听见没？\p就是，它能让对方不能\n连续两次使用同一招，看到没？\p嘿，你听好了，我可不是\n在跟你无理取闹！$
+
+[SlateportCity_ContestHall_Text_MCStepUpTakePartInContest] 4f91b5b572
+主持人：哎呀呀！\n这只宝可梦真不错！\p请！快上来参加我们\n精彩的华丽大赛吧！\p你一定会表现得很出色！\n我有把握！我的眼光从没看错过！$
+
+[SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest] 06caaa970c
+评审：哦，你好啊！\n我看你是个训练家！\p那你可千万不能\n错过宝可梦华丽大赛！\p去绿荫镇拿一张华丽大赛通行证，\n随时都能参加！$
+
+[SlateportCity_ContestHall_Text_ItsAppealTime] c68114cc4e
+到表演时间了！\n我该先用什么招式？$
+
+[SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal] 9909a707f7
+他们完全没怎么注意\n我宝可梦的表演……\p哼，那个评审，\n有眼不识货。$
+
+[SlateportCity_ContestHall_Text_RewardWithSageAdvice] 9bb5ed98b2
+哦，你好！能靠得这么近，\n你一定是个认真的粉丝。\p为了回报你的热情，\n我给你一点高明的建议。\p如果某个招式反应很好，\n观众就会兴奋起来。\p在大家正兴奋的时候\n做出表演的宝可梦……\p你想想，那一定会\n有好事发生！$
+
+[SlateportCity_ContestHall_Text_MoreFreakedOutThanMon] e9eee4cecf
+我做不到！我比我的宝可梦\n还紧张。\p我在发抖，心跳得好快！$
+
+[SlateportCity_ContestHall_Text_BattleAndContestAlike] 5c7ef91f71
+对战和华丽大赛不一样，\n但也有相似之处。\p你需要努力，并且相信\n自己培养的宝可梦。$
+
+[SlateportCity_ContestHall_Text_MonLooksOnTopOfGame] 71a9002abb
+那只宝可梦看起来状态很好，\n对吧？\p在第二次评审中表现好的宝可梦，\n做表演时好像\l也更从容。$
+
+[SlateportCity_ContestHall_Text_MyMonBetterThanThatLot] 983eb60738
+你看那副可怜的样子？\p嘿，我的宝可梦可比\n那一群强多了！$
+
+[SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon] 944aca6f04
+看到宝可梦在做充满活力的表演，\n你不想跟着一起动吗？$
+
+[SlateportCity_ContestHall_Text_HyperRankStage] 74325dee64
+宝可梦华丽大赛\n高级级别舞台！$

@@ -1,0 +1,206 @@
+[gEasyChatWord_Hot] 06833bde6c width=72
+热
+
+[gEasyChatWord_Exists] 644b5806e1 width=72
+存在
+
+[gEasyChatWord_Excess] ddc189fcd5 width=72
+过多
+
+[gEasyChatWord_Approved] a0cff1049b width=72
+通过
+
+[gEasyChatWord_Has] cebedfebdd width=72
+有
+
+[gEasyChatWord_Good] 7763d377b9 width=72
+好
+
+[gEasyChatWord_Less] a90cfaa442 width=72
+更少
+
+[gEasyChatWord_Momentum] afee163b3f width=72
+势头
+
+[gEasyChatWord_Going] f83baa1815 width=72
+正在去
+
+[gEasyChatWord_Weird] 45f0c6fbfd width=72
+奇怪
+
+[gEasyChatWord_Busy] 83d1db321f width=72
+忙
+
+[gEasyChatWord_Together] fe7b0bc37f width=72
+一起
+
+[gEasyChatWord_Full] cc0a745dcf width=72
+满
+
+[gEasyChatWord_Absent] 86f38e71b3 width=72
+缺席
+
+[gEasyChatWord_Being] de7b2d0434 width=72
+是
+
+[gEasyChatWord_Need] d9365df58b width=72
+需要
+
+[gEasyChatWord_Tasty] 50ef2cccbc width=72
+美味
+
+[gEasyChatWord_Skilled] 29bb1ef99f width=72
+熟练
+
+[gEasyChatWord_Noisy] a4875dccc3 width=72
+吵
+
+[gEasyChatWord_Big] dc01deceac width=72
+大
+
+[gEasyChatWord_Late] 00c1edb77c width=72
+迟
+
+[gEasyChatWord_Close] dbc8742034 width=72
+近
+
+[gEasyChatWord_Docile] 226a1c1202 width=72
+坦率
+
+[gEasyChatWord_Amusing] c189264cf7 width=72
+有趣
+
+[gEasyChatWord_Entertaining] 9168b17fd4 width=72
+好玩
+
+[gEasyChatWord_Perfection] d075641a18 width=72
+完美
+
+[gEasyChatWord_Pretty] f9ea4f53c5 width=72
+漂亮
+
+[gEasyChatWord_Healthy] 2535af614a width=72
+健康
+
+[gEasyChatWord_Excellent] 01ddc06f1f width=72
+优秀
+
+[gEasyChatWord_UpsideDown] 86d23cbb82 width=72
+颠倒
+
+[gEasyChatWord_Cold] 19701eb75d width=72
+冷
+
+[gEasyChatWord_Refreshing] 4eaced511c width=72
+清爽
+
+[gEasyChatWord_Unavoidable] 1e89d1a46e width=72
+难免
+
+[gEasyChatWord_Much] 82a9446d99 width=72
+很多
+
+[gEasyChatWord_Overwhelming] eb1d474194 width=72
+压倒
+
+[gEasyChatWord_Fabulous] 7d71bfd746 width=72
+绝妙
+
+[gEasyChatWord_Else] bf4cc46f7f width=72
+其他
+
+[gEasyChatWord_Expensive] 81e680cea4 width=72
+贵
+
+[gEasyChatWord_Correct] 6aea7ebed9 width=72
+正确
+
+[gEasyChatWord_Impossible] 0109e7127b width=72
+不可能
+
+[gEasyChatWord_Small] cc21f742bc width=72
+小
+
+[gEasyChatWord_Different] 63187a8240 width=72
+不同
+
+[gEasyChatWord_Tired] 5e270f9f81 width=72
+累
+
+[gEasyChatWord_Skill] 2a756f6395 width=72
+技巧
+
+[gEasyChatWord_Top] b48813fa0a width=72
+顶级
+
+[gEasyChatWord_NonStop] 72fa6758df width=72
+不停
+
+[gEasyChatWord_Preposterous] b3c076fdf4 width=72
+荒唐
+
+[gEasyChatWord_None] 0654a028e5 width=72
+无
+
+[gEasyChatWord_Nothing] c462e8fc3e width=72
+没有
+
+[gEasyChatWord_Natural] 7b0c42d6ea width=72
+自然
+
+[gEasyChatWord_Becomes] ab1b247436 width=72
+变成
+
+[gEasyChatWord_Lukewarm] 5312311d3e width=72
+微温
+
+[gEasyChatWord_Fast] 536a08d31b width=72
+快
+
+[gEasyChatWord_Low] d8b9679fad width=72
+低
+
+[gEasyChatWord_Awful] e7acb9cc45 width=72
+糟
+
+[gEasyChatWord_Alone] 0d8f384f52 width=72
+独自
+
+[gEasyChatWord_Bored] 1979698f1a width=72
+无聊
+
+[gEasyChatWord_Secret] 3c3b274d11 width=72
+秘密
+
+[gEasyChatWord_Mystery] 455f23ed81 width=72
+神秘
+
+[gEasyChatWord_Lacks] d088a0ff05 width=72
+缺少
+
+[gEasyChatWord_Best] 7c1120a8a8 width=72
+最好
+
+[gEasyChatWord_Lousy] f9cc30a467 width=72
+差劲
+
+[gEasyChatWord_Mistake] ab781df36f width=72
+错误
+
+[gEasyChatWord_Kind] 780cf6f262 width=72
+亲切
+
+[gEasyChatWord_Well] c3be5eaeda width=72
+很好
+
+[gEasyChatWord_Weakened] 34f8b5dc2e width=72
+虚弱
+
+[gEasyChatWord_Simple] 1c34a90a63 width=72
+简约
+
+[gEasyChatWord_Seems] 4711e30ecc width=72
+似乎
+
+[gEasyChatWord_Badly] 0f8e13cb5a width=72
+糟糕地

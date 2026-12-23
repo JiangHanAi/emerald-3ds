@@ -1,0 +1,2 @@
+[AbandonedShip_Rooms2_B1F_Text_PerfectPlaceToGoExploring] 7bcdedc973
+这里是探险的绝佳地点！\n在这里真让人兴奋！\p我敢说船上一定\n有惊人的宝藏。$

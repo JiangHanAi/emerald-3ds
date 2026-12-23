@@ -1,0 +1,386 @@
+[sBerryDescriptionPart1_Cheri] 01ef860014 width=200
+会开出精致美丽的花。
+
+[sBerryDescriptionPart2_Cheri] 1212793eb3 width=200
+鲜红的树果非常辣。
+
+[sBerryDescriptionPart1_Chesto] cf13f17fea width=200
+树果的厚皮和果肉
+
+[sBerryDescriptionPart2_Chesto] 8cac1e5480 width=200
+非常坚韧。整体味道干涩。
+
+[sBerryDescriptionPart1_Pecha] 2747b8f028 width=200
+非常甜，很好吃。
+
+[sBerryDescriptionPart2_Pecha] fbf0b024c9 width=200
+而且非常柔嫩——要小心处理。
+
+[sBerryDescriptionPart1_Rawst] 27f7b14616 width=200
+如果叶子长得又长又卷，
+
+[sBerryDescriptionPart2_Rawst] 4991fdb2ab width=200
+树果就会变得非常苦。
+
+[sBerryDescriptionPart1_Aspear] b204183144 width=200
+坚硬的树果里充满了浓郁的
+
+[sBerryDescriptionPart2_Aspear] 58004b2ae1 width=200
+汁水。味道相当酸。
+
+[sBerryDescriptionPart1_Leppa] 7ae8c90ce0 width=200
+比樱子果等长得慢。
+
+[sBerryDescriptionPart2_Leppa] 8767fef488 width=200
+树果越小，味道越好。
+
+[sBerryDescriptionPart1_Oran] 0d6a5240a9 width=200
+一种混合了多种味道的奇特树果。
+
+[sBerryDescriptionPart2_Oran] f1996a3426 width=200
+树果半天就能长成。
+
+[sBerryDescriptionPart1_Persim] 966a2e58a2 width=200
+喜欢阳光。树果的颜色
+
+[sBerryDescriptionPart2_Persim] 38b6764372 width=200
+晒到太阳会变得鲜艳。
+
+[sBerryDescriptionPart1_Lum] 31a0b451a0 width=200
+生长缓慢。如果用心照顾，
+
+[sBerryDescriptionPart2_Lum] 9aa4ad9d96 width=200
+可能会结出两颗树果。
+
+[sBerryDescriptionPart1_Sitrus] ba22802485 width=200
+和橙橙果是近亲。这种大树果
+
+[sBerryDescriptionPart2_Sitrus] 2ae068713b width=200
+的味道十分圆润。
+
+[sBerryDescriptionPart1_Figy] f1ba36aea3 width=200
+看起来像被嚼过的树果，
+
+[sBerryDescriptionPart2_Figy] f292cacdc4 width=200
+充满了辣味成分。
+
+[sBerryDescriptionPart1_Wiki] 95816184fc width=200
+据说树果长成疙瘩状，
+
+[sBerryDescriptionPart2_Wiki] e97d22f4c5 width=200
+是为了方便宝可梦抓住。
+
+[sBerryDescriptionPart1_Mago] 020ae1dd12 width=200
+树果长大后形状会变弯。
+
+[sBerryDescriptionPart2_Mago] c80a2c0f37 width=200
+越弯越甜越好吃。
+
+[sBerryDescriptionPart1_Aguav] 92535195ba width=200
+花很娇小。它罕见的
+
+[sBerryDescriptionPart2_Aguav] 9dc19cd107 width=200
+特点是没有光也能生长。
+
+[sBerryDescriptionPart1_Iapapa] 77b15eb0e1 width=200
+这种树果又大又酸。
+
+[sBerryDescriptionPart2_Iapapa] b9e1ebbbd2 width=200
+至少要一天才能长成。
+
+[sBerryDescriptionPart1_Razz] c820482912 width=200
+红色树果有点辣。
+
+[sBerryDescriptionPart2_Razz] 0e6fda2e51 width=200
+只要四小时就能长成。
+
+[sBerryDescriptionPart1_Bluk] 86098017e0 width=200
+树果外面是蓝色的，但
+
+[sBerryDescriptionPart2_Bluk] b53b313fd4 width=200
+吃起来会把嘴染黑。
+
+[sBerryDescriptionPart1_Nanab] 0098eec1df width=200
+这种树果是世界上
+
+[sBerryDescriptionPart2_Nanab] 404cf215ce width=200
+第七个被发现的。味道甘甜。
+
+[sBerryDescriptionPart1_Wepear] 1e0189e144 width=200
+花又小又白。它的味道
+
+[sBerryDescriptionPart2_Wepear] e0245c715a width=200
+在苦与酸之间平衡得很细致。
+
+[sBerryDescriptionPart1_Pinap] efd541ec5d width=200
+怕风又怕冷。
+
+[sBerryDescriptionPart2_Pinap] 0ed439e263 width=200
+果肉辣，果皮酸。
+
+[sBerryDescriptionPart1_Pomeg] 7b7773b9c9 width=200
+不管浇多少水，
+
+[sBerryDescriptionPart2_Pomeg] 29313e2c92 width=200
+最多也只能结六颗树果。
+
+[sBerryDescriptionPart1_Kelpsy] 5fd18986c1 width=200
+形状像根一样的稀有品种。
+
+[sBerryDescriptionPart2_Kelpsy] 0e271d6cc9 width=200
+会开出非常大的花。
+
+[sBerryDescriptionPart1_Qualot] 31bda8711e width=200
+喜欢水。即使在
+
+[sBerryDescriptionPart2_Qualot] ad67541c5c width=200
+常年下雨的地方也能长得很好。
+
+[sBerryDescriptionPart1_Hondew] d5ff08ee77 width=200
+非常珍贵、很少见的
+
+[sBerryDescriptionPart2_Hondew] 36d39872b5 width=200
+树果。非常好吃。
+
+[sBerryDescriptionPart1_Grepa] 44f3c17689 width=200
+尽管又柔嫩又是圆的，
+
+[sBerryDescriptionPart2_Grepa] 3418c9f2b6 width=200
+这种树果却酸得难以想象。
+
+[sBerryDescriptionPart1_Tamato] 4f54804cd5 width=200
+这种树果辣得能把嘴唇辣歪。
+
+[sBerryDescriptionPart2_Tamato] 4afe24b2f5 width=200
+需要时间才能长成。
+
+[sBerryDescriptionPart1_Cornn] 04ba77e2d1 width=200
+来自远古时代的树果。可能
+
+[sBerryDescriptionPart2_Cornn] 2b51b99a8f width=200
+要大量种植才能生长。
+
+[sBerryDescriptionPart1_Magost] c6029ae0c1 width=200
+人们都说这种树果
+
+[sBerryDescriptionPart2_Magost] 59a2c9167f width=200
+的味道平衡得恰到好处。
+
+[sBerryDescriptionPart1_Rabuta] b142b464a8 width=200
+一种长满绒毛的稀有品种。
+
+[sBerryDescriptionPart2_Rabuta] 2cbf3e61b0 width=200
+味道相当苦。
+
+[sBerryDescriptionPart1_Nomel] 9c594d3fe1 width=200
+相当酸。只咬一口，
+
+[sBerryDescriptionPart2_Nomel] df2cc9ea82 width=200
+三天都尝不出味道。
+
+[sBerryDescriptionPart1_Spelon] 8fc8c38e49 width=200
+鲜红的树果非常辣。
+
+[sBerryDescriptionPart2_Spelon] 672ace15b2 width=200
+它的疙瘩会分泌辣味物质。
+
+[sBerryDescriptionPart1_Pamtre] 28de7cc518 width=200
+从某处漂到海上。
+
+[sBerryDescriptionPart2_Pamtre] 92ede3478a width=200
+据说它生长在别的地方。
+
+[sBerryDescriptionPart1_Watmel] 4c78fd2db3 width=200
+一种巨大的树果，有的超过
+
+[sBerryDescriptionPart2_Watmel] e9d4324196 width=200
+20英寸。极其甘甜。
+
+[sBerryDescriptionPart1_Durin] c22096c750 width=200
+光看着就觉得苦。它苦得
+
+[sBerryDescriptionPart2_Durin] 30de0958f9 width=200
+从来没人直接吃过。
+
+[sBerryDescriptionPart1_Belue] 28e80963d1 width=200
+又亮又好看，但
+
+[sBerryDescriptionPart2_Belue] a77de1c208 width=200
+酸得厉害。生长需要时间。
+
+[sBerryDescriptionPart1_Liechi] 07a312e887 width=200
+一种神秘的树果。据说它
+
+[sBerryDescriptionPart2_Liechi] 65df17b3c4 width=200
+蕴含着海洋的力量。
+
+[sBerryDescriptionPart1_Ganlon] 07a312e887 width=200
+一种神秘的树果。据说它
+
+[sBerryDescriptionPart2_Ganlon] 00cdc0140f width=200
+蕴含着大地的力量。
+
+[sBerryDescriptionPart1_Salac] 07a312e887 width=200
+一种神秘的树果。据说它
+
+[sBerryDescriptionPart2_Salac] a39ba859bd width=200
+蕴含着天空的力量。
+
+[sBerryDescriptionPart1_Petaya] 07a312e887 width=200
+一种神秘的树果。据说它
+
+[sBerryDescriptionPart2_Petaya] 15f18e0baa width=200
+蕴含着所有生命的力量。
+
+[sBerryDescriptionPart1_Apicot] c20500ebf3 width=200
+一种非常神秘的树果。说不准
+
+[sBerryDescriptionPart2_Apicot] f97587bd12 width=200
+会发生什么，也不知道怎么用。
+
+[sBerryDescriptionPart1_Lansat] e81dadd082 width=200
+据说是一种传说的树果。
+
+[sBerryDescriptionPart2_Lansat] 07cc8634fb width=200
+据说带着它就会变得快乐。
+
+[sBerryDescriptionPart1_Starf] 94b33b7eb8 width=200
+力量太强，被丢弃在
+
+[sBerryDescriptionPart2_Starf] 23d2937b0a width=200
+世界的尽头。被视为幻影。
+
+[sBerryDescriptionPart1_Enigma] 4ebb6f6794 width=200
+一种完全无法理解的树果。
+
+[sBerryDescriptionPart2_Enigma] 1bc562258c width=200
+似乎拥有星星的力量。
+
+[ITEM_CHERI_BERRY__name] 51f9f58b5e
+樱子
+
+[ITEM_CHESTO_BERRY__name] a7c5a1e4d9
+零余
+
+[ITEM_PECHA_BERRY__name] d9a949cd44
+桃桃
+
+[ITEM_RAWST_BERRY__name] e6e17125c2
+莓莓
+
+[ITEM_ASPEAR_BERRY__name] f0b4ca51de
+利木
+
+[ITEM_LEPPA_BERRY__name] b702ccefe7
+苹野
+
+[ITEM_ORAN_BERRY__name] ff4ebdb46f
+橙橙
+
+[ITEM_PERSIM_BERRY__name] 9bf92017f0
+柿仔
+
+[ITEM_LUM_BERRY__name] 1510bc4a21
+木子
+
+[ITEM_SITRUS_BERRY__name] aa22141e16
+文柚
+
+[ITEM_FIGY_BERRY__name] da96ee0d87
+勿花
+
+[ITEM_WIKI_BERRY__name] 9927dcf094
+异奇
+
+[ITEM_MAGO_BERRY__name] 74f0dc238a
+芒芒
+
+[ITEM_AGUAV_BERRY__name] a52bec6ea9
+乐芭
+
+[ITEM_IAPAPA_BERRY__name] c52d60edc5
+芭亚
+
+[ITEM_RAZZ_BERRY__name] 75815c4fdf
+蔓莓
+
+[ITEM_BLUK_BERRY__name] 353bbb5a8b
+墨莓
+
+[ITEM_NANAB_BERRY__name] d21d0c2fc1
+蕉香
+
+[ITEM_WEPEAR_BERRY__name] b9ce95a774
+西梨
+
+[ITEM_PINAP_BERRY__name] b881476669
+凰梨
+
+[ITEM_POMEG_BERRY__name] d192f09e69
+榴石
+
+[ITEM_KELPSY_BERRY__name] 1de8cfc866
+藻根
+
+[ITEM_QUALOT_BERRY__name] af3027a139
+比巴
+
+[ITEM_HONDEW_BERRY__name] b95ebf05df
+哈密
+
+[ITEM_GREPA_BERRY__name] 62bebb332a
+萄葡
+
+[ITEM_TAMATO_BERRY__name] 3c966bbd18
+茄番
+
+[ITEM_CORNN_BERRY__name] 42ac73ae5c
+玉黍
+
+[ITEM_MAGOST_BERRY__name] e3924e917e
+岳竹
+
+[ITEM_RABUTA_BERRY__name] b21053fbaf
+茸丹
+
+[ITEM_NOMEL_BERRY__name] e11b8b45f6
+檬柠
+
+[ITEM_SPELON_BERRY__name] 77f80115d2
+刺角
+
+[ITEM_PAMTRE_BERRY__name] a2c99fbcb5
+椰木
+
+[ITEM_WATMEL_BERRY__name] 2dc842066a
+瓜西
+
+[ITEM_DURIN_BERRY__name] 77d2ac0e32
+金枕
+
+[ITEM_BELUE_BERRY__name] 54e881ed1c
+靛莓
+
+[ITEM_LIECHI_BERRY__name] b92eb1c7df
+枝荔
+
+[ITEM_GANLON_BERRY__name] 2a4f5180f0
+龙睛
+
+[ITEM_SALAC_BERRY__name] 2ba2d35777
+沙鳞
+
+[ITEM_PETAYA_BERRY__name] ed59f852af
+龙火
+
+[ITEM_APICOT_BERRY__name] 2242fa3feb
+杏仔
+
+[ITEM_LANSAT_BERRY__name] 68c4a8b739
+兰萨
+
+[ITEM_STARF_BERRY__name] 12d0554955
+星桃
+
+[ITEM_ENIGMA_BERRY__name] 48c00a415d
+谜芝

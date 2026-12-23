@@ -1,0 +1,5 @@
+[Route119_House_Text_RumorAboutCaveOfOrigin] 838f12cca2
+我听说有个叫起源洞窟的\n洞窟。\p人们传言宝可梦的灵魂\n在那里复活。那种事\l真的会发生吗？$
+
+[Route119_House_Text_Wingull] d6ce32141e
+长翅鸥：皮哟！$

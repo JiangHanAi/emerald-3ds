@@ -1,0 +1,17 @@
+[MagmaHideout_1F_Text_Grunt1Intro] 2b8dbf9925
+熔岩队点名的时候，我们按\n排队的顺序去领\l重要的守卫任务。\p所以我才被困在这个角落。\n我点名总是迟到！$
+
+[MagmaHideout_1F_Text_Grunt1Defeat] 938d012a57
+我训练也总是迟到！\p我不想承认，但我很弱……$
+
+[MagmaHideout_1F_Text_Grunt1PostBattle] 3d4d2619dd
+好，从现在起我会试着\n多努力一点……$
+
+[MagmaHideout_1F_Text_Grunt2Intro] 18cf3afcea
+我们的首领让我们挖烟囱山，\n我们就一直挖一直挖。\p挖着挖着，我们挖到了\n一样让我们震惊的东西！\p我们挖到了什么？\p呼哈哈哈！\n你打赢我就告诉你！$
+
+[MagmaHideout_1F_Text_Grunt2Defeat] 732011921b
+啊啊！\n被打倒了！$
+
+[MagmaHideout_1F_Text_Grunt2PostBattle] f6f5cbd630
+算了，我还是不告诉你。\n你到了那里就知道了！\p把惊喜留到最后\n不是更好吗？$

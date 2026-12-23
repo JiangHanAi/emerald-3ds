@@ -1,0 +1,53 @@
+[GiddyText_SoPretty] d5fb1431a2
+ 真漂亮！$
+
+[GiddyText_SoDarling] 729c313cc9
+ 真可爱！$
+
+[GiddyText_SoRelaxed] 8230d1849c
+ 真悠闲！$
+
+[GiddyText_SoSunny] ae54bf84a7
+ 真阳光！$
+
+[GiddyText_SoDesirable] 651b7fdf50
+ 真迷人！$
+
+[GiddyText_SoExciting] 42a36e0259
+ 真刺激！$
+
+[GiddyText_SoAmusing] 423538ad22
+ 真有趣！$
+
+[GiddyText_SoMagical] 8ceaffbb37
+ 真神奇！$
+
+[GiddyText_Is] 515f89ea7a
+ 是$
+
+[GiddyText_DontYouAgree] 166f51bbf7
+\n你不觉得吗？$
+
+[GiddyText_ISoWantToGoOnAVacation] e4ab7ed222
+我真想去度个假。\n你知道什么好地方吗？$
+
+[GiddyText_IBoughtCrayonsWith120Colors] f2978cec45
+我买了120色的蜡笔！\n你不觉得很棒吗？$
+
+[GiddyText_WouldntItBeNiceIfWeCouldFloat] aaf5393fba
+要是我们能乘着泡泡云\n飘走，那该多好？$
+
+[GiddyText_WhenYouWriteOnASandyBeach] 1ea39e026d
+在沙滩上写字，\n一下就被冲掉了。真让我伤心。$
+
+[GiddyText_WhatsTheBottomOfTheSeaLike] cf4aaaf633
+海底是什么样子呢？\n我太想去一次了！$
+
+[GiddyText_WhenYouSeeTheSettingSunDoesIt] 72b2204936
+看到落日的时候，\n你会想回家吗？$
+
+[GiddyText_LyingBackInTheGreenGrass] 53184b609b
+躺在绿草地上……\n哦，真是太舒服了！$
+
+[GiddyText_SecretBasesAreSoWonderful] 3e8d2b3e07
+秘密基地真是太棒了！\n你不觉得兴奋吗？$

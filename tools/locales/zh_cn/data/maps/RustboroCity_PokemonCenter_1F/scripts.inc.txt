@@ -1,0 +1,8 @@
+[RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities] a709c3c32f
+我的宝可梦是天真性格，\n我朋友的是开朗性格。\p宝可梦有个性，\n真是有趣！$
+
+[RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon] 5f1addca59
+和人类一样，宝可梦也分\n雄性和雌性。\p可似乎没人知道\n它们有什么不同。$
+
+[RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor] f45b4a5196
+隔壁那位男士给了我一个秘传学习器！\p我用它教会了我的宝可梦\n砍倒细小的树。$

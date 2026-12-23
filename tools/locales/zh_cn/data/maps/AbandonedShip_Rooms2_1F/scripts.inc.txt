@@ -1,0 +1,68 @@
+[AbandonedShip_Rooms2_1F_Text_DanIntro] ed8d1b11c4
+丹：我们本来在找宝藏，\n结果发现了一个训练家！$
+
+[AbandonedShip_Rooms2_1F_Text_DanDefeat] bfcb578b05
+丹：我们两个人一起上，\n居然还是赢不了……$
+
+[AbandonedShip_Rooms2_1F_Text_DanPostBattle] f0650c3b79
+丹：宝藏都找不到……\n是不是已经被人拿走了？$
+
+[AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons] ad4e8c8264
+丹：你连两只宝可梦都没有。\n这样可打不过我们。$
+
+[AbandonedShip_Rooms2_1F_Text_KiraIntro] 0435b1864c
+基拉：哦？\n我们本来在找宝藏，\l结果发现了一个训练家！$
+
+[AbandonedShip_Rooms2_1F_Text_KiraDefeat] 8daab0916c
+基拉：哦，好强！$
+
+[AbandonedShip_Rooms2_1F_Text_KiraPostBattle] 7a86444bfa
+基拉：宝藏会在哪儿呢？\p我已经想好找到宝藏之后\n要买什么了！$
+
+[AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons] c7c8bfa0ae
+基拉：哦，你没有两只宝可梦？\n那只好下次再打了！$
+
+[AbandonedShip_Rooms2_1F_Text_KiraRegister] 1cbd8bb601
+基拉：哦，真让我生气！\n就为了这个，我要把你登录下来！$
+
+[AbandonedShip_Rooms2_1F_Text_DanRematchIntro] 1fe87b0362
+丹：我们一直在找宝藏。\p我们的宝可梦也变强了。\n让我们给你看看，好吗？$
+
+[AbandonedShip_Rooms2_1F_Text_DanRematchDefeat] 395a7aff90
+丹：你还是一样强！$
+
+[AbandonedShip_Rooms2_1F_Text_DanPostRematch] 958d6da777
+丹：宝藏也找不到，\n宝可梦对战也输……\p我想回家……可我一说，\n她就会很生气……$
+
+[AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons] ad4e8c8264
+丹：你连两只宝可梦都没有。\n这样可打不过我们。$
+
+[AbandonedShip_Rooms2_1F_Text_KiraRematchIntro] 6736b13dcc
+基拉：哦？又见面了！\p和我们一样，\n你也没放弃找宝藏，对吧？\p要不要比一场，输的人\n就得放弃找宝藏？$
+
+[AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat] d823f92bea
+基拉：哦，我们又输了……$
+
+[AbandonedShip_Rooms2_1F_Text_KiraPostRematch] 7fbefd3e07
+基拉：在我们把宝可梦练得更强、\n找到这里的宝藏之前，\l我们不会走的！$
+
+[AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons] c7c8bfa0ae
+基拉：哦，你没有两只宝可梦？\n那只好下次再打了！$
+
+[AbandonedShip_Rooms2_1F_Text_JaniIntro] 979806e84c
+我不太会游泳，\n但很擅长对战！$
+
+[AbandonedShip_Rooms2_1F_Text_JaniDefeat] 43fe2c7b2c
+哎呀。\n进展不太顺利。$
+
+[AbandonedShip_Rooms2_1F_Text_JaniPostBattle] ab06591367
+在这艘船上光着脚走，\n感觉有点恶心。$
+
+[AbandonedShip_Rooms2_1F_Text_GarrisonIntro] 2619149e46
+力量和同情心……\n那才是训练家的宝藏！$
+
+[AbandonedShip_Rooms2_1F_Text_GarrisonDefeat] 2b203d083f
+啊，你身上有某种\n闪闪发光的东西。$
+
+[AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle] 430ec21691
+在船上某个舱室里，\n我看到有什么东西在发光。$

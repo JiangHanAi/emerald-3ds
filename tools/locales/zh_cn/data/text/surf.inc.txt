@@ -1,0 +1,5 @@
+[gText_WantToUseSurf] 2f561726ba
+水被染成了深蓝色……\n你想冲浪吗？$
+
+[gText_PlayerUsedSurf] f2a259a4d7
+{STR_VAR_1}使用了冲浪！$

@@ -1,0 +1,32 @@
+[BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn] 97dfe1f360
+嘿，嘿！\n快点行动！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead] af812ee87e
+嘿，我叫诺兰！\n基本上这里由我负责，\l所以我是工厂头目！\p我看过你的对战交换数据。\p你似乎有正确的想法，\n但脑子还是太死板！\p听好了，明白吗？知识并不只是\n读书或做文书工作。\p只做那种事……\n可能一点用都没有！\p你必须用心和身体去\n体验，明白吗？\p我会和你站在同样的\n条件下与你对战。\p我也会使用租借宝可梦！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn] ad1003ea65
+把你所有的知识都抖出来，\n放马过来吧！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass] f359da23e4
+诺兰：聪明的一手！\n让我看看你的开拓区通行证。$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol] 6b48bf422e
+知识象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred] 64afc87308
+嘿……\n你是个相当聪明的小子……\p下次，我会狠狠地对付你。\n不留情面，明白吗？\p你继续好好学习！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime] 4f3a65808d
+诺兰：嘿，嘿！怎么样？\n你还在坚持学习吗？\p……哦？\p你看起来比上次见面时\n更强硬了。\p那么，这下应该有趣了！\n我兴奋起来了，嘿！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn] 3847b28ca5
+好！\n放马过来！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass] ebc1f4f80f
+诺兰：什么……\n你快超出我的水平了！\p哎呀！\n让我看看那开拓区通行证！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine] e687909719
+知识象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou] 05299fa523
+啧，伙计！\p这是我最后一次\n输给你！\p我们得再来一场，嘿？$

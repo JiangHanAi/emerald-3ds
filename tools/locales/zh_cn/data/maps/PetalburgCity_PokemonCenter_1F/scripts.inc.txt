@@ -1,0 +1,17 @@
+[PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem] bf08283986
+那个用电脑的宝可梦寄存系统……\p做出它的人一定是个\n科学天才！$
+
+[PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP] 4d9afb9bef
+我的宝可梦吃了\n橙橙果后回复了HP！$
+
+[PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon] 281d54db0d
+宝可梦有很多种属性。\p所有属性对其他属性都有自己的\n长处和短处。\p根据宝可梦的属性，\n对战可能容易也可能艰难。$
+
+[PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType] 4b344a76ad
+比如，你的木守宫\n是草属性。\p它对水属性和地面属性很强。\p但它对火属性的\n宝可梦很弱。$
+
+[PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType] a3ab9cb175
+比如，你的火稚鸡\n是火属性。\p它对草属性和虫属性很强。\p但它对水属性的\n宝可梦很弱。$
+
+[PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType] a5d5c2292b
+比如，你的水跃鱼\n是水属性。\p它对火属性很强。\p但它对草属性和电属性的\n宝可梦很弱。$

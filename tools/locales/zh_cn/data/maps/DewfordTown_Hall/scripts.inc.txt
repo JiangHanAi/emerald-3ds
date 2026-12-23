@@ -1,0 +1,77 @@
+[DewfordTown_Hall_Text_CantImagineLifeWithoutTrend] 9d19d18fa8
+现在流行什么？当然是\n“{STR_VAR_1}”！\p真不敢想象没有\n“{STR_VAR_1}”的日子！$
+
+[DewfordTown_Hall_Text_GettingBoredOfTrend] 0f8c3c84dd
+现在流行什么？当然是\n“{STR_VAR_1}”！\p不过我已经有点腻了。\p该去找下一个大火热了。$
+
+[DewfordTown_Hall_Text_TeachingMonAboutTrend] ca5244b672
+我在教我的宝可梦\n关于“{STR_VAR_1}”的事，\l但不太顺利。\p我觉得有点太难了。$
+
+[DewfordTown_Hall_Text_DeepLinkBetweenXAndY] bf40f9f548
+我现在在研究流行的\n“{STR_VAR_1}”。\p“{STR_VAR_1}”和“{STR_VAR_2}”\l之间真的有很大关系吗？$
+
+[DewfordTown_Hall_Text_MyHunchWasRight] 18fd87cb91
+哦！\n看来我猜对了！\p我离潮流又近了一步，\l哇哦！$
+
+[DewfordTown_Hall_Text_NotEasyToKeepUp] 2940466c36
+什么？！\n是这样吗？！\p对我这样的老头子来说，\n跟上潮流可不容易！$
+
+[DewfordTown_Hall_Text_TVShowAboutTrend] 285e51cf64
+关于“{STR_VAR_1}”的这些事……\l不是有电视节目在讲吗？$
+
+[DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea] a945f2c6c6
+大海的另一边……\p“{STR_VAR_1}”\n更流行吗？$
+
+[DewfordTown_Hall_Text_CollectTrendMerchandise] b2b71806d6
+我收集“{STR_VAR_1}”\l官方授权的商品。\p我有官方“{STR_VAR_1}”玩偶……\p官方“{STR_VAR_1}”\n品牌服装……\p还有官方授权的\n“{STR_VAR_1}”\l图画书。\p嘿嘿，都是我的！\n一件都不给你！$
+
+[DewfordTown_Hall_Text_BooksAboutTrend] a7c5dd869d
+分辨好的\n“{STR_VAR_1}”与\l坏的“{STR_VAR_1}”……\p“{STR_VAR_1}”与\n宝可梦的关系……\p有用的\n“{STR_VAR_1}”……\p书架上塞满了关于\n“{STR_VAR_1}”的书。$
+
+[DewfordTown_Hall_Text_TrendsScream] a81c689a7e
+书名是“{STR_VAR_1}的\n呐喊”。$
+
+[DewfordTown_Hall_Text_TrendsSmile] 8dd2b3f45e
+书名是“{STR_VAR_1}的\n微笑”。$
+
+[DewfordTown_Hall_Text_LastTrend] 07c4b95c32
+书名是“最后的\n{STR_VAR_1}”。$
+
+[DewfordTown_Hall_Text_BirthOfTrend] 47a861f5f9
+书名是“{STR_VAR_1}\n的诞生”。$
+
+[DewfordTown_Hall_Text_SawTrendCoolestThing] 106e9a27b0
+我看到“{STR_VAR_1}”了！\n很帅吧？\p那可是现在最潮的东西！\p太棒了！\n是货真价实的，哦耶！$
+
+[DewfordTown_Hall_Text_AllegedTrendNotAuthentic] 26d7db43a0
+哦，不不不。\p你说的那个\n“{STR_VAR_1}”\l根本不是真的。\p真品要更加……\n该怎么说呢？\l更锋利，却又更醇厚！\p啊，算了。总之太惊人了！$
+
+[DewfordTown_Hall_Text_ComposedTrendThemeSong] 80fbe7c879
+喂，听着，我为“{STR_VAR_1}”\n写了首主题歌。\p“{STR_VAR_1}”\n现在真的很火。\p好，听好了！\n……\p哦！\n{STR_VAR_1}！\p美妙的\n{STR_VAR_1}！$
+
+[DewfordTown_Hall_Text_WorkOnYourSinging] 18c8e8afe4
+……\p恕我直言，老兄，在你\n痴迷“{STR_VAR_1}”之前，\l最好先练练唱功。$
+
+[DewfordTown_Hall_Text_OrganizeTrendParty] 7657e5d96d
+总之，就像我刚才说的，\n我们该聚在一起，\l在岛上办一场\l“{STR_VAR_1}”派对。$
+
+[DewfordTown_Hall_Text_BrilliantIndeed] 1096042b09
+哦，绝妙的主意！\p这样就能一劳永逸地决出\n谁最擅长\l“{STR_VAR_1}”。\l太棒了！\p从今天起，我们的生活\n就要围着“{STR_VAR_1}”转了！$
+
+[DewfordTown_Hall_Text_TrendHasBecomePartOfLife] 44bd06a798
+不过我在想……\p你不觉得\n“{STR_VAR_1}”已经\l从潮流变成了\l我们日常生活的一部分吗？$
+
+[DewfordTown_Hall_Text_TrendWeighsHeavilyOnMind] d51d134204
+你说什么？\n到了那种程度？\p不过，无论醒着还是睡着，\n“{STR_VAR_1}”\l确实都压在你心头。\p没错，你就是\n“{STR_VAR_1}”\l专家，老伙计！$
+
+[DewfordTown_Hall_Text_IfWeTeamUpWellBeInvincible] 320b190bdd
+如果你和我组队，\n在“{STR_VAR_1}”这件事上\l我们就天下无敌了！$
+
+[DewfordTown_Hall_Text_WellBeTrendDuo] f82a7ed569
+说得对，朋友！\p我们就是\n“{STR_VAR_1}”二人组！\p这形象不错吧？\n哈哈哈！$
+
+[DewfordTown_Hall_Text_GiveYouSludgeBomb] effd8edf9b
+对我来说，污泥攻击\n最流行。就是它了。\p嗯？你说你不知道\n污泥攻击？\p那真是太可怜了。\n我送你一个。$
+
+[DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo] 982a6a630b
+我喜欢污泥攻击。\p但会“{STR_VAR_1}”这招\n的宝可梦也很流行。$

@@ -1,0 +1,14 @@
+[PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon] e0cf848d71
+大家都在说他们看见一只宝可梦\n在丰缘上空高高飞过。\p它是一直在飞吗？\n它不需要在什么地方休息吗？$
+
+[PacifidlogTown_House4_Text_SkyPokemon] 4bfea4e8eb
+天空的宝可梦！\n天空的宝可梦！$
+
+[PacifidlogTown_House4_Text_WhereDidYouComeFrom] cf22ec82c8
+你是从哪里来的？$
+
+[PacifidlogTown_House4_Text_YesTown] e46cac2691
+是吗？\n是是镇？\p我从没听说过那样的地方。$
+
+[PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere] 1b8a2a88e7
+不是？那完全说不通。\n你总得从某个地方来。\p哦！等等！你该不会说你\n是在海底出生的吧？$

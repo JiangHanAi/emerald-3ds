@@ -1,0 +1,17 @@
+[CaveOfOrigin_B1F_Text_WallaceStory] f8956fd6b4
+啊，你就是{PLAYER}{KUN}？\n我听说过你的事迹。\p我叫米可利。\p我曾经是琉璃市的\n道馆馆主，但出了些事。\p所以现在，我把道馆的运营\n托付给了我的老师亚当。\p………………\n………………\p在这里大肆破坏的固拉多\n和盖欧卡，被认为是\l超古代的宝可梦。\p但超古代的宝可梦\n并不只有两只。\p还有一只在某个地方。\p在某处，有一只名叫烈空坐的\n超古代宝可梦。\p据说在遥远的过去，正是烈空坐\n让这两个争斗者\l平息下来。\p但连我也不知道\n烈空坐的下落……$
+
+[CaveOfOrigin_B1F_Text_WhereIsRayquaza] 9db7e0fba1
+米可利：{PLAYER}{KUN}，你也许\n知道烈空坐现在在哪里？\p如果知道，请告诉我。$
+
+[CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin] 89eb687263
+米可利：起源洞窟？\n可那里就在这里啊！\l我得请你再好好想想！\p求你了，我需要你想想\n烈空坐现在可能在哪里。$
+
+[CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat] 950cd87366
+米可利：送神山？\p可我早先在那里见到老婆婆时，\n她并没有提到。\p我很怀疑那位老婆婆会\n对我隐瞒什么……\p{PLAYER}{KUN}，能请你再\n仔细想想吗？$
+
+[CaveOfOrigin_B1F_Text_CantYouRememberSomehow] 78e977dd3e
+米可利：嗯？你不记得了？\n嗯……这就麻烦了……\p你能不能想办法想起来？$
+
+[CaveOfOrigin_B1F_Text_WellHeadToSkyPillar] 546b3ba4a4
+米可利：天空之柱？\p就是那里！\n一定是天空之柱！\p{PLAYER}{KUN}，一刻也不能耽搁了！\n我们马上前往天空之柱！$

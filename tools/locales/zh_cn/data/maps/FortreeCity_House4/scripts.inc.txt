@@ -1,0 +1,17 @@
+[FortreeCity_House4_Text_BringsWorldCloserTogether] 31cd0316ea
+与宝可梦在一起，\n人们会交到越来越多的朋友。\p而这让世界更紧密地\n连在一起。我觉得这太棒了！$
+
+[FortreeCity_House4_Text_GoBirdPokemon] 1c58b0eb6c
+去吧！\n上吧，鸟宝可梦！$
+
+[FortreeCity_House4_Text_AskedWingullToRunErrand] 2e1e07ebed
+嘿嘿，我让我的长翅鸥\n替我去跑腿了。$
+
+[FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb] 016cb1dd1a
+好！\n欢迎回来，长翅鸥！\p嗯？这是什么？\n它拿着什么？\p心灵香草？\n一定是它在哪儿捡到的。\p可我不是训练家，所以\n就给你吧。$
+
+[FortreeCity_House4_Text_FriendsFarAwayThanksToWingull] 56562e7dbe
+多亏了我的长翅鸥，我有了\n住在远方的朋友。$
+
+[FortreeCity_House4_Text_Wingull] d6ce32141e
+长翅鸥：皮哟！$

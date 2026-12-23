@@ -1,0 +1,65 @@
+[MauvilleCity_BikeShop_Text_RydelGreeting] dc85a41acd
+哎呀，来了一位\n精力充沛的客人！\p我？你可以叫我力先生。\n我是这家自行车店的店主。$
+
+[MauvilleCity_BikeShop_Text_DidYouComeFromFarAway] 5d9333d4be
+力先生：你那双跑步鞋……\n脏得可真够呛。\p你是从很远的地方来的吧？$
+
+[MauvilleCity_BikeShop_Text_GuessYouDontNeedBike] 00e80b331b
+力先生：是吗？\p那我想你应该\n用不上我的自行车了。$
+
+[MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne] ab1f5189ec
+力先生：嗯，嗯…………\p你说你是从\n未白镇一路走来的？\p我的天！\n那可真是太远了！\p如果有我的自行车，\n你就能一边感受微风的轻抚，\l一边轻松地去任何地方！\p这样吧！\n我送你一辆自行车！\p哦，等一下！\p我忘了告诉你，\n自行车有两种！\p它们是马赫自行车和\n技巧自行车！\p马赫自行车是给\n想用身体感受风的骑手用的！\p而技巧自行车是给\n喜欢技术性骑行的人用的！\p我这人心地好，\n你喜欢哪辆就拿哪辆！\p你要选哪一辆？$
+
+[MauvilleCity_BikeShop_Text_ChoseMachBike] 8c3ca13ce0
+{PLAYER}选择了马赫自行车。$
+
+[MauvilleCity_BikeShop_Text_ChoseAcroBike] 831a2ae9fd
+{PLAYER}选择了技巧自行车。$
+
+[MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes] ae96c37d13
+力先生：如果想换自行车，\n就来找我吧！$
+
+[MauvilleCity_BikeShop_Text_WantToSwitchBikes] 5e8d5d69d6
+力先生：哦？你是想\n换自行车吗？$
+
+[MauvilleCity_BikeShop_Text_IllSwitchBikes] f26321ddfc
+力先生：好，没问题！\n我帮你换！$
+
+[MauvilleCity_BikeShop_Text_ExchangedMachForAcro] 8f3807af6b
+{PLAYER}把马赫自行车\n换成了技巧自行车。$
+
+[MauvilleCity_BikeShop_Text_ExchangedAcroForMach] 228815e14c
+{PLAYER}把技巧自行车\n换成了马赫自行车。$
+
+[MauvilleCity_BikeShop_Text_HappyYouLikeIt] c9b2eff94b
+力先生：好，好！\n你喜欢它，我很高兴！$
+
+[MauvilleCity_BikeShop_Text_OhYourBikeIsInPC] dfb11f8018
+哦？我给你的那辆自行车\n怎么了？\p哦，我明白了，\n你把它存进电脑了。\p那从电脑里取出来，\n我很乐意帮你换！\p愿你在冒险中\n一路顺风！$
+
+[MauvilleCity_BikeShop_Text_HandbooksAreInBack] ca45a293a2
+我在这里工作，\n顺便学习自行车知识。\p如果你需要骑行建议，\n后面有几本手册。$
+
+[MauvilleCity_BikeShop_Text_MachHandbookWhichPage] b3d70059fa
+这是马赫自行车的手册。\p要读哪一页？$
+
+[MauvilleCity_BikeShop_Text_HowToRideMachBike] 51b2f2a1fb
+按十字键的方向，\n自行车就会前进。\p骑起来之后会加速。\p要停下来的话，\n松开十字键，\l自行车就会慢慢停下。\p要读别的页吗？$
+
+[MauvilleCity_BikeShop_Text_HowToTurnMachBike] ed068af07b
+马赫自行车很快，\n但不容易立刻停下。\p转弯时会有点难度。\p在转弯前稍微松开\n十字键，把速度降下来。\p要读别的页吗？$
+
+[MauvilleCity_BikeShop_Text_SandySlopes] 6298cfc5d4
+丰缘各地分布着\n小小的沙坡。\p松散的沙子\n平时根本无法爬上去。\p但有了马赫自行车，\n就能一口气冲上沙坡。\p要读别的页吗？$
+
+[MauvilleCity_BikeShop_Text_AcroHandbookWhichPage] e4a08dea3f
+这是技巧自行车的手册。\p要读哪一页？$
+
+[MauvilleCity_BikeShop_Text_Wheelies] 03a98c10bf
+骑行时按下B键，\n前轮就会抬起来。\p用十字键可以\n翘着前轮到处跑。\p这个技巧叫做翘头。\p要读别的页吗？$
+
+[MauvilleCity_BikeShop_Text_BunnyHops] 920c0a38ab
+一直按住B键，\n自行车就能原地跳。\p这个技巧叫做兔跳。\p也可以一边跳一边前进。\p要读别的页吗？$
+
+[MauvilleCity_BikeShop_Text_Jumps] fda4344104
+同时按下B键和十字键\n就能跳跃。\p按左右方向就能向侧面跳。\p按反方向就能\n在跳跃中改变方向。\p要读别的页吗？$

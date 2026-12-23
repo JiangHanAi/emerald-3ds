@@ -1,0 +1,11 @@
+[MtPyre_1F_Text_TakeThisForYourOwnGood] 2d8a3107ce
+各种各样的存在在送神山的\n山坡上徘徊……\p会发生什么谁也说不准。\n拿着这个。这是为你好。$
+
+[MtPyre_1F_Text_ExplainCleanseTag] a1d1b45834
+让一只宝可梦带上那个\n洁净之符。\p它能帮你驱赶野生宝可梦。$
+
+[MtPyre_1F_Text_ComeToPayRespects] 886e050439
+你是来向逝去的宝可梦的\n灵魂致敬的吗？\p你一定很爱护你的宝可梦。$
+
+[MtPyre_1F_Text_RestingPlaceOfZigzagoon] d2a1f3cf71
+这是我家蛇纹熊的\n安息之地。我很珍惜它……$

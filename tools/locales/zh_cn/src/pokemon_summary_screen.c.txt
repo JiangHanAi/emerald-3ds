@@ -1,0 +1,8 @@
+[sText_Category] 762258cf78 width=48
+分类
+
+[sText_SkillsIVs] 31137d2580 width=84
+个体  (0-31)
+
+[sText_SkillsEVs] e5d025e217 width=84
+努力  (0-255)

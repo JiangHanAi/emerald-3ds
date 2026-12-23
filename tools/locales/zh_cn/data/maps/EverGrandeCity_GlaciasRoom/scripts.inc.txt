@@ -1,0 +1,8 @@
+[EverGrandeCity_GlaciasRoom_Text_IntroSpeech] 075c7db2ba
+欢迎，我叫普利姆，\n是四天王之一。\p我从远方来到丰缘，\n是为了磨练我的冰之技艺。\p可我所见的全是软弱的训练家\n和他们的宝可梦的挑战。\p你呢？\p如果我能对你全力出手，\n我会高兴得不得了！$
+
+[EverGrandeCity_GlaciasRoom_Text_Defeat] efdb830be2
+你和你的宝可梦……\n你们的斗志燃烧得多旺啊！\p那吞噬一切的热量压倒了我。\p难怪我的冰之技艺\n伤不到你。$
+
+[EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech] 5094929046
+前往下一个房间。\p在那里，确认宝可梦联盟\n真正可怕的一面。$

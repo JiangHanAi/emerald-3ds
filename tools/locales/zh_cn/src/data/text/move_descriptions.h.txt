@@ -1,0 +1,1061 @@
+[sPoundDescription] 39b5c6ca70
+使用长长的尾巴或手等\n拍打对手进行攻击。
+
+[sKarateChopDescription] 241bfec65a
+用锋利的手刀劈向对手\n进行攻击。容易击中要\n害。
+
+[sDoubleSlapDescription] e0549a4273
+用连环巴掌拍打对手进\n行攻击。连续攻击２～\n５次。
+
+[sCometPunchDescription] 6d636e5f71
+用拳头怒涛般的殴打对\n手进行攻击。连续攻击\n２～５次。
+
+[sMegaPunchDescription] 6ceb832b7e
+用充满力量的拳头攻击\n对手。
+
+[sPayDayDescription] d47f1bc63d
+向对手的身体投掷小金\n币进行攻击。战斗后可\n以拿到钱。
+
+[sFirePunchDescription] 76e43bfba3
+用充满火焰的拳头攻击\n对手。有时会让对手陷\n入灼伤状态。
+
+[sIcePunchDescription] ec8cd4d37a
+用充满寒气的拳头攻击\n对手。有时会让对手陷\n入冰冻状态。
+
+[sThunderPunchDescription] 0561c2858f
+用充满电流的拳头攻击\n对手。有时会让对手陷\n入麻痹状态。
+
+[sScratchDescription] cd6148f67f
+用坚硬且无比锋利的爪\n子抓对手进行攻击。
+
+[sViceGripDescription] 0d5d99a563
+将对手从两侧夹住，给\n予伤害。
+
+[sGuillotineDescription] c6c1863735
+用大钳子或剪刀等夹断\n对手进行攻击。只要命\n中就会一击濒死。
+
+[sRazorWindDescription] 6fc17e8291
+制造风之刃，于第２回\n合攻击对手。容易击中\n要害。
+
+[sSwordsDanceDescription] fa0199c8d7
+激烈地跳起战舞提高气\n势。大幅提高自己的攻\n击。
+
+[sCutDescription] 4103c18506
+用镰刀或爪子等切斩对\n手进行攻击。
+
+[sGustDescription] 5e3e3b2352
+用翅膀将刮起的狂风袭\n向对手进行攻击。
+
+[sWingAttackDescription] ba9245a4c7
+大大地展开美丽的翅\n膀，将其撞向对手进行攻\n击。
+
+[sWhirlwindDescription] e6795bcd66
+吹飞对手并结束战斗。
+
+[sFlyDescription] 2332ec31b4
+第１回合飞上天空，第\n２回合攻击对手。
+
+[sBindDescription] d1762489b9
+使用长长的身体或藤蔓\n等，在４～５回合内绑\n紧对手进行攻击。
+
+[sSlamDescription] ed55c78b6c
+使用长长的尾巴或藤蔓\n等摔打对手进行攻击。
+
+[sVineWhipDescription] 1c76d5d280
+用如同鞭子般弯曲而细\n长的藤蔓摔打对手进行\n攻击。
+
+[sStompDescription] 876ee06e8c
+用大脚踩踏对手进行攻\n击。有时会使对手畏\n缩。
+
+[sDoubleKickDescription] 721b6693ac
+用２只脚踢飞对手进行\n攻击。连续２次给予伤\n害。
+
+[sMegaKickDescription] 9d925a41dd
+使出力大无穷的重踢踢\n飞对手进行攻击。
+
+[sJumpKickDescription] 050273fe97
+使出高高的腾空踢攻击\n对手。如果踢偏则自己\n会受到伤害。
+
+[sRollingKickDescription] 7941fb1263
+一边使身体快速旋转，\n一边踢飞对手进行攻\n击。有时会使对手畏缩。
+
+[sSandAttackDescription] 03631a62d2
+向对手脸上泼沙子，从\n而降低命中率。
+
+[sHeadbuttDescription] f07da4bd06
+将头伸出，笔直地扑向\n对手进行攻击。有时会\n使对手畏缩。
+
+[sHornAttackDescription] f9a9483e49
+用尖锐的角攻击对手。
+
+[sFuryAttackDescription] bd6c3e12fe
+用角或喙刺向对手进行\n攻击。连续攻击２～５\n次。
+
+[sHornDrillDescription] 0ec829cd9a
+用旋转的角刺入对手进\n行攻击。只要命中就会\n一击濒死。
+
+[sTackleDescription] 42a40393a3
+用整个身体撞向对手进\n行攻击。
+
+[sBodySlamDescription] 9c1f44d689
+用整个身体压住对手进\n行攻击。有时会让对手\n陷入麻痹状态。
+
+[sWrapDescription] 3ce3181d53
+使用长长的身体或藤蔓\n等，在４～５回合内紧\n束对手进行攻击。
+
+[sTakeDownDescription] 4dcea3f8cc
+以惊人的气势撞向对手\n进行攻击。自己也会受\n到少许伤害。
+
+[sThrashDescription] b023f34001
+连续大闹2～3回合。\n之后自己陷入混乱。
+
+[sDoubleEdgeDescription] 267fde69f4
+拼命地猛撞向对手进行\n攻击。自己也会受到不\n小的伤害。
+
+[sTailWhipDescription] a342c653de
+可爱地左右摇晃尾巴，\n诱使对手疏忽大意。会\n降低对手的防御。
+
+[sPoisonStingDescription] 08f6b7302d
+将有毒的针刺入对手进\n行攻击。有时会让对手\n陷入中毒状态。
+
+[sTwineedleDescription] 0a73e15b64
+用双针连续攻击2次。\n有时使对手中毒。
+
+[sPinMissileDescription] 771ff123e1
+向对手发射锐针进行攻\n击。连续攻击２～５\n次。
+
+[sLeerDescription] c81eba407c
+用犀利的眼神使其害\n怕，从而降低对手的防\n御。
+
+[sBiteDescription] dd41c8fa58
+用尖锐的牙咬住对手进\n行攻击。有时会使对手\n畏缩。
+
+[sGrowlDescription] 5a14e12196
+让对手听可爱的叫声，\n引开注意力使其疏忽，\n从而降低对手的攻击。
+
+[sRoarDescription] ae98f0058b
+吼退对手并结束战斗。
+
+[sSingDescription] bfd5c87cb3
+让对手听舒适、美妙的\n歌声，从而陷入睡眠状\n态。
+
+[sSupersonicDescription] ec713c8ce2
+从身体发出特殊的音\n波，从而使对手混乱。
+
+[sSonicBoomDescription] 18adaa9fe5
+将冲击波撞向对手进行\n攻击。必定会给予２０\n的伤害。
+
+[sDisableDescription] 1e9fa57ff9
+阻碍对手行动，之前使\n出的招式将在４回合内\n无法使用。
+
+[sAcidDescription] a51cc500ee
+将强酸泼向对手进行攻\n击。有时会降低对手的\n特防。
+
+[sEmberDescription] ae5bd83a81
+向对手发射小型火焰进\n行攻击。有时会让对手\n陷入灼伤状态。
+
+[sFlamethrowerDescription] 89628818f5
+向对手发射烈焰进行攻\n击。有时会让对手陷入\n灼伤状态。
+
+[sMistDescription] aec8e91e37
+用白雾覆盖身体。在５\n回合内不会让对手降低\n自己的能力。
+
+[sWaterGunDescription] e53c5d5d4a
+向对手猛烈地喷射水流\n进行攻击。
+
+[sHydroPumpDescription] cf19d9d552
+向对手猛烈地喷射大量\n水流进行攻击。
+
+[sSurfDescription] 53717c7a6b
+利用大浪攻击自己周围\n所有的宝可梦。
+
+[sIceBeamDescription] 57fbb7a5b3
+向对手发射冰冻光束进\n行攻击。有时会让对手\n陷入冰冻状态。
+
+[sBlizzardDescription] 8725a516de
+将猛烈的暴风雪刮向对\n手进行攻击。有时会让\n对手陷入冰冻状态。
+
+[sPsybeamDescription] 85349f78cc
+向对手发射神奇的光线\n进行攻击。有时会使对\n手混乱。
+
+[sBubbleBeamDescription] c986fcb8fa
+向对手猛烈地喷射泡沫\n进行攻击。有时会降低\n对手的速度。
+
+[sAuroraBeamDescription] 4cfa47bde9
+向对手发射虹色光束进\n行攻击。有时会降低对\n手的攻击。
+
+[sHyperBeamDescription] 883a4e6419
+向对手发射强烈的光线\n进行攻击。下一回合自\n己将无法动弹。
+
+[sPeckDescription] 9acd73ae9c
+用尖锐的喙或角刺向对\n手进行攻击。
+
+[sDrillPeckDescription] e34214f6d1
+一边旋转，一边将尖喙\n刺入对手进行攻击。
+
+[sSubmissionDescription] 02c11edcaf
+将对手连同自己一起摔\n向地面进行攻击。自己\n也会受到少许伤害。
+
+[sLowKickDescription] 91d22bfbc5
+用力踢对手的脚，使其\n摔倒进行攻击。对手越\n重，威力越大。
+
+[sCounterDescription] 1d96a87406
+从对手那里受到物理攻\n击的伤害将以２倍返还\n给同一个对手。
+
+[sSeismicTossDescription] 83112dc653
+利用引力将对手甩飞出\n去。给予对手和自己等\n级相同的伤害。
+
+[sStrengthDescription] 91fbdd56b7
+使出浑身力气殴打对手\n进行攻击。
+
+[sAbsorbDescription] 0b9a3a05a1
+吸取对手的养分进行攻\n击。可以回复给予对手\n伤害的一半ＨＰ。
+
+[sMegaDrainDescription] 0b9a3a05a1
+吸取对手的养分进行攻\n击。可以回复给予对手\n伤害的一半ＨＰ。
+
+[sLeechSeedDescription] 44599c7545
+播下种子，每回合吸取\n对手的HP回复自己。
+
+[sGrowthDescription] eb7a9811f1
+让身体一下子长大，从\n而提高攻击和特攻。
+
+[sRazorLeafDescription] 4ae2a7cf1e
+飞出叶片，切斩对手进\n行攻击。容易击中要\n害。
+
+[sSolarBeamDescription] c1a4308425
+第１回合收集满满的日\n光，第２回合发射光束\n进行攻击。
+
+[sPoisonPowderDescription] 0931554e76
+撒出毒粉，从而让对手\n陷入中毒状态。
+
+[sStunSporeDescription] 47ece4ac25
+撒出麻痹粉，从而让对\n手陷入麻痹状态。
+
+[sSleepPowderDescription] 60bc8a60ae
+撒出催眠粉，从而让对\n手陷入睡眠状态。
+
+[sPetalDanceDescription] b023f34001
+连续大闹2～3回合。\n之后自己陷入混乱。
+
+[sStringShotDescription] 0fa5f22b98
+用口中吐出的丝缠绕对\n手，从而大幅降低对手\n的速度。
+
+[sDragonRageDescription] 52f4975239
+将愤怒的冲击波撞向对\n手进行攻击。必定会给\n予４０的伤害。
+
+[sFireSpinDescription] df4ad53be7
+将对手困在激烈的火焰\n旋涡中，在４～５回合\n内进行攻击。
+
+[sThunderShockDescription] ace144dda8
+发出电流刺激对手进行\n攻击。有时会让对手陷\n入麻痹状态。
+
+[sThunderboltDescription] 227719ed47
+向对手发出强力电击进\n行攻击。有时会让对手\n陷入麻痹状态。
+
+[sThunderWaveDescription] 7cd4b14d48
+向对手发出微弱的电\n击，从而让对手陷入麻痹\n状态。
+
+[sThunderDescription] cc0166943a
+向对手劈下暴雷进行攻\n击。有时会让对手陷入\n麻痹状态。
+
+[sRockThrowDescription] 8f02efd5bb
+拿起小岩石，投掷对手\n进行攻击。
+
+[sEarthquakeDescription] 98eb08768f
+利用地震的冲击，攻击\n自己周围所有的宝可\n梦。
+
+[sFissureDescription] dd8c304901
+让对手掉落于地裂的裂\n缝中进行攻击。只要命\n中就会一击濒死。
+
+[sDigDescription] 6688dd8404
+第１回合钻入，第２回\n合攻击对手。
+
+[sToxicDescription] b5102f2069
+让对手陷入剧毒状态。\n随着回合的推进，中毒\n伤害会增加。
+
+[sConfusionDescription] 749720f5c7
+向对手发送微弱的念力\n进行攻击。有时会使对\n手混乱。
+
+[sPsychicDescription] 82a2571765
+向对手发送强大的念力\n进行攻击。有时会降低\n对手的特防。
+
+[sHypnosisDescription] 82d8dcebca
+施以诱导睡意的暗示，\n让对手陷入睡眠状态。
+
+[sMeditateDescription] bd924adc6c
+唤醒身体深处沉睡的力\n量，从而提高自己的攻\n击。
+
+[sAgilityDescription] 0ad88b7022
+让身体放松变得轻盈，\n以便高速移动。大幅提\n高自己的速度。
+
+[sQuickAttackDescription] 10f14a010f
+以迅雷不及掩耳之势扑\n向对手。必定能够先制\n攻击。
+
+[sRageDescription] 6a9bdbfa7e
+如果在使出招式后受到\n攻击的话，会因愤怒的\n力量而提高攻击。
+
+[sTeleportDescription] 5994222279
+停止和野生宝可梦战斗\n并逃走。
+
+[sNightShadeDescription] 83112dc653
+利用引力将对手甩飞出\n去。给予对手和自己等\n级相同的伤害。
+
+[sMimicDescription] 862ac85dac
+可以将对手最后使用的\n招式，在战斗内变成自\n己的招式。
+
+[sScreechDescription] 033931a951
+发出不由自主想要捂起\n耳朵的刺耳声，从而大\n幅降低对手的防御。
+
+[sDoubleTeamDescription] 725d1d1a4c
+通过快速移动来制造分\n身，扰乱对手，从而提\n高闪避率。
+
+[sRecoverDescription] 0b1f10d563
+让细胞再生，从而回复\n自己最大ＨＰ的一半。
+
+[sHardenDescription] ee2b139785
+全身使劲，让身体变\n硬，从而提高自己的防\n御。
+
+[sMinimizeDescription] b381ab4afb
+蜷缩身体显得很小，从\n而大幅提高自己的闪避\n率。
+
+[sSmokescreenDescription] b8a677eb26
+向对手喷出烟或墨汁\n等，从而降低对手的命中\n率。
+
+[sConfuseRayDescription] b51c5883ab
+显示奇怪的光，扰乱对\n手。使对手混乱。
+
+[sWithdrawDescription] f6527be485
+缩入壳里保护身体，从\n而提高自己的防御。
+
+[sDefenseCurlDescription] afc9266afa
+将身体蜷曲变圆，从而\n提高自己的防御。
+
+[sBarrierDescription] 1d595d3319
+制造坚固的壁障，从而\n大幅提高自己的防御。
+
+[sLightScreenDescription] 3916c937de
+在５回合内使用神奇的\n墙，减弱从对手那受到\n的特殊攻击的伤害。
+
+[sHazeDescription] a43145eeb6
+升起黑雾，将正在场上\n战斗的全体宝可梦的能\n力变回原点。
+
+[sReflectDescription] c4791b6e30
+在５回合内使用神奇的\n墙，减弱从对手那受到\n的物理攻击的伤害。
+
+[sFocusEnergyDescription] 9ba6ab0b9b
+深深地吸口气，集中精\n神。自己的攻击会变得\n容易击中要害。
+
+[sBideDescription] a67eee6c10
+在２回合内忍受攻击，\n受到的伤害会２倍返还\n给对手。
+
+[sMetronomeDescription] b6bf3ce622
+挥动手指刺激自己的大\n脑，从所有的招式中任\n意使出１个。
+
+[sMirrorMoveDescription] 6558d11114
+模仿对手使用的招式，\n自己也使用相同招式。
+
+[sSelfDestructDescription] 966b70cd35
+引发爆炸，攻击自己周\n围所有的宝可梦。使用\n后陷入濒死。
+
+[sEggBombDescription] 06a2414787
+向对手用力投掷大大的\n蛋进行攻击。
+
+[sLickDescription] f02b4cbf72
+用长长的舌头，舔遍对\n手进行攻击。有时会让\n对手陷入麻痹状态。
+
+[sSmogDescription] 1fa6367939
+将肮脏的浓雾吹向对手\n进行攻击。有时会让对\n手陷入中毒状态。
+
+[sSludgeDescription] 0a6ac85e59
+用污泥投掷对手进行攻\n击。有时会让对手陷入\n中毒状态。
+
+[sBoneClubDescription] 5490aeca5e
+用手中的骨头殴打对手\n进行攻击。有时会使对\n手畏缩。
+
+[sFireBlastDescription] 40f900e62a
+用大字形状的火焰烧尽\n对手。有时会让对手陷\n入灼伤状态。
+
+[sWaterfallDescription] 5104febd61
+以惊人的气势扑向对\n手。有时会使对手畏缩。
+
+[sClampDescription] db2036c4c0
+用非常坚固且厚实的贝\n壳，在４～５回合内夹\n住对手进行攻击。
+
+[sSwiftDescription] 9733869c49
+发射星形的光攻击对\n手。攻击必定会命中。
+
+[sSkullBashDescription] ac4903f579
+第１回合把头缩进去，\n从而提高防御。第２回\n合攻击对手。
+
+[sSpikeCannonDescription] 0df0cdb97d
+向对手发射锐针进行攻\n击。连续攻击２～５\n次。
+
+[sConstrictDescription] 54a1622278
+用触手或青藤等缠绕进\n行攻击。有时会降低对\n手的速度。
+
+[sAmnesiaDescription] b8319fa143
+将头脑清空，瞬间忘记\n某事，从而大幅提高自\n己的特防。
+
+[sKinesisDescription] 78da6cb452
+折弯汤匙引开注意，从\n而降低对手的命中率。
+
+[sSoftBoiledDescription] 0b1f10d563
+让细胞再生，从而回复\n自己最大ＨＰ的一半。
+
+[sHiJumpKickDescription] 6c96b895b0
+跳起后用膝盖撞对手进\n行攻击。如果撞偏则自\n己会受到伤害。
+
+[sGlareDescription] b7e478a253
+用腹部的花纹使对手害\n怕，从而让其陷入麻痹\n状态。
+
+[sDreamEaterDescription] 0a230cc85b
+吞食睡梦中对手的梦，\n回复伤害一半的HP。
+
+[sPoisonGasDescription] 9c37fc708a
+将毒瓦斯吹到对手的脸\n上，从而让对手陷入中\n毒状态。
+
+[sBarrageDescription] c5f45a2b21
+向对手投掷圆形物体进\n行攻击。连续攻击２～\n５次。
+
+[sLeechLifeDescription] 6aff9e4320
+吸取血液攻击对手。可\n以回复给予对手伤害的\n一半ＨＰ。
+
+[sLovelyKissDescription] 8deb108428
+用恐怖的脸强吻对手。\n让对手陷入睡眠状态。
+
+[sSkyAttackDescription] a965108d4c
+第２回合攻击对手。偶\n尔使对手畏缩。也容易\n击中要害。
+
+[sTransformDescription] fbaafe77ab
+变身成对手宝可梦的样\n子，能够使用和对手完\n全相同的招式。
+
+[sBubbleDescription] 5eb4a6c130
+向对手用力吹起无数泡\n泡进行攻击。有时会降\n低对手的速度。
+
+[sDizzyPunchDescription] d4c801ec9f
+有节奏地出拳攻击对\n手。有时会使对手混乱。
+
+[sSporeDescription] 46eb5ed6c0
+沙沙沙地撒满具有催眠\n效果的孢子，从而让对\n手陷入睡眠状态。
+
+[sFlashDescription] 1649e13199
+使出耀眼光芒，从而降\n低对手的命中率。
+
+[sPsywaveDescription] 01f4384d00
+向对手发射神奇的念波\n进行攻击。每次使用，\n伤害都会改变。
+
+[sSplashDescription] d73f347791
+也不攻击只是一蹦一蹦\n地跳，什么都不会发生\n……
+
+[sAcidArmorDescription] 38d6fa2258
+通过细胞的变化进行液\n化，从而大幅提高自己\n的防御。
+
+[sCrabhammerDescription] 6fcaf95f54
+用大钳子敲打对手进行\n攻击。容易击中要害。
+
+[sExplosionDescription] 966b70cd35
+引发爆炸，攻击自己周\n围所有的宝可梦。使用\n后陷入濒死。
+
+[sFurySwipesDescription] 1a8f508ca2
+用爪子或镰刀等抓对手\n进行攻击。连续攻击２\n～５次。
+
+[sBonemerangDescription] edac9b8602
+用手中的骨头投掷对\n手，来回连续２次给予伤\n害。
+
+[sRestDescription] 1f211311d8
+连续睡上２回合。回复\n自己的全部ＨＰ以及治\n愈所有异常状态。
+
+[sRockSlideDescription] ce0a698928
+将大岩石猛烈地撞向对\n手进行攻击。有时会使\n对手畏缩。
+
+[sHyperFangDescription] 97526b1447
+用锋利的门牙牢牢地咬\n住对手进行攻击。有时\n会使对手畏缩。
+
+[sSharpenDescription] 4845791802
+增加身体的角，变得棱\n棱角角，从而提高自己\n的攻击。
+
+[sConversionDescription] fb910fcd9c
+将自己的属性转换成和\n已学会的招式中第一个\n招式相同的属性。
+
+[sTriAttackDescription] 88d7582eaf
+用３种光线进行攻击。\n有时会让对手陷入麻\n痹、灼伤或冰冻的状态。
+
+[sSuperFangDescription] c61f3cc9c3
+用锋利的门牙猛烈地咬\n住对手进行攻击。对手\n的ＨＰ减半。
+
+[sSlashDescription] 324c75e854
+用爪子或镰刀等劈开对\n手进行攻击。容易击中\n要害。
+
+[sSubstituteDescription] 8144b8f9b9
+削减少许自己的ＨＰ，\n制造分身。分身将成为\n自己的替身。
+
+[sStruggleDescription] e29bccb79f
+当自己的ＰＰ耗尽时，\n努力挣扎攻击对手。自\n己也会受到少许伤害。
+
+[sSketchDescription] 05f8114d7c
+将对手使用的招式变成\n自己的招式。使用１次\n后写生消失。
+
+[sTripleKickDescription] 76c7006d96
+连续３次踢对手进行攻\n击。每踢中一次，威力\n就会提高。
+
+[sThiefDescription] 056473f5fb
+攻击的同时盗取道具。\n当自己携带道具时，不\n会去盗取。
+
+[sSpiderWebDescription] 462ccfc4a7
+将黏糊糊的细丝一层一\n层缠住对手，使其不能\n从战斗中逃走。
+
+[sMindReaderDescription] a631690ef5
+用心感受对手的行动，\n下次攻击必定会击中对\n手。
+
+[sNightmareDescription] 0d07e97f3e
+让在睡眠状态下的对手\n做恶梦，每回合会缓缓\n减少ＨＰ。
+
+[sFlameWheelDescription] 4495621de7
+火焰包裹全身冲撞。\n有时使对手灼伤。
+
+[sSnoreDescription] 08cc8bc3f2
+在自己睡觉时，发出噪\n音进行攻击。有时会使\n对手畏缩。
+
+[sCurseDescription] 4f43bcf932
+幽灵属性使用时，\n效果会有所不同。
+
+[sFlailDescription] be78567b7d
+抓狂般乱打进行攻击。\n自己的ＨＰ越少，招式\n的威力越大。
+
+[sConversion2Description] c905ff7abe
+为了可以抵抗对手最后\n使用的招式，从而使自\n己的属性发生变化。
+
+[sAeroblastDescription] 90eb822116
+发射空气旋涡进行攻\n击。容易击中要害。
+
+[sCottonSporeDescription] d06c1f94e3
+将棉花般柔软的孢子紧\n贴对手，从而大幅降低\n对手的速度。
+
+[sReversalDescription] be78567b7d
+抓狂般乱打进行攻击。\n自己的ＨＰ越少，招式\n的威力越大。
+
+[sSpiteDescription] e7da6530ee
+对对手最后使用的招式\n怀有怨恨，减少４ＰＰ\n该招式。
+
+[sPowderSnowDescription] 9dcd478af9
+将冰冷的细雪吹向对手\n进行攻击。有时会让对\n手陷入冰冻状态。
+
+[sProtectDescription] 5a5fecd2fa
+完全抵挡对手的攻击。\n连续使出则容易失败。
+
+[sMachPunchDescription] 667f33d0dc
+以迅雷不及掩耳之势出\n拳。必定能够先制攻\n击。
+
+[sScaryFaceDescription] 2ca9827984
+用恐怖的脸瞪着对手，\n使其害怕，从而大幅降\n低对手的速度。
+
+[sFaintAttackDescription] 473fa2c1f1
+悄悄地靠近对手，趁其\n不备进行殴打。攻击必\n定会命中。
+
+[sSweetKissDescription] c016a8fbcb
+像天使般可爱地亲吻对\n手，从而使对手混乱。
+
+[sBellyDrumDescription] e05d302a62
+减少一半最大HP，\n将攻击提升至最大。
+
+[sSludgeBombDescription] 0a6ac85e59
+用污泥投掷对手进行攻\n击。有时会让对手陷入\n中毒状态。
+
+[sMudSlapDescription] e6997024b4
+向对手的脸等投掷泥块\n进行攻击。会降低对手\n的命中率。
+
+[sOctazookaDescription] fef4b6f2c7
+向对手的脸等喷出墨汁\n进行攻击。有时会降低\n对手的命中率。
+
+[sSpikesDescription] eac43d990f
+在对手的脚下扔撒菱。\n对替换出场的对手的宝\n可梦给予伤害。
+
+[sZapCannonDescription] a71dba824f
+发射大炮一样的电流进\n行攻击。让对手陷入麻\n痹状态。
+
+[sForesightDescription] f3d9c5a608
+使攻击能命中幽灵，\n并无视对手回避率。
+
+[sDestinyBondDescription] c444d40770
+若自己因对手攻击濒死，\n对手也会一同濒死。
+
+[sPerishSongDescription] e61456088c
+倾听歌声的宝可梦经过\n３回合陷入濒死。替换\n后效果消失。
+
+[sIcyWindDescription] 7fb5ef70be
+将结冰的冷气吹向对手\n进行攻击。会降低对手\n的速度。
+
+[sDetectDescription] 5a5fecd2fa
+完全抵挡对手的攻击。\n连续使出则容易失败。
+
+[sBoneRushDescription] ada73393c2
+用坚硬的骨头殴打对手\n进行攻击。连续攻击２\n～５次。
+
+[sLockOnDescription] fc6d876f1b
+紧紧瞄准对手，下次攻\n击必定会打中。
+
+[sOutrageDescription] b023f34001
+连续大闹2～3回合。\n之后自己陷入混乱。
+
+[sSandstormDescription] 1802d68f1a
+召唤持续数回合的沙暴。\n岩地钢之外都会受伤。
+
+[sGigaDrainDescription] 6aff9e4320
+吸取血液攻击对手。可\n以回复给予对手伤害的\n一半ＨＰ。
+
+[sEndureDescription] e594ea7096
+即使受到攻击，也至少\n会留下１ＨＰ。连续使\n出则容易失败。
+
+[sCharmDescription] dda57404a9
+可爱地凝视，诱使对手\n疏忽大意，从而大幅降\n低对手的攻击。
+
+[sRolloutDescription] 8c6d1f723e
+在５回合内连续滚动攻\n击对手。招式每次击\n中，威力就会提高。
+
+[sFalseSwipeDescription] be1036c934
+对手的ＨＰ至少会留下\n１ＨＰ，如此般手下留\n情地攻击。
+
+[sSwaggerDescription] b8f9e85500
+激怒对手，使其混乱。\n因为愤怒，对手的攻击\n会大幅提高。
+
+[sMilkDrinkDescription] 0b1f10d563
+让细胞再生，从而回复\n自己最大ＨＰ的一半。
+
+[sSparkDescription] 8c5809a45e
+电流包裹全身冲撞。\n有时使对手麻痹。
+
+[sFuryCutterDescription] bc3e403435
+用镰刀或爪子等切斩对\n手进行攻击。连续击\n中，威力就会提高。
+
+[sSteelWingDescription] 32b5699635
+用坚硬的翅膀敲打对手\n进行攻击。有时会提高\n自己的防御。
+
+[sMeanLookDescription] d953bce99a
+以黑色目光锁定对手，\n使其无法逃走。
+
+[sAttractDescription] bc374231d2
+♂诱惑♀或♀诱惑♂，\n让对手着迷。对手将很\n难使出招式。
+
+[sSleepTalkDescription] cda875aabf
+从自己已学会的招式中\n任意使出１个。只能在\n自己睡觉时使用。
+
+[sHealBellDescription] 08b5a70e81
+让同伴听舒适的铃音，\n从而治愈我方全员的异\n常状态。
+
+[sReturnDescription] 244ed70228
+为了训练家而全力攻击\n对手。亲密度越高，威\n力越大。
+
+[sPresentDescription] 1c0d2a7108
+递给对手设有圈套的盒\n子进行攻击。也有可能\n回复对手ＨＰ。
+
+[sFrustrationDescription] 77b2b9c3f1
+为了发泄不满而全力攻\n击对手。亲密度越低，\n威力越大。
+
+[sSafeguardDescription] fcfb371459
+在５回合内被神奇的力\n量守护，从而不会陷入\n异常状态。
+
+[sPainSplitDescription] b4a0a3fd9d
+将自己的ＨＰ和对手的\nＨＰ相加，然后自己和\n对手友好地平分。
+
+[sSacredFireDescription] fddb8ac2e0
+用神秘的火焰烧尽对手\n进行攻击。有时会让对\n手陷入灼伤状态。
+
+[sMagnitudeDescription] fba4009d0a
+晃动地面，攻击自己周\n围所有的宝可梦。招式\n的威力会有各种变化。
+
+[sDynamicPunchDescription] f583e928dd
+使出浑身力气出拳进行\n攻击。必定会使对手混\n乱。
+
+[sMegahornDescription] 5216d8ebac
+用坚硬且华丽的角狠狠\n地刺入对手进行攻击。
+
+[sDragonBreathDescription] cb63b1344f
+将强烈的气息吹向对手\n进行攻击。有时会让对\n手陷入麻痹状态。
+
+[sBatonPassDescription] b5e8656f4c
+和后备宝可梦进行替\n换。换上的宝可梦能直接\n继承其能力的变化。
+
+[sEncoreDescription] 1739d731d4
+让对手接受再来一次，\n连续３次使出最后使用\n的招式。
+
+[sPursuitDescription] 9622148b6c
+攻击准备替换的对手时，\n伤害加倍。
+
+[sRapidSpinDescription] 9c981721bd
+高速旋转攻击。\n还能摆脱束缚等效果。
+
+[sSweetScentDescription] be08529d1a
+用香气大幅降低对手的\n闪避率。
+
+[sIronTailDescription] b76bc6328e
+使用坚硬的尾巴摔打对\n手进行攻击。有时会降\n低对手的防御。
+
+[sMetalClawDescription] f7d6a43a17
+用钢铁之爪劈开对手进\n行攻击。有时会提高自\n己的攻击。
+
+[sVitalThrowDescription] 2fcf342f57
+会在对手之后进行攻\n击。但是自己的攻击必定\n会命中。
+
+[sMorningSunDescription] 7a378919c0
+回复自己的ＨＰ。根据\n天气的不同，回复量也\n会有所变化。
+
+[sSynthesisDescription] 7a378919c0
+回复自己的ＨＰ。根据\n天气的不同，回复量也\n会有所变化。
+
+[sMoonlightDescription] 7a378919c0
+回复自己的ＨＰ。根据\n天气的不同，回复量也\n会有所变化。
+
+[sHiddenPowerDescription] b3cf9758ae
+招式的属性会随着使用\n此招式的宝可梦而改\n变。
+
+[sCrossChopDescription] 5f5a15bf96
+用两手呈十字劈打对手\n进行攻击。容易击中要\n害。
+
+[sTwisterDescription] 5485b7ba86
+兴起龙卷风，将对手卷\n入进行攻击。有时会使\n对手畏缩。
+
+[sRainDanceDescription] 0cadcdff03
+5回合内降雨，\n增强水招式，削弱火招式。
+
+[sSunnyDayDescription] fea427495a
+5回合内阳光强烈，\n增强火招式，削弱水招式。
+
+[sCrunchDescription] 7d6a284e67
+用利牙咬碎对手进行攻\n击。有时会降低对手的\n防御。
+
+[sMirrorCoatDescription] 6d4b98f6c5
+从对手那里受到特殊攻\n击的伤害将以２倍返还\n给同一个对手。
+
+[sPsychUpDescription] 658211e3cd
+向自己施以自我暗示，\n将能力变化的状态变得\n和对手一样。
+
+[sExtremeSpeedDescription] 892e7f4e2f
+以迅雷不及掩耳之势猛\n撞向对手进行攻击。必\n定能够先制攻击。
+
+[sAncientPowerDescription] 7bb4906226
+用原始之力进行攻击。\n有时会提高自己所有的\n能力。
+
+[sShadowBallDescription] b58bfeac2c
+投掷一团黑影进行攻\n击。有时会降低对手的特\n防。
+
+[sFutureSightDescription] 04e4c56955
+在使用招式２回合后，\n向对手发送一团念力进\n行攻击。
+
+[sRockSmashDescription] 86afb4e891
+用拳头进行攻击。有时\n会降低对手的防御。
+
+[sWhirlpoolDescription] d67e45f205
+将对手困在激烈的水流\n旋涡中，在４～５回合\n内进行攻击。
+
+[sBeatUpDescription] 0a11666678
+我方全员进行攻击。同\n行的宝可梦越多，招式\n的攻击次数越多。
+
+[sFakeOutDescription] ab65a8e1ad
+进行先制攻击，使对手\n畏缩。要在出场后立刻\n使出才能成功。
+
+[sUproarDescription] 2ab20201ed
+在３回合内用骚乱攻击\n对手。在此期间谁都不\n能入眠。
+
+[sStockpileDescription] f5e75f14cf
+积蓄力量，提高自己的\n防御和特防。最多积蓄\n３次。
+
+[sSpitUpDescription] 4e68192122
+将积蓄的力量撞向对手\n进行攻击。积蓄得越\n多，威力越大。
+
+[sSwallowDescription] c75b55a2e0
+将积蓄的力量吞下，从\n而回复自己的ＨＰ。积\n蓄得越多，回复越大。
+
+[sHeatWaveDescription] 194aed0b5b
+将炎热的气息吹向对手\n进行攻击。有时会让对\n手陷入灼伤状态。
+
+[sHailDescription] b16705176f
+5回合内降下冰雹，\n冰属性之外都会受伤。
+
+[sTormentDescription] 62f07a8474
+向对手无理取闹，令其\n不能连续２次使出相同\n招式。
+
+[sFlatterDescription] 422aa50450
+吹捧对手，使其混乱。\n同时还会提高对手的特\n攻。
+
+[sWillOWispDescription] 817462db50
+放出怪异的火焰，从而\n让对手陷入灼伤状态。
+
+[sMementoDescription] cfa243d066
+虽然会使自己陷入濒\n死，但是能够大幅降低对\n手的攻击和特攻。
+
+[sFacadeDescription] 47f8557da2
+中毒、麻痹或灼伤时，\n招式威力加倍。
+
+[sFocusPunchDescription] 4b864650e8
+集中精神出拳。在招式\n使出前若受到攻击则会\n失败。
+
+[sSmellingSaltDescription] 2edac2b0fe
+对麻痹对手威力加倍，\n但会治好其麻痹。
+
+[sFollowMeDescription] 3f4ef12be6
+引起对手的注意，将对\n手的攻击全部转移到自\n己身上。
+
+[sNaturePowerDescription] 60581c9930
+借自然之力攻击，\n招式随场所变化。
+
+[sChargeDescription] 8b51b34565
+提高下一回合使出的电\n属性的招式威力。自己\n的特防也会提高。
+
+[sTauntDescription] cb68198fc5
+使对手愤怒。在３回合\n内让对手只能使出给予\n伤害的招式。
+
+[sHelpingHandDescription] 81364e037c
+帮助伙伴。被帮助的宝\n可梦，其招式威力变得\n比平时大。
+
+[sTrickDescription] dd6101c6c4
+抓住对手的空隙，交换\n自己和对手的持有物。
+
+[sRolePlayDescription] 4f9e83cf50
+扮演对手，让自己的特\n性变得和对手相同。
+
+[sWishDescription] 0660224842
+在下一回合回复自己或\n是替换出场的宝可梦最\n大ＨＰ的一半。
+
+[sAssistDescription] 719da9cfd3
+向我方紧急求助，从我\n方宝可梦已学会的招式\n中随机使用１个。
+
+[sIngrainDescription] d21a08666d
+扎根后每回合回复HP，\n但无法替换。
+
+[sSuperpowerDescription] 4c703b3579
+发挥惊人的力量攻击对\n手。自己的攻击和防御\n会降低。
+
+[sMagicCoatDescription] a29b36e373
+将异常状态、寄生种子等\n招式反射给对手。
+
+[sRecycleDescription] bc7b2aeb5b
+使战斗中已经消耗掉的\n自己的持有物再生，并\n可以再次使用。
+
+[sRevengeDescription] e2e4246e3a
+如果受到对手的招式攻\n击，就能给予对手２倍\n的伤害。
+
+[sBrickBreakDescription] 14e70b5595
+将手刀猛烈地挥下攻击\n对手。还可以破坏光墙\n和反射壁等。
+
+[sYawnDescription] 98900ff610
+打个大哈欠引起睡意。\n在下一回合让对手陷入\n睡眠状态。
+
+[sKnockOffDescription] 12adf9262d
+拍落对手的持有物，\n使其无法使用。
+
+[sEndeavorDescription] 25336d564d
+给予伤害，使对手的Ｈ\nＰ变得和自己的ＨＰ一\n样。
+
+[sEruptionDescription] ea8fbb3072
+爆发怒火攻击对手。自\n己的ＨＰ越少，招式的\n威力越小。
+
+[sSkillSwapDescription] c4ae9918c7
+利用超能力互换自己和\n对手的特性。
+
+[sImprisonDescription] fe44f1d62b
+如果对手有和自己相同\n的招式，那么只有对手\n无法使用该招式。
+
+[sRefreshDescription] d565c8df6c
+让身体休息，治愈自己\n身上所中的毒、麻痹、\n灼伤的异常状态。
+
+[sGrudgeDescription] 87dabf48e6
+若因对手招式濒死，\n该招式的PP变为0。
+
+[sSnatchDescription] 050e7dca07
+将对手打算使用的回复\n招式或能力变化招式夺\n为己用。
+
+[sSecretPowerDescription] 87e939bd5e
+根据使用场所不同，该\n招式的追加效果也会有\n所变化。
+
+[sDiveDescription] ad937989ee
+第１回合潜入，第２回\n合浮上来进行攻击。
+
+[sArmThrustDescription] b2e24a287c
+用张开着的双手猛推对\n手进行攻击。连续攻击\n２～５次。
+
+[sCamouflageDescription] 5227f33838
+根据所在场所不同，如\n水边、草丛和洞窟等，\n可以改变自己的属性。
+
+[sTailGlowDescription] dce94cbc29
+凝视闪烁的光芒，集中\n自己的精神，从而巨幅\n提高特攻。
+
+[sLusterPurgeDescription] 283fee4b77
+释放耀眼的光芒进行攻\n击。有时会降低对手的\n特防。
+
+[sMistBallDescription] 435f400128
+用围绕着雾状羽毛的球\n进行攻击。有时会降低\n对手的特攻。
+
+[sFeatherDanceDescription] 69495dab94
+撒出羽毛，笼罩在对手\n的周围。大幅降低对手\n的攻击。
+
+[sTeeterDanceDescription] 2902140a35
+摇摇晃晃地跳起舞蹈，\n让自己周围的宝可梦陷\n入混乱状态。
+
+[sBlazeKickDescription] f1016c8c28
+攻击对手后，有时会使\n其陷入灼伤状态。也容\n易击中要害。
+
+[sMudSportDescription] d12cc25ffc
+浑身裹满泥巴，\n减弱电属性招式。
+
+[sIceBallDescription] 35a54e4f98
+在５回合内攻击对手。\n招式每次击中，威力就\n会提高。
+
+[sNeedleArmDescription] c5dbd3f44d
+用带刺的手臂猛烈地挥\n舞进行攻击。有时会使\n对手畏缩。
+
+[sSlackOffDescription] 6b3064b716
+偷懒休息。回复自己最\n大ＨＰ的一半。
+
+[sHyperVoiceDescription] fcb407abc0
+给予对手又吵又响的巨\n大震动进行攻击。
+
+[sPoisonFangDescription] 8e2e4f9b9b
+用有毒的牙齿咬住对手\n进行攻击。有时会使对\n手中剧毒。
+
+[sCrushClawDescription] 67432eeac5
+用坚硬的锐爪劈开对手\n进行攻击。有时会降低\n对手的防御。
+
+[sBlastBurnDescription] 883a4e6419
+向对手发射强烈的光线\n进行攻击。下一回合自\n己将无法动弹。
+
+[sHydroCannonDescription] 883a4e6419
+向对手发射强烈的光线\n进行攻击。下一回合自\n己将无法动弹。
+
+[sMeteorMashDescription] ac488e7c3e
+使出彗星般的拳头攻击\n对手。有时会提高自己\n的攻击。
+
+[sAstonishDescription] f92c44c032
+用尖叫声等突然惊吓对\n手进行攻击。有时会使\n对手畏缩。
+
+[sWeatherBallDescription] bde6f80ea2
+根据使用时的天气，招\n式属性和威力会改变。
+
+[sAromatherapyDescription] 62624240d1
+让同伴闻沁人心脾的香\n气，从而治愈我方全员\n的异常状态。
+
+[sFakeTearsDescription] bf869483ab
+装哭流泪。使对手不知\n所措，从而大幅降低对\n手的特防。
+
+[sAirCutterDescription] cf1331ab4f
+用锐利的风切斩对手进\n行攻击。容易击中要\n害。
+
+[sOverheatDescription] 91b95fd937
+全力攻击对手，\n大幅降低自己的特攻。
+
+[sOdorSleuthDescription] f3d9c5a608
+使攻击能命中幽灵，\n并无视对手回避率。
+
+[sRockTombDescription] ddf28e731c
+投掷岩石进行攻击。封\n住对手的行动，从而降\n低速度。
+
+[sSilverWindDescription] 0c7527bfef
+在风中掺入鳞粉攻击对\n手。有时会提高自己的\n全部能力。
+
+[sMetalSoundDescription] 8606ec2657
+让对手听摩擦金属般讨\n厌的声音。大幅降低对\n手的特防。
+
+[sGrassWhistleDescription] c8796a0de8
+让对手听舒适的笛声，\n从而陷入睡眠状态。
+
+[sTickleDescription] 3d7af56e1e
+给对手挠痒，使其发\n笑，从而降低对手的攻击\n和防御。
+
+[sCosmicPowerDescription] 202291fdfb
+汲取宇宙中神秘的力\n量，从而提高自己的防御\n和特防。
+
+[sWaterSpoutDescription] 96f9abe4e7
+掀起潮水进行攻击。自\n己的ＨＰ越少，招式的\n威力越小。
+
+[sSignalBeamDescription] 3b01d318ea
+发射神奇的光线进行攻\n击。有时会使对手混\n乱。
+
+[sShadowPunchDescription] 3dd5689c75
+使出混影之拳。攻击必\n定会命中。
+
+[sExtrasensoryDescription] b9647a49e7
+发出看不见的神奇力量\n进行攻击。有时会使对\n手畏缩。
+
+[sSkyUppercutDescription] dc74b7f126
+用冲向天空般高高的上\n勾拳顶起对手进行攻\n击。
+
+[sSandTombDescription] 7f549bf008
+将对手困在铺天盖地的\n沙暴中，在４～５回合\n内进行攻击。
+
+[sSheerColdDescription] 3ceca263aa
+给对手一击濒死。如果\n是冰属性以外的宝可梦\n使用，就会难以打中。
+
+[sMuddyWaterDescription] 1328bae6de
+向对手喷射浑浊的水进\n行攻击。有时会降低对\n手的命中率。
+
+[sBulletSeedDescription] 5889ff091f
+向对手猛烈地发射种子\n进行攻击。连续攻击２\n～５次。
+
+[sAerialAceDescription] 129e56dd82
+以敏捷的动作戏弄对手\n后进行切斩。攻击必定\n会命中。
+
+[sIcicleSpearDescription] e67df5b86f
+向对手发射锋利的冰柱\n进行攻击。连续攻击２\n～５次。
+
+[sIronDefenseDescription] 9f1abed876
+将皮肤变得坚硬如铁，\n从而大幅提高自己的防\n御。
+
+[sBlockDescription] 594333b55c
+张开双手进行阻挡，封\n住对手的退路，使其不\n能逃走。
+
+[sHowlDescription] 0f02c00279
+大声吼叫提高气势，从\n而提高自己的攻击。
+
+[sDragonClawDescription] 9d82f96ff8
+用尖锐的巨爪劈开对手\n进行攻击。
+
+[sFrenzyPlantDescription] 883a4e6419
+向对手发射强烈的光线\n进行攻击。下一回合自\n己将无法动弹。
+
+[sBulkUpDescription] 24402171b1
+使出全身力气绷紧肌\n肉，从而提高自己的攻击\n和防御。
+
+[sBounceDescription] 3a095e4ef2
+跳起后第2回合攻击，\n有时使对手麻痹。
+
+[sMudShotDescription] cce33d482b
+向对手投掷泥块进行攻\n击。同时降低对手的速\n度。
+
+[sPoisonTailDescription] abe9a1a890
+用尾巴拍打。有时会让\n对手陷入中毒状态，也\n容易击中要害。
+
+[sCovetDescription] 92f24a05b3
+可爱地撒娇接近并攻击，\n还能夺走其持有物。
+
+[sVoltTackleDescription] 79c7d2a087
+电流包裹全身冲撞，\n自己也会受到伤害。
+
+[sMagicalLeafDescription] 812fd68122
+散落可以追踪对手的神\n奇叶片。攻击必定会命\n中。
+
+[sWaterSportDescription] 261c98e904
+用水湿透周围。在５回\n合内减弱火属性的招\n式。
+
+[sCalmMindDescription] 29c64e613b
+静心凝神，从而提高自\n己的特攻和特防。
+
+[sLeafBladeDescription] dbed280cfe
+像用剑一般操纵叶片切\n斩对手进行攻击。容易\n击中要害。
+
+[sDragonDanceDescription] b0cc1177cc
+激烈地跳起神秘且强有\n力的舞蹈。从而提高自\n己的攻击和速度。
+
+[sRockBlastDescription] 6f4d639461
+向对手发射坚硬的岩石\n进行攻击。连续攻击２\n～５次。
+
+[sShockWaveDescription] 47fb4379d8
+向对手快速发出电击。\n攻击必定会命中。
+
+[sWaterPulseDescription] 22346e8f9b
+用水的震动攻击对手。\n有时会使对手混乱。
+
+[sDoomDesireDescription] 976706a491
+使用招式２回合后，会\n用无数道光束攻击对\n手。
+
+[sPsychoBoostDescription] 91b95fd937
+全力攻击对手，\n大幅降低自己的特攻。

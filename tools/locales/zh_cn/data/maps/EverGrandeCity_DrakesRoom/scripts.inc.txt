@@ -1,0 +1,8 @@
+[EverGrandeCity_DrakesRoom_Text_IntroSpeech] 035fbb22a6
+我是宝可梦联盟四天王的最后一位，\n龙之使者源治！\p在自然状态下，宝可梦是\n野生的生物。它们是自由的。\p有时它们阻碍我们。\n有时它们帮助我们。\p要和宝可梦作为伙伴一起对战，\n你知道需要什么吗？\p你知道什么是必需的？\p如果你不知道，就永远\n赢不了我！$
+
+[EverGrandeCity_DrakesRoom_Text_Defeat] 9cf819cc1b
+说起来，真是精彩。$
+
+[EverGrandeCity_DrakesRoom_Text_PostBattleSpeech] c73ff80372
+你作为一名宝可梦训练家走到\n这里，值得所有的赞誉。\p你似乎确实知道什么是必需的。\p没错，训练家需要的是一颗\n善良的心。\p宝可梦触动训练家善良的心，\n并分辨善恶。\p它们触动训练家善良的心，\n从而变得强大。\p去吧！继续前进！\n冠军在等着你！$

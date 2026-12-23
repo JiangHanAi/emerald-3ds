@@ -1,0 +1,11 @@
+[Route111_OldLadysRestStop_Text_RestUpHere] f9e73ad46a
+哦，天哪，天哪。\n你的宝可梦不累吗？\p如果你愿意，就在这里休息吧。\n那是个好主意！你应该这么做。$
+
+[Route111_OldLadysRestStop_Text_TakeYourTimeRestUp] 7f54c48ee5
+对。\n慢慢来，休息一下！$
+
+[Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest] 352b8efbab
+哦，天哪，天哪。\n你的宝可梦还累吗？\p你应该再在这里休息一次。\n那是个好主意。你应该这么做。$
+
+[Route111_OldLadysRestStop_Text_DontNeedToBeShy] c010dd9052
+是这样吗？\n你不用不好意思。$

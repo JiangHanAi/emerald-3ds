@@ -1,0 +1,35 @@
+[Route119_WeatherInstitute_1F_Text_Grunt1Intro] 3735724464
+老大对这里的研究\n很感兴趣，所以派我们来了。\p你别多管闲事！$
+
+[Route119_WeatherInstitute_1F_Text_Grunt1Defeat] e699d7c7e3
+可恶……\n被一个小孩打趴了……$
+
+[Route119_WeatherInstitute_1F_Text_Grunt1PostBattle] 7742073e28
+我们的老大什么都知道。\p可我不过是个小兵。\n我怎么会知道他在想什么？$
+
+[Route119_WeatherInstitute_1F_Text_Grunt4Intro] f8a87b408d
+嗯？\n小孩来这里干什么？$
+
+[Route119_WeatherInstitute_1F_Text_Grunt4Defeat] 43031ce3d5
+嗯？\n我输了？！$
+
+[Route119_WeatherInstitute_1F_Text_Grunt4PostBattle] 1e301eb52c
+哦，不……\n输给小孩，我肯定要被骂……\p我还是去床上睡一觉吧……$
+
+[Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs] 44a7ced0b3
+我睡觉的时候，\n大家都上楼去了！$
+
+[Route119_WeatherInstitute_1F_Text_WowYoureStrong] cdea0c4f29
+哇，你真的很强！\p真希望我也能成为\n像你这样的宝可梦训练家！$
+
+[Route119_WeatherInstitute_1F_Text_ProfStudyingRain] 9f62035b23
+博士喜欢雨。\n这是事实。\p但如果一直下雨，人们就会\n遭殃。这也是事实。\p所以博士正在研究，\n能不能把雨用在好的地方。$
+
+[Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather] 6d1e380d71
+在研究所二楼，\n我们研究丰缘地区的\l天气变化。\p我们最近注意到了一些\n短暂而局部的干旱\l和暴雨……$
+
+[Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo] e840449abc
+你好！\n多亏你，我们得救了！\p我不明白的是，水舰队\n到底想干什么。$
+
+[Route119_WeatherInstitute_1F_Text_TakeRestInBed] b47a5c76d3
+有一张床……\n休息一下吧。$

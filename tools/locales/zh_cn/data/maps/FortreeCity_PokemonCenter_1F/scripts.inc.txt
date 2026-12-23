@@ -1,0 +1,8 @@
+[FortreeCity_PokemonCenter_1F_Text_GoToSafariZone] 6fdbba88af
+听着，孩子，你在做\n宝可梦图鉴吗？\p嗯……去狩猎区吧。\n这是我的建议。$
+
+[FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat] 026e3afe82
+你在记录角\n做过什么吗？\p那里挺不错的。它会混合并匹配\n训练家的记录。\p我不太清楚它是怎么运作的，\n但很酷。甚至很令人兴奋！$
+
+[FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav] 08d6b77933
+哦，哇，你有宝可梦导航器！\n而且和我的完全一样！\p你知道宝可梦导航器的\n来电系统吗？\p打开它，你就能随时和已登记的\n训练家交谈。\p它还会告诉你哪些训练家\n想和你再战一场。\p真是太方便了！得文的人\n真懂行！$

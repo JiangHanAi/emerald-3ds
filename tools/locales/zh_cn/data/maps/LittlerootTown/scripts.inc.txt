@@ -1,0 +1,53 @@
+[LittlerootTown_Text_OurNewHomeLetsGoInside] 1c4eb2d20e
+妈妈：{PLAYER}，我们到了哦！\p坐在装满行李的搬家卡车里\n一定累坏了吧。\p这里就是未白镇。\p你觉得怎么样？\n这就是我们的新家！\p虽然有些朴素，\n但住起来应该很舒服，对吧？\p而且{PLAYER}还会有自己的房间哦！\n我们进去吧。$
+
+[LittlerootTown_Text_WaitPlayer] 12eee5c3e2
+妈妈：等一下，{PLAYER}！$
+
+[LittlerootTown_Text_WearTheseRunningShoes] 8f8a92e70b
+妈妈：{PLAYER}！{PLAYER}！\n你去向小田卷博士问过好了吗？\p哎呀！好可爱的宝可梦！\n是从小田卷博士那里得到的吧！\p你真不愧是你爸爸的孩子，\n和宝可梦在一起很般配哦！\p来，亲爱的！既然要出门冒险，\n就穿上这双跑步鞋吧。\p它会让你健步如飞！$
+
+[LittlerootTown_Text_SwitchShoesWithRunningShoes] b1bbbe2394
+{PLAYER}换上了\n跑步鞋。$
+
+[LittlerootTown_Text_ExplainRunningShoes] e704f00f0d
+妈妈：{PLAYER}，这双鞋\n是附了说明书的哦。\p“穿上这双跑步鞋，按住B键\n就能跑得飞快！\p“穿上跑步鞋，到广阔的大自然里\n尽情奔跑吧！”$
+
+[LittlerootTown_Text_ComeHomeIfAnythingHappens] db99f3cffb
+………………\n………………\p没想到你这么快就有了\n自己的宝可梦……\l你爸爸一定会很高兴的。\p……不过要小心哦。\n出了什么事，随时可以回家。\p去吧，去把宝可梦带回来，亲爱的！$
+
+[LittlerootTown_Text_CanUsePCToStoreItems] 9c0489d44f
+用电脑可以存放道具\n和宝可梦哦。\p科学的力量真是了不起！$
+
+[LittlerootTown_Text_BirchSpendsDaysInLab] 77d02da04c
+小田卷博士会在研究所里\n埋头研究好几天，\l然后又突然跑到野外去调查……\p小田卷博士到底什么时候\n才待在家里呢？$
+
+[LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut] 6fb2de942c
+那个、那个、那个！\p走到外面钻进草丛里，\n就会有野生宝可梦跳出来哦！$
+
+[LittlerootTown_Text_DangerousIfYouDontHavePokemon] 9dd0a4080d
+如果没有自己的宝可梦，\n那太危险了。$
+
+[LittlerootTown_Text_CanYouGoSeeWhatsHappening] 89bb5fd5fe
+那个，你好！\p外面有很可怕的宝可梦！\n我都听到叫声了！\p我想去看看发生了什么，\n可是我没有宝可梦……\p你能替我去看看吗？$
+
+[LittlerootTown_Text_YouSavedBirch] 40175c7fb3
+你救了小田卷博士！\n太好了！$
+
+[LittlerootTown_Text_GoodLuckCatchingPokemon] cc67fca745
+你要去抓宝可梦吗？\n加油哦！$
+
+[LittlerootTown_Text_TownSign] c6e9af101d
+未白镇\n“任何颜色都无法染上的小镇。”$
+
+[LittlerootTown_Text_ProfBirchsLab] c06bae8d4c
+小田卷博士的宝可梦研究所$
+
+[LittlerootTown_Text_PlayersHouse] 8fd6753e8b
+{PLAYER}的家$
+
+[LittlerootTown_Text_ProfBirchsHouse] 64a6fad147
+小田卷博士的家$
+
+[LittlerootTown_Text_BirchSomethingToShowYouAtLab] 91b5065218
+小田卷博士：哎呀哎呀，{PLAYER}{KUN}！\n刚才真是帮了大忙！\p我第一次见到你时，就觉得\n你与众不同，\l但没想到会这么出色。\p对了，我给你的宝可梦图鉴\n还带在身上吗？\p我有样东西要给你看，\n我们回研究所吧。$

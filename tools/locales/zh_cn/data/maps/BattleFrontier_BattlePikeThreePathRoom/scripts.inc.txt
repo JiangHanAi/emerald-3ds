@@ -1,0 +1,74 @@
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1] c896e0e591
+你现在位于\n第1个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom3] fd623ff837
+你现在位于\n第3个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5] 783188e668
+你现在位于\n第5个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom7] e12cb16c2a
+你现在位于\n第7个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom9] 116a791774
+你现在位于\n第9个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom11] 3d8dd40eaa
+你现在位于\n第11个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom13] 0c1d67ac20
+你现在位于\n第13个房间……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_ContinueWithChallenge] 97629b64f0
+你要继续\n挑战吗？$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit] 44d0942d4b
+要保存你的挑战，\n暂时退出游戏吗？$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge] 260dab4566
+你想从对战选择的\n挑战中退役吗？$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume] 4d0d5f59d6
+我们一直在等你回来……\p在恢复你的对战选择挑战前，\n让我保存游戏……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge] 7467a8a75c
+请尽情享受你的对战选择\n挑战……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData] c20bbf7300
+我正在保存你的数据……\n请稍等片刻……$
+
+[BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack] 41e1a6e769
+路被堵住了！\n而且没有回头路……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose] ca3866f0e6
+恕我冒昧，不过……\p你是不是正在为\n选择哪条路而为难？$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_ApologizeForImpertinence] 52d7d8b8de
+我明白了……\n我为我的冒失道歉……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutRightPath] 1aee17187f
+啊，让我看看……右边那条路\n似乎有什么……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutCenterPath] b276f21922
+啊，让我看看……中间那条路\n似乎有什么……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath] 33a5271735
+啊，让我看看……左边那条路\n似乎有什么……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon] 81ee0bd0e3
+那里似乎飘着宝可梦\n特有的气味……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople] 368593ef99
+是……训练家吗？\n我感觉到人的气息……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering] 98ef1ac71a
+我似乎听到了什么……\n也许是低语声……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_WaveOfNostaliga] ff5369013d
+不知为何，我感到一阵\n怀旧的气息从那里传来……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_TerrifyingEvent] 3d04493c65
+很遗憾告诉你……\p一件可怕的事，是的，一件可怕的事，\n即将降临到你身上……\p我劝你格外小心，\n做好最坏的准备……$
+
+[BattleFrontier_BattlePikeThreePathRoom_Text_DreadfulPresence] 2eb0c16588
+我从每一条路上都感到\n可怕的存在……$

@@ -1,0 +1,2 @@
+[OldaleTown_House1_Text_LeftPokemonGoesOutFirst] e2adb4611d
+宝可梦对战时，队伍里\n最左边的那只会先出场。\p所以等你队伍里的宝可梦变多，\n不妨调整一下\l它们的顺序。\p说不定会更有利哦。$

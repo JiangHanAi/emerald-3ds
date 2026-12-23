@@ -1,0 +1,5 @@
+[MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable] 4fc62bdb44
+这个镇上的道馆馆主\n是可怕的一对。\p他们的组合招式真是\n出色又惊人！$
+
+[MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves] 001b90d2fd
+根据宝可梦的特性，\n有些招式可能会变化\l或者完全不起作用。$

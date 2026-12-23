@@ -1,0 +1,82 @@
+Emerald 3DS changes to pret/pokeemerald 76463dac15cad36aca5e2b3f6366abf9e53f814f: Simplified Chinese metric units, berry names, and menu spacing
+Applies after 0112-chinese-text-and-fonts.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/pokedex.c b/src/pokedex.c
+--- a/src/pokedex.c
++++ b/src/pokedex.c
+@@ -4426,7 +4426,7 @@
+ 
+ static void PrintMonHeight(u16 height, u8 left, u8 top)
+ {
+-#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_SPANISH || GAME_LANGUAGE == LANGUAGE_FRENCH || GAME_LANGUAGE == LANGUAGE_ITALIAN || GAME_LANGUAGE == LANGUAGE_GERMAN || CTR_LANG_PT_BR || GAME_LANGUAGE == LANGUAGE_JAPANESE)
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_SPANISH || GAME_LANGUAGE == LANGUAGE_FRENCH || GAME_LANGUAGE == LANGUAGE_ITALIAN || GAME_LANGUAGE == LANGUAGE_GERMAN || CTR_LANG_PT_BR || GAME_LANGUAGE == LANGUAGE_JAPANESE || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     u8 buffer[16];
+     u8 *end = ConvertIntToDecimalStringN(buffer, height / 10, STR_CONV_MODE_LEFT_ALIGN, 4);
+ 
+@@ -4475,7 +4475,7 @@
+ 
+ static void PrintMonWeight(u16 weight, u8 left, u8 top)
+ {
+-#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_SPANISH || GAME_LANGUAGE == LANGUAGE_FRENCH || GAME_LANGUAGE == LANGUAGE_ITALIAN || GAME_LANGUAGE == LANGUAGE_GERMAN || CTR_LANG_PT_BR || GAME_LANGUAGE == LANGUAGE_JAPANESE)
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_SPANISH || GAME_LANGUAGE == LANGUAGE_FRENCH || GAME_LANGUAGE == LANGUAGE_ITALIAN || GAME_LANGUAGE == LANGUAGE_GERMAN || CTR_LANG_PT_BR || GAME_LANGUAGE == LANGUAGE_JAPANESE || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     u8 buffer[16];
+     u8 *end = ConvertIntToDecimalStringN(buffer, weight / 10, STR_CONV_MODE_LEFT_ALIGN, 4);
+ 
+diff --git a/src/item.c b/src/item.c
+--- a/src/item.c
++++ b/src/item.c
+@@ -83,8 +83,8 @@
+ 
+ void CopyItemNameHandlePlural(u16 itemId, u8 *dst, u32 quantity)
+ {
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_JAPANESE
+-    // Japanese has no plural, and its berry items are named with the berry
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_JAPANESE || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
++    // Japanese and Simplified Chinese have no plural, and its berry items are named with the berry
+     // word ("NOMI") already: the item's own name, as the Japanese game shows it.
+     (void)quantity;
+     StringCopy(dst, GetItemName(itemId));
+@@ -133,7 +133,7 @@
+     txtPtr = StringCopy(dst, berryString);
+     StringCopy(txtPtr, berryName);
+ #else
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     txtPtr = StringCopy(dst, berryName);
+     StringCopy(txtPtr, berryString);
+ #else
+diff --git a/src/berry_tag_screen.c b/src/berry_tag_screen.c
+--- a/src/berry_tag_screen.c
++++ b/src/berry_tag_screen.c
+@@ -105,8 +105,8 @@
+ #else
+ #define BERRY_TAG_SPANISH 0
+ #endif
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
+-// German: a wider name window (the name is the item's, BEERE included),
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
++// German and Simplified Chinese: a wider name window (the name is the item's, BEERE included),
+ // metric sizes and a description indented as in the German ROM.
+ #define BERRY_TAG_GERMAN 1
+ #else
+diff --git a/src/option_menu.c b/src/option_menu.c
+--- a/src/option_menu.c
++++ b/src/option_menu.c
+@@ -557,7 +557,7 @@
+     u8 text[16];
+     u8 n = selection + 1;
+     u16 i;
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     u32 width;
+ #endif
+ 
+@@ -582,7 +582,7 @@
+ 
+     text[i] = EOS;
+ 
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     width = GetStringWidth(FONT_NORMAL, gText_FrameType, 0);
+     DrawOptionMenuChoice(gText_FrameType, CHOICES_LEFT, YPOS_FRAMETYPE, 0);
+     DrawOptionMenuChoice(text, CHOICES_LEFT + width + 3, YPOS_FRAMETYPE, 1);

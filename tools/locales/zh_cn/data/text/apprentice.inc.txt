@@ -1,0 +1,863 @@
+[gText_ApprenticeChallenge0] ec7f99fbcf
+呃，我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n呜呜……这紧张感真受不了……$
+
+[gText_ApprenticeChallenge1] 19d12e4f33
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n来吧！$
+
+[gText_ApprenticeChallenge2] bd66627be2
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n接受我的挑战！$
+
+[gText_ApprenticeChallenge3] 05ab53eb67
+呃……我是{STR_VAR_1}的第{STR_VAR_2}号学徒……\n你觉得像我这样的能赢吗？$
+
+[gText_ApprenticeChallenge4] 4c2a7ad170
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n我允许你来挑战我！$
+
+[gText_ApprenticeChallenge5] 8291f575ec
+我忙得不可开交，不过我刚好\n是{STR_VAR_1}的第{STR_VAR_2}号学徒。$
+
+[gText_ApprenticeChallenge6] 81f8b84ebe
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n很高兴认识你！$
+
+[gText_ApprenticeChallenge7] febb58359c
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n可以开始了吗？$
+
+[gText_ApprenticeChallenge8] c62ed830c8
+呀！我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n我会尽力的！$
+
+[gText_ApprenticeChallenge9] 02d81ff14b
+呀哈！我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n来吧！$
+
+[gText_ApprenticeChallenge10] 9ad27abae6
+我是{STR_VAR_1}的第1000号学徒！\n其实我是第{STR_VAR_2}号！开始吧！$
+
+[gText_ApprenticeChallenge11] 9814d57719
+对，我是{STR_VAR_1}的第{STR_VAR_2}号学徒！\n让我们嗨起来！$
+
+[gText_ApprenticeChallenge12] 6f93457b74
+呀呼！我就是\n{STR_VAR_1}的第{STR_VAR_2}号学徒！$
+
+[gText_ApprenticeChallenge13] c2b914dfee
+咳！我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n很高兴认识你！咳！$
+
+[gText_ApprenticeChallenge14] dd19afff87
+这真让人紧张……\n我是{STR_VAR_1}的第{STR_VAR_2}号学徒。$
+
+[gText_ApprenticeChallenge15] eda78508ed
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒，\n这可不是骗人的。$
+
+[gText_ApprenticePleaseTeach0] 8776952940
+你是……{PLAYER}？\n哦！呜……呜……\p哦！对、对不起……\n我太紧张了，忍不住哭出来……\p我是{STR_VAR_1}，我真的很崇拜你，\n{PLAYER}。\p我……我一直梦想着有一天能见到你，\n向你请教宝可梦的事。\p求你，求你，{PLAYER}！\n请教我宝可梦的事！$
+
+[gText_ApprenticeRejectTeaching0] 610d459c0e
+哦……可、可是……\n呜呜……哇啊啊！\p求你！\n我求你了，求你了！$
+
+[gText_ApprenticeWhichLevelMode0] 299d8d2937
+哦，真的吗？你愿意？\n太棒了！太好了！呜呼！\p哦……对不起……\n我太高兴了，都哭了……\p呃……那么请告诉我！\n是关于对战塔的。\p对我来说哪个更好：50级\n还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks0] 8f1a60b141
+{STR_VAR_1}？\n哇啊啊！\p哦！真对不起！\n你替我选了级别，让我高兴得哭出来……\p呜……\n非常感谢你！\l请再和我说话吧！$
+
+[gText_ApprenticePleaseTeach1] 104dcbe4ae
+哇！你是{PLAYER}吧？\n你强得不得了吧？\p我是{STR_VAR_1}！\n我刚当上训练家！\p求你，{PLAYER}！\n你能当我的老师，告诉我很多\l关于训练家的事吗？$
+
+[gText_ApprenticeRejectTeaching1] b11663ab3e
+啊，为什么？\n哦，求你了？求求你？\l请你当我的老师，求你了！$
+
+[gText_ApprenticeWhichLevelMode1] 84ad580e31
+耶！太好了！\p我最想问你的第一件事\n是关于对战塔！\p50级和自由级别房间……\n哪一个最适合我？$
+
+[gText_ApprenticeLevelModeThanks1] ebbd45d53b
+{STR_VAR_1}，是吗？原来如此！\n我会在那里努力的！\p如果我们在这里再见，\n请再教教我别的东西，老师！$
+
+[gText_ApprenticePleaseTeach2] 762ad0262c
+呃……你是{PLAYER}吗？\n我叫{STR_VAR_1}。\p我想成为宝可梦训练家，\n可不知道该做什么……\p所以我想，因为你那么有名，\n也许可以向你请教。\p{PLAYER}，能给我一点建议吗？$
+
+[gText_ApprenticeRejectTeaching2] 6d3e15c883
+哦，可是……\p我真心想成为\n宝可梦训练家！\p求你，能回答我的问题吗？$
+
+[gText_ApprenticeWhichLevelMode2] 8c66548482
+谢谢你！\n那我就马上问第一个问题！\p对战塔有两个级别，\n50级和自由级别，对吧？\p你觉得哪个级别\n更适合我？$
+
+[gText_ApprenticeLevelModeThanks2] 1099c843dc
+哦，{STR_VAR_1}的挑战？\n明白了！\p如果还有问题，我会再来\n这里向你请教！$
+
+[gText_ApprenticePleaseTeach3] 7c510c074d
+哦？嗯？你是……\n不，不可能。\p像我这样的人，\n怎么可能遇到{PLAYER}。\p……你真的是{PLAYER}？\n真不敢相信我在和你说话！\p遇到这么好的事，\n接下来我一定会倒霉，\l我就是知道……\p……对不起……\n我……我叫{STR_VAR_1}……\p我没有什么值得\n自豪的特长……\p我连自我介绍都不该说，\n因为你转眼就会忘掉……\p我一直梦想，如果能见到你，\n{PLAYER}，也许可以\l向你请教训练家的事。\p但我觉得你不会答应。\p……还是说，你愿意\n好心地给我些建议？$
+
+[gText_ApprenticeRejectTeaching3] bd032694f1
+我就知道……\p因为我这么无聊、\n这么不起眼，肯定会这样……\p不过我还在想，也许……\n你不会改主意吧？\p可我不能就这么放弃。\n趁我还走运，我要问！\p求你，愿意好心地\n给我一点建议吗？$
+
+[gText_ApprenticeWhichLevelMode3] e6880c7a95
+真的？我不敢相信！\n我不敢相信你愿意指导我！\l我……我太高兴了……\p我想问的事其实很琐碎，\n可我决定不了……\p在对战塔，可以选择\n50级或自由级别。\p你觉得哪一条路\n连我也许都有机会？$
+
+[gText_ApprenticeLevelModeThanks3] cfa31cb005
+{STR_VAR_1}？好的！\n可你真的觉得像我这样的人\l会有机会吗？\p就算觉得不行，我也会努力。\p非常感谢你愿意\n花时间陪像我这样的人。$
+
+[gText_ApprenticePleaseTeach4] 8e07d2178f
+哦！你是{PLAYER}{KUN}吧？\p我听说你对战很厉害！\p我是{STR_VAR_1}！\n我们做朋友吧！\p你知道吗？\p如果只知道训练家学校教的东西，\n是赢不了对战开拓区的。\p我愿意听你的建议。\n你当然会同意吧？$
+
+[gText_ApprenticeRejectTeaching4] 001f0506c7
+嗯？你为什么拒绝我？\n是我在请教你！\l你得重新考虑！$
+
+[gText_ApprenticeWhichLevelMode4] 397eab4573
+好吧，有那么一件事。\n我想让你替我决定。\p你知道对战塔有\n50级和自由级别房间吧？\p你觉得哪个适合我，\n{PLAYER}{KUN}？$
+
+[gText_ApprenticeLevelModeThanks4] 43be0cbb93
+好，{STR_VAR_1}适合我？\n谢谢你！\p知道是你替我决定的，\n{PLAYER}{KUN}，就算输了\l我也没那么难过。\p好，我还会来找你请教的。\n再见！$
+
+[gText_ApprenticePleaseTeach5] 579fed617f
+哦，你好！{PLAYER}{KUN}！\n我知道你，因为你有名！\l叫我{STR_VAR_1}！很高兴认识你！\p我是三铁选手，所以在培养宝可梦的\n同时也很注意锻炼身体。\p我还忙着别的事，\n比如工作、午睡、跳交际舞……\p这么忙，要成为像样的训练家\n对我来说可不容易。\p所以，我有个提议！\p我们相遇一定有原因。\n那么，{PLAYER}{KUN}，不如偶尔\l把你的智慧分享给我？$
+
+[gText_ApprenticeRejectTeaching5] 0ec0b96f6c
+哦，可是，拜托？\n像我这样的人需要你这样\l的人，{PLAYER}{KUN}！\p老实说，我需要你的建议！$
+
+[gText_ApprenticeWhichLevelMode5] efbb347467
+谢谢！这才对嘛！\n那么，先从简单的开始！\p你知道对战塔的\n两个级别吧？\l就是50级和自由级别。\p我这个大忙人，\n该为哪一个做准备？$
+
+[gText_ApprenticeLevelModeThanks5] cad7f8678c
+{STR_VAR_1}，是吗？好，明白了。\n我会挤时间去试试的！\p……哎呀，我该去工作了！\n谢谢！回头见！$
+
+[gText_ApprenticePleaseTeach6] 706cfce011
+不会吧！呃呃！\n你不会是真的{PLAYER}吧？\p啊哈！太棒了！我是{STR_VAR_1}，\n很高兴认识你！\p{PLAYER}，你很强吧？\p大家都在谈论你！\p哦！我刚刚想到一个好主意！\n我要从你那里得到建议，{PLAYER}！\l我肯定能变得更强！\p这主意不错吧？\n求你，我想要你的建议！$
+
+[gText_ApprenticeRejectTeaching6] 14dbabaabb
+啊哈哈哈，你可以装作很凶，\n但骗不了我！\l你其实是同意了，对吧？$
+
+[gText_ApprenticeWhichLevelMode6] b53d0578ef
+耶！我就知道你心肠好，\n{PLAYER}！\p我该先问你什么？\n……哦，我想到了！\p请敲鼓！\n我的问题是……\p如果我要挑战对战塔，\n该走哪条路？\p50级还是自由级别？\n哪个更适合我？$
+
+[gText_ApprenticeLevelModeThanks6] a38fe236c7
+哦哦哦！\n{STR_VAR_1}，是吗！\l谢谢你这个超酷的回答！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticePleaseTeach7] 2e82a8051b
+冒昧请问……\n你是{PLAYER}吗？\p我是{STR_VAR_1}，很高兴\n认识你。\p我一直很仰慕你……\p………………\p呃……希望这个请求\n不会让你太为难，可是……\p{PLAYER}，我能当你的学徒吗？$
+
+[gText_ApprenticeRejectTeaching7] ac90e2cfa1
+哦……！\p………………\n………………\p……我一定是因为震惊而昏过去了。\n对不起，我一定听错了。\p求你！求你说你愿意\n收我当学徒！$
+
+[gText_ApprenticeWhichLevelMode7] b38a6c3d25
+哦……我太高兴了！\p我不想浪费你的时间，\n所以请就这件事给我建议。\p我打算不久后去挑战\n对战塔。\p可是有两个级别……\p哪一个最适合我呢？\n50级还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks7] eb9c1d3df2
+你选了{STR_VAR_1}！\n明白了，我会尽力的！\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticePleaseTeach8] 23afbdc8d8
+呀！呀！{PLAYER}！\n你跟我说话了！\l我……我太高兴了！\p我！我叫{STR_VAR_1}！\n我刚当上训练家！\p能遇见你真是太好了，{PLAYER}，\n宝可梦界的大人物！\p哦哦哦，我知道了！\n能求你一件事吗，{PLAYER}？\p请收我当你的学徒吧！\n我想向你学习！$
+
+[gText_ApprenticeRejectTeaching8] 556a7224c5
+呜哇啊啊！\n{PLAYER}拒绝我了……\l这……这也是宝贵的经历！\p{PLAYER}，求你了！这次\n我想听到肯定的答复！\p求你指导我吧！$
+
+[gText_ApprenticeWhichLevelMode8] 6cc5fa29cd
+呀啊啊啊！{PLAYER}答应了！\n{PLAYER}答应了！\p我今晚一定睡不着……\n真是太感谢你了！\p那么，我的问题是！\p在对战塔，哪条路适合我，\n50级还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks8] 54c7db2195
+{STR_VAR_1}！完全明白！\n我完全明白了！\l我高兴得快疯了！\p希望下次你还愿意\n再教我一些东西。$
+
+[gText_ApprenticePleaseTeach9] 62270a4332
+哇！难道你是……\n难道你是……{PLAYER}{KUN}？！\l那位又强又有名的训练家？\l哎呀，我真是太走运了！\p你好，我叫{STR_VAR_1}！\p我一直在寻找一位\n宝可梦老师。\p而就在最巧的时候，\n{PLAYER}{KUN}，你出现了！\p所以，就是这样，{PLAYER}{KUN}！\n让我拜你为师吧！$
+
+[gText_ApprenticeRejectTeaching9] d555352e90
+呜哇啊！\n你可真又酷又强硬……\p请别那样对我。\n我是在求你！$
+
+[gText_ApprenticeWhichLevelMode9] 473e5af770
+哦，好！这回答真可靠！\n而且相当出色！\p那么，关于对战塔，\n先给我一条建议如何？\p如果我去挑战，哪个更好？\n50级还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks9] 859f62ec32
+嗯嗯，那就{STR_VAR_1}！\n好，太好了！\l我要去大显身手！\p好吧，我就认你当师父了！\n再见！$
+
+[gText_ApprenticePleaseTeach10] 6070011014
+哦，嘿，你是{PLAYER}{KUN}吧？\n警察正在找你呢！\p…………\n当然是骗你的！\p我嘛，我叫{STR_VAR_1}。别看我\n这样，我可是宝可梦冠军！\l……这也是谎话！\p不过这个不是谎话。\n我其实不太擅长对战。\p所以，你当我的师父，\n教我所有宝可梦的事怎么样？$
+
+[gText_ApprenticeRejectTeaching10] 4b72121e02
+你要是这么冷淡，\n我就让你看看我的厉害！\p哇啊啊！哇啊啊！哇啊啊！\n打嗝！\p哈哈哈，那是我的假哭！\p来吧，你能当我的\n宝可梦师父吗？$
+
+[gText_ApprenticeWhichLevelMode10] aea50da3e1
+太棒了！\n为了这个我给你买条船！\p当然又是骗你的！\n不过……谢谢你，师父！\p你知道对战塔有50级和\n自由级别两种吧？\p我正为难该挑战\n哪一个级别……\p师父，你能替我决定吗？$
+
+[gText_ApprenticeLevelModeThanks10] 45c52c2d7f
+好，那就是{STR_VAR_1}更好！\n那我要去另一个级别！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticePleaseTeach11] e48701f879
+啊—嘿—哟！\n意思是“你好”哦！\p我是{STR_VAR_1}，\n一个会说唱的水手！\p轮到你了，说说你\n自己吧，试试看！\p嗯嗯，嗯嗯！\n你叫{PLAYER}{KUN}，\l玩的是宝可梦！\p你正处在全世界都是\n你舞台的年纪！\p总之我只想说一句，\n你是我今天搭话的\l第十位训练家。\p那就庆祝一下吧！\n为了纪念，请当我的师父！$
+
+[gText_ApprenticeRejectTeaching11] 01e80f3c6c
+可是！\n你得配合我啊！\p别这么捉弄人了！\n请当我的师父吧！$
+
+[gText_ApprenticeWhichLevelMode11] e2f7e71ffb
+就是这样！\n{PLAYER}，你有那股劲！\p那么，我的第一个问题\n就请你给个建议！\p事情关于对战塔，\n关乎我的实力发挥！\p那里有50级和自由级别，\n哪一个才适合我？$
+
+[gText_ApprenticeLevelModeThanks11] 6ce7594d14
+好，你说就选{STR_VAR_1}！\n我就一路去挑战它！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticePleaseTeach12] 6c016ef129
+喂，嘿，你不就是{PLAYER}吗？\n我该怎么办？跟你搭话？\l为什么不呢？我已经在说了！\p{PLAYER}，你被我吓到了吗？\n我得告诉你我是谁！\p你可以叫我{STR_VAR_1}。\n吉他界最亮的明星，\l就是我！\p你收到我的信号了吗？\n你收到了！\p我运气正旺，\n要向你提个请求！\p{PLAYER}，让我当你的小弟吧！\n我想让你教我一切！$
+
+[gText_ApprenticeRejectTeaching12] fbbcf26b52
+那你是要拒绝我？\n那我只好再问你一次！\p{PLAYER}，求你让我当你的小弟！\n我需要你教我一切！$
+
+[gText_ApprenticeWhichLevelMode12] d0044d6326
+走运，耶，呼！\n我可以问你个问题吗？\p既然我们在对战塔附近，\n就问个关于它的问题吧？\p在你看到的选项里，\n哪一个适合我？$
+
+[gText_ApprenticeLevelModeThanks12] c9753ff816
+如果你建议{STR_VAR_1}，\n那它一定是最好的！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticePleaseTeach13] 79e3d2f0ed
+哦，喂！你！\n能帮我按按肩膀吗？\p……对，就是那里！就是这样！\n哎哟，哎哟！哦，真舒服！\p我叫{STR_VAR_1}。\n我在练空手道，可我的身体\l经不起这么折腾……\p我决定通过宝可梦对战\n把自己锻炼强壮。\p你是{PLAYER}{KUN}吧？\n宝可梦联盟冠军？\p听我说，能给我\n一点建议吗？$
+
+[gText_ApprenticeRejectTeaching13] 0698afe4a9
+哦，为什么？\p我保证不会太麻烦你！\n求你了？$
+
+[gText_ApprenticeWhichLevelMode13] 6c0c2c3881
+谢谢，你人真好！\n……咳！咳！\p唔，我得快点变强才行……\p我马上就要去对战塔，\n不过哪一个对我更好？\l50级还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks13] daceadcbc2
+嗯，好吧。那就{STR_VAR_1}。\n我马上就去。\p希望以后还能继续找你\n帮忙——毕竟你是我的师父！$
+
+[gText_ApprenticePleaseTeach14] 3e99ba3798
+呃……嗯……\n{PLAYER}{KUN}……？\p请你别那样看我。\n你让我很不自在。\p我……我叫{STR_VAR_1}。\p说起来很不好意思，\n我平时研究古代遗迹之类的。\p更不好意思承认的是，\n我对对战开拓区感兴趣。\p{PLAYER}{KUN}，你以强硬的\n训练家闻名……\p这话很难说出口，\n但我想问你一件事。\p你能当我的老师，\n给我些建议吗？$
+
+[gText_ApprenticeRejectTeaching14] a74d39d735
+请别这样打发我！\n我实在受不了这种羞耻。\p请当我的老师吧！\n我需要你的建议！$
+
+[gText_ApprenticeWhichLevelMode14] cbb7db6cb9
+谢、谢谢你……\p但请别那样看我。\n那让我心慌意乱。\p请你别看着我的眼睛\n回答我。\p在对战塔……\n我该挑战哪个级别？$
+
+[gText_ApprenticeLevelModeThanks14] 77656a668d
+哦……好的！\n我就试试那个。\p希望能不慌不忙地\n进行一场勇敢的挑战……\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticePleaseTeach15] ac40df9c5c
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\p你可以叫我{STR_VAR_1}。\p我一直有个想法，\n想拜一位强大的训练家为师。\p所以，你出现真是我的运气！\n……你真的是{PLAYER}{KUN}，对吧？\p不，不，如果你是真人，那没事。\n我只是想让你\l认我当你的学徒。$
+
+[gText_ApprenticeRejectTeaching15] d9e07094db
+哦？\n可你有什么理由拒绝呢？\p我为自己怀疑你的身份\n而道歉。\p请接受我的道歉，\n收我当你的学徒吧。$
+
+[gText_ApprenticeWhichLevelMode15] acbdfdf130
+你真的愿意收下我？\n我不想高兴得太早。\p如果是真的，我向你道歉。\n不过现在，我需要你的建议。\p如果我去参加对战塔，\n哪一条路才配得上我？\l50级还是自由级别？$
+
+[gText_ApprenticeLevelModeThanks15] 3bd7abf8a9
+{STR_VAR_1}？\n你确定吗？\p我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p我知道自己会讨人嫌，但你能\n接受我，我很高兴。\p我们再见吧！$
+
+[gText_ApprenticeWhatHeldItem0] 903481aff7
+唉……呜……\n哦，{PLAYER}！\p我陷入了两难，\n怎么也决定不了。\p我决定不了该让\n我的{STR_VAR_1}带什么。\p请告诉我，{PLAYER}。\n该让它带什么道具？$
+
+[gText_ApprenticeHoldNothing0] 210f6c975f
+哦，真的吗？我不该让\n我的{STR_VAR_1}带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem0] 9ec2e126f8
+哦，好的！定下来了，我真高兴！\n太棒了！真棒！呜呼！\p太感谢你了！$
+
+[gText_ApprenticeThanksHeldItem0] 7ab0bc2842
+哦，太好了……\n我想我也有那个{STR_VAR_1}。\p定下来了，我真高兴！\n太棒了！真棒！呜呼！\p太感谢你了！$
+
+[gText_ApprenticeItemAlreadyRecommended0] 0c34f66e6a
+呜哇啊啊！请别欺负我！\p那个{STR_VAR_1}之前\n就有人向我推荐过了，呜……\p还是说，你是让我不要\n给我的{STR_VAR_2}带任何东西？$
+
+[gText_ApprenticeWhatHeldItem1] f416fa35b5
+耶！是{PLAYER}！\n太好了！我正想问你件事！\p你会让你的宝可梦带道具吗？\n我也想让我的带道具，不过……\p让{STR_VAR_1}带\n什么道具好呢？\p你觉得呢？$
+
+[gText_ApprenticeHoldNothing1] 049b3badb5
+咦？你是说我的{STR_VAR_1}\n不用带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem1] ec0317d6be
+哦，我懂了！我就这么做！\n谢谢你教我！$
+
+[gText_ApprenticeThanksHeldItem1] 5bc04e17ff
+哦，哇！一个{STR_VAR_1}，是吗？\n好的，我就这么做！\p谢谢你教我！$
+
+[gText_ApprenticeItemAlreadyRecommended1] 2fbf13cf5f
+哦，呃，不，我不是那个意思。\n我想知道的是跟已知不同的\l其他道具。\p还是说，这次我的宝可梦\n不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem2] 0715a91970
+{PLAYER}，你好！\n是关于我的{STR_VAR_1}……\p我想让它带个好道具。\n带什么好呢？$
+
+[gText_ApprenticeHoldNothing2] c99b43294f
+哦，那我的{STR_VAR_1}\n不用带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem2] 3239db6457
+好，我明白了！\n再见！$
+
+[gText_ApprenticeThanksHeldItem2] 0ac07b70d0
+哦，{STR_VAR_1}这个道具？\n明白了！\p我会尽力找到它的！\n再见！$
+
+[gText_ApprenticeItemAlreadyRecommended2] b9b8b3016d
+已经有人教过我\n{STR_VAR_1}了。\p我想让我的宝可梦带\n别的种类的道具。\p还是你觉得{STR_VAR_2}\n不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem3] 1142f23316
+你好，{PLAYER}……\n抱歉打扰你，可我还\l有件事想问你。\p我觉得自己实力不够，赢不了\n比赛，所以在考虑给\l我的{STR_VAR_1}带上道具。\p可我不知道带什么好。\p{PLAYER}，能请你\n替我决定吗？$
+
+[gText_ApprenticeHoldNothing3] 7f404fcc0f
+像我这样的人的宝可梦，\n不带道具反而更好？$
+
+[gText_ApprenticeThanksNoHeldItem3] a331e5c448
+我明白了……\n你是说我不该依赖道具。\l我会尽力不依赖的！\p非常感谢你！$
+
+[gText_ApprenticeThanksHeldItem3] e1e6af9ac0
+{STR_VAR_1}这个道具，好的。\n我不确定能不能拿到……\l不！我会尽力去弄到的。\p非常感谢你！$
+
+[gText_ApprenticeItemAlreadyRecommended3] 499b1baa6b
+哦，可是……\n我好像以前听过这个……\p是不是因为我没有好好\n使用{STR_VAR_1}这个道具？\p还是说，你是让我不要\n给我的{STR_VAR_2}带任何东西？$
+
+[gText_ApprenticeWhatHeldItem4] 166aaac98e
+哦，{PLAYER}{KUN}。\n我有件事想问你。\p你之前帮我决定了\n该养哪只宝可梦吧？\p可我还没问过你它该\n带什么道具。\p既然你已经给了建议，\n不如就帮到底吧？\p带什么好呢？我想让\n我的{STR_VAR_1}带点什么。$
+
+[gText_ApprenticeHoldNothing4] f2a82d26d9
+哦！所以我的{STR_VAR_1}\n该两手空空地尽力而为？$
+
+[gText_ApprenticeThanksNoHeldItem4] fdb9af4f6b
+如果你觉得那最好，我就这么做。\p知道是你做的决定，\n{PLAYER}{KUN}，就算输了\l我也没那么难受。\p好，我以后还会找你请教。\n再见！$
+
+[gText_ApprenticeThanksHeldItem4] 68b211bf5d
+{STR_VAR_1}这个道具，是吗？\n不错，我就用它！\p知道是你做的决定，\n{PLAYER}{KUN}，就算输了\l我也没那么难受。\p好，我以后还会找你请教。\n再见！$
+
+[gText_ApprenticeItemAlreadyRecommended4] e3a89a6c04
+咦？你在说什么？\n{STR_VAR_1}你之前\l就已经告诉过我了。\p还是说，你是指我的{STR_VAR_2}\n该两手空空地尽力而为？$
+
+[gText_ApprenticeWhatHeldItem5] 211e15ffd6
+哟，{PLAYER}{KUN}！\p我们都很忙，可好像\n总能碰上彼此！\p今天我得走路、打扫，\n还要刷牙。\p我连给我的宝贝{STR_VAR_1}\n买东西的时间都没有。\p我实在没时间，不如你给我\l出个主意，让我的{STR_VAR_1}\l带什么好呢？$
+
+[gText_ApprenticeHoldNothing5] b8a0b57311
+哦，所以你是说，我这个大忙人的\n{STR_VAR_1}不用带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem5] f2a2ba3648
+好，懂了。\n那件事不用花时间。\p今天谢谢你了！\n回头见！$
+
+[gText_ApprenticeThanksHeldItem5] 834aee9fcd
+好，懂了。\n我会想办法挤出时间，去\l弄到你推荐的{STR_VAR_1}。\p能遇到你这样的好师父真好。\n谢谢！回头见！$
+
+[gText_ApprenticeItemAlreadyRecommended5] 0fc17af7e0
+咦？{STR_VAR_1}\n我已经知道了。\p哦，对，我懂了。\n所以你是说，我这个大忙人的\l{STR_VAR_2}不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem6] 44adf1fa02
+嗨呀，{PLAYER}！是我！\n今天又要借你的智慧了。\l求你了，我需要你的建议！\p请敲鼓！\n我的问题是……\p如果我想让我的{STR_VAR_1}带\n道具，该带什么？$
+
+[gText_ApprenticeHoldNothing6] 447e30d970
+是吗？你是说我的{STR_VAR_1}\n不用带道具。$
+
+[gText_ApprenticeThanksNoHeldItem6] a6daa197d2
+好，我就这么做！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticeThanksHeldItem6] b1f3d513d8
+嗯嗯！一个{STR_VAR_1}。\n好酷的选择！\l我一定试试！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticeItemAlreadyRecommended6] 1b7eff8e0d
+哈哈哈！真胡闹！\n那个{STR_VAR_1}你之前\l就已经告诉我了！\p{PLAYER}，你没事吧？\p哦，等等！你是说我的{STR_VAR_2}\n不用带道具。$
+
+[gText_ApprenticeWhatHeldItem7] e161d26226
+你好，{PLAYER}。希望你\n一直安好。\p能向你请教一下吗？\p最近一场对战中，对手似乎\n让他的宝可梦带上了\l道具。\p结果我输了……\p我不想被落下。\n我也想让我的{STR_VAR_1}\l带上道具。\p如果你能替我决定我的宝可梦\n该带什么，我会很高兴……$
+
+[gText_ApprenticeHoldNothing7] dc5c20eca8
+换句话说……我的宝可梦\n不用带道具？$
+
+[gText_ApprenticeThanksNoHeldItem7] d9037a07e0
+我现在完全明白了！\n我会这样继续努力。\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticeThanksHeldItem7] 04f59df314
+那就选{STR_VAR_1}！\n我马上就去订购。\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticeItemAlreadyRecommended7] 6e1265ca14
+那个你已经告诉过我了，\n而且我也有了。\p还是说……我的宝可梦\n不用带道具？$
+
+[gText_ApprenticeWhatHeldItem8] e31537cdc6
+呀！{PLAYER}！\n我……我又见到你，太高兴了！\p哦哦哦！我有件事\n非得问你，{PLAYER}！\p请决定我的{STR_VAR_1}\n该带什么吧！$
+
+[gText_ApprenticeHoldNothing8] b28c8c8db6
+哦，哇！我没料到这个回答！\n所以，不用带道具？$
+
+[gText_ApprenticeThanksNoHeldItem8] 6230d4b314
+完全明白！\n我会不带道具继续努力！\p希望下次你还愿意\n再教我一些东西。$
+
+[gText_ApprenticeThanksHeldItem8] dbe841650e
+{STR_VAR_1}！我就用那个！\p嗯……{PLAYER}，难道你也\n让你的宝可梦带那个道具？\p我一定会弄到它！\n希望下次你还愿意\l再教我一些东西。$
+
+[gText_ApprenticeItemAlreadyRecommended8] d0ef477262
+哦？那个{STR_VAR_1}\n你之前也推荐过。\p还是说它最适合带？\n或者，你是说我的{STR_VAR_2}\l不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem9] cddba3371b
+你好啊！\n我的师父，{PLAYER}{KUN}！\p我想请你给点关于\n宝可梦道具的建议。\p你觉得我的{STR_VAR_1}\n带什么好？\p别客气。\n痛快说出来吧！$
+
+[gText_ApprenticeHoldNothing9] c5c0d4accf
+哦？所以你是说，我的{STR_VAR_1}\n不带道具也能赢？$
+
+[gText_ApprenticeThanksNoHeldItem9] ab112bc22d
+好，行！\n我会拼尽全力的！\p好吧，一如既往地谢谢你！\n再见！$
+
+[gText_ApprenticeThanksHeldItem9] 42be505930
+嗯嗯，一个{STR_VAR_1}？\n好，行！\l我这就去找一个！\p好吧，一如既往地谢谢你！\n再见！$
+
+[gText_ApprenticeItemAlreadyRecommended9] 31d0428e1f
+不不！那个{STR_VAR_1}\n你之前就告诉过我了。\p哦，等等，先别急……\n所以你是说，我的{STR_VAR_2}\l不带道具也能赢？$
+
+[gText_ApprenticeWhatHeldItem10] 99c7a5fc33
+{PLAYER}{KUN}，发生了\n一件难以置信的事！\p今天早上我醒来，我的宝可梦\n竟然有10个金珠！\p当然是骗你的！\n哇哈哈哈！\p不过这个不是谎话。\n我不太会考虑\l宝可梦该带什么道具。\p所以，师父，替我决定我的\n{STR_VAR_1}该带什么吧？$
+
+[gText_ApprenticeHoldNothing10] ba7990bdcf
+那是什么意思？\n不让它带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem10] c55d0494a2
+好，那就不带任何东西。\n那我得赶紧给它弄点什么！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticeThanksHeldItem10] 14b753a2b8
+好，那就一个{STR_VAR_1}！\n我偏要让它带别的！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticeItemAlreadyRecommended10] 4456859fda
+嗯，那个你之前\n就告诉过我了，对吧？\p就没有别的？\p还是说，你是让我不要\n给我的{STR_VAR_2}带任何东西？$
+
+[gText_ApprenticeWhatHeldItem11] d6371361a5
+啊—嘿—哟！\n意思就是“你好”！\p我就是那个会说唱的水手！\n我要向你提一个\l很酷的问题！\p这是个关于道具的问题，\n等着你的建议！\p我的{STR_VAR_1}需要一个道具，\n大胆问一句，该带什么好？$
+
+[gText_ApprenticeHoldNothing11] c4f0c43c9a
+是吗？\n我的{STR_VAR_1}不用\l紧紧抓住什么东西？$
+
+[gText_ApprenticeThanksNoHeldItem11] a2c20c21ff
+好，我听你的，当然听！\n我的宝可梦也两手空空地去！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticeThanksHeldItem11] 9497c16b21
+好，一个{STR_VAR_1}，\n我就用这个。\l让你来选果然没错！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticeItemAlreadyRecommended11] 6e2ce38f22
+好，你说一个{STR_VAR_1}？\n那个你前几天说过了。\l我需要新的主意，全新的办法。\p或者，什么，是这样吗？\n我的宝可梦不用\l紧紧抓住什么东西？$
+
+[gText_ApprenticeWhatHeldItem12] f5baf256db
+喂，嘿，{PLAYER}！\n今天又让我碰上你了！\p我该怎么办？找你讨建议？\n为什么不呢？我已经在说了！\p{PLAYER}，你嫌我烦了吗？\n不，不会的，绝不可能。\p你愿意听我说吗？\n我在找建议——就是\l这么回事。\p是关于给我的{STR_VAR_1}选个\n好道具的事。\l我拿不定主意，心里发愁。$
+
+[gText_ApprenticeHoldNothing12] c3f0d65e4f
+我的{STR_VAR_1}什么都不需要？\n不用带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem12] 37fcad687b
+如果不带东西最好，\n我就照你说的做！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticeThanksHeldItem12] 0fa56f5d6f
+如果带那个{STR_VAR_1}最好，\n我就照你说的做！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticeItemAlreadyRecommended12] 92eb9244b9
+那个{STR_VAR_1}\n我不是听过吗？\l我肯定听过，绝对没错！\p我需要点新东西！\n或者{STR_VAR_2}什么都不带？\l不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem13] c64911a730
+哇！哎哟！{PLAYER}{KUN}，我胳膊断了！\n请别碰它！\p一定是我和我那群宝可梦\n试用各种道具的时候\l弄断的。\p所以，既然这样，\n我需要你替我决定。\p{PLAYER}{KUN}，你觉得我的{STR_VAR_1}\n带什么好？$
+
+[gText_ApprenticeHoldNothing13] fe0aa52487
+哎哟……\p所以你的建议是，我的{STR_VAR_1}\n不用带任何东西？$
+
+[gText_ApprenticeThanksNoHeldItem13] f77481d7f8
+嗯，好吧。就我现在这样，\n那样反而轻松些。\p希望以后还能继续\n这样找你帮忙。$
+
+[gText_ApprenticeThanksHeldItem13] 254d5228f4
+嗯，好吧。那就一个{STR_VAR_1}。\n我宝可梦的胳膊没事，所以我马上\l就让它带上那个道具。\p希望以后还能继续\n这样找你帮忙。$
+
+[gText_ApprenticeItemAlreadyRecommended13] e922c92cb5
+不不，那个{STR_VAR_1}\n你之前告诉过我，记得吗？\p不如告诉我一个\n更好的？\p哦，等一下。\n所以你的建议是，我的{STR_VAR_2}\l不用带任何东西？$
+
+[gText_ApprenticeWhatHeldItem14] 7b11f1fc39
+呃……嗯……\n{PLAYER}{KUN}……\p请你别那样看我。\n我的宝可梦什么都没带。\p我……这实在很难为情，\n但我真的需要你的建议。\p我决定不了带什么道具\n能让我的{STR_VAR_1}变强。\p{PLAYER}{KUN}，你觉得\n带什么好？$
+
+[gText_ApprenticeHoldNothing14] 6aa3b46e2f
+哦……那你觉得，我的{STR_VAR_1}\n不带道具会更好？$
+
+[gText_ApprenticeThanksNoHeldItem14] 6dc4079c81
+哦……好的！\n我就不带道具了。\p不过这真让人紧张。\n会不会太酷了？\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticeThanksHeldItem14] 37100536c8
+哦……好的！\n我就用那个{STR_VAR_1}。\p不过这真让人紧张。\n会不会太酷了？\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticeItemAlreadyRecommended14] 7dac97250d
+可、可那个我已经听过了。\p请别这样打发我！\n我实在受不了这种羞耻。\p哦……是我多心了吗？\n你觉得我的{STR_VAR_2}\l不带道具会更好？$
+
+[gText_ApprenticeWhatHeldItem15] efc080e0d5
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\l也许是双胞胎？\p哦，不，不，不，别在意！\n如果你真是{PLAYER}，请\l忘掉我的失礼。\p我想要的是再听一些\n你的高见。\p我这里有一只{STR_VAR_1}，我想\n让它带上一件方便的道具。\p什么才配得上它？$
+
+[gText_ApprenticeHoldNothing15] 277a80379f
+不带任何东西更好？\n你确定吗？$
+
+[gText_ApprenticeThanksNoHeldItem15] 0fcaab80d5
+我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p我们再见吧！$
+
+[gText_ApprenticeThanksHeldItem15] 560bf238ca
+一个{STR_VAR_1}？\n你确定吗？\p我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p真希望我的宝可梦能\n好好利用它。\p我们再见吧！$
+
+[gText_ApprenticeItemAlreadyRecommended15] 9433377fc1
+不不，等一下。\n我想那个你之前教过我。\p这次我希望你推荐\n别的东西。\p也许你是在建议我的{STR_VAR_2}\n什么都不要带？\l你确定吗？$
+
+[gText_ApprenticeWhichMonFirst0] 66e3d5e2f1
+呜，{PLAYER}！\n我陷入了两难，呜……\p我想开始和别人对战，\n可不知道该怎么做。\p我的宝可梦该怎么排列\n才能发挥最强实力？\p请告诉我，{PLAYER}。\n如果你是我，这些宝可梦里\l你会先派哪一只上场？$
+
+[gText_ApprenticeMonFirstThanks0] 6fcb835aca
+我的{STR_VAR_1}先上场？\n呜哇啊啊！\p哦！真对不起！\n你替我选定了第一只宝可梦，\l让我高兴得哭出来……\p太感谢你了！$
+
+[gText_ApprenticeWhichMonFirst1] 84aeae2492
+耶！是{PLAYER}！\n太好了！我正想问你件事！\p嗯，我的宝可梦里，\n你觉得哪一只该先上场？$
+
+[gText_ApprenticeMonFirstThanks1] bfcd4f4606
+我的{STR_VAR_1}？说得对。\n好，我就这么做！\p谢谢你教我！$
+
+[gText_ApprenticeWhichMonFirst2] b0d2150852
+{PLAYER}，你好！\p我觉得在对战中，\n哪只宝可梦先上场非常重要。\p在我拥有的宝可梦里，\n哪一只适合先上场？$
+
+[gText_ApprenticeMonFirstThanks2] 9cdd0753dc
+我的{STR_VAR_1}先上？\n好的，我明白了！\p再见！$
+
+[gText_ApprenticeWhichMonFirst3] 02a87980cb
+你好，{PLAYER}……\n抱歉又打扰你，我还有\l另一个问题。\p我太没自信了，没有你，\n{PLAYER}，我真不知道该怎么办。\p我这样发愁也许是浪费时间，\n可我就是决定不了\l一件事……\p对战时我该先派出\n哪只宝可梦？$
+
+[gText_ApprenticeMonFirstThanks3] be2493c98a
+我的{STR_VAR_1}？\n明白了！\p真不敢相信你竟然愿意\n这么多次回答我的问题！\p你甚至愿意和我说话……\n太感谢你了！$
+
+[gText_ApprenticeWhichMonFirst4] a12e2be91a
+哦，{PLAYER}{KUN}！是我！\n见到你我太高兴了，因为我\l有个小麻烦。\p我决定不了我的宝可梦\n该怎么排列。你能替我决定吗？\p哦，你不用现在就把整支队伍\n都决定好。\p就替我决定第一个\n上场的宝可梦怎么样？$
+
+[gText_ApprenticeMonFirstThanks4] ced7146483
+我的{STR_VAR_1}？太好了！\p知道是你做的决定，\n{PLAYER}{KUN}，就算输了\l我也没那么难受。\p好，我以后还会找你请教。\n再见！$
+
+[gText_ApprenticeWhichMonFirst5] 2e825fdd6b
+嗨，我的老师{PLAYER}{KUN}！\n我今天又很忙！\p我得骑车、购物，\n还要哼歌。\p我连决定宝可梦队伍\n怎么排列的时间都没有。\p不如你来看看我的队伍？\n哪一只该先上场？$
+
+[gText_ApprenticeMonFirstThanks5] 45e8456a1b
+好，懂了。\n至少把{STR_VAR_1}排在\l队首的时间我还是有的！\p哎呀，我女朋友在等我！\n谢谢！回头见！$
+
+[gText_ApprenticeWhichMonFirst6] e89c9d95e2
+呼咿！嗨，{PLAYER}！\n你总是威风凛凛地走来走去！\p听着，我又要麻烦你了！\n还是老一套！\p请敲鼓！\n我的问题是关于我的队伍。\p我的哪只宝可梦在对战中\n该第一个上场？$
+
+[gText_ApprenticeMonFirstThanks6] 258af8c3d0
+嗯嗯！\n你说我的{STR_VAR_1}！\l谢谢你这个超酷的回答！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticeWhichMonFirst7] 83f58c228e
+非常感谢你停下来\n和我说话，{PLAYER}。\p我知道我是在利用你的善意，\n但能向你请教吗？\p我希望你来决定我宝可梦\n队伍的出场顺序。\p如果你能决定哪只宝可梦\n先上场，我会很高兴。$
+
+[gText_ApprenticeMonFirstThanks7] 5935124bd0
+那就选{STR_VAR_1}！\n我马上把它放在第一位！\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticeWhichMonFirst8] 3b354b32c4
+呀！{PLAYER}！\n我……我又见到你，太高兴了！\p我的宝可梦变得\n强多了！\p可我不是总能赢。似乎\n取决于哪只宝可梦先上场。\p{PLAYER}，求你了，我需要你的帮助！\p请决定我的哪只宝可梦\n该先上场吧！$
+
+[gText_ApprenticeMonFirstThanks8] 77f6400c09
+唉……我高兴得不知所措……\p能由你来替我决定，\n{PLAYER}，简直像做梦一样。\p不过我完全明白！\n我会让我的{STR_VAR_1}先上场！\p希望下次你还愿意\n再教我一些东西。$
+
+[gText_ApprenticeWhichMonFirst9] e1e6502782
+你好，你好！\n我的师父，{PLAYER}{KUN}！\l今天再给我些高见吧！\p你看，我凑齐了一支\n三只宝可梦的队伍。到这儿都还好。\p可队伍的对战顺序\n还没定下来。\p这就用得着你了，{PLAYER}{KUN}！\n你来决定哪只宝可梦打头阵！\p别客气。\n痛快说出来吧！$
+
+[gText_ApprenticeMonFirstThanks9] eed1387b69
+嗯嗯，我的{STR_VAR_1}打头阵！\n好，太好了！\l我这就重新排好队伍！\p好吧，一如既往地谢谢你！\n再见！$
+
+[gText_ApprenticeWhichMonFirst10] 017f35a739
+{PLAYER}{KUN}，听好！\n出大事了！\p我的宝可梦，三只一起\n同时上场对战！\p当然不可能！\n哇哈哈哈！\p不过这个不是谎话。\n我不太会考虑\l该怎么排列我的宝可梦。\p所以，师父，替我决定哪只\n宝可梦该先上场吧？$
+
+[gText_ApprenticeMonFirstThanks10] a8c74196dc
+好，你选了我的{STR_VAR_1}？\n那我偏要让别的先上场！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticeWhichMonFirst11] b3f61e81b9
+啊—嘿—哟！\n意思就是“你好”！\p我就是那个会说唱的水手！\n我要向你提一个\l很酷的问题！\p这是个队伍排列的问题，\n等着你的建议！\p在这一队里，哪一只该\n第一个上场？$
+
+[gText_ApprenticeMonFirstThanks11] 4cdf1e0903
+好，我听你的，当然听！\n我会给他们换个位置！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticeWhichMonFirst12] 42bc3e328b
+呀呼，{PLAYER}！\n你好吗？\p我该怎么办？直接问你？\n嗯嗯，我有事要问！\l你收到我的信号了吗？\l你收到了！\p你得决定，我的哪只\n宝可梦第一个出战！\l我是说，冲进对战。$
+
+[gText_ApprenticeMonFirstThanks12] 87508f3026
+我的{STR_VAR_1}？好！\n那就行，我不发愁了！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticeWhichMonFirst13] d00f4c619f
+……唔……哎哟……{PLAYER}{KUN}……\n我的肚子突然疼起来……\p……现在好点了……\p一定是我为宝可梦队伍的排列\n绞尽脑汁，愁出病来了。\p所以，既然这样，\n我需要你替我决定。\p{PLAYER}{KUN}，我的哪只宝可梦\n该先上？我是说，才能赢。$
+
+[gText_ApprenticeMonFirstThanks13] f8890d3b08
+嗯，好吧。\n我的{STR_VAR_1}先上。\p我吃完晚饭就把队伍\n照这样排好。\p希望以后还能继续\n这样找你帮忙。$
+
+[gText_ApprenticeWhichMonFirst14] 0cd4156514
+呃……嗯……\n{PLAYER}{KUN}？\p请你别那样看我。\n你让我心慌意乱。\p嗯……\n我真的需要你的建议。\p说这个有点难为情，\n但我选好了三只宝可梦的队伍。\l只是我决定不了顺序。\p我该先派哪只上场，\n至少看起来像样点？$
+
+[gText_ApprenticeMonFirstThanks14] 6208d93ed2
+哦……好的！\n我就让我的{STR_VAR_1}打头阵。\p希望能不慌不忙地\n尽力而为。\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticeWhichMonFirst15] 3ad7af1599
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\l也许是模仿得很像的人？\p哦，不，不，不，别在意！\n如果你真是{PLAYER}，请\l忘掉我的失礼。\p我想要的是你的高见。\p我这里有一支宝可梦队伍。\n希望你能告诉我，\l哪一只该先上场对战。$
+
+[gText_ApprenticeMonFirstThanks15] 6b6bd4ebd1
+我的{STR_VAR_1}……\n你不是在逗我吧？\p我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p我虽然就这样子，但我会\n尽全力。\p我们再见吧！$
+
+[gText_ApprenticeWhichMon0] 2073640817
+呜……\n哦，{PLAYER}！\p来得正是时候！\n有件事我实在决定不了……\p我决定不了该用\n哪只宝可梦。\p我在{STR_VAR_1}和\n{STR_VAR_2}之间决定不了……\p{PLAYER}，你觉得哪个能让我\n这样的人也有机会赢？$
+
+[gText_ApprenticeMonThanks0] 2e80366bd0
+呜……我……我明白了！\n哦！真对不起！\l你让我太高兴，我都哭了……\p我会尽力去抓一只\n{STR_VAR_1}！\p太感谢你了！$
+
+[gText_ApprenticeWhichMon1] 5c1ca44e67
+耶！是{PLAYER}！\n耶，你也来得正是时候！\l我又需要你的建议了！\p嗯，我糊涂了——该用\n我的{STR_VAR_1}还是{STR_VAR_2}……\p{PLAYER}，你觉得我该\n培养哪一个？$
+
+[gText_ApprenticeMonThanks1] 8ea7c6c3b0
+哦，那就是我的{STR_VAR_1}更好！\n好，我就这么做！\p谢谢你教我！$
+
+[gText_ApprenticeWhichMon2] 74b7d52875
+{PLAYER}，你好！\n我有个问题想问你。\p我在该培养一只{STR_VAR_1}还是\n{STR_VAR_2}之间犯了难。\p你觉得哪只宝可梦\n会更强？$
+
+[gText_ApprenticeMonThanks2] f3c0548eea
+你选{STR_VAR_1}？\n好的，我明白了！\p我马上去抓一只\n强壮的{STR_VAR_1}！\p再见！$
+
+[gText_ApprenticeWhichMon3] acac8bcdb4
+你好，{PLAYER}……\p嗯，像我这号人，你大概\n早就忘了吧……\p……不过只要你能给我建议，\n那也没关系……\p我决定不了该培养\n哪一种宝可梦……\p我缩小到{STR_VAR_1}和\n{STR_VAR_2}两只，可就在\l这儿卡住了……\p{PLAYER}，你大概不想费心，\n但请替我决定吧。$
+
+[gText_ApprenticeMonThanks3] 6fc845dd71
+可是野生的{STR_VAR_1}会\n理我吗？\p我要试试！\p可我能抓到吗……\n不！我会尽力的！\p谢谢你！$
+
+[gText_ApprenticeWhichMon4] e519b08576
+哦，{PLAYER}{KUN}！见到你太好了！\n我正要去找你呢！\p你能决定我该用\n哪种宝可梦吗？\p例如……\n{STR_VAR_1}和\l{STR_VAR_2}怎么样？\p你觉得哪个\n更好？$
+
+[gText_ApprenticeMonThanks4] aa09d4b532
+{STR_VAR_1}？太好了！\p知道是你做的决定，\n{PLAYER}{KUN}，就算输了\l我也没那么难受。\p好，我以后还会找你请教。\n再见！$
+
+[gText_ApprenticeWhichMon5] 430740e040
+这不是{PLAYER}{KUN}吗！最近怎么样？\n我又像往常一样忙！\p我也想好好用宝可梦，\n可一直决定不了\l该用哪只宝可梦。\p你知道{STR_VAR_1}看起来很强吧？\n可{STR_VAR_2}也让人放不下。\p{PLAYER}{KUN}，给我点好建议吧！\n哪一个适合我？$
+
+[gText_ApprenticeMonThanks5] 03e7c1e350
+好，懂了。\n我会想办法挤出时间，去\l抓到你推荐的{STR_VAR_1}。\p能遇到你这样的好师父真好。\n谢谢！回头见！$
+
+[gText_ApprenticeWhichMon6] 488edffbbb
+哦！\n耶，是{PLAYER}！\p我马上就向朋友们\n炫耀我遇见了你！\p今天又要借你的智慧了。\n这问题对你来说很简单！\p请敲鼓！\n我的问题是……\p如果我要培养一只宝可梦，\n选项是一只{STR_VAR_1}\l还是{STR_VAR_2}，该选哪个？$
+
+[gText_ApprenticeMonThanks6] 52e0a6c687
+啊——！\n你说{STR_VAR_1}！\l谢谢你这个超酷的回答！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticeWhichMon7] 35008dad9c
+哦，是你吗，{PLAYER}？\n又见到你，我真高兴！\p自从当上你的学徒，\n我的自信一直在增长。\p我想我已经准备好\n培养一只自己的宝可梦了！\p{PLAYER}，能麻烦你替我选\n该培养哪只宝可梦吗？\p选项是{STR_VAR_1}\n和{STR_VAR_2}……\l哪一只适合我？$
+
+[gText_ApprenticeMonThanks7] a1eab666e1
+那就选{STR_VAR_1}！\n我马上去找一只！\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticeWhichMon8] 0e0858e7b1
+呀！{PLAYER}！我又遇见你了！\n我……我太高兴了！\p哦哦哦，我知道了！\n我不能放过这个机会！\p能求你一件事吗，{PLAYER}？\n请替我选一只宝可梦吧！\p请决定哪个更好，\n{STR_VAR_1}还是{STR_VAR_2}！$
+
+[gText_ApprenticeMonThanks8] 30931b1ec0
+哇！你替我决定了！\n我会尽全力培养\l一只{STR_VAR_1}。\p希望下次你还愿意\n再教我一些东西。$
+
+[gText_ApprenticeWhichMon9] 8f1c03c335
+嘿，嘿！\n我的师父，{PLAYER}{KUN}！\p你好，我一直找你\n想再听些高见！\p哪一种宝可梦适合我，\n{STR_VAR_1}还是{STR_VAR_2}？\p别客气。\n痛快说出来吧！$
+
+[gText_ApprenticeMonThanks9] 04647ec0f3
+嗯嗯，那就一只{STR_VAR_1}！\n好，太好了！\l我会把它装进精灵球抓来！\p好吧，一如既往地谢谢你！\n再见！$
+
+[gText_ApprenticeWhichMon10] 1806510948
+{PLAYER}{KUN}，听好！大新闻！\n我抓到幻影宝可梦了！\p当然是骗你的！\n哇哈哈哈！\p不过这个不是谎话。\n我不太擅长\l捕捉宝可梦。\p所以，师父，替我决定\n该抓哪种宝可梦吧？\p哪个更好？\n{STR_VAR_1}还是{STR_VAR_2}？$
+
+[gText_ApprenticeMonThanks10] 4eed2a331d
+好，你选的是{STR_VAR_1}？\n那我要抓另一种！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticeWhichMon11] 3588131dc6
+啊—嘿—哟！\n意思就是“你好”！\p我就是那个会说唱的水手！\n你一定记得我是谁吧？\p今天，我有个关于宝可梦的问题\n等着你的建议！\p我在这只{STR_VAR_1}\n和{STR_VAR_2}之间选，你看。\l我该抓哪一个？$
+
+[gText_ApprenticeMonThanks11] 03849b800a
+你说{STR_VAR_1}，嘿，嘿！\n我马上去弄一只！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticeWhichMon12] e45468d2c6
+哦，哇，这不是{PLAYER}吗！\p我该怎么办？找你讨建议？\n为什么不呢？我已经在说了！\p好久不见。让我先开个场。\n我也在找建议！\l你收到我的信号了吗？\l你收到了！\p我的宝可梦——该用哪只？\n{STR_VAR_1}还是{STR_VAR_2}。\l你选哪个？$
+
+[gText_ApprenticeMonThanks12] 15ef80fbbb
+如果那个{STR_VAR_1}最好，\n我就照你说的做！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticeWhichMon13] 6723251851
+哦，嗨，{PLAYER}{KUN}……\n我头疼得厉害……\p一定是我太发愁该培养\n哪种宝可梦了。\p所以，既然这样，\n我需要你替我决定。\p{PLAYER}{KUN}，如果要在\n{STR_VAR_1}和\l{STR_VAR_2}之间选，该选哪个？$
+
+[gText_ApprenticeMonThanks13] c75ff5849e
+嗯，一只{STR_VAR_1}，好吧。\n等我好了就去找一只。\p希望以后还能继续\n这样找你帮忙。$
+
+[gText_ApprenticeWhichMon14] ad669ec4f4
+呃……嗯……\n{PLAYER}{KUN}……？\p请你别那样看我。\n我心跳得好乱……\l我……我需要你的建议。\p我……真的很难为情，可我决定不了\n该用哪只宝可梦。\p如果选项是{STR_VAR_1}还是\n{STR_VAR_2}，哪个更好？$
+
+[gText_ApprenticeMonThanks14] 275b3ff527
+哦……好的！\n我会用一只{STR_VAR_1}尽力而为。\p希望能不慌不忙地\n尽力而为。\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticeWhichMon15] 6e12c2d0af
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\p不，不，如果你是真人，那没事。\n顺便说，我想得到\l你的建议。\p是关于我该用的宝可梦。\p如果选项是{STR_VAR_1}\n和{STR_VAR_2}，哪个\l更配得上我？$
+
+[gText_ApprenticeMonThanks15] 2c50ff72a5
+{STR_VAR_1}？\n你确定吗？\p我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p真希望那是我这样的人也能\n从容应付的。\p我们再见吧！$
+
+[gText_ApprenticeWhichMove0] 82846cd1c8
+呜啊啊！哦，{PLAYER}！\n呜……打嗝……\p我有个两难！\n我决定不了我的{STR_VAR_1}\l该学什么招式……\p求你，求你，{PLAYER}。\n你能替我决定吗？\p我的{STR_VAR_1}，哪个招式更好：\n{STR_VAR_2}\l还是{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks0] 67d421354e
+{STR_VAR_1}？\n呜哇啊啊！\p哦！真对不起，{PLAYER}！\n你替我决定了招式，\l让我高兴得哭出来……\p呜……\n太感谢你了！$
+
+[gText_ApprenticeWhichMove1] 90af0109cd
+耶！嗨，{PLAYER}！\n我又需要你的建议了！\p我想教我的{STR_VAR_1}\n一个很酷的招式。\p{STR_VAR_2}和\n{STR_VAR_3}这两个招式我都喜欢。\l你推荐哪个？$
+
+[gText_ApprenticeMoveThanks1] a7227c9448
+{STR_VAR_1}更好？我想也是！\n好，就选那个！\p如果我们在这里再见，请再\n教我点别的吧，老师！$
+
+[gText_ApprenticeWhichMove2] 21e78b834d
+{PLAYER}，你好！\n是关于我的{STR_VAR_1}，我\l在担心它的招式。\p你看，就是{STR_VAR_2}\n和{STR_VAR_3}这两招。\p哪个更强，更适合\n我的{STR_VAR_1}？$
+
+[gText_ApprenticeMoveThanks2] 5c8282db28
+你选{STR_VAR_1}？\n好的，我明白了！\p我马上就去教我的宝可梦\n学{STR_VAR_1}！\p再见！$
+
+[gText_ApprenticeWhichMove3] 9bbd6873b9
+哦哦，{PLAYER}……\n我真没用，真的！\p我好不容易决定要培养宝可梦，\n可现在连该让它学什么\l招式都决定不了……\p我知道这对你来说\n没什么意义，{PLAYER}。\p但对我意义重大……\p求你，{PLAYER}，能替我给我的\n{STR_VAR_1}选个招式吗？\p就算只是在{STR_VAR_2}和\n{STR_VAR_3}之间选也行……$
+
+[gText_ApprenticeMoveThanks3] 053813e102
+我明白了！\p可它愿意为我学\n{STR_VAR_1}吗……\l不！我会尽力的！\p谢谢你！$
+
+[gText_ApprenticeWhichMove4] ae095a38c2
+哦，{PLAYER}{KUN}！\n我也正想见你呢！\p我一直在想，什么招式\n适合我的{STR_VAR_1}。\p我决定不了，你能替我\n决定吗？\p例如……{STR_VAR_2}\n和{STR_VAR_3}这两招怎么样？\l哪个更好呢？$
+
+[gText_ApprenticeMoveThanks4] aa09d4b532
+{STR_VAR_1}？太好了！\p知道是你做的决定，\n{PLAYER}{KUN}，就算输了\l我也没那么难受。\p好，我以后还会找你请教。\n再见！$
+
+[gText_ApprenticeWhichMove5] 43fd86d64b
+事情怎么会这么忙？\n嘿，这不是{PLAYER}{KUN}吗！\l最近怎么样？\p今天早上起来，我跑了步、\n游了泳，还做了饭！\p你不会相信我有多忙！\p我连我的{STR_VAR_1}该学\n什么招式都决定不了！\p{STR_VAR_2}看起来不错吧？\n可{STR_VAR_3}也挺好。\p{PLAYER}{KUN}，给我点好建议吧！\n哪个招式适合我？$
+
+[gText_ApprenticeMoveThanks5] f8bf943e74
+好，懂了。\n我会挤出时间\l去教那个招式。\p能遇到你这样的好师父真好。\n谢谢！回头见！$
+
+[gText_ApprenticeWhichMove6] 8401d75206
+哦！走运！\n{PLAYER}，我又见到你了！\l今天又要借你的智慧了。\p请敲鼓！\n我的问题是……\p我的{STR_VAR_1}最适合哪个招式，\n{STR_VAR_2}还是\l{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks6] 52e0a6c687
+啊——！\n你说{STR_VAR_1}！\l谢谢你这个超酷的回答！\p我想今天要问的\n就这些了。\p我们在这里再见，好吗？\n谢谢！$
+
+[gText_ApprenticeWhichMove7] 73f31d5dc8
+哦，你好，{PLAYER}。\n希望你一直安好？\p我又得向你请教了。\n是关于我最爱的{STR_VAR_1}。\p对我可爱的{STR_VAR_1}来说，\n什么招式最理想？\l{STR_VAR_2}还是{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks7] ea46ff2c3c
+那就选{STR_VAR_1}！\n我马上就去教它！\p谢谢你，{PLAYER}。\n希望以后还能再请你指点。\l请保重！$
+
+[gText_ApprenticeWhichMove8] 04a803cd21
+呀！{PLAYER}！我又见到你了！\n我……我太高兴了！\p每当我需要帮助，你总是\n在我身边，{PLAYER}！\p今天，我想请你替我\n推荐一个招式！\p请为我的{STR_VAR_1}\n选一个招式吧！\p哪个招式更好，\n{STR_VAR_2}还是{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks8] 29e5734572
+哦哦哦！谢谢你！\n那就{STR_VAR_1}！\l完全明白！\p希望下次你还愿意\n再教我一些东西。$
+
+[gText_ApprenticeWhichMove9] ce811f5bfc
+你好，{PLAYER}{KUN}！\n今天还想再听听\l你的高见！\p我的{STR_VAR_1}\n最适合什么招式？\p得是能让我\n轻松赢下的招式！\p是{STR_VAR_2}吗？\n还是{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks9] 4594e5fbf3
+嗯嗯，那就{STR_VAR_1}！\n好，行！\l我这就去教它学会！\p好吧，一如既往地谢谢你！\n再见！$
+
+[gText_ApprenticeWhichMove10] 27efe9be3b
+{PLAYER}{KUN}，这简直太疯狂了！\p我的宝可梦！\n它学会了六个招式！\p当然是骗你的！\n哇哈哈哈！\p不过这个不是谎话。\n我不太会给宝可梦\l挑选招式。\p所以，替我决定该教它\n哪种招式吧？\p{STR_VAR_2}或{STR_VAR_3}，\n哪个最适合{STR_VAR_1}？$
+
+[gText_ApprenticeMoveThanks10] ebd7437304
+好，你选的是{STR_VAR_1}？\n那我要选别的招式！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你，师父！\n希望你继续教我！$
+
+[gText_ApprenticeWhichMove11] 4fa214cc24
+啊—嘿—哟！\n意思就是“你好”！\p我就是那个会说唱的水手！\n我永远跟上潮流，别问为什么。\p今天，我有个关于招式的问题\n等着你的建议！\p{STR_VAR_2}和{STR_VAR_3}\n这两个招式，哪个最适合\l我的{STR_VAR_1}？$
+
+[gText_ApprenticeMoveThanks11] fcd328a328
+你说{STR_VAR_1}，嘿，嘿！\n我马上去教它！\p以后只要我需要建议，\n{PLAYER}，我一定听你的话！$
+
+[gText_ApprenticeWhichMove12] 2f82e25636
+哦，耶，这不是{PLAYER}吗！\p我该怎么办？找你讨建议？\n为什么不呢？我已经在说了！\p{PLAYER}，你被我吓到了吗？\n我想要你的建议，看不出来吗？\p你收到我的信号了吗？\n你收到了！\p我的{STR_VAR_1}——该用什么？\n{STR_VAR_2}还是{STR_VAR_3}，\l你选哪个？$
+
+[gText_ApprenticeMoveThanks12] 15ef80fbbb
+如果那个{STR_VAR_1}最好，\n我就照你说的做！\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我。\p再见了，我聪明的朋友！$
+
+[gText_ApprenticeWhichMove13] 7117390a3a
+咳哈！咳啊！哦，{PLAYER}{KUN}……\n我得了这该死的感冒……\p我想给宝可梦挑个招式，\n可实在没力气……\p所以，既然这样，\n我需要你替我决定。\p{PLAYER}{KUN}，如果要在\n{STR_VAR_2}和{STR_VAR_3}之间为\l我的{STR_VAR_1}选，该选哪个？$
+
+[gText_ApprenticeMoveThanks13] 6687bf6710
+嗯，{STR_VAR_1}，好吧。咳！\n等我好了就去教它。\p希望以后还能继续\n这样找你帮忙。$
+
+[gText_ApprenticeWhichMove14] 7167ccc561
+呃……嗯……\n{PLAYER}{KUN}……？\p请你别那样看我。\n我心跳得好乱……\l我……我需要你的建议。\p我……真的很难为情，可我决定不了\n该教我的宝可梦\l什么招式。\p是为我的{STR_VAR_1}。\n如果选项是{STR_VAR_2}还是\l{STR_VAR_3}，哪个更好？$
+
+[gText_ApprenticeMoveThanks14] 3a13e62998
+哦……好的！\n我试试{STR_VAR_1}。\p希望能顺利教会它那个招式……\n这真让人紧张……\p谢谢你，{PLAYER}{KUN}。\n如果再见面，希望你还\l愿意这样帮我。$
+
+[gText_ApprenticeWhichMove15] 834a88f4f7
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\p也许你是那种很受欢迎的\n模仿者？\p不，不，如果你是真人，那没事。\n我保证，不必生气！\p顺便说，我想得到\n你的建议。\p是关于我的{STR_VAR_1}。\p它用哪个招式更好，\n{STR_VAR_2}还是{STR_VAR_3}？$
+
+[gText_ApprenticeMoveThanks15] 4e2d6f6429
+{STR_VAR_1}？\n这还用问吗？\p我明白了。如果是这样，那也好。\n谢谢你抽出时间。\p真希望那是我宝可梦\n也能学会的。\p我们再见吧！$
+
+[gText_ApprenticePickWinSpeech0] 4b50948f09
+哦……{PLAYER}？\n是{PLAYER}！\l哦！吸鼻子……呜……请听我说！\p我……对战的时候太紧张，\n就算赢了也会忍不住哭……\p真希望赢了的时候\n能说点很酷的话……\p求你，求你，{PLAYER}！\n能不能教我一句赢了之后\l说的酷话，好让我不哭？$
+
+[gText_ApprenticeWinSpeechThanks0] 6db94acb42
+{STR_VAR_1}\p太棒了！真厉害！呜呼！\n真酷！\p哦……对不起……\n我太高兴，哭了……\p呜……{PLAYER}！\n一直以来太感谢你了！\p{PLAYER}，我会为了你\n尽全力对战！\p{PLAYER}……\n下次……我们打一场吧！$
+
+[gText_ApprenticePickWinSpeech1] 997a7c7926
+耶！是{PLAYER}！你好！\n我正想问你件事！\p我想在赢下比赛时\n说点很酷的话。\p你有没有很酷的台词\n可以推荐给我？$
+
+[gText_ApprenticeWinSpeechThanks1] 82b01a9cb1
+{STR_VAR_1}\p哦，哇！那真酷！\n好，我就那么说！\p谢谢你一直教我这么多！\n今后无论去哪里，\l我都会尽全力！\p我们再见面时，\n一定是为了打一场！$
+
+[gText_ApprenticePickWinSpeech2] 85fbe03b6b
+{PLAYER}，你好！\p我和我的宝可梦什么都不怕，\n除了一件事。\p我觉得，赢了的时候\n有句话喊出来会很好。\p你能替我想一句\n好台词吗？$
+
+[gText_ApprenticeWinSpeechThanks2] 7df00878e9
+{STR_VAR_1}\p……真酷！\n我就用这句！\p我要到处去对战。\p谁知道呢，{PLAYER}，\n说不定哪天还能和你打一场。\p下次，我们就在\n对战的场地见吧！$
+
+[gText_ApprenticePickWinSpeech3] 92d7cceeeb
+你好，{PLAYER}……\n抱歉打扰你，我真没用……\p即使……\n即使我赢了，也没什么\l特别的话要说……\p我知道这对你来说\n没什么意义，{PLAYER}。\p但对我意义重大……\p求你，{PLAYER}，如果我赢了对战，\n该说什么好？$
+
+[gText_ApprenticeWinSpeechThanks3] 2dd9938c2f
+{STR_VAR_1}\p真是有灵感……\p呃……像我这样的人\n也能说这句吗？\p不！我会尽力的！\p{PLAYER}，谢谢你这么长时间\n一直忍耐我……\p我保证从今往后会尽全力。\p我肯定你很快就会忘掉\n我这样的人，但我们\l还在某处再见吧！$
+
+[gText_ApprenticePickWinSpeech4] 2ece2af1d8
+哦，{PLAYER}{KUN}。\n有件事我想让你听听。\p我知道自己说话\n不总是客气……\p赢了对战之后，我觉得\n自己显得很傲慢。\p我不想被人讨厌，所以想对\l输给我的人说点好话。\p可我想不出好的！\n你能替我想一句吗？$
+
+[gText_ApprenticeWinSpeechThanks4] 17bfb16f7f
+{STR_VAR_1}\p不错！\n嗯，我就用这句！\p我要上路了，把你教我的\n记在脑子里和心里，\l尽力去做。\p对不起，我一直\n对你这么强求！\p下次，我们打一场，好吗？\n再见！$
+
+[gText_ApprenticePickWinSpeech5] 00676809a1
+哦，我真是忙得不可开交！\n哦，嘿，我正找你呢，{PLAYER}{KUN}。\p你像往常一样好吧？\n我这边一点变化都没有。\p我要跑步、打架，还要画地图。\n我怎么这么忙？\p可就算再忙，赢了之后\n一声不吭就转身走掉\l也太失礼了。\p所以，结束对战后走开时，\n来一句突出我帅气的话\l该怎么说？{PLAYER}{KUN}，帮帮我！$
+
+[gText_ApprenticeWinSpeechThanks5] e68c45282e
+{STR_VAR_1}\p好，懂了。\n说这句话的时间我还是有的！\p说实话，能遇到你这样的好师父，\n我很高兴。\p我会想办法挤出时间，\n正式开始对战。\p{PLAYER}{KUN}，谢谢你所做的一切！\n我们俩总有一天要打一场！$
+
+[gText_ApprenticePickWinSpeech6] 43f2703511
+我又走运了！\n{PLAYER}！见到你我太高兴了！\l像往常一样，我需要你的建议！\p请敲鼓！\n我最后的问题是……\p如果我赢了对战，想用一句\n很酷的话收尾，\l该说什么？$
+
+[gText_ApprenticeWinSpeechThanks6] d143e09429
+{STR_VAR_1}\p那……那太棒了！\n既庄重又帅气！我要了！\p……听我说，我觉得自己\n在这方面有长进了，对吧？\p所以，我打算从今往后\n去挑战其他训练家。\p{PLAYER}，你的建议真的帮了我。\p也许有一天，\n我们会打一场！\p谢谢你的一切！$
+
+[gText_ApprenticePickWinSpeech7] d1471aba0f
+哦，{PLAYER}。\n能遇到你真是太好了！\p关于我的宝可梦，\n我已经没有顾虑了。\p让我担心的是我自己……\p你知道训练家在赢下对战后\n会说上几句吗？\p我也很想那样做！\p请告诉我，赢了对战时\n该说什么？$
+
+[gText_ApprenticeWinSpeechThanks7] 539a013989
+{STR_VAR_1}\p啊！这句话！让我神清气爽，\n感觉像重获新生一样！\p我得马上就用上它！\p那么现在，我该告辞了，\n{PLAYER}……\p我要去和许多人对战，\n但绝不会忘记你的教导。\p也许有一天……\n再会了！$
+
+[gText_ApprenticePickWinSpeech8] d0dc1a8e2e
+呀！我发现{PLAYER}了！\n我……我见到你太高兴了！\p哦哦哦！我有件事\n非得问你！\p刚才我赢了一场对战。\n那部分让人兴奋极了！\p可它让我高兴得哽咽，\n一句话都说不出来！\p所以，{PLAYER}，请你替我\n想一句赢了之后的收尾台词！$
+
+[gText_ApprenticeWinSpeechThanks8] 759c876e91
+{STR_VAR_1}\p呜哇啊啊！\n我要说这句？！\l我……我高兴得快疯了！\p谢、谢、谢谢你！\n我现在没有什么可遗憾的了！\p我这就去旅行，和各色\n各样的人对战。\p这一切都多亏了你，{PLAYER}。\n真的，真的谢谢你！\p我得走了，但我们\n总有一天在对战中再见！$
+
+[gText_ApprenticePickWinSpeech9] 828a7dca42
+你好啊！\n{PLAYER}{KUN}！\p你知道，我开始手痒，想四处\n走走，随便找人对战。\p但在那之前，请你\n再给我一次建议！\p如果我赢了一场对战，\n该对败给我的训练家\l说点什么好听的吹嘘？$
+
+[gText_ApprenticeWinSpeechThanks9] f4029b4d7c
+{STR_VAR_1}\p嗯嗯，真不错！\n好，行！\l我就试着这么说！\p那么现在，该说再见了！\n谢谢你的各种指教！\p哪天和我打一场，好吗？\n再见！$
+
+[gText_ApprenticePickWinSpeech10] 9d08f63d8c
+{PLAYER}{KUN}，出大事了！\p我赢了对战之后，至少要\n自夸一个小时！\p当然是骗你的！\n哇哈哈哈！\p不过这个不是谎话。\n我不太会聊天。\p所以，师父，替我决定赢了\n对战后该说什么吧？$
+
+[gText_ApprenticeWinSpeechThanks10] b0ff5d57ee
+{STR_VAR_1}\p我该说这句，是吗？\n那我可要躲着它了！\p开玩笑的！\n我会听从你的教导，师父！\p谢谢你一直教我，\n师父！\p我终于明白当训练家\n是怎么一回事了。\p我要出去，赢过\n任何一位训练家。\p说不定哪天就是你，师父！\p就这样！\n再会了，我的师父！$
+
+[gText_ApprenticePickWinSpeech11] 8e272a82cb
+啊—嘿—哟！\n意思就是“你好”！\p我就是那个会说唱的水手！\n这是我最后一个问题，\l你别哭！\p这是个关于台词的问题，\n等着你的建议！\p如果我赢下比赛，该说\n什么才够酷？$
+
+[gText_ApprenticeWinSpeechThanks11] 6cbc3011eb
+{STR_VAR_1}\p太好了！我就用这句。\n让你来选果然没错！\p而现在，我想是时候\n离开巢穴了！\p谢谢你教给我的一切。\n我要去大干一场对战了！\p再—见—啦！\n意思就是一路顺风，\l这是我向你致敬！$
+
+[gText_ApprenticePickWinSpeech12] 81c9a6f91e
+哦，耶，{PLAYER}！\n今天又让我找到你了！\p我该怎么办？再问你一次？\n为什么不呢？我已经在问了！\p总之，{PLAYER}……\n你收到我的信号了吗？\l你收到了！\l我还需要更多建议！\p是关于我该喊什么。\n想找一句赢了之后\l能喊出来的酷话。\p来吧，我想听你说！$
+
+[gText_ApprenticeWinSpeechThanks12] e172fa1152
+{STR_VAR_1}\p好，好！\n这句太带劲了，我就用它！\p我已经没什么可问你的了。\n只剩下挥手道别。\p不过也许有一天我们会再见，\n到时候总有人要败下阵来。\p不过，真的该告别了。\p好了，{PLAYER}，我得自由飘荡了，\n可别忘了我！\p保重，{PLAYER}！\n爱你！$
+
+[gText_ApprenticePickWinSpeech13] 365500b311
+{PLAYER}{KUN}，我完了……\n我的鼻子一直流个不停……\p我一直在想，赢了对战\n该说点什么酷话。\p想得太投入，我都哭了，\n现在鼻子也止不住……\p所以，既然这样，\n{PLAYER}{KUN}，我需要你替我决定。\p赢了对战，\n我该说什么？$
+
+[gText_ApprenticeWinSpeechThanks13] 0748168b9c
+{STR_VAR_1}\p…………太好了。\n不，是令人敬畏！\l让我又流下新的眼泪！\p可就算眼泪鼻涕一起流，\n我也要用那句台词！\p我已经完全没什么可问你的了，\n{PLAYER}{KUN}。\p从今往后，我们是对手！\n谢谢你的一切！$
+
+[gText_ApprenticePickWinSpeech14] eb8318b0aa
+呃……嗯……\n{PLAYER}{KUN}……\p请你别那样看我。\n你让我好紧张。\p我……我又需要你的建议了。\n不过这是最后一次……\p问这个真的很难为情，\n可如果我赢了对战？\l我该说什么？$
+
+[gText_ApprenticeWinSpeechThanks14] 8a679a1b38
+{STR_VAR_1}\p哦……好的！\n我试着这么说！\l我可能会紧张得说不出来……\p谢谢你，{PLAYER}{KUN}。\n现在我必须告别了。\p我会遵从你教我的一切，\n{PLAYER}{KUN}，尽力而为。$
+
+[gText_ApprenticePickWinSpeech15] 4e95c62f10
+嗯？你看起来像{PLAYER}{KUN}……\n可你是真的吗？\l也许是个做得像的{PLAYER}玩偶？\p哦，不，不，不，别在意！\n如果你真是本人，请\l忘掉我的失礼。\p不必那么生气。我想要的\n只是你更多的高见。\p是关于一句台词。\p准确地说，如果我赢了对战，\n该说什么？$
+
+[gText_ApprenticeWinSpeechThanks15] eeb04ced8f
+{STR_VAR_1}\p………………\n赢下比赛的时候……\p{STR_VAR_1}\p……你是认真的吗？\p我明白了。如果你是认真的，那也好。\n谢谢你抽出时间。\p真希望连我这样的人也能\n好好用上那句台词。\p我似乎已经没有\n需要请教的事了。\p我想，是时候向你\n告别，独自出发了。\p谢谢你，我的师父！\n我为我的怀疑道歉！$

@@ -1,0 +1,56 @@
+[LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall] a20a08df79
+这是我们的特别展厅。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall] a750021bd4
+你也看得出来，这里一幅画\n都没有展出。\p在这里，我不想展出\n所谓古典的艺术作品。\p那些古典作品在一楼\n就能看到。\p我想展出和古典截然不同的\n作品。\p艺术毕竟不只限于古老而\n著名的作品！\p这个展厅，我想用……\p仿佛就要跃入辉煌生命的\n现代而鲜活的宝可梦\l画作来填满！$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit] 634f530582
+失礼了。我并不想\n一个人滔滔不绝。\p那么，你年纪轻轻，\n却显然走过很多地方……\p你一定见过鲜活的宝可梦，\n以及描绘它们的艺术作品。\p如果你遇到这样的画，\n能否请你取得画家的许可，\l把它们拿到这里展出？$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit] 2fb32d5cbf
+我想用现代而鲜活的宝可梦\n画作填满这个展厅。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting] 131eaf28e6
+多亏了你，我们的收藏里\n又多了一幅画！\p我听说画上的是你的宝可梦。\n真是太精彩了！\p非常感谢，非常感谢！$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsYouPlayer] 5895b54e86
+啊！是你！\n{PLAYER}！$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests] 2b628f424d
+是不是很了不起？\n这些画作！\p每一幅都完美无缺！\n没有一幅比另一幅差！\p这些画为我们美术馆\n吸引了更多客人。\p{PLAYER}，我衷心感谢你。\n我的梦想成真了！$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_TokenOfGratitude] e429821ac0
+这只是我的一点谢意。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_KeepThisForYou] 5b68096bcb
+我会替你保管这个，\n直到我们再见。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_HonorToHaveYouVisit] 20d2cdecd8
+啊，{PLAYER}，见到你真好！\p在你忙碌的旅途中来参观，\n是我们的荣幸。\p请放松心情，\n慢慢欣赏。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsPinkPictureFrame] 9896299836
+这是一个带粉色装饰的\n画框。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsYellowPictureFrame] 52b77ed883
+这是一个带黄色装饰的\n画框。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsBluePictureFrame] 6de7ab367a
+这是一个带蓝色装饰的\n画框。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsRedPictureFrame] 95cb4eaffd
+这是一个带红色装饰的\n画框。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsGreenPictureFrame] e1e4d4c0aa
+这是一个带绿色装饰的\n画框。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ItsPaintingOfPokemon] f3cb74c2a7
+这是一幅宝可梦的画。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe] ea5283b0c5
+我离开了一阵子，所以楼上\n这些新画让我吃了一惊。\p真希望有人能把我的宝可梦\n画得这么漂亮。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing] c83435fb30
+哦……原来展示话题中的\n宝可梦画作的地方就是这里。\p我明白了，这些新画\n确实挺有意思。$
+
+[LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon] eb5939afcd
+哇，真的吗？\n这些画上都是你的宝可梦。\p对一个训练家来说，\n这不是最大的快乐吗？$

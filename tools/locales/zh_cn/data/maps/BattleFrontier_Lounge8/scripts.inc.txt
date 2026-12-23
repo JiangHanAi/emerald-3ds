@@ -1,0 +1,8 @@
+[BattleFrontier_Lounge8_Text_WhatATrainerNeeds] 34fc9579b7
+训练家需要什么……\p知识……\n策略……\l运气……\l毅力……\l精神……\l勇气……\l还有能力……\p嗯，我各方面都齐备了！\n我在每栋建筑都会无敌！\p嗯？宝可梦？\n那是什么？$
+
+[BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains] ddbf2baba2
+你知道开拓区\n首脑吗？\p那是斯科特对掌管对战开拓区\n七座设施的那七位\l特殊训练家的称呼。$
+
+[BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling] bd3b96ea1a
+在对战塔，一位大姐姐\n告诉我，我在对战方面\l很有才华！\p可我更喜欢宝可梦华丽大赛！\p可我在华丽大赛上很不行！\p看来有才华和喜欢\n并不是一回事。$

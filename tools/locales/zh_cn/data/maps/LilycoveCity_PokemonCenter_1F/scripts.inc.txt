@@ -1,0 +1,8 @@
+[LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon] 54872a6818
+不知道世界上有多少种\n宝可梦。\p要是能越过大海，和远方的人\n交换宝可梦就好了。$
+
+[LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels] 7b29f63cd6
+我一直听说有些恶劣的坏蛋会\n偷宝可梦，还会骗取\l陨石。$
+
+[LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels] d3bcd7c438
+那些偷宝可梦、骗取陨石的\n恶劣坏蛋……\p最近我都没见到他们。$

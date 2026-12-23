@@ -1,0 +1,107 @@
+[BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle] 8fa9cfffdf
+训练家们展现智慧之处！\p欢迎来到对战工厂！\p我是对战交换单打\n锦标赛的向导。$
+
+[BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge] c8c3514123
+你想挑战对战交换\n单打吗？$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge] 7904e6f51d
+对战交换单打锦标赛是\n只使用租借宝可梦的\l单打对战比赛。\p首先，你会被借给三只\n专为本次活动准备的宝可梦。\p使用提供的租借宝可梦，\n你必须进行单打对战。\p如果获胜，你可以交换\n一只你的租借宝可梦。\p重复这样对战和交换的循环——\n如果你连续获胜七次，\l就能获得对战点数。\p如果你想中断挑战，\n请保存游戏。\p如果没有保存，你的挑战\n将被取消资格。$
+
+[BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit] 59da4764c7
+期待你下次光临。$
+
+[BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode] b20b3f4224
+你想挑战哪个级别？\n50级还是自由级别？$
+
+[BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge] 992d940e0c
+在你开始挑战之前，\n我需要保存游戏。可以吗？$
+
+[BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping] eb4e5fa61e
+好，在你比赛期间，\n我会替你保管你的宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_StepThisWay] fb68724fa9
+请这边走。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults] 97cbe4df05
+感谢你的参与！\p我会用租借宝可梦换回\n你自己的宝可梦。\p我还必须保存活动结果。\n请稍等。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ReturnMons] 60e9cf9060
+我会用租借宝可梦换回\n你自己的宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins] 392b0294b8
+恭喜！你连续赢下了七场\n对战交换比赛！$
+
+[BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak] 69bee73736
+为表彰你七连胜的战绩，\n我们授予你这些对战点数。$
+
+[BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints] 56d30c7929
+哦，哦，哦！\p你的对战点数已达上限。\p请用掉一些对战点数\n后再来。$
+
+[BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume] 4fa290411f
+我们一直在等你！\p在恢复你的挑战之前，\n我必须保存游戏。$
+
+[BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting] 3e902579e6
+很抱歉这么说，但你上次退出\n游玩前没有保存。\p因此，你的挑战已被\n取消资格。$
+
+[BattleFrontier_BattleFactoryLobby_Text_WellReturnMons] 42571e055a
+我们会归还你本人的宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle] 3190e57bd2
+训练家们展现智慧之处！\p欢迎来到对战工厂！\p我是对战交换双打\n锦标赛的向导。$
+
+[BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge] 2d56f2a0f0
+你想挑战对战交换\n双打吗？$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge] eea3260f07
+对战交换双打锦标赛是\n只使用租借宝可梦的\l双打对战比赛。\p首先，你会被借给三只\n专为本次活动准备的宝可梦。\p使用提供的租借宝可梦，\n你必须进行双打对战。\p如果获胜，你可以交换\n一只你的租借宝可梦。\p重复这样对战和交换的循环——\n如果你连续获胜七次，\l就能获得对战点数。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead] 941b199fa8
+恭喜你击败了\n工厂头目，\l并连续赢下七场比赛！$
+
+[BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints] 6889788c78
+为表彰你丰富的知识和\n敏锐的智慧，\l我们授予你这些对战点数。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave] 5280748e6f
+让我用租借宝可梦\n交换你的宝可梦。\p我需要保存对战数据，\n请稍等。$
+
+[BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch] 2531c2fe18
+要把你最近一场对战工厂的比赛\n记录到\l开拓区通行证上吗？$
+
+[BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves] 024568d985
+嗨！\n你，就是你！\p你是不是觉得这里的活动很简单，\n因为不需要培养\l自己的宝可梦队伍？\p我可不太确定能那么轻松地赢。\p如果你对宝可梦和它们的招式\n没有充分的了解，\l是很难一直赢下去的。$
+
+[BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon] 2d7966093d
+我换到了一只弱小的宝可梦……\n我还以为那是只不错的……\p它们把我们打得落花流水……$
+
+[BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons] 169a176ddf
+我这边一直都不顺。\p你必须在对战中查看对手的\n宝可梦，看它们\l是不是够强。$
+
+[BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints] 96442fbf20
+你知道这里的工作人员会给你\n一些关于下一位对手的提示吧？\p我呢，虽然是个成年人，\n但总是弄不懂他们的提示。$
+
+[BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried] c16dd5b2f6
+比如，我其实很强，但很容易\n厌倦，所以就一直交换\l再对战，反复不停。\p总之，我不断参加对战交换\n活动时，发现他们给的\l租借宝可梦每次都不一样。$
+
+[BattleFrontier_BattleFactoryLobby_Text_RulesAreListed] 8154fa9726
+这里列出了对战交换的规则。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules] af36d64123
+在对战交换活动中，你只能\n使用三只宝可梦。\p无论是租借还是交换，\n你的队伍都不能有两只以上\l相同的宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules] 073fabce81
+你只能与你刚刚击败的\n训练家交换宝可梦。\p你只能交换那位被击败的训练家\n使用过的宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules] 7876a00f56
+每赢一场对战，你都可以\n与被你击败的对手交换\l一只宝可梦。\p但你无法与活动中第七位\n训练家交换宝可梦。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules] 9d53790fc8
+交换宝可梦时有两点\n必须注意。\p第一，交换时你无法查看\n即将得到的宝可梦的\l能力数值。\p第二，你队伍中的宝可梦\n按你租借它们的顺序\l依次排列。\p即使进行了交换，\n这个顺序也不会改变。$
+
+[BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules] ea2e99f009
+在自由级别中，租借的宝可梦\n和对手训练家的宝可梦\l都是100级。$

@@ -1,0 +1,29 @@
+[RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp] fdd3a12f56
+你好，欢迎来到\n得文公司。\p我们自豪地生产\n改善生活品质的道具和药品。$
+
+[RustboroCity_DevonCorp_1F_Text_StaffGotRobbed] e69779504b
+我们的一位研究员\n被人抢走了重要的包裹。$
+
+[RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct] ec5f96b758
+嘿，那双跑步鞋！\n那是我们的产品！\p看到别人用我们做的东西，\n我很开心。$
+
+[RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright] 85a0850b15
+被抢走的那个包裹……\p虽然确实很重要，\n但也不是谁都能用的东西。\p依我看，那个抢劫犯\n一定不太聪明。$
+
+[RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered] 6d68b6bbb6
+听说被抢走的得文货物\n已经找回来了。$
+
+[RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter] 394555cf14
+抱歉，这里只有\n相关人员才能进入。$
+
+[RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed] 17cb16b976
+太丢人了。\n我们怎么会被抢呢？$
+
+[RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere] 7099cb2b0c
+你好！\n这里随时欢迎你！$
+
+[RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay] 33dd58059a
+玻璃柜里展示着\n岩石和金属的样本。\p旁边有一块说明牌……\p“得文公司最初是\n从采石场开采石料起家的。\p“公司还用沙子里的铁屑\n来炼铁。\p“从生产原材料这样朴素的起点，\n得文不断发展。\p“如今，得文已成为\n生产各类工业产品的企业。”$
+
+[RustboroCity_DevonCorp_1F_Text_ProductDisplay] dcd1b60f33
+玻璃柜里摆满了试制品和测试品。\p旁边有一块说明牌……\p“除了工业产品，得文现在还销售\n日用品和药品，让人们生活得更好。\p“最近，得文开始销售\n面向宝可梦训练家的工具，\l包括精灵球和领航员系统。”$

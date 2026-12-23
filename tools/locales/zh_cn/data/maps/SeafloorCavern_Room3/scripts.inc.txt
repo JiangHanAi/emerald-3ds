@@ -1,0 +1,17 @@
+[SeafloorCavern_Room3_Text_ShellyIntro] 5b7f9f7407
+啊哈哈哈！\p你没有潜水艇是怎么\n到这里的？\l真是个了不起的孩子！\p不过……可不能让你\n在这里捣乱。\p而且，我想为天气研究所\n发生的事讨个说法……\p我要让你尝一点痛苦的滋味！\n你就认命吧！$
+
+[SeafloorCavern_Room3_Text_ShellyDefeat] c2ef5c87a9
+啊哈哈哈！\p哎哟！$
+
+[SeafloorCavern_Room3_Text_ShellyPostBattle] 1e2fcb7a0d
+啊哈哈哈！\n你可真强。\p你不是水舰队的成员，\n真是太遗憾了。\p你本来可以和我们一起享受\n老大许诺的美妙世界……$
+
+[SeafloorCavern_Room3_Text_Grunt5Intro] 7e104f45e0
+要实现我们的梦想，需要\n宝可梦的力量。\p可像你这样的捣乱者，\n却用宝可梦的力量\l在这种地方妨碍我们！\p生活就是不按我们\n需要的方式运转！$
+
+[SeafloorCavern_Room3_Text_Grunt5Defeat] d665e1c370
+哇！$
+
+[SeafloorCavern_Room3_Text_Grunt5PostBattle] ee6853ceaa
+你知道，我们从不敢质疑\n我们首领的动机。\p可你却这么个毛头小子，\n敢对抗我们的老大。\p也许……\n你一定不简单……$

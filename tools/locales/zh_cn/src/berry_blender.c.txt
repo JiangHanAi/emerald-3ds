@@ -1,0 +1,95 @@
+[sText_BerryBlenderStart] 0ab2308300 width=208
+启动树果搅拌机。\p请从背包中选择一种树果\n放入树果搅拌机。\p
+
+[sText_WasMade] 1a612aa128 width=120
+ 做好了！
+
+[sText_Mister] 5234db4d19
+先生
+
+[sText_Laddie] d235a44020
+小哥
+
+[sText_Lassie] ea31655325
+小姑娘
+
+[sText_Master] 74ffc874ad
+大师
+
+[sText_Dude] 71352f97dc
+老兄
+
+[sText_Miss] c3a5a328e1
+小姐
+
+[sText_PressAToStart] 1809aed976 width=208
+按A键开始。
+
+[sText_PleaseWaitAWhile] f091060414 width=208
+请稍等一会儿。
+
+[sText_CommunicationStandby] 795a08e0b9 width=208
+联机待机中……
+
+[sText_WouldLikeToBlendAnotherBerry] 5930e0d99b width=208
+要再搅拌一种树果吗？
+
+[sText_RunOutOfBerriesForBlending] e7228ef334 width=208
+你已经没有可以放进树果\n搅拌机的树果了。\p
+
+[sText_YourPokeblockCaseIsFull] ff5f53115e width=208
+你的{POKEBLOCK}盒满了。\p
+
+[sText_HasNoBerriesToPut] fceaaa6647 width=208
+ 没有可以放进\n树果搅拌机的树果。
+
+[sText_ApostropheSPokeblockCaseIsFull] 56d6d45eae width=208
+ 的{POKEBLOCK}盒满了。\p
+
+[sText_BlendingResults] 478eb4ced4 width=168
+搅拌结果
+
+[sText_BerryUsed] cfe45dece1 width=84
+使用的树果
+
+[sText_SpaceBerry] a49b15a8bf
+ 树果
+
+[sText_Time] 179578fe1b width=40
+时间：
+
+[sText_Min] 2e87c2212e
+ 分 
+
+[sText_Sec] e4e78163a6
+ 秒
+
+[sText_MaximumSpeed] be5233b74c width=84
+最高速度
+
+[sText_Ranking] ce40b19371 width=168
+排名
+
+[sText_TheLevelIs] 66f45871e0 width=120
+等级是 
+
+[sText_TheFeelIs] 8a93d4164a width=120
+，口感是 
+
+[sUnusedText_YesNo] 95fce33b3f
+是\n否
+
+[sUnusedText_Terminating] e219cf69d6
+正在结束。
+
+[sUnusedText_LinkPartnerNotFound] 4ac56a7df4
+没有找到联机对象。\n请再试一次。\p
+
+[sText_RPM] b6b52aee5d width=48
+ 转/分
+
+[sJPText_GoodTvReady] 45dbac7a22 width=120
+\n做出了好节目 
+
+[sJPText_BadTvReady] 5e0231473d width=120
+\n做出了糟糕的节目 

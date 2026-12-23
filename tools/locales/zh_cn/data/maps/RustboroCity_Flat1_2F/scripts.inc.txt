@@ -1,0 +1,41 @@
+[RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard] 10b64619f1
+哎呀，每天真不容易……\p什么事不容易？\n这还用问？\p就是每天想做什么饭啊。\p每天都要想出新花样，\n真的很不容易。$
+
+[RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase] ffe9146d64
+哦，你好！\n欢迎来到佩帕家。\p我有个问题想问你。\n你带过孩子吗？\p你看，我刚当爸爸，\n养育孩子对我来说全是新事。\p而且我有个烦恼。\n我女儿瓦尔达不太爱笑。\p我觉得，如果我跟她说点\n有趣的话，她就会笑。\p你知道什么有趣的词句\n能告诉我吗？$
+
+[RustboroCity_Flat1_2F_Text_BeenSayingXDoYouKnowBetterPhrase] 0bac973296
+最近我一直说“{STR_VAR_1}”\n来逗她。\p你知道还有什么更好的词句\n可能管用吗？$
+
+[RustboroCity_Flat1_2F_Text_WonderfulLetsHearSuggestion] a1534eaffb
+哦，太好了。\n那么，让我听听你的建议。$
+
+[RustboroCity_Flat1_2F_Text_OhIsThatRight] 63c858b10e
+哦，是吗？\p如果你想到什么好点子，\n我随时都愿意听。$
+
+[RustboroCity_Flat1_2F_Text_LetsGiveItATry2] c91cb6ed75
+啊，我明白了。\n那么，我们试试看吧。$
+
+[RustboroCity_Flat1_2F_Text_OhShesLaughing] 46049a4389
+{STR_VAR_1}。\n{STR_VAR_1}。\p哦，太好了！她笑了！\n我和她一样高兴！$
+
+[RustboroCity_Flat1_2F_Text_LetsGiveItATry] c91cb6ed75
+啊，我明白了。\n那么，我们试试看吧。$
+
+[RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll] 5e67462a65
+{STR_VAR_1}。\n{STR_VAR_1}。\p嗯……她完全没笑。\n也许瓦尔达是个很严肃的孩子……$
+
+[RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase] 2793d1301b
+哦，原来你想不出好词句啊。\n那我还是自己想想吧。\p嗯……\n用“{STR_VAR_1}”怎么样？\l看看这个管不管用。$
+
+[RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll2] 5e67462a65
+{STR_VAR_1}。\n{STR_VAR_1}。\p嗯……她完全没笑。\n也许瓦尔达是个很严肃的孩子……$
+
+[RustboroCity_Flat1_2F_Text_OhYouDontKnowAny] 0b53dc193e
+哦，原来你想不出好词句啊。\n那我就用之前那句\l来逗她吧。\p总之，如果你想到好点子，\n请一定告诉我，好吗？$
+
+[RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper] bdc1d8f08b
+谢谢你！\p多亏了你，我的心肝瓦尔达\n对我笑了！\p其实，我看起来也许不起眼，\n但我是得文公司的\l顶级研究员之一。\p那么，我该怎么报答你呢？\p对了，我给你的电脑\n宝可梦寄存系统\l增加一些新的壁纸图案吧。\p在壁纸图案菜单里\n选择“朋友”。\p这样你就能用上\n新的壁纸图案了。$
+
+[RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll] 7852f995f9
+这是宝可梦的毛绒玩偶！$

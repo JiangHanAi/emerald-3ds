@@ -1,0 +1,224 @@
+[gEasyChatWord_Opponent] 9749741ff0 width=72
+对手
+
+[gEasyChatWord_I] ca73ab6556 width=72
+我
+
+[gEasyChatWord_You] af319eaa7d width=72
+你
+
+[gEasyChatWord_Yours] 25b8673c57 width=72
+你的
+
+[gEasyChatWord_Son] e01927c1e5 width=72
+儿子
+
+[gEasyChatWord_Your] 44f8ed00b3 width=72
+你的
+
+[gEasyChatWord_Youre] 2655b4a3c4 width=72
+你是
+
+[gEasyChatWord_Youve] d758a8e5cc width=72
+你已经
+
+[gEasyChatWord_Mother] e84950a2fd width=72
+母亲
+
+[gEasyChatWord_Grandfather] 6c0d6831f5 width=72
+祖父
+
+[gEasyChatWord_Uncle] bb2f5307be width=72
+叔叔
+
+[gEasyChatWord_Father] 0128860a58 width=72
+父亲
+
+[gEasyChatWord_Boy] 0858b75d3b width=72
+男孩
+
+[gEasyChatWord_Adult] e48969c468 width=72
+大人
+
+[gEasyChatWord_Brother] bde0dc2907 width=72
+兄弟
+
+[gEasyChatWord_Sister] d14baf2654 width=72
+姐妹
+
+[gEasyChatWord_Grandmother] 778aef8293 width=72
+祖母
+
+[gEasyChatWord_Aunt] 6f24627ca6 width=72
+阿姨
+
+[gEasyChatWord_Parent] f14bb8d473 width=72
+父母
+
+[gEasyChatWord_Man] 56ceb16862 width=72
+男人
+
+[gEasyChatWord_Me] b4d362cfcf width=72
+我
+
+[gEasyChatWord_Girl] 333d234676 width=72
+女孩
+
+[gEasyChatWord_Babe] 53110bf724 width=72
+宝贝
+
+[gEasyChatWord_Family] d77ba39cee width=72
+家人
+
+[gEasyChatWord_Her] 0fb91ddda3 width=72
+她的
+
+[gEasyChatWord_Him] e91e1b3075 width=72
+他
+
+[gEasyChatWord_He] f089f13a04 width=72
+他
+
+[gEasyChatWord_Place] 1127ccbfa2 width=72
+放置
+
+[gEasyChatWord_Daughter] 8426078482 width=72
+女儿
+
+[gEasyChatWord_His] 9cd673a96e width=72
+他的
+
+[gEasyChatWord_Hes] f92cd7e199 width=72
+他是
+
+[gEasyChatWord_Arent] 85c642038f width=72
+不是
+
+[gEasyChatWord_Siblings] 22d61b8ddc width=72
+兄弟姐妹
+
+[gEasyChatWord_Kid] 1c5040a41d width=72
+小孩
+
+[gEasyChatWord_Children] 5d5bd101ec width=72
+孩子们
+
+[gEasyChatWord_Mr] c55fb312c6 width=72
+先生
+
+[gEasyChatWord_Mrs] 7c20675f03 width=72
+太太
+
+[gEasyChatWord_Myself] 0083d0a825 width=72
+我自己
+
+[gEasyChatWord_IWas] 64eb7e190a width=72
+我曾是
+
+[gEasyChatWord_ToMe] 9c1b85fc23 width=72
+对我
+
+[gEasyChatWord_My] 83b07b919d width=72
+我的
+
+[gEasyChatWord_IAm] f1c5def963 width=72
+我是
+
+[gEasyChatWord_Ive] f74bf76b33 width=72
+我已经
+
+[gEasyChatWord_Who] 66be473b78 width=72
+谁
+
+[gEasyChatWord_Someone] ba303ef75f width=72
+某人
+
+[gEasyChatWord_WhoWas] cd138323db width=72
+谁曾
+
+[gEasyChatWord_ToWhom] 7c36154249 width=72
+对谁
+
+[gEasyChatWord_Whose] bb9781f09e width=72
+谁的
+
+[gEasyChatWord_WhoIs] dfd972853a width=72
+谁是
+
+[gEasyChatWord_Its] b2c8c78bbb width=72
+它是
+
+[gEasyChatWord_Lady] 4ad5b57870 width=72
+女士
+
+[gEasyChatWord_Friend] 1ea03fc165 width=72
+朋友
+
+[gEasyChatWord_Ally] f5802d0c76 width=72
+同伴
+
+[gEasyChatWord_Person] 1a25d6db02 width=72
+人
+
+[gEasyChatWord_Dude] 71352f97dc width=72
+老兄
+
+[gEasyChatWord_They] 723524b052 width=72
+他们
+
+[gEasyChatWord_TheyWere] 9a816cfde3 width=72
+他们曾是
+
+[gEasyChatWord_ToThem] 8e80bdf536 width=72
+对他们
+
+[gEasyChatWord_Their] bcdc44c286 width=72
+他们的
+
+[gEasyChatWord_Theyre] 467f8f8385 width=72
+他们是
+
+[gEasyChatWord_Theyve] 1f72576cfc width=72
+他们已经
+
+[gEasyChatWord_We] 114aef5274 width=72
+我们
+
+[gEasyChatWord_Been] f90466bbf0 width=72
+曾经
+
+[gEasyChatWord_ToUs] c711572874 width=72
+对我们
+
+[gEasyChatWord_Our] ff57d6a9d0 width=72
+我们的
+
+[gEasyChatWord_WeRe] 9bd5e5144f width=72
+我们是
+
+[gEasyChatWord_Rival] fc89e199b4 width=72
+劲敌
+
+[gEasyChatWord_Weve] e8f0dd4eb0 width=72
+我们已经
+
+[gEasyChatWord_Woman] 4de964a1b9 width=72
+女人
+
+[gEasyChatWord_She] 71ec162334 width=72
+她
+
+[gEasyChatWord_SheWas] d7dbe9852d width=72
+她曾是
+
+[gEasyChatWord_ToHer] 8c3c8ce3e4 width=72
+对她
+
+[gEasyChatWord_Hers] 6d40e13103 width=72
+她的
+
+[gEasyChatWord_SheIs] 600ea2ab6c width=72
+她是
+
+[gEasyChatWord_Some] 9313a4b219 width=72
+某个

@@ -1,0 +1,5006 @@
+[gText_MainMenuNewGame] f6f0416884 width=150
+新游戏
+
+[gText_MainMenuContinue] ff3dbb4248 width=150
+继续
+
+[gText_MainMenuOption] 5b8ec92558 width=150
+选项
+
+[gText_MainMenuMysteryGift] 38d1678325 width=150
+神秘礼物
+
+[gText_MainMenuMysteryGift2] 38d1678325 width=150
+神秘礼物
+
+[gText_MainMenuMysteryEvents] 14e5d0d0bf width=150
+神秘事件
+
+[gText_Yes] 8fff039853 width=24
+是
+
+[gText_No] a0509b7780 width=24
+否
+
+[gText_MenuBag] 332c000cf7 width=42
+背包
+
+[gText_MenuSave] 508156a39b width=42
+保存
+
+[gText_MenuOption] 5b8ec92558 width=42
+选项
+
+[gText_MenuExit] bb1b38004d width=42
+退出
+
+[gText_MenuRetire] 0e25d55e0a width=42
+撤退
+
+[gText_MenuRest] cbaaa18133 width=42
+睡觉
+
+[gText_Son] f0cbc0ee7d width=72
+儿子
+
+[gText_Daughter] 6490e67e82 width=72
+女儿
+
+[gText_BirchInTrouble] 7d7ec5bc54 width=208
+小田卷博士遇到危险了！\n放出宝可梦去救他！
+
+[gText_ConfirmStarterChoice] f9f15b3147 width=208
+就选这只宝可梦吗？
+
+[gText_ShopBuy] 6bb45f3794 width=48
+购买
+
+[gText_ShopSell] 264137beb1 width=48
+卖出
+
+[gText_ShopQuit] 5860c84587 width=48
+离开
+
+[gText_InBagVar1] 90ab92d791 width=140
+包里有：{STR_VAR_1}
+
+[gText_QuitShopping] c42d94b637 width=100
+结束购物。
+
+[gText_Var1CertainlyHowMany] 7f17a11bad width=208
+{STR_VAR_1}吗？好的。\n您要几个？
+
+[gText_Var1CertainlyHowMany2] 7f17a11bad width=208
+{STR_VAR_1}吗？好的。\n您要几个？
+
+[gText_Var1AndYouWantedVar2] 3efd0147d5 width=240
+{STR_VAR_1}？您要{STR_VAR_2}个吗？\n一共{STR_VAR_3}元。
+
+[gText_Var1IsItThatllBeVar2] e1157d9620 width=216
+{STR_VAR_1}是吗？\n{STR_VAR_2}元。要买吗？
+
+[gText_YouWantedVar1ThatllBeVar2] 7f5b9ebb09 width=230
+您要{STR_VAR_1}吗？\n{STR_VAR_2}元。可以吗？
+
+[gText_HereYouGoThankYou] d2725908a5 width=208
+给您！\n非常感谢。
+
+[gText_ThankYouIllSendItHome] 6f96feed49 width=208
+谢谢惠顾！\n我会送到您家里的电脑上。
+
+[gText_ThanksIllSendItHome] 5566bc373c width=208
+谢谢！\n我会送到您家里的电脑上。
+
+[gText_YouDontHaveMoney] 2528019b58 width=208
+您的钱不够。{PAUSE_UNTIL_PRESS}
+
+[gText_NoMoreRoomForThis] 438fb28ae9 width=208
+已经没有地方\n放这个道具了。{PAUSE_UNTIL_PRESS}
+
+[gText_SpaceForVar1Full] b5de72d132 width=208
+{STR_VAR_1}的存放空间满了。{PAUSE_UNTIL_PRESS}
+
+[gText_AnythingElseICanHelp] 4f4635a815 width=208
+还有什么需要\n我帮忙的吗？
+
+[gText_CanIHelpWithAnythingElse] 28bae54743 width=208
+还需要别的吗？
+
+[gText_ThrowInPremierBall] 73f851cd43 width=208
+再送您一个纪念球。{PAUSE_UNTIL_PRESS}
+
+[gText_CantBuyKeyItem] 2af9bff187 width=208
+{STR_VAR_2}？哎呀，不行。\n这个我不能收。{PAUSE_UNTIL_PRESS}
+
+[gText_HowManyToSell] 2468db0b90 width=208
+{STR_VAR_2}吗？\n您要卖几个？
+
+[gText_ICanPayVar1] a853a37376 width=208
+我可以出{STR_VAR_1}元。\n可以吗？
+
+[gText_TurnedOverVar1ForVar2] 4ba0d45068 width=208
+交出{STR_VAR_2}，\n得到了{STR_VAR_1}元。
+
+[gMenuText_Use] 7dcf46a0ef width=56
+使用
+
+[gMenuText_Toss] 4e8ae1245c width=56
+丢弃
+
+[gText_Toss] 4e8ae1245c width=56
+丢弃
+
+[gMenuText_Register] 0391d22030 width=56
+登录
+
+[gText_Register] 0391d22030 width=56
+登录
+
+[gMenuText_Give] a5fae5b4e2 width=56
+交给
+
+[gMenuText_Give2] a5fae5b4e2 width=56
+交给
+
+[gText_Give2] a5fae5b4e2 width=56
+交给
+
+[gMenuText_Check] d37267cb29 width=56
+查看
+
+[gText_Check] d37267cb29 width=56
+查看
+
+[gMenuText_CheckTag] 4c73dcd0f2 width=56
+查看标签
+
+[gMenuText_Walk] abe59e364f width=56
+步行
+
+[gMenuText_Deselect] 9bb2544d0b width=56
+取消选择
+
+[gText_Deselect] 9bb2544d0b width=56
+取消选择
+
+[gMenuText_Confirm] f6fda10d33 width=56
+确定
+
+[gMenuText_Show] 40ae6fd23e width=56
+查看
+
+[gText_Cancel2] 1507c40f04
+取消
+
+[gText_ItemsPocket] a5ef8f60cf width=64
+道具
+
+[gText_PokeBallsPocket] 45a1d46176 width=64
+精灵球
+
+[gText_TMHMPocket] a23cbc63df width=64
+招式学习器
+
+[gText_BerriesPocket] fba348a585 width=64
+树果
+
+[gText_KeyItemsPocket] 0a6c54eddf width=64
+重要道具
+
+[gText_CloseBag] 7886114b0d width=80
+关闭背包
+
+[gText_Var1IsSelected] e810a4f468 width=102
+已选中\n{STR_VAR_1}。
+
+[gText_TossHowManyVar1s] c738796829 width=102
+要丢弃多少个\n{STR_VAR_1}？
+
+[gText_ConfirmTossItems] be1650eb0e width=131
+确定要丢弃\n{STR_VAR_2}个\n{STR_VAR_1}吗？
+
+[gText_ThrewAwayVar2Var1s] 4bb97b46be width=131
+已丢弃{STR_VAR_2}个\n{STR_VAR_1}。
+
+[gText_DepositHowManyVar1] ff48c8aa84 width=102
+要存入多少个\n{STR_VAR_1}？
+
+[gText_DepositedVar2Var1s] 4e82d89da0 width=127
+已存入{STR_VAR_2}个\n{STR_VAR_1}。
+
+[gText_NoRoomForItems] c13fb2d4b2 width=102
+没有空间\n存放道具了。
+
+[gText_CantStoreImportantItems] b130988545 width=102
+重要道具\n不能存进\n电脑！
+
+[gText_MoveVar1Where] 7f2c22bc42 width=102
+要把{STR_VAR_1}\n移动到\n哪里？
+
+[gText_ReturnToVar1] d094803a66 width=102
+返回\n{STR_VAR_1}。
+
+[gText_TheField] 74290c16b1 width=102
+地图
+
+[gText_TheBattle] 219ed72c3a width=102
+战斗
+
+[gText_ThePokemonList] 54b6b886fa width=102
+宝可梦列表
+
+[gText_TheShop] 66d3d1475c width=102
+商店
+
+[gText_ThePC] 9c3806228e width=102
+电脑
+
+[gText_CantWriteMail] 9ab77bc157 width=208
+这里不能\n写邮件。
+
+[gText_Var1CantBeHeld] 075f274964 width=208
+无法持有{STR_VAR_1}。
+
+[gText_Var1CantBeHeldHere] 046232650d width=208
+在这里无法\n持有{STR_VAR_1}。
+
+[gText_NoPokemon] 90d03d1516 width=208
+没有\n宝可梦。
+
+[gText_DadsAdvice] 157e30d85c width=208
+爸爸的忠告……\n{PLAYER}，做什么事都要\l分清场合！{PAUSE_UNTIL_PRESS}
+
+[gText_CantDismountBike] 002de62319 width=208
+这里不能下自行车。{PAUSE_UNTIL_PRESS}
+
+[gText_BootedUpTM] 15a777148f width=208
+启动了招式学习器。
+
+[gText_BootedUpHM] 5855cfee5f width=208
+启动了秘传学习器。
+
+[gText_TMHMContainedVar1] bcd58c4899 width=208
+里面是\n{STR_VAR_1}。\p要把{STR_VAR_1}\n教给宝可梦吗？
+
+[gText_ItemFinderNearby] e12b4a7486 width=208
+咦？\n探宝器有反应了！\p这附近埋着道具！{PAUSE_UNTIL_PRESS}
+
+[gText_ItemFinderOnTop] 221032d2a9 width=208
+哦！\n探宝器剧烈地抖动着！{PAUSE_UNTIL_PRESS}
+
+[gText_ItemFinderNothing] 60df653093 width=208
+………没有反应。\n探测不到。{PAUSE_UNTIL_PRESS}
+
+[gText_CoinCase] 29d3141568 width=208
+你的代币：\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}
+
+[gText_PlayerUsedVar2] aa983bd643 width=208
+{PLAYER}使用了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_RepelEffectsLingered] 37dbd0dd2f width=208
+但是之前使用的驱虫喷雾\n效果还在。{PAUSE_UNTIL_PRESS}
+
+[gText_UsedVar2WildLured] 322a9f6905 width=208
+{PLAYER}使用了\n{STR_VAR_2}。\p野生宝可梦会被吸引过来。{PAUSE_UNTIL_PRESS}
+
+[gText_UsedVar2WildRepelled] b17a76b96c width=208
+{PLAYER}使用了\n{STR_VAR_2}。\p野生宝可梦会被驱赶走。{PAUSE_UNTIL_PRESS}
+
+[gText_BoxFull] 3ec32cddf9 width=208
+箱子已经满了。{PAUSE_UNTIL_PRESS}
+
+[gText_PowderQty] aa25d91247 width=208
+粉末数量：{STR_VAR_1}{PAUSE_UNTIL_PRESS}
+
+[gText_WontHaveEffect] 1716666980 width=208
+没有任何效果。{PAUSE_UNTIL_PRESS}
+
+[gText_BagIsFull] 7e594d8a29 width=208
+背包已经满了。{PAUSE_UNTIL_PRESS}
+
+[gText_ThisIsAPokemon] 008934bd0c width=208
+这就是我们所说的“宝可梦”。{PAUSE 96}\p
+
+[gText_BirchBoy] 0858b75d3b width=40
+男孩
+
+[gText_BirchGirl] 333d234676 width=40
+女孩
+
+[gText_Option] 5b8ec92558 width=60
+选项
+
+[gText_TextSpeed] ff4b6daacb width=88
+文字速度
+
+[gText_BattleScene] 8b3175525e width=88
+战斗动画
+
+[gText_BattleStyle] 9c1dbf8dfd width=88
+战斗样式
+
+[gText_Sound] 955c8b401b width=88
+声音
+
+[gText_ButtonMode] 48c5931c4b width=88
+按键模式
+
+[gText_Frame] 6d649eb34a width=88
+边框
+
+[gText_OptionMenuCancel] 1507c40f04 width=88
+取消
+
+[gText_TextSpeedSlow] b34bd128ac width=30
+{COLOR GREEN}{SHADOW LIGHT_GREEN}慢
+
+[gText_TextSpeedMid] af0b6e95ac width=30
+{COLOR GREEN}{SHADOW LIGHT_GREEN}中
+
+[gText_TextSpeedFast] 33d7d5ed01 width=36
+{COLOR GREEN}{SHADOW LIGHT_GREEN}快
+
+[gText_BattleSceneOn] ae183e6301 width=40
+{COLOR GREEN}{SHADOW LIGHT_GREEN}开
+
+[gText_BattleSceneOff] a7e323f6e6 width=40
+{COLOR GREEN}{SHADOW LIGHT_GREEN}关
+
+[gText_BattleStyleShift] 97702b095f width=60
+{COLOR GREEN}{SHADOW LIGHT_GREEN}替换
+
+[gText_BattleStyleSet] cee783625b width=40
+{COLOR GREEN}{SHADOW LIGHT_GREEN}固定
+
+[gText_SoundStereo] a8dc3b670d width=50
+{COLOR GREEN}{SHADOW LIGHT_GREEN}立体声
+
+[gText_FrameType] f67efadb77 width=24
+{COLOR GREEN}{SHADOW LIGHT_GREEN}样式
+
+[gText_ContinueMenuPlayer] 5055efde51 width=54
+玩家
+
+[gText_ContinueMenuTime] 64269f9bd2 width=60
+游戏时间
+
+[gText_ContinueMenuBadges] 0a93c8513e width=60
+徽章
+
+[gText_SaveFileUpdated] 7d81f9b9d6 width=208
+存档已更新。
+
+[gText_SaveFileCorrupted] 511a4aa0cf width=208
+存档已损坏。\n将读取上一个存档。
+
+[gText_SaveFileErased] 03d1a727fa width=208
+由于损坏，存档\n已被删除。
+
+[gText_BatteryRunDry] 6606baab1a width=208
+内置电池已经耗尽。\n游戏仍可正常进行。\p但是与时钟相关的\n事件将不再发生。
+
+[gText_Cancel] 1507c40f04 width=90
+取消
+
+[gText_Decoration] 9cb976dd2f width=90
+装饰
+
+[gText_DepositItem] 080dd293fd width=90
+存入道具
+
+[gText_ItemStorage] 2014bad8d9 width=90
+道具存放
+
+[gText_Mailbox] 172e168c47 width=90
+邮箱
+
+[gText_MoveToBag] 05d7de447b width=90
+移到背包
+
+[gText_Read] 0a3768425d width=90
+阅读
+
+[gText_TossItem] f29aa74d1f width=90
+丢弃道具
+
+[gText_TurnOff] 3caa119c81 width=90
+关闭
+
+[gText_WithdrawItem] 98e2f00f86 width=90
+取出道具
+
+[gText_MailToBagMessageErased] 69eda9f22d width=208
+邮件已收回背包，\n内容已清除。{PAUSE_UNTIL_PRESS}
+
+[gText_MessageWillBeLost] 911d954c26 width=208
+邮件内容会消失。\n可以吗？
+
+[gText_NoItems] 80253959c3 width=208
+没有道具。{PAUSE_UNTIL_PRESS}
+
+[gText_NoMailHere] 818372c97a width=208
+这里没有邮件。{PAUSE_UNTIL_PRESS}
+
+[gText_StoreItemsInPC] ae53063a5c width=208
+把道具存进电脑。
+
+[gText_TakeOutItemsFromPC] e297ff9caf width=208
+从电脑里取出道具。
+
+[gText_ThrowAwayItemsInPC] 99a1ff08a3 width=208
+丢弃存在电脑里的道具。
+
+[gText_WhatToDoWithVar1sMail] 2895bab09f width=208
+要对{STR_VAR_1}的邮件\n做什么？
+
+[gText_WhatWouldYouLike] 7b52603bb2 width=208
+要做什么？
+
+[gText_GoBackPrevMenu] 46313be8c5 width=104
+返回\n上一级菜单。
+
+[gText_NoRoomInBag] 8bc775f840 width=104
+背包里已经\n没有空间了。
+
+[gText_TooImportantToToss] 251112abc5 width=104
+这么重要的东西\n可不能丢掉！
+
+[gText_WithdrawHowManyItems] 06bd828766 width=104
+要取出多少个\n{STR_VAR_1}？
+
+[gText_WithdrawXItems] c05bf1f84d width=120
+已取出{STR_VAR_2}个\n{STR_VAR_1}。
+
+[gPCText_Bag] 332c000cf7 width=90
+背包
+
+[gPCText_Beach] ceb835f4de width=90
+海滩
+
+[gPCText_Cancel] 1507c40f04 width=90
+取消
+
+[gPCText_Cave] b1e3943cc1 width=90
+洞窟
+
+[gPCText_City] 55f447a461 width=90
+城市
+
+[gPCText_Crag] bf90bde248 width=90
+岩石
+
+[gPCText_Desert] 8444e9ae2f width=90
+沙漠
+
+[gPCText_Etcetera] 416400de0c width=90
+其他
+
+[gPCText_Forest] 29c7af3348 width=90
+森林
+
+[gPCText_Friends] 223635cc48 width=90
+朋友
+
+[gPCText_Give] a5fae5b4e2 width=90
+交给
+
+[gPCText_Info] 9c9cf99982 width=90
+信息
+
+[gPCText_Jump] bb0d79b578 width=90
+跳起
+
+[gPCText_Machine] 1d6e327716 width=90
+机械
+
+[gPCText_Mark] 20b7a63446 width=90
+标记
+
+[gPCText_Move] 3bf08a84f1 width=90
+移动
+
+[gPCText_Name] a9d371451b width=90
+名字
+
+[gPCText_Place] 1127ccbfa2 width=90
+放置
+
+[gPCText_Pokecenter] 8abde0f9af width=90
+宝可梦中心
+
+[gPCText_PolkaDot] bfb5b90ca7 width=90
+圆点
+
+[gPCText_Release] f73b278fda width=90
+放生
+
+[gPCText_River] 9cefb5f80e width=90
+河流
+
+[gPCText_Savanna] e1aadc1f77 width=90
+草原
+
+[gPCText_Scenery1] cfa6d4a1b8 width=90
+风景1
+
+[gPCText_Scenery2] d97959e0ca width=90
+风景2
+
+[gPCText_Scenery3] 1d2b7a41e8 width=90
+风景3
+
+[gPCText_Seafloor] 79ab1e4e59 width=90
+海底
+
+[gPCText_Shift] 149b8de2b0 width=90
+切换
+
+[gPCText_Simple] 1c34a90a63 width=90
+简约
+
+[gPCText_Sky] 65b5966c26 width=90
+天空
+
+[gPCText_Snow] 4bbd1caa53 width=90
+雪原
+
+[gPCText_Store] a022ae64c8 width=90
+存入
+
+[gPCText_Summary] 1450844d24 width=90
+概要
+
+[gPCText_Switch] b02cbd93fe width=90
+替换
+
+[gPCText_Take] 06614e39f2 width=90
+取出
+
+[gPCText_Volcano] 43fd415f47 width=90
+火山
+
+[gPCText_Wallpaper] f00e8e606b width=90
+壁纸
+
+[gPCText_Withdraw] b4bcf59859 width=90
+取出
+
+[gText_DepositPokemon] 76d7902854 width=90
+存入宝可梦
+
+[gText_MoveItems] 6e46477b0f width=90
+移动道具
+
+[gText_MovePokemon] 37e7fb9b7b width=90
+移动宝可梦
+
+[gText_SeeYa] 6a4946d8dc width=90
+再见！
+
+[gText_WithdrawPokemon] eb946f0023 width=90
+取出宝可梦
+
+[gText_DepositMonDescription] ad209827e6 width=208
+把队伍中的宝可梦\n存进箱子。
+
+[gText_MoveItemsDescription] e54f650846 width=208
+移动箱子或队伍里的\n宝可梦持有的道具。
+
+[gText_MoveMonDescription] 022b9ed1e0 width=208
+整理箱子和队伍里的\n宝可梦。
+
+[gText_SeeYaDescription] 349bf7a9c5 width=208
+返回上一级菜单。
+
+[gText_WithdrawMonDescription] 41b4e3757e width=208
+把箱子里的宝可梦\n移到队伍中。
+
+[gText_BagIsFull2] d76a045011 width=144
+背包已经满了。
+
+[gText_BoxIsFull2] 11b25bfc90 width=144
+箱子已经满了。
+
+[gText_ByeByePkmn] 257c67bb06 width=144
+再见，{DYNAMIC 0}！
+
+[gText_ChangedToNewItem] 9567cdc2fd width=144
+已换成{DYNAMIC 0}。
+
+[gText_ContinueBoxOperations] d850aa85cc width=144
+要继续操作箱子吗？
+
+[gText_DepositInWhichBox] ae37e87288 width=144
+要存到哪个箱子？
+
+[gText_ExitFromBox] 56388e51f6 width=144
+要退出箱子吗？
+
+[gText_FourEllipsesExclamation] e2ad6dd9d2 width=144
+… … … … ！
+
+[gText_GiveToAPkmn] 73b2ae41a8 width=144
+要交给宝可梦吗？
+
+[gText_ItemIsNowHeld] 94b64a89ea width=144
+现在持有{DYNAMIC 0}。
+
+[gText_JumpToWhichBox] f648a1b66b width=144
+要跳到哪个箱子？
+
+[gText_JustOnePkmn] 43061d4787 width=208
+你身边只有一只宝可梦。
+
+[gText_MailCantBeStored] 2c444bd288 width=144
+邮件不能存放！
+
+[gText_MarkYourPkmn] 3eb5795dd4 width=144
+给宝可梦做标记。
+
+[gText_PartyFull] 88eb261383 width=144
+队伍已经满了！
+
+[gText_PickTheWallpaper] 32ef8a24b0 width=144
+选择壁纸。
+
+[gText_PkmnCameBack] e6d82bcde6 width=144
+{DYNAMIC 0}回来了！
+
+[gText_PkmnIsSelected] fcab592a76 width=144
+已选中{DYNAMIC 0}。
+
+[gText_PkmnWasDeposited] 8de4ca6d2e width=144
+{DYNAMIC 0}已存入。
+
+[gText_PkmnWasReleased] 0f8f327cee width=144
+{DYNAMIC 0}已被放生。
+
+[gText_PlacedItemInBag] 9a38cbf157 width=144
+道具已放进背包。
+
+[gText_PleasePickATheme] 79b7087542 width=144
+请选择主题。
+
+[gText_PleaseRemoveTheMail] 7ed3728edb width=144
+请取下邮件。
+
+[gText_PutItemInBag] 47a200a54a width=144
+要把这个道具放进背包吗？
+
+[gText_ReleaseThisPokemon] 58c86f3878 width=144
+要放生这只宝可梦吗？
+
+[gText_ThatsYourLastPkmn] cd96404095 width=144
+那是你最后的宝可梦！
+
+[gText_WasItWorriedAboutYou] 0ec55c45fd width=144
+它是在担心你吗？
+
+[gText_WhatDoYouWantToDo] 8d4f6ef55f width=144
+要做什么？
+
+[gText_WhichOneWillYouTake] 39182b81f9 width=144
+要带走哪一只？
+
+[gText_YouCantReleaseAnEgg] e28c017f9c width=144
+不能放生蛋。
+
+[gText_YourPartysFull] 611c510c01 width=144
+队伍已经满了！
+
+[gText_YoureHoldingAPkmn] 58e509ee93 width=144
+你正带着宝可梦！
+
+[gText_Box] 5d27af0eb9 width=40
+箱子
+
+[gText_EggNickname] 715a2d4c2e width=40
+蛋
+
+[gText_SavingPlayer] 5055efde51 width=60
+玩家
+
+[gText_SavingTime] 64269f9bd2 width=60
+游戏时间
+
+[gText_SavingBadges] 0a93c8513e width=60
+徽章
+
+[gText_SafariBallStock] 6103285b8b width=124
+狩猎球\n剩余：{STR_VAR_1}
+
+[gText_PkmnInfo] d62b3b3e52 width=88
+宝可梦信息
+
+[gText_PkmnSkills] bfbdcfea89 width=88
+宝可梦能力
+
+[gText_BattleMoves] 0e54668249 width=88
+战斗招式
+
+[gText_ContestMoves] 5e3f529e72 width=88
+华丽大赛招式
+
+[gText_Info] 9c9cf99982 width=60
+信息
+
+[gText_Switch] b02cbd93fe width=60
+替换
+
+[gText_RentalPkmn] 755d279110 width=144
+租借宝可梦
+
+[gText_TypeSlash] 23b582f48e width=40
+属性/
+
+[gText_OTSlash] 19eae4f147 width=30
+初训/
+
+[gText_None] 0654a028e5 width=80
+无
+
+[gText_RibbonsVar1] 3a312b4a83 width=120
+奖章：{STR_VAR_1}
+
+[gText_HP4] 5200bdfc01 width=40
+HP
+
+[gText_Attack3] df86d4b6db width=48
+攻击
+
+[gText_Defense3] d4f6d85456 width=48
+防御
+
+[gText_SpAtk4] 4881ee79a1 width=38
+特攻
+
+[gText_SpDef4] 3b0727a5ad width=40
+特防
+
+[gText_Speed2] 265ffc5673 width=38
+速度
+
+[gText_ExpPoints] 49b6e97d3e width=80
+经验值
+
+[gText_NextLv] df8e4370df width=80
+下一级
+
+[gText_Status] 7168833cc8 width=48
+状态
+
+[gText_Power] c2b6b521a7 width=72
+威力
+
+[gText_Accuracy2] 3d61db27cf width=72
+命中
+
+[gText_Appeal] e1a476f66b width=40
+表现
+
+[gText_Jam] 18951a64f6 width=40
+干扰
+
+[gText_HMMovesCantBeForgotten2] 0c23ac9d64 width=160
+现在不能忘记\n秘传招式。
+
+[gText_EggAboutToHatch] 974f6baa4e width=144
+它发出了声音。\n马上就要孵化了！
+
+[gText_EggFromHotSprings] 750be19f3a width=144
+在温泉得到的\n宝可梦蛋。
+
+[gText_EggFromTraveler] 6e07dc116d width=144
+从旅行者那里得到的\n不可思议的宝可梦蛋。
+
+[gText_EggWillHatchSoon] 02240fcb1b width=144
+它偶尔会动。\n快要孵化了。
+
+[gText_EggWillTakeALongTime] 98dd1f5144 width=144
+这个蛋好像\n还需要很久才能孵化。
+
+[gText_EggWillTakeSomeTime] 5003e8f71e width=144
+会孵出什么呢？\n还需要一段时间。
+
+[gText_OddEggFoundByCouple] 180bb4247a width=144
+由培育屋夫妇发现的\n不可思议的宝可梦蛋。
+
+[gText_PeculiarEggNicePlace] a1eae0c4a8 width=144
+在好地方得到的\n奇妙的宝可梦蛋。
+
+[gText_PeculiarEggTrade] bf882ca1eb width=144
+在交换中得到的\n奇妙的宝可梦蛋。
+
+[gText_XNature] ac2ddc5d29 width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格
+
+[gText_XNatureMetAtYZ] 8d24a89530 width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}相遇，\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}。
+
+[gText_XNatureHatchedAtYZ] 20e65b9ac3 width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}孵化，\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}。
+
+[gText_XNatureObtainedInTrade] d0076530db width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n是在交换中得到的。
+
+[gText_XNatureFatefulEncounter] ba5853f89f width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}\n经历命运的邂逅而得到。
+
+[gText_XNatureProbablyMetAt] bf75217d3c width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n大概在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}相遇，\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}。
+
+[gText_XNatureMetSomewhereAt] f94aa7efc3 width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}的某处相遇。
+
+[gText_XNatureHatchedSomewhereAt] c1a3c71074 width=270
+{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}的性格，\n在{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}的某处孵化。
+
+[gText_HP3] 5200bdfc01 width=40
+HP
+
+[gText_SpAtk3] 4881ee79a1 width=48
+特攻
+
+[gText_SpDef3] 3b0727a5ad width=48
+特防
+
+[gText_12PoofForgotMove] 2862488cb3 width=208
+1、{PAUSE 15}2、{PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}啪！\p{STR_VAR_1}忘记了\n{STR_VAR_2}的用法。\p然后……{PAUSE_UNTIL_PRESS}
+
+[gText_BagFullCouldNotRemoveItem] b4d6e0bcb5 width=208
+背包已满，\n无法取下宝可梦的道具。{PAUSE_UNTIL_PRESS}
+
+[gText_CancelBattle] 6878f779b2 width=208
+要取消战斗吗？
+
+[gText_CancelChallenge] 78d7977bf4 width=208
+要放弃挑战吗？
+
+[gText_CancelParticipation] d4decaee34 width=208
+要取消参加吗？
+
+[gText_CantSwitchWithAlly] 745d05f04a width=208
+不能把{STR_VAR_1}的宝可梦\n和自己的交换！{PAUSE_UNTIL_PRESS}
+
+[gText_CantUseUntilNewBadge] 3483ccff8f width=208
+得到新的徽章之前\n无法使用。{PAUSE_UNTIL_PRESS}
+
+[gText_EggCantBattle] 409a88e364 width=208
+蛋不能参加战斗！{PAUSE_UNTIL_PRESS}
+
+[gText_EggCantBeTradedNow] d2f991301d width=208
+现在不能交换蛋。
+
+[gText_EscapeFromHere] 85c554a777 width=208
+要离开这里，\n返回{STR_VAR_1}吗？
+
+[gText_ItemThrownAway] ead1e79fd2 width=208
+{STR_VAR_1}\n已被丢掉。{PAUSE_UNTIL_PRESS}
+
+[gText_MailMessageWillBeLost] 822edf7af1 width=208
+取下邮件的话，\n内容就会消失。可以吗？
+
+[gText_MailSentToPC] 0ea873af95 width=208
+邮件已送到电脑。{PAUSE_UNTIL_PRESS}
+
+[gText_MailTakenFromPkmn] de228a34f3 width=208
+已从宝可梦身上\n取下邮件。{PAUSE_UNTIL_PRESS}
+
+[gText_MailTransferredFromMailbox] 96ffe3fdf7 width=208
+邮件已从邮箱\n取了过来。{PAUSE_UNTIL_PRESS}
+
+[gText_MoveNotLearned] f58fababaf width=208
+{STR_VAR_1}没有学会\n招式{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_MovesPPIncreased] 93310c246e width=208
+{STR_VAR_1}的PP增加了。{PAUSE_UNTIL_PRESS}
+
+[gText_NoMoreThanVar1Pkmn] 1116374a76 width=208
+最多只能有{STR_VAR_1}只\n宝可梦参加。{PAUSE_UNTIL_PRESS}
+
+[gText_OnlyPkmnForBattle] eaea70fe85 width=208
+那是你唯一能\n战斗的宝可梦。
+
+[gText_PCMailboxFull] 406f1ad349 width=208
+电脑里的邮箱满了。{PAUSE_UNTIL_PRESS}
+
+[gText_PPWasRestored] 34c08ec4bc width=208
+PP恢复了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnAdoresBaseVar2Fell] 5c3c277d43 width=208
+{STR_VAR_1}非常喜欢你！\n基础{STR_VAR_2}下降了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnAlreadyHoldingItemSwitch] 59b47279d8 width=208
+{STR_VAR_1}已经持有\n一个{STR_VAR_2}了。\p要交换这两样\n道具吗？
+
+[gText_PkmnAlreadyInBattle] 061f72f81d width=208
+{STR_VAR_1}已经\n在战斗中了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnAlreadyKnows] 4a874a3971 width=208
+{STR_VAR_1}已经学会\n{STR_VAR_2}了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnAlreadySelected] 76f841aba2 width=208
+已经选过{STR_VAR_1}了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnBaseVar2StatIncreased] 237c591348 width=208
+{STR_VAR_1}的基础{STR_VAR_2}\n提高了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnBecameHealthy] 61b25bd16a width=208
+{STR_VAR_1}变得健康了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnBurnHealed] aa5f2d5d85 width=208
+{STR_VAR_1}的灼伤治愈了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnCantBeTradedNow] 375fd6f5de width=208
+现在不能交换\n那只宝可梦。
+
+[gText_PkmnCantLearnMove] 4a13da1bbd width=208
+{STR_VAR_1}和{STR_VAR_2}\n并不相容。\p无法学会\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnCantParticipate] 4ab210b272 width=208
+那只宝可梦不能参加。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnCantSwitchOut] 84ea1ac027 width=208
+{STR_VAR_1}无法\n替换下场！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnCuredOfParalysis] 8a2803b17c width=208
+{STR_VAR_1}的\n麻痹状态解除了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnCuredOfPoison] 00c48e97ea width=208
+{STR_VAR_1}的\n中毒状态解除了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnElevatedToLvVar2] 3aacd23ec8 width=208
+{STR_VAR_1}的等级\n提升到了Lv.{STR_VAR_2}。
+
+[gText_PkmnFriendlyBaseVar2CantFall] 130cd04d7b width=208
+{STR_VAR_1}变得友好了。\n基础{STR_VAR_2}不能再降了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnFriendlyBaseVar2Fell] 3e94d9d47d width=208
+{STR_VAR_1}变得友好了。\n基础{STR_VAR_2}下降了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnGotOverInfatuation] 7f42d22b40 width=208
+{STR_VAR_1}\n摆脱了着迷状态。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnHPRestoredByVar2] 60a18f269c width=208
+{STR_VAR_1}恢复了\n{STR_VAR_2}点HP。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnHasNoEnergy] 3b348db66c width=208
+{STR_VAR_1}已经没有\n力气战斗了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnHoldingItemCantHoldMail] bfdb065212 width=208
+这只宝可梦持有道具，\n不能再携带邮件。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnLearnedMove3] d7bee1210f width=208
+{STR_VAR_1}学会了\n{STR_VAR_2}！
+
+[gText_PkmnNeedsToReplaceMove] 208cef9366 width=208
+{STR_VAR_1}想要学会\n招式{STR_VAR_2}。\p但是{STR_VAR_1}已经\n学会4个招式了。\p要忘记一个招式，\n换成{STR_VAR_2}吗？
+
+[gText_PkmnNotHolding] 217e3ec02b width=208
+{STR_VAR_1}什么\n都没有持有。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnSnappedOutOfConfusion] ee33e1399a width=208
+{STR_VAR_1}\n从混乱中恢复了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnThawedOut] 7b76cac62d width=208
+{STR_VAR_1}解冻了。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnWasGivenItem] c33660f849 width=208
+{STR_VAR_1}持有了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnWokeUp2] ac94e8efef width=208
+{STR_VAR_1}醒过来了。{PAUSE_UNTIL_PRESS}
+
+[gText_ReceivedItemFromPkmn] 39a4d1ac70 width=208
+从{STR_VAR_1}那里\n收回了{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_RemoveMailBeforeItem] c1ff05597b width=208
+要让宝可梦持有道具，\n必须先取下邮件。{PAUSE_UNTIL_PRESS}
+
+[gText_ReturnToHealingSpot] e73212f1c8 width=208
+要返回在{STR_VAR_1}\n最后使用的回复点吗？
+
+[gText_ReturnToWaitingRoom] 0fec2d4915 width=208
+要回到等候室吗？
+
+[gText_SendMailToPC] 1a419962ee width=208
+要把取下的邮件\n送到电脑吗？
+
+[gText_StopLearningMove2] b8c99ebeb0 width=208
+要放弃教它\n{STR_VAR_2}吗？
+
+[gText_SwitchedPkmnItem] df3c238d3e width=208
+取下了{STR_VAR_2}，\n换成了{STR_VAR_1}。{PAUSE_UNTIL_PRESS}
+
+[gText_ThrowAwayItem] 01986e3d9d width=208
+要丢掉这个\n{STR_VAR_1}吗？
+
+[gText_WhichMoveToForget] a3022e39f0 width=208
+要忘记哪个招式？{PAUSE_UNTIL_PRESS}
+
+[gText_DexHoennTitle] 189f13db4c width=88
+丰缘图鉴
+
+[gText_DexNatTitle] eeb6969c19 width=88
+全国图鉴
+
+[gText_DexSearchColorBlack] a9414ab04c width=88
+黑色
+
+[gText_DexSearchColorBlue] c4f8490d87 width=88
+蓝色
+
+[gText_DexSearchColorBrown] 6eef516af6 width=88
+褐色
+
+[gText_DexSearchColorGray] 037cb3e3ea width=88
+灰色
+
+[gText_DexSearchColorGreen] 5becf070a5 width=88
+绿色
+
+[gText_DexSearchColorPink] 1228b178c7 width=88
+粉色
+
+[gText_DexSearchColorPurple] d41b9248b4 width=88
+紫色
+
+[gText_DexSearchColorRed] bb4e68e797 width=88
+红色
+
+[gText_DexSearchColorWhite] 40d23f3b3a width=88
+白色
+
+[gText_DexSearchColorYellow] f83a0e5447 width=88
+黄色
+
+[gText_DexSearchDontSpecify] ae7a602126 width=88
+不指定。
+
+[gText_DexSearchTypeNone] 0654a028e5 width=88
+无
+
+[gText_DexSortAtoZTitle] b6fcf8960a width=88
+字母模式
+
+[gText_DexSortHeaviestTitle] 37a789ce5e width=88
+最重模式
+
+[gText_DexSortLightestTitle] 4b8929b5c7 width=88
+最轻模式
+
+[gText_DexSortNumericalTitle] 970220f6f9 width=88
+编号模式
+
+[gText_DexSortSmallestTitle] 3f4b6c9491 width=88
+最矮模式
+
+[gText_DexSortTallestTitle] b50b603473 width=88
+最高模式
+
+[gText_DexHoennDescription] 9dd941de07 width=216
+丰缘地区的图鉴
+
+[gText_DexNatDescription] 202732749b width=216
+全国版图鉴
+
+[gText_DexSortAtoZDescription] ad86dadb9a width=216
+见过的和拥有的宝可梦\n按字母顺序排列。
+
+[gText_DexSortHeaviestDescription] 732158d41e width=216
+拥有的宝可梦按\n从重到轻排列。
+
+[gText_DexSortLightestDescription] 1a5dcad21e width=216
+拥有的宝可梦按\n从轻到重排列。
+
+[gText_DexSortNumericalDescription] b185da23b5 width=216
+按编号顺序\n排列宝可梦。
+
+[gText_DexSortSmallestDescription] 35d27d6836 width=216
+拥有的宝可梦按\n从矮到高排列。
+
+[gText_DexSortTallestDescription] 33b6466f15 width=216
+拥有的宝可梦按\n从高到矮排列。
+
+[gText_ExecuteSearchSwitch] 929abb925a width=216
+执行搜索／切换。
+
+[gText_ListByBodyColor] 32ca70b97f width=216
+按身体颜色排列。\n仅限见过的宝可梦。
+
+[gText_ListByFirstLetter] 196e5ea9a6 width=216
+按名字首字母排列。\n仅限见过的宝可梦。
+
+[gText_ListByType] 8e4d40e4dc width=216
+按属性排列。\n仅限拥有的宝可梦。
+
+[gText_NoMatchingPkmnWereFound] 85438f3721 width=216
+没有找到符合条件的宝可梦。
+
+[gText_ReturnToPokedex] a0d861db54 width=216
+返回宝可梦图鉴。
+
+[gText_SearchCompleted] 1c0cbd1bf8 width=216
+搜索完成。
+
+[gText_SearchForPkmnBasedOnParameters] 1714e20097 width=216
+按所选条件\n搜索宝可梦。
+
+[gText_SearchingPleaseWait] 4cfb176f29 width=216
+正在搜索……\n请稍候。
+
+[gText_SelectPokedexListingMode] 8c16081cf0 width=216
+选择图鉴的列表方式。
+
+[gText_SelectPokedexMode] 63a7de27d0 width=216
+选择图鉴模式。
+
+[gText_SwitchPokedexListings] fa79abc5a0 width=216
+切换图鉴列表。
+
+[gText_HTHeight] 64c38cf29a width=33
+身高
+
+[gText_WTWeight] 404e0bbdbc width=33
+体重
+
+[gText_CryOf] 62eb07e0ce width=100
+叫声：
+
+[gText_SizeComparedTo] 4e98a5f99d width=160
+与它比较大小
+
+[gText_PokedexRegistration] c315ab8879 width=208
+图鉴登记完成。
+
+[gText_UnkHeight] 38ef2c688d width=55
+{CLEAR_TO 0x0C}??.? m
+
+[gText_UnkWeight] bb6f6700f8 width=55
+????.? kg
+
+[gText_YesNo] 95fce33b3f width=24
+是\n否
+
+[gText_Yes2] 8fff039853 width=24
+是
+
+[gText_No2] a0509b7780 width=24
+否
+
+[gText_Yes3] 8fff039853 width=24
+是
+
+[gText_No3] a0509b7780 width=24
+否
+
+[gText_No4] a0509b7780 width=24
+否
+
+[gText_CallCantBeMadeHere] d37c607d62 width=190
+这里无法打电话。
+
+[gText_CallRegisteredTrainer] 043f6efe76 width=190
+呼叫已登录的训练家。
+
+[gText_CheckAllPokemonInDetail] 78c22c18a2 width=190
+查看所有宝可梦的详细资料。
+
+[gText_CheckMapOfHoenn] 8149cebc02 width=190
+查看丰缘地区的地图。
+
+[gText_CheckObtainedRibbons] 39ac2eefeb width=190
+查看获得的奖章。
+
+[gText_CheckPartyPokemonInDetail] eb16dcef5b width=190
+查看队伍宝可梦的详细资料。
+
+[gText_CheckPokemonInDetail] 0910aa688f width=190
+查看宝可梦的详细资料。
+
+[gText_FindBeautifulPokemon] ffccc46e6c width=190
+查找美丽的宝可梦。
+
+[gText_FindCoolPokemon] 283bd17c1d width=190
+查找帅气的宝可梦。
+
+[gText_FindCutePokemon] dd86b7ffb0 width=190
+查找可爱的宝可梦。
+
+[gText_FindSmartPokemon] fd6d5011ed width=190
+查找聪明的宝可梦。
+
+[gText_FindToughPokemon] 0272f3600b width=190
+查找强壮的宝可梦。
+
+[gText_NoRibbonWinners] cc5c8666dd width=190
+没有获得奖章的宝可梦。
+
+[gText_PutAwayPokenav] c71abcbcfd width=190
+收起领航员。
+
+[gText_ReturnToConditionMenu] 3ed3b376ee width=190
+返回状态菜单。
+
+[gText_ReturnToPokenavMenu] fee965a0a3 width=190
+返回领航员菜单。
+
+[gText_PokenavCondition_MarkingButtons] 2ccfe709dc width=126
+{A_BUTTON}选择标记 {B_BUTTON}取消
+
+[gText_PokenavCondition_MonListButtons] ff73d70457 width=126
+{A_BUTTON}状态 {B_BUTTON}取消
+
+[gText_PokenavCondition_MonStatusButtons] bae527f909 width=126
+{A_BUTTON}标记 {B_BUTTON}取消
+
+[gText_PokenavMap_ZoomedInButtons] d725c7532b width=126
+{A_BUTTON}全屏 {B_BUTTON}取消
+
+[gText_PokenavMap_ZoomedOutButtons] 1c7c9ca2c6 width=126
+{A_BUTTON}放大 {B_BUTTON}取消
+
+[gText_PokenavMatchCall_CallMenuButtons] 209a6d8c54 width=126
+{A_BUTTON}确定 {B_BUTTON}取消
+
+[gText_PokenavMatchCall_CheckTrainerButtons] d4f1312856 width=126
+{B_BUTTON}取消
+
+[gText_PokenavMatchCall_TrainerListButtons] 68be53efdb width=126
+{A_BUTTON}菜单 {B_BUTTON}取消
+
+[gText_PokenavRibbons_MonListButtons] 9d938e7b5a width=126
+{A_BUTTON}奖章 {B_BUTTON}取消
+
+[gText_PokenavRibbons_RibbonCheckButtons] d4f1312856 width=126
+{B_BUTTON}取消
+
+[gText_PokenavRibbons_RibbonListButtons] 8d3da3cf02 width=126
+{A_BUTTON}查看 {B_BUTTON}取消
+
+[gText_BrawlyMatchCallDesc] bcf283e89f width=88
+大红人
+
+[gText_ChampionMatchCallDesc] f40e717094 width=88
+冠军
+
+[gText_EliteFourMatchCallDesc] b5cca4e546 width=88
+四天王
+
+[gText_FlanneryMatchCallDesc] a21b0b27bb width=88
+热情燃烧
+
+[gText_JuanMatchCallDesc] 64b8e0a528 width=88
+花美男魅力
+
+[gText_MayBrendanMatchCallDesc] 03d88bb00f width=88
+超棒邻居
+
+[gText_MomMatchCallDesc] 4a225b5191 width=88
+沉稳善良
+
+[gText_MrStoneMatchCallDesc] 4da44515cc width=88
+得文社长
+
+[gText_NormanMatchCallDesc] 765752f6af width=88
+可靠的人
+
+[gText_NumberOfBattles] b698530d96 width=88
+对战次数
+
+[gText_NumberRegistered] ebfb4676c9 width=88
+登录数量
+
+[gText_ProfBirchMatchCallDesc] a42649a3fa width=88
+{PKMN}博士
+
+[gText_RoxanneMatchCallDesc] ecfaa5af18 width=88
+摇滚高手
+
+[gText_ScottMatchCallDesc] ccb1bbf8c0 width=88
+捉摸不定的目光
+
+[gText_StevenMatchCallDesc] 41dfec0e0e width=88
+硬如岩石
+
+[gText_TateLizaMatchCallDesc] 3ca6d12099 width=88
+神秘组合
+
+[gText_WallyMatchCallDesc] 51d1ec306c width=88
+{PKMN}爱好者
+
+[gText_WattsonMatchCallDesc] 834e3793de width=88
+惊艳冲击
+
+[gText_WinonaMatchCallDesc] 7c7864af0e width=88
+天空驯服者
+
+[gText_MatchCallSteven_Intro1_AfterMeteorFallsBattle] c5d8f8da6c width=140
+我可是最强、
+
+[gText_MatchCallSteven_Intro1_BeforeMeteorFallsBattle] fb4737685b width=140
+为了找到稀有的石头，
+
+[gText_MatchCallSteven_Intro2_AfterMeteorFallsBattle] d72d9162e1 width=140
+最有干劲的！
+
+[gText_MatchCallSteven_Intro2_BeforeMeteorFallsBattle] 9cd815417f width=140
+我连瀑布都会爬上去！
+
+[gText_MatchCallSteven_Pokemon] ee7a7f7684 width=140
+究极的钢属性宝可梦。
+
+[gText_MatchCallSteven_Strategy] 9067181c9a width=140
+攻击弱点！
+
+[gText_PokenavMatchCall_SelfIntroduction] 8cedc7e098 width=140
+自我介绍
+
+[gText_PokenavMatchCall_Strategy] b571d21b72 width=140
+战术
+
+[gText_PokenavMatchCall_TrainerPokemon] 51b52fdab4 width=140
+训练家的宝可梦
+
+[gText_TrainerCloseBy] a78cab38ef width=208
+那位训练家就在附近。\n直接去找他说话吧！
+
+[gText_Call] 1b3cb48469 width=48
+呼叫
+
+[gText_Cancel6] 1507c40f04 width=48
+取消
+
+[gText_InParty] 3f516fce1c width=48
+在队伍中
+
+[gText_MomMatchCallName] 3c93964ebb width=48
+妈妈
+
+[gText_MrStoneMatchCallName] 80932b0b55 width=48
+兹伏奇
+
+[gText_NormanMatchCallName] 22338f0423 width=48
+爸爸
+
+[gText_Number2] 29b315d116 width=48
+No.
+
+[gText_NumberIndex] fcb36a68ad width=72
+第{DYNAMIC 0}号
+
+[gText_ProfBirchMatchCallName] 757f680dc9 width=60
+小田卷博士
+
+[gText_RibbonsF700] cc7899feda width=87
+奖章 {DYNAMIC 0}
+
+[gText_Unknown] 25ba44ec3b width=48
+未知
+
+[gText_MaxHP] 3042aaf698 width=54
+最大HP
+
+[gText_Attack] df86d4b6db width=54
+攻击
+
+[gText_Defense] d4f6d85456 width=54
+防御
+
+[gText_SpAtk] 4881ee79a1 width=54
+特攻
+
+[gText_SpDef] 3b0727a5ad width=54
+特防
+
+[gText_Speed] 265ffc5673 width=54
+速度
+
+[gText_PokeBalls] 45a1d46176
+精灵球
+
+[gText_WirelessNotConnected] 7156760f70
+无线适配器\n没有连接。
+
+[gText_MysteryGiftCantUse] a0d6dfa734 width=208
+连接着无线适配器时\n无法使用神秘礼物。
+
+[gText_MysteryEventsCantUse] bfe1dd2cd5 width=208
+连接着无线适配器时\n无法使用神秘事件。
+
+[gText_PickNextCancel] ee4b32b3b3 width=150
+{DPAD_UPDOWN}选择 {A_BUTTON}下一步 {B_BUTTON}取消
+
+[gText_PickCancel] 0442ed283c width=150
+{DPAD_UPDOWN}选择 {A_BUTTON}{B_BUTTON}取消
+
+[gText_AButtonExit] 1f4f7c68c6 width=150
+{A_BUTTON}退出
+
+[gText_WelcomeToHOF] 71947ec1b4 width=208
+欢迎来到名人堂！
+
+[gText_HOFCorrupted] 48a7f2ff21 width=208
+名人堂数据已损坏。
+
+[gText_HOFNumber] 88859bf04a
+名人堂 第{STR_VAR_1}号
+
+[gText_LeagueChamp] 244113cd88
+联盟冠军！\n恭喜你！
+
+[gText_Number] 29b315d116
+No.
+
+[gText_Level] f60a5bd08f
+Lv.
+
+[gText_Name] a9d371451b
+名字
+
+[gText_FlyToWhere] 34929c4d1f width=108
+要飞去哪里？
+
+[gText_Coins] 39fff1288b width=111
+{STR_VAR_1}枚代币
+
+[gText_SizeSlash] 91b0c6cb72 width=40
+大小 /
+
+[gText_FirmSlash] 3c16f92e00 width=40
+硬度 /
+
+[gBerryFirmnessString_VerySoft] 074796cc04 width=80
+非常软
+
+[gBerryFirmnessString_Soft] 968c009e49 width=80
+软
+
+[gBerryFirmnessString_Hard] 20a89915f1 width=80
+硬
+
+[gBerryFirmnessString_VeryHard] 5017214025 width=80
+非常硬
+
+[gBerryFirmnessString_SuperHard] c793f1b89e width=80
+超级硬
+
+[gText_BerryTag] 2f0b2185ea width=64
+树果标签
+
+[gText_RedPokeblock] 38d495a5c5 width=84
+红色宝可方块
+
+[gText_BluePokeblock] ab9fe07226 width=84
+蓝色宝可方块
+
+[gText_PinkPokeblock] a82920ad41 width=84
+粉色宝可方块
+
+[gText_GreenPokeblock] f91322ec77 width=84
+绿色宝可方块
+
+[gText_YellowPokeblock] 0701269aeb width=84
+黄色宝可方块
+
+[gText_PurplePokeblock] cc150e58c7 width=84
+紫色宝可方块
+
+[gText_IndigoPokeblock] 0d6f06be89 width=84
+靛蓝宝可方块
+
+[gText_BrownPokeblock] 5e15826525 width=84
+褐色宝可方块
+
+[gText_LiteBluePokeblock] 572b766263 width=84
+浅蓝宝可方块
+
+[gText_OlivePokeblock] 6e8c156ee9 width=84
+橄榄宝可方块
+
+[gText_GrayPokeblock] ec1a104197 width=84
+灰色宝可方块
+
+[gText_BlackPokeblock] f57f40c55d width=84
+黑色宝可方块
+
+[gText_WhitePokeblock] 1e0b750413 width=84
+白色宝可方块
+
+[gText_GoldPokeblock] 6c098d2ac8 width=84
+金色宝可方块
+
+[gText_EnergyPowder50] ef6872e1b1 width=104
+元气粉{CLEAR_TO 114}{FONT_SMALL}50
+
+[gText_EnergyRoot80] 77bd16fbdd width=104
+元气根{CLEAR_TO 114}{FONT_SMALL}80
+
+[gText_HealPowder50] b68eacee72 width=104
+万能粉{CLEAR_TO 114}{FONT_SMALL}50
+
+[gText_RevivalHerb300] 9f994497a3 width=104
+复活草{CLEAR_TO 108}{FONT_SMALL}300
+
+[gText_Protein1000] 36afc2c29e width=104
+攻击增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_Iron1000] 319c922bf8 width=104
+防御增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_Carbos1000] 43bf6d5a8d width=104
+速度增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_Calcium1000] 648f983ee0 width=104
+特攻增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_Zinc1000] 25ee029122 width=104
+特防增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_HPUp1000] a764dfb6ed width=104
+ＨＰ增强剂{CLEAR_TO 99}{FONT_SMALL}1,000
+
+[gText_PPUp3000] 0fb3605750 width=104
+ＰＰ提升剂{CLEAR_TO 99}{FONT_SMALL}3,000
+
+[gText_KissPoster16BP] 3c93d944df width=112
+亲吻海报{CLEAR_TO 0x5E}16BP
+
+[gText_KissCushion32BP] bb64ee0cd5 width=112
+亲吻靠垫{CLEAR_TO 0x5E}32BP
+
+[gText_SmoochumDoll32BP] dad88397c5 width=112
+迷唇娃玩偶{CLEAR_TO 0x5E}32BP
+
+[gText_TogepiDoll48BP] d729d7965b width=112
+波克比玩偶{CLEAR_TO 0x5E}48BP
+
+[gText_MeowthDoll48BP] 789a658562 width=112
+喵喵玩偶{CLEAR_TO 0x5E}48BP
+
+[gText_ClefairyDoll48BP] 6d6b7221bf width=112
+皮皮玩偶{CLEAR_TO 0x5E}48BP
+
+[gText_DittoDoll48BP] a369d23d2c width=112
+百变怪玩偶{CLEAR_TO 0x5E}48BP
+
+[gText_CyndaquilDoll80BP] 881c1886c4 width=112
+火球鼠玩偶{CLEAR_TO 0x5E}80BP
+
+[gText_ChikoritaDoll80BP] 3d8bdbfc8b width=112
+菊草叶玩偶{CLEAR_TO 0x5E}80BP
+
+[gText_TotodileDoll80BP] 8f07b25e65 width=112
+小锯鳄玩偶{CLEAR_TO 0x5E}80BP
+
+[gText_LaprasDoll128BP] 02e029f3a5 width=112
+拉普拉斯玩偶{CLEAR_TO 0x58}128BP
+
+[gText_SnorlaxDoll128BP] f9b29dc8ad width=112
+卡比兽玩偶{CLEAR_TO 0x58}128BP
+
+[gText_VenusaurDoll256BP] 0f6deeaa70 width=112
+妙蛙花玩偶{CLEAR_TO 0x58}256BP
+
+[gText_CharizardDoll256BP] f738936df0 width=112
+喷火龙玩偶{CLEAR_TO 0x58}256BP
+
+[gText_BlastoiseDoll256BP] f38eb02c7c width=112
+水箭龟玩偶{CLEAR_TO 0x58}256BP
+
+[gText_Protein1BP] ec25d7691f width=112
+攻击增强剂{CLEAR_TO 0x64}1BP
+
+[gText_Calcium1BP] 6bfbb3ced6 width=112
+特攻增强剂{CLEAR_TO 0x64}1BP
+
+[gText_Iron1BP] 7dac022196 width=112
+防御增强剂{CLEAR_TO 0x64}1BP
+
+[gText_Zinc1BP] 194e1d9c2f width=112
+特防增强剂{CLEAR_TO 0x64}1BP
+
+[gText_Carbos1BP] 03278ad1f4 width=112
+速度增强剂{CLEAR_TO 0x64}1BP
+
+[gText_HpUp1BP] 38de2f13ae width=112
+ＨＰ增强剂{CLEAR_TO 0x64}1BP
+
+[gText_Leftovers48BP] 732eb17301 width=112
+剩饭{CLEAR_TO 0x5E}48BP
+
+[gText_WhiteHerb48BP] 74f30e07be width=112
+白色香草{CLEAR_TO 0x5E}48BP
+
+[gText_QuickClaw48BP] 551d5d1e43 width=112
+先制之爪{CLEAR_TO 0x5E}48BP
+
+[gText_MentalHerb48BP] 86136b9b06 width=112
+心灵香草{CLEAR_TO 0x5E}48BP
+
+[gText_BrightPowder64BP] c5a70c0276 width=112
+光粉{CLEAR_TO 0x5E}64BP
+
+[gText_ChoiceBand64BP] 53c3b51f46 width=112
+讲究头带{CLEAR_TO 0x5E}64BP
+
+[gText_KingsRock64BP] d33c16db7b width=112
+王者之证{CLEAR_TO 0x5E}64BP
+
+[gText_FocusBand64BP] d2934da5c9 width=112
+气势头带{CLEAR_TO 0x5E}64BP
+
+[gText_ScopeLens64BP] 61a7889b44 width=112
+焦点镜{CLEAR_TO 0x5E}64BP
+
+[gText_Softboiled16BP] 0fcc894542 width=104
+生蛋{CLEAR_TO 0x4E}16BP
+
+[gText_SeismicToss24BP] 424c9d68cd width=104
+地球上投{CLEAR_TO 0x4E}24BP
+
+[gText_DreamEater24BP] f8c31a030a width=104
+食梦{CLEAR_TO 0x4E}24BP
+
+[gText_MegaPunch24BP] 3bd6a6b399 width=104
+百万吨拳击{CLEAR_TO 0x4E}24BP
+
+[gText_MegaKick48BP] 7d66aff79f width=104
+百万吨飞踢{CLEAR_TO 0x4E}48BP
+
+[gText_BodySlam48BP] d25e02cd85 width=104
+压击{CLEAR_TO 0x4E}48BP
+
+[gText_RockSlide48BP] 7a8f1e6c0b width=104
+岩崩{CLEAR_TO 0x4E}48BP
+
+[gText_Counter48BP] 26798e46bf width=104
+双倍奉还{CLEAR_TO 0x4E}48BP
+
+[gText_ThunderWave48BP] 06b48a2584 width=104
+电磁波{CLEAR_TO 0x4E}48BP
+
+[gText_SwordsDance48BP] d9c31d8e1f width=104
+剑舞{CLEAR_TO 0x4E}48BP
+
+[gText_DefenseCurl16BP] 9c69a4f067 width=104
+变圆{CLEAR_TO 0x4E}16BP
+
+[gText_Snore24BP] 77352af3d1 width=104
+打鼾{CLEAR_TO 0x4E}24BP
+
+[gText_MudSlap24BP] f0e6ec61ea width=104
+泥巴射击{CLEAR_TO 0x4E}24BP
+
+[gText_Swift24BP] 97b2dc07a7 width=104
+高速星星{CLEAR_TO 0x4E}24BP
+
+[gText_IcyWind24BP] 13f3348e06 width=104
+冰冻之风{CLEAR_TO 0x4E}24BP
+
+[gText_Endure48BP] f3875fb2c0 width=104
+忍耐{CLEAR_TO 0x4E}48BP
+
+[gText_PsychUp48BP] 0bd353b6ec width=104
+自我暗示{CLEAR_TO 0x4E}48BP
+
+[gText_IcePunch48BP] 75a469c6b9 width=104
+冰冻拳{CLEAR_TO 0x4E}48BP
+
+[gText_ThunderPunch48BP] 87a0e32a19 width=104
+雷电拳{CLEAR_TO 0x4E}48BP
+
+[gText_FirePunch48BP] 5166801d61 width=104
+火焰拳{CLEAR_TO 0x4E}48BP
+
+[gText_BlueFlute] f846f4bd34 width=70
+蓝色笛子
+
+[gText_YellowFlute] e7455c6875 width=70
+黄色笛子
+
+[gText_RedFlute] dc2ff90d20 width=70
+红色笛子
+
+[gText_WhiteFlute] 96801c2c4d width=70
+白色笛子
+
+[gText_BlackFlute] 7b34ba411f width=70
+黑色笛子
+
+[gText_PrettyChair] 92c6e87bee width=70
+漂亮椅子
+
+[gText_PrettyDesk] 40fb5c4655 width=70
+漂亮桌子
+
+[gText_Exit] bb1b38004d width=40
+退出
+
+[gText_BattleTower2] fbd1b89e76 width=80
+对战塔
+
+[gText_BattleDome] 5a1f22c3a9 width=80
+对战巨蛋
+
+[gText_BattlePalace] 8ce19449a1 width=80
+对战宫殿
+
+[gText_BattleArena] a923af42b7 width=80
+对战竞技场
+
+[gText_BattleFactory] 396c12a193 width=80
+对战工厂
+
+[gText_BattlePike] 4afea876c4 width=80
+对战管道
+
+[gText_BattlePyramid] 15dd7c6ba8 width=80
+对战金字塔
+
+[gText_RankingHall] b7992ef40e width=80
+排行榜大厅
+
+[gText_ExchangeService] 65294744cc width=80
+兑换服务
+
+[gText_SlateportCity] 071676fc3b width=81
+凯那市
+
+[gText_BattleFrontier] 50cfeb960e width=81
+对战开拓区
+
+[gText_SouthernIsland] 900820999a width=81
+南方孤岛
+
+[gText_NavelRock] 5deb0fc318 width=81
+脐之岩
+
+[gText_BirthIsland] 8d9285fdd2 width=81
+诞生之岛
+
+[gText_FarawayIsland] 527c87e057 width=81
+遥远小岛
+
+[gText_BattleTrainers] f7862320da width=88
+对战训练家
+
+[gText_BattleBasics] e7c18fd53e width=88
+对战基础
+
+[gText_PokemonNature] 77995bdec9 width=88
+宝可梦的性格
+
+[gText_PokemonMoves] 7c5b3fa46a width=88
+宝可梦的招式
+
+[gText_Underpowered] dd93d78204 width=88
+低于标准
+
+[gText_WhenInDanger] 560059efbd width=88
+遇到危险时
+
+[gText_99TimesPlus] 69ae35cf09 width=80
+99次以上
+
+[gText_1MinutePlus] 9b1241bbd4 width=80
+1分钟以上
+
+[gText_SpaceSeconds] 3e441fc593 width=80
+秒
+
+[gText_SpaceTimes] 2e6eefd076 width=80
+次
+
+[gText_BigGuy] 19a0107a2c width=60
+大哥
+
+[gText_BigGirl] 4b1c4fd77e width=60
+大姐
+
+[gText_ElevatorNowOn] 8d638146e9 width=64
+正在播放：
+
+[gText_1F] e2e11f3bee width=24
+1楼
+
+[gText_2F] 44cc8040ac width=24
+2楼
+
+[gText_3F] 5bab17fb39 width=24
+3楼
+
+[gText_4F] 162b1d940f width=24
+4楼
+
+[gText_5F] 6da79561d1 width=24
+5楼
+
+[gText_6F] 80bdd38fb8 width=24
+6楼
+
+[gText_7F] ca90b2acb4 width=24
+7楼
+
+[gText_8F] e88958cb93 width=24
+8楼
+
+[gText_9F] 9c172585d6 width=24
+9楼
+
+[gText_10F] 4ea72b9f99 width=24
+10楼
+
+[gText_11F] 168050a1e4 width=24
+11楼
+
+[gText_B1F] d081c1f3e0 width=48
+地下1F
+
+[gText_B2F] ec2e144a8d width=48
+地下2F
+
+[gText_B3F] 304c1a62ad width=48
+地下3F
+
+[gText_B4F] 2511a75ea7 width=48
+地下4F
+
+[gText_Rooftop] 5367e8919c width=64
+屋顶
+
+[gText_BP] 03b8a126d8
+BP
+
+[gText_MysteryGift] 38d1678325 width=112
+神秘礼物
+
+[gText_PickOKExit] f70f1959bf width=120
+{DPAD_UPDOWN}选择 {A_BUTTON}确定 {B_BUTTON}退出
+
+[gText_PickOKCancel] 2525ce1992 width=120
+{DPAD_UPDOWN}选择 {A_BUTTON}确定 {B_BUTTON}取消
+
+[gText_WonderCards] c53334ee7f width=144
+神秘卡片
+
+[gText_WonderNews] 7eb690423f width=144
+神秘新闻
+
+[gText_WirelessCommunication] bf0ea8cab2 width=144
+无线通信
+
+[gText_Friend2] 1ea03fc165 width=104
+朋友
+
+[gText_Exit3] bb1b38004d width=104
+退出
+
+[gText_Receive] a0efd10a50 width=104
+接收
+
+[gText_Send] a2469c4782 width=104
+发送
+
+[gText_VarietyOfEventsImportedWireless] ea9ea3f786 width=216
+将通过无线通信\n导入各种活动。
+
+[gText_WonderCardsInPossession] 8680b5925f width=216
+阅读你持有的\n神秘卡片。
+
+[gText_ReadNewsThatArrived] 206ad874c7 width=216
+阅读收到的新闻。
+
+[gText_ReturnToTitle] 0f9a26e755 width=216
+返回标题画面。
+
+[gText_DontHaveCardNewOneInput] 7160f6f85f width=216
+你没有神秘卡片，\n将输入新的卡片。
+
+[gText_DontHaveNewsNewOneInput] 520826725a width=216
+你没有神秘新闻，\n将输入新的新闻。
+
+[gText_WhereShouldCardBeAccessed] df10177dee width=216
+要在哪里读取\n神秘卡片？
+
+[gText_WhereShouldNewsBeAccessed] ece5672a57 width=216
+要在哪里读取\n神秘新闻？
+
+[gText_Communicating] 0ded7a66ec width=216
+正在通信……
+
+[gText_CommunicationCompleted] 8e1a24d486 width=216
+通信完成。
+
+[gText_CommunicationError] 7956729d4c width=216
+通信错误。
+
+[gText_CommunicationCanceled] bbbf3d42bd width=216
+通信已取消。
+
+[gText_ThrowAwayWonderCard] a348ada5b6 width=152
+要丢弃神秘卡片，\n输入新的卡片吗？
+
+[gText_HaventReceivedCardsGift] 2550985aaf width=216
+你还没收到卡片的礼物。\n仍要输入新卡片吗？
+
+[gText_WonderCardReceivedFrom] 06c70669b9 width=216
+从{STR_VAR_1}那里\n收到了神秘卡片。
+
+[gText_WonderNewsReceivedFrom] 9673a6736e width=216
+从{STR_VAR_1}那里\n收到了神秘新闻。
+
+[gText_WonderCardReceived] 5d1187ea6e width=216
+收到了新的\n神秘卡片。
+
+[gText_WonderNewsReceived] aa3c084196 width=216
+收到了新的\n神秘新闻。
+
+[gText_NewStampReceived] 0971816afa width=216
+收到了新的图章。
+
+[gText_NewTrainerReceived] 69ef8fc761 width=216
+有新的训练家到来了。
+
+[gText_AlreadyHadCard] 3dfac4d4f5 width=216
+你已经有了\n那张神秘卡片。
+
+[gText_AlreadyHadNews] 8d56c7fd2b width=216
+你已经有了\n那条神秘新闻。
+
+[gText_AlreadyHadStamp] 250700d6c9 width=216
+你已经有了\n那个图章。
+
+[gText_NoMoreRoomForStamps] 4bfba71a40 width=216
+没有地方\n再添加图章了。
+
+[gText_RecordUploadedViaWireless] af9743bd43 width=216
+你的记录已通过\n无线通信上传。
+
+[gText_CantAcceptCardFromTrainer] c9879413dd width=216
+不能接受这位训练家的\n神秘卡片。
+
+[gText_CantAcceptNewsFromTrainer] 2d7dc4a7d3 width=216
+不能接受这位训练家的\n神秘新闻。
+
+[gText_NothingSentOver] a4973a0048 width=216
+什么都没送过来……
+
+[gText_WhatToDoWithCards] 89771744e2 width=216
+要对神秘卡片\n做什么？
+
+[gText_WhatToDoWithNews] a5400d9068 width=216
+要对神秘新闻\n做什么？
+
+[gText_SendingWonderCard] ec0a9a71d9 width=216
+正在发送你的神秘卡片……
+
+[gText_SendingWonderNews] 99a5ca21b2 width=216
+正在发送你的神秘新闻……
+
+[gText_WonderCardSentTo] a9c702d96b width=216
+你的神秘卡片已\n发送给{STR_VAR_1}。
+
+[gText_WonderNewsSentTo] e4fbc80a90 width=216
+你的神秘新闻已\n发送给{STR_VAR_1}。
+
+[gText_StampSentTo] 6ff93ba248 width=216
+图章已发送给{STR_VAR_1}。
+
+[gText_GiftSentTo] 98aae62f3a width=216
+礼物已发送给{STR_VAR_1}。
+
+[gText_OtherTrainerHasCard] 7b7079037a width=216
+对方训练家已经有\n相同的神秘卡片了。
+
+[gText_OtherTrainerHasNews] 4339a8b479 width=216
+对方训练家已经有\n相同的神秘新闻了。
+
+[gText_OtherTrainerHasStamp] b548aee198 width=216
+对方训练家已经有\n相同的图章了。
+
+[gText_OtherTrainerCanceled] acd51435a3 width=216
+对方训练家\n取消了通信。
+
+[gText_CantSendGiftToTrainer] 02168062f9 width=216
+不能给这位训练家\n发送神秘礼物。
+
+[gText_IfThrowAwayCardEventWontHappen] 7b97ec4823 width=156
+丢弃卡片的话，\n它的事件就不会发生。可以吗？
+
+[gText_OkayToDiscardNews] 170c005bae width=152
+要丢弃这条\n新闻吗？
+
+[gText_HaventReceivedGiftOkayToDiscard] 2474dd5f35 width=152
+你还没收到礼物。\n确定要丢弃吗？
+
+[gText_DataWillBeSaved] 14ebe3d1a3 width=216
+将保存数据。\n请稍候。
+
+[gText_SaveCompletedPressA] 809d93e81c width=216
+保存完成。\n请按A键。
+
+[gText_WonderCardThrownAway] 82c2888ea7 width=216
+神秘卡片已丢弃。
+
+[gText_WonderNewsThrownAway] bc00dde047 width=216
+神秘新闻已丢弃。
+
+[gText_Cool] 2991fd24ef width=56
+帅气
+
+[gText_Beauty] bed48404f8 width=56
+美丽
+
+[gText_Cute] 4b766bb69f width=56
+可爱
+
+[gText_Smart] a4969f2088 width=56
+聪明
+
+[gText_Tough] 1c4ae12ec4 width=56
+强壮
+
+[gText_FacilitySingle] 7d3c3bdf6d
+{STR_VAR_1}单打
+
+[gText_FacilityDouble] 628cab4b37
+{STR_VAR_1}双打
+
+[gText_FacilityMulti] b7e45595b4
+{STR_VAR_1}多人
+
+[gText_FacilityLink] 703ec4081b
+{STR_VAR_1}连线
+
+[gText_LinkContestResults] cacd20c22d width=216
+{PLAYER}的连线大赛成绩
+
+[gText_1st] efc920c5fc width=38
+第1名
+
+[gText_2nd] 008413d5e7 width=38
+第2名
+
+[gText_3rd] a120779984 width=38
+第3名
+
+[gText_4th] e1e535b650 width=38
+第4名
+
+[gText_SingleBattleRoomResults] b56eb26302 width=216
+{PLAYER}的单打对战房间成绩
+
+[gText_DoubleBattleRoomResults] 3c2c9d4021 width=216
+{PLAYER}的双打对战房间成绩
+
+[gText_MultiBattleRoomResults] 3aa0070d45 width=216
+{PLAYER}的多人对战房间成绩
+
+[gText_LinkMultiBattleRoomResults] 296fa7a404 width=216
+{PLAYER}的连线多人对战房间成绩
+
+[gText_SingleBattleTourneyResults] 0708f35e46 width=216
+{PLAYER}的单打淘汰赛成绩
+
+[gText_DoubleBattleTourneyResults] b531d0c6a2 width=216
+{PLAYER}的双打淘汰赛成绩
+
+[gText_SingleBattleHallResults] b6c5879a0f width=216
+{PLAYER}的单打大厅成绩
+
+[gText_DoubleBattleHallResults] d3c6a0b275 width=216
+{PLAYER}的双打大厅成绩
+
+[gText_BattleChoiceResults] da48b8a540 width=216
+{PLAYER}的对战选择成绩
+
+[gText_SetKOTourneyResults] 0e7441c44d width=216
+{PLAYER}的击倒赛成绩
+
+[gText_BattleSwapSingleResults] bd03e2a31f width=216
+{PLAYER}的交换单打成绩
+
+[gText_BattleSwapDoubleResults] 714d601150 width=216
+{PLAYER}的交换双打成绩
+
+[gText_BattleQuestResults] cc718bdbf7 width=216
+{PLAYER}的对战冒险成绩
+
+[gText_Lv502] 13f0a8a25c width=46
+50级
+
+[gText_OpenLv] 28a9cbc9b2 width=56
+自由等级
+
+[gText_WinStreak] ff17f35fac
+连胜：{STR_VAR_1}
+
+[gText_Current] e6303ccf1c width=46
+本次
+
+[gText_Record] 31355a2868 width=46
+记录
+
+[gText_Prev] ff9162ff2f width=46
+上次
+
+[gText_RentalSwap] 7b61efc72d
+租借／交换
+
+[gText_Total] b25928c699 width=46
+合计
+
+[gText_ClearStreak] 66b2964e4d
+通关连胜：{STR_VAR_1}
+
+[gText_Championships] bd7a720e95
+冠军次数：{STR_VAR_1}
+
+[gText_RoomsCleared] 25411c0835
+通过房间：{STR_VAR_1}
+
+[gText_TimesCleared] fc2b464289
+通过次数：{CLEAR 0x05}{STR_VAR_1}
+
+[gText_KOsInARow] acfe0733f8
+连续击倒：{STR_VAR_1}
+
+[gText_TimesVar1] 242fb85534 width=120
+次数：{STR_VAR_1}
+
+[gText_FloorsCleared] bc8dc48986
+通过楼层：{STR_VAR_1}
+
+[gText_RecordsLv50] 13f0a8a25c width=46
+50级
+
+[gText_RecordsOpenLevel] 32c7557ca3
+自由等级
+
+[gText_FrontierFacilityWinStreak] 301aaa757f
+连胜：{STR_VAR_2}
+
+[gText_FrontierFacilityClearStreak] 47c32b07d6
+通关连胜：{STR_VAR_2}
+
+[gText_FrontierFacilityRoomsCleared] 92135d94f9
+通过房间：{STR_VAR_2}
+
+[gText_FrontierFacilityKOsStreak] 4db8b49b80
+连续击倒：{STR_VAR_2}
+
+[gText_FrontierFacilityFloorsCleared] 52585dd772
+通过楼层：{STR_VAR_2}
+
+[gText_SymbolsEarned] 5080f2a0a0 width=96
+获得的象征
+
+[gText_BattleRecord] def51b558b width=96
+对战记录
+
+[gText_BattlePoints] ee29811b55 width=96
+对战点数
+
+[gText_CheckFrontierMap] b9b0c5473b width=232
+查看对战开拓区地图。
+
+[gText_CheckTrainerCard] 8bb96f24d6 width=232
+查看训练家卡。
+
+[gText_ViewRecordedBattle] 65d68adf65 width=232
+回放记录的对战。
+
+[gText_PutAwayFrontierPass] 1a284c9f14 width=232
+收起开拓区通行证。
+
+[gText_CurrentBattlePoints] 205a8e80e7 width=232
+当前的对战点数。
+
+[gText_CollectedSymbols] 2a8d13a3bc width=232
+已收集的象征。
+
+[gText_BattleTowerAbilitySymbol] 61f2bd0e24 width=232
+对战塔——能力象征
+
+[gText_BattleDomeTacticsSymbol] 87eefe5fec width=232
+对战巨蛋——战术象征
+
+[gText_BattlePalaceSpiritsSymbol] 7c7c9acdda width=232
+对战宫殿——精神象征
+
+[gText_BattleArenaGutsSymbol] 7d5e057766 width=232
+对战竞技场——毅力象征
+
+[gText_BattleFactoryKnowledgeSymbol] 2993a080aa width=232
+对战工厂——知识象征
+
+[gText_BattlePikeLuckSymbol] b25830a685 width=232
+对战管道——运气象征
+
+[gText_BattlePyramidBraveSymbol] 10fa863d25 width=232
+对战金字塔——勇气象征
+
+[gText_ThereIsNoBattleRecord] af1caa1d2d width=232
+没有对战记录。
+
+[gText_BattleTower3] fbd1b89e76 width=80
+对战塔
+
+[gText_BattleDome2] 5a1f22c3a9 width=80
+对战巨蛋
+
+[gText_BattlePalace2] 8ce19449a1 width=80
+对战宫殿
+
+[gText_BattleArena2] a923af42b7 width=80
+对战竞技场
+
+[gText_BattleFactory2] 396c12a193 width=80
+对战工厂
+
+[gText_BattlePike2] 4afea876c4 width=80
+对战管道
+
+[gText_BattlePyramid2] 15dd7c6ba8 width=80
+对战金字塔
+
+[gText_BattleTowerDesc] c2f5f4713f width=208
+击倒对手，冲击顶峰！\n考验你的能力。
+
+[gText_BattleDomeDesc] f9435fc18b width=208
+在淘汰赛中连战连胜！\n考验你的战术。
+
+[gText_BattlePalaceDesc] ae8a4380bb width=208
+看着宝可梦自己战斗！\n考验你的精神。
+
+[gText_BattleArenaDesc] 4d5e744d43 width=208
+用组队的宝可梦赢下对战！\n考验你的毅力。
+
+[gText_BattleFactoryDesc] dd1c11e5f0 width=208
+用租借的宝可梦争取胜利！\n考验你的知识。
+
+[gText_BattlePikeDesc] 9dd3de9297 width=208
+从三条路中选一条前进！\n考验你的运气。
+
+[gText_BattlePyramidDesc] 8cf7fc5c8c width=208
+靠探索冲向顶峰！\n考验你的勇气。
+
+[gText_ReadyPickBerry] 55e6cc49e2 width=208
+准备好树果粉碎了吗？\n请选择要用的树果。\p
+
+[gText_WaitForAllChooseBerry] 05bc5b2e8d width=208
+请等待各位成员\n选择树果。
+
+[gText_EndedWithXUnitsPowder] 6a83e35a4b width=212
+{PAUSE_MUSIC}{PLAY_BGM MUS_LEVEL_UP}你做出了{STR_VAR_1}份\n细腻的树果粉末。{RESUME_MUSIC}\p你的树果粉末总数\n为{STR_VAR_2}。\p
+
+[gText_RecordingGameResults] 78d13d4e83 width=208
+正在把游戏成绩\n记录到存档中。\l请稍候。
+
+[gText_PlayBerryCrushAgain] de8104a5db width=208
+要再玩一次树果粉碎吗？
+
+[gText_YouHaveNoBerries] 0b70b3df1e width=208
+你没有树果。\n游戏将取消。
+
+[gText_MemberDroppedOut] a780cc7e31 width=208
+有成员退出了。\n游戏将取消。
+
+[gText_TimesUpNoGoodPowder] 16442e9983 width=208
+时间到。\p没能做出\n好的树果粉末……\p
+
+[gText_CommunicationStandby2] 795a08e0b9 width=208
+联机待机中……
+
+[gText_SpaceTimes2] 2e6eefd076 width=45
+次
+
+[gText_Var1Berry] 25cdf11e1a
+{STR_VAR_1}果
+
+[gText_TimeColon] 179578fe1b width=60
+时间：
+
+[gText_PressingSpeed] afcd9b1b77
+按键速度：
+
+[gText_Silkiness] 37c3366bc1
+细腻度：
+
+[gText_SpaceMin] 2e87c2212e
+ 分 
+
+[gText_SpaceSec] e4e78163a6
+ 秒
+
+[gText_TimesPerSec] 923fdda5f0
+ 次／秒
+
+[gText_PressesRankings] 228bd78a80
+按键次数排行
+
+[gText_CrushingResults] 8da1908074
+粉碎结果
+
+[gText_NeatnessRankings] 9393e6bd0e
+细腻度排行
+
+[gText_CoopRankings] cafe8c445a
+配合度排行
+
+[gText_PressingPowerRankings] a21952048d
+按键力度排行
+
+[gText_BerryCrush2] 8d9e34e09d width=180
+树果粉碎
+
+[gText_PressingSpeedRankings] e767f36b1d
+按键速度排行
+
+[gText_Var1Players] 8887654ede width=180
+{STR_VAR_1}名玩家
+
+[gText_Decorate] 95bf030e34
+装饰
+
+[gText_PutAway] 17efaae8bd
+收起
+
+[gText_Toss2] 4e8ae1245c width=48
+丢弃
+
+[gText_PutOutSelectedDecorItem] 33ddec06a2 width=208
+摆出所选装饰品。
+
+[gText_StoreChosenDecorInPC] 6e7aa2e95e width=208
+把所选装饰品存进电脑。
+
+[gText_ThrowAwayUnwantedDecors] 3d5d0ef5df width=208
+丢掉不需要的装饰品。
+
+[gText_NoDecorations] 110da31c1b width=208
+没有装饰品。{PAUSE_UNTIL_PRESS}
+
+[gText_Desk] a780d2f83d width=88
+桌子
+
+[gText_Chair] 442793e2d0 width=88
+椅子
+
+[gText_Plant] 61728f6dd4 width=88
+植物
+
+[gText_Ornament] 65753a5fda width=88
+摆设
+
+[gText_Mat] 0a9e7cdadc width=88
+垫子
+
+[gText_Poster] 4406244e30 width=88
+海报
+
+[gText_Doll] 8fb1d9815e width=88
+玩偶
+
+[gText_Cushion] 0b716742ca width=88
+靠垫
+
+[gText_PlaceItHere] 5b4cdcf39f width=208
+要摆在这里吗？
+
+[gText_CantBePlacedHere] aee9035b15 width=208
+不能摆在这里。
+
+[gText_CancelDecorating] 7d7070f5c3 width=208
+要取消装饰吗？
+
+[gText_InUseAlready] cf44934928 width=208
+这个已经有人在用了。
+
+[gText_NoMoreDecorations] 444f6b0cfd
+不能再摆放装饰品了。\n最多只能摆{STR_VAR_1}个。
+
+[gText_NoMoreDecorations2] 444f6b0cfd
+不能再摆放装饰品了。\n最多只能摆{STR_VAR_1}个。
+
+[gText_CantPlaceInRoom] 71dcf23225 width=208
+这个装饰品不能摆在\n自己的房间里。
+
+[gText_CantThrowAwayInUse] 446ca01281 width=208
+这个装饰品正在使用中，\n不能丢掉。
+
+[gText_DecorationWillBeDiscarded] 4e9feca156 width=208
+要丢弃这个{STR_VAR_1}。\n可以吗？
+
+[gText_DecorationThrownAway] 71311841f3 width=208
+装饰品已丢掉。
+
+[gText_StopPuttingAwayDecorations] aec9d50483 width=208
+要停止收拾装饰品吗？
+
+[gText_NoDecorationHere] 8857de86c2 width=208
+这里没有装饰品。
+
+[gText_ReturnDecorationToPC] 2f2de60480 width=208
+要把这个装饰品收回电脑吗？
+
+[gText_DecorationReturnedToPC] 09ce242829 width=208
+装饰品已收回电脑。
+
+[gText_NoDecorationsInUse] 2cbae1db93 width=208
+没有正在使用的装饰品。{PAUSE_UNTIL_PRESS}
+
+[gText_Upper] 1dacd1c358
+大写
+
+[gText_Lower] 346e3ee198
+小写
+
+[gText_Symbols] fab167e9c6
+记号
+
+[gText_Register2] 0391d22030
+登录
+
+[gText_Exit2] bb1b38004d
+退出
+
+[gText_QuitChatting] 7bf3eb33a7 width=208
+要结束聊天吗？
+
+[gText_RegisterTextWhere] 29697a73b1 width=208
+要登录到哪里？
+
+[gText_RegisterTextHere] ef3e59ab63 width=208
+要登录在这里吗？
+
+[gText_InputText] 746797b583 width=208
+输入文字。
+
+[gText_F700JoinedChat] ba470f4934 width=208
+{DYNAMIC 0}加入了聊天！
+
+[gText_F700LeftChat] 544cbad235 width=208
+{DYNAMIC 0}离开了聊天。
+
+[gText_ExitingChat] 39c625e858 width=208
+正在退出聊天……
+
+[gText_LeaderLeftEndingChat] 5196cea648 width=208
+队长{DYNAMIC 0}\n离开了，聊天结束。
+
+[gText_RegisteredTextChangedOKToSave] 760623f7f5 width=208
+登录的文字已更改。\n要保存游戏吗？
+
+[gText_AlreadySavedFile_Chat] 3780954e28 width=208
+已经有一个存档了。\n要覆盖它吗？
+
+[gText_SavingDontTurnOff_Chat] 30607f964d width=208
+正在保存……\n请不要关闭电源。
+
+[gText_PlayerSavedGame_Chat] e20b4c8e53 width=208
+{DYNAMIC 0}保存了游戏。
+
+[gText_IfLeaderLeavesChatEnds] 8cbaf78361 width=208
+队长离开的话，\n聊天就会结束。可以吗？
+
+[gText_Hello] c65f99f8c5
+你好
+
+[gText_Trade] 91e044d0ff
+交换
+
+[gText_Battle] ce9e1aaf32
+对战
+
+[gText_Lets] d3a071cb2e
+来吧
+
+[gText_Sorry] 08b4b7de83
+抱歉
+
+[gText_YaySmileEmoji] 17f452ce35
+耶{EMOJI_BIGSMILE}
+
+[gText_ThankYou] 04209ee721
+谢谢
+
+[gText_ByeBye] a8b4aff084
+再见！
+
+[gText_TrainerCardName] fec4d1213b width=54
+名字：
+
+[gText_TrainerCardIDNo] 8b9d3d695a width=54
+IDNo.
+
+[gText_TrainerCardMoney] 6bfef49ec2 width=54
+金钱
+
+[gText_TrainerCardTime] 64269f9bd2 width=54
+游戏时间
+
+[gText_Var1sTrainerCard] 0188cfa2d9 width=200
+{STR_VAR_1}的训练家卡
+
+[gText_HallOfFameDebut] 16bb7391dd width=130
+名人堂首次登入  
+
+[gText_LinkBattles] 81e4aef41f width=120
+连线对战
+
+[gText_LinkCableBattles] da1091b12a width=120
+连线电缆对战
+
+[gText_WinsLosses] 8d026c5a16 width=184
+胜:{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY} 负:{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}
+
+[gText_PokemonTrades] 1e484846cd width=120
+宝可梦交换
+
+[gText_UnionTradesAndBattles] eccd2db1f7 width=130
+联合房间交换与对战
+
+[gText_BerryCrush] 8d9e34e09d width=120
+树果粉碎
+
+[gText_WaitingTrainerFinishReading] 0756383354 width=208
+正在等待对方训练家\n看完你的训练家卡。
+
+[gText_PokeblocksWithFriends] c0e40651a3 width=120
+与朋友的{POKEBLOCK}
+
+[gText_WonContestsWFriends] 20925139e0 width=144
+与朋友的华丽大赛获胜数
+
+[gText_BattlePtsWon] e709f2b950 width=120
+获得的对战点数
+
+[gText_NumBP] ad8a75f866
+{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BP
+
+[gText_BattleTower] fbd1b89e76 width=120
+对战塔
+
+[gText_WinsStraight] 301814f651
+胜/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY} 连胜/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}
+
+[gText_Spicy] 234b920b28 width=40
+辣
+
+[gText_Dry] 1feeb060cd width=40
+涩
+
+[gText_Sweet] 23bf6d6c7a width=40
+甜
+
+[gText_Bitter] 33c904d6a3 width=40
+苦
+
+[gText_Sour] 239faf8848 width=40
+酸
+
+[gText_StowCase] e6304e3884
+收好盒子。
+
+[gText_ThrowAwayVar1] 01986e3d9d width=96
+要丢掉\n{STR_VAR_1}吗？
+
+[gText_Var1ThrownAway] 30747094c2
+{STR_VAR_1}\n已被丢掉。
+
+[gText_Dad] 22338f0423 width=40
+爸爸
+
+[gText_Mom] 3c93964ebb width=40
+妈妈
+
+[gText_Lv50] 13f0a8a25c width=80
+50级
+
+[gText_OpenLevel] 32c7557ca3 width=80
+自由等级
+
+[gText_Slots] 11944395bb width=80
+老虎机
+
+[gText_Roulette] 255b1a1211 width=80
+轮盘
+
+[gText_Good] 61dedcf053 width=80
+好
+
+[gText_VeryGood] f5babd3920 width=80
+非常好
+
+[gText_Excellent] 1aafbf548b width=80
+非常棒
+
+[gText_SoSo] 1b06044bc6 width=80
+一般
+
+[gText_Bad] be7e10d1c5 width=80
+差
+
+[gText_TheWorst] 1b3a0049ab width=80
+最差
+
+[gText_Spicy2] 680c1e02bc width=80
+辣
+
+[gText_Dry2] ef926a8521 width=80
+涩
+
+[gText_Sweet2] 457774c6f0 width=80
+甜
+
+[gText_Bitter2] 23fda791fa width=80
+苦
+
+[gText_Sour2] 000b4b94cb width=80
+酸
+
+[gText_Single] 36fb236688 width=80
+单打
+
+[gText_Double] 097274c5c7 width=80
+双打
+
+[gText_Jackpot] 3c72d419af width=80
+头奖
+
+[gText_First] e0996a37c1 width=80
+第一
+
+[gText_Second] 352f7829a2 width=80
+第二
+
+[gText_Third] 34fb3300b9 width=80
+第三
+
+[gText_BerryPickingRecords] 98c6dc125e width=200
+嘟嘟利采果记录
+
+[gText_BerriesPicked] 69053d298b width=100
+采到的树果：
+
+[gText_BestScore] 57c0f9e921 width=100
+最高分：
+
+[gText_BerriesInRowFivePlayers] 5bb43f3b62 width=200
+五名玩家连续\n采到的树果：
+
+[gText_BerryPickingResults] 23e977b4db width=200
+公布采果结果！
+
+[gText_AnnouncingRankings] 560eb56159 width=150
+公布排名！
+
+[gText_AnnouncingPrizes] 49aa686dfa width=150
+公布奖品！
+
+[gText_FirstPlacePrize] 3d7539abaf width=200
+第一名将获得\n这个{DYNAMIC 0}！
+
+[gText_CantHoldAnyMore] 7e83a5603b width=200
+拿不下了！
+
+[gText_FilledStorageSpace] 38d280c7e3 width=200
+它的存放空间满了。
+
+[gText_WantToPlayAgain] d838573301 width=150
+要再玩一次吗？
+
+[gText_SomeoneDroppedOut] abc83f72ed width=200
+有人退出了。\n连线将中断。
+
+[gText_SpacePoints] 027f4971dd width=45
+ 分
+
+[gText_CommunicationStandby3] 795a08e0b9 width=200
+联机待机中……
+
+[gText_RentalPkmn2] 755d279110 width=92
+租借宝可梦
+
+[gText_SelectFirstPkmn] c02de4c96b width=156
+选择第一只宝可梦。
+
+[gText_SelectSecondPkmn] c348a25019 width=156
+选择第二只宝可梦。
+
+[gText_SelectThirdPkmn] 47e5dd10b2 width=156
+选择第三只宝可梦。
+
+[gText_Rent] 5d0389d350 width=56
+租借
+
+[gText_Summary] 1450844d24 width=56
+概要
+
+[gText_Others2] dee9889ad6 width=56
+其他
+
+[gText_TheseThreePkmnOkay] c8732fb14c width=156
+这三只宝可梦可以吗？
+
+[gText_CantSelectSamePkmn] f3391bdf16 width=156
+不能选择相同的{PKMN}。
+
+[gText_PkmnSwap] 6d1cf16f39 width=92
+宝可梦交换
+
+[gText_SelectPkmnToSwap] ff0df0d42d width=156
+选择要交换的宝可梦。
+
+[gText_SelectPkmnToAccept] 87a2efb44c width=156
+选择要接受的宝可梦。
+
+[gText_Swap] 04841d4fdb width=64
+交换
+
+[gText_Summary2] 1450844d24 width=64
+概要
+
+[gText_Rechoose] 571527727b width=64
+重新选择
+
+[gText_QuitSwapping] 862130517b width=156
+要结束交换吗？
+
+[gText_PkmnForSwap] 22331219fa width=64
+用于交换的{PKMN}
+
+[gText_Cancel3] 1507c40f04 width=64
+取消
+
+[gText_AcceptThisPkmn] 97203d3cd9 width=156
+接受这只宝可梦吗？
+
+[gText_SamePkmnInPartyAlready] af9ba48934 width=156
+队伍里已经有相同的{PKMN}了。
+
+[gText_BattlePyramidFloor] 668b9bc258 width=76
+对战金字塔\n{STR_VAR_1}
+
+[gText_Floor1] b9649fdb12 width=76
+第1层
+
+[gText_Floor2] e6d1e5547f width=76
+第2层
+
+[gText_Floor3] c428479823 width=76
+第3层
+
+[gText_Floor4] 1055fe8520 width=76
+第4层
+
+[gText_Floor5] 908ff97dc0 width=76
+第5层
+
+[gText_Floor6] a86aa5cd30 width=76
+第6层
+
+[gText_Floor7] e867ea542f width=76
+第7层
+
+[gText_Peak] c83dbbd3e6 width=76
+巅峰
+
+[gText_SomeonesPC] 21d7e2c03b width=100
+某人的电脑
+
+[gText_LanettesPC] dd7e4fca96 width=100
+兰妮的电脑
+
+[gText_PlayersPC] f9bea2d0e2 width=100
+{PLAYER}的电脑
+
+[gText_HallOfFame] 32065dbe94 width=100
+名人堂
+
+[gText_LogOff] a9edf59524 width=100
+退出
+
+[gText_MenuOptionBag] 332c000cf7 width=100
+背包
+
+[gText_MenuOptionSave] 508156a39b width=100
+保存
+
+[gText_MenuOptionOption] 5b8ec92558 width=100
+选项
+
+[gText_MenuOptionExit] bb1b38004d width=100
+退出
+
+[gText_SpacePoints2] 027f4971dd width=45
+ 分
+
+[gText_SpaceTimes3] 2e6eefd076 width=45
+次
+
+[gText_PkmnJumpRecords] 8f71669de8 width=200
+宝可梦跳绳记录
+
+[gText_JumpsInARow] e5e6a04a54 width=100
+连续跳次数：
+
+[gText_BestScore2] 57c0f9e921 width=100
+最高分：
+
+[gText_ExcellentsInARow] 796980d981 width=110
+连续完美次数：
+
+[gText_AwesomeWonF701F700] 9867013f94 width=200
+好成绩！你\n获得了{DYNAMIC 1}{DYNAMIC 0}！
+
+[gText_FilledStorageSpace2] 38d280c7e3 width=200
+它的存放空间满了。
+
+[gText_CantHoldMore] 7e83a5603b width=200
+拿不下了！
+
+[gText_WantToPlayAgain2] d838573301 width=150
+要再玩一次吗？
+
+[gText_SomeoneDroppedOut2] abc83f72ed width=200
+有人退出了。\n连线将中断。
+
+[gText_CommunicationStandby4] 795a08e0b9 width=200
+联机待机中……
+
+[gText_NormalTagMatch] d61fd459c7 width=110
+普通双人战
+
+[gText_VarietyTagMatch] f59472223c width=110
+混合双人战
+
+[gText_UniqueTagMatch] 5195bf2fd5 width=110
+独特双人战
+
+[gText_ExpertTagMatch] 1056754f9b width=110
+专家双人战
+
+[gText_TimeBoard] 986fd13ef0 width=80
+时间板
+
+[gText_TimeCleared] 804a3163a6 width=80
+通关时间 
+
+[gText_XMinYDotZSec] 67b734ba10
+{STR_VAR_1}分{STR_VAR_2}.{STR_VAR_3}秒。
+
+[gText_TrainerHill1F] e2e11f3bee width=24
+1楼
+
+[gText_TrainerHill2F] 44cc8040ac width=24
+2楼
+
+[gText_TrainerHill3F] 5bab17fb39 width=24
+3楼
+
+[gText_TrainerHill4F] 162b1d940f width=24
+4楼
+
+[gText_ResetRTCConfirmCancel] 110eb06074 width=150
+要重置时钟吗？\nA：确定 B：取消
+
+[gText_PresentTime] 433aa750fa width=150
+游戏中当前时间
+
+[gText_PreviousTime] 512a833f19 width=150
+游戏中上次时间
+
+[gText_PleaseResetTime] 24bfe1e8f7 width=200
+请重置时间。
+
+[gText_ClockHasBeenReset] c73754a724 width=200
+时钟已重置。\n将保存数据，请稍候。
+
+[gText_SaveCompleted] dc4ce62bcc width=150
+保存完成。
+
+[gText_SaveFailed] acdf8f4140 width=150
+保存失败……
+
+[gText_NoSaveFileCantSetTime] 8b43b41587 width=200
+没有存档文件，\n无法设置时间。
+
+[gText_Day] 9d1fece7b6 width=36
+白天
+
+[gText_Confirm2] f6fda10d33 width=60
+确定
+
+[gText_NatureSlash] f2ffd8c6a0 width=60
+性格/
+
+[gText_GetsAPokeBlockQuestion] d52a13e58f width=100
+得到了{POKEBLOCK}？
+
+[gText_Coolness] d8b69bdec6 width=80
+帅气度 
+
+[gText_Beauty3] 43834164d5 width=80
+美丽度 
+
+[gText_Cuteness] a993d4ad0f width=80
+可爱度 
+
+[gText_Smartness] 021fd70718 width=80
+聪明度 
+
+[gText_Toughness] e7651a149e width=80
+强壮度 
+
+[gText_WasEnhanced] d85e61a9cf width=100
+提升了！
+
+[gText_NothingChanged] 0ab429eeda width=120
+什么也没变！
+
+[gText_WontEatAnymore] 5b6966c844 width=150
+它吃不下了……
+
+[gText_Give] fbefae1e96 width=36
+给予
+
+[gText_NoNeed] e4ba461c8a
+不需要
+
+[gText_PlayersBattleResults] cf32a2793a width=208
+{PLAYER}的对战成绩
+
+[gText_TotalRecordWLD] e9ce9c9546
+总战绩 胜:{STR_VAR_1} 负:{STR_VAR_2} 平:{STR_VAR_3}
+
+[gText_WinLoseDraw] 42b2d6214d
+{CLEAR_TO 0x53}胜{CLEAR_TO 0x80}负{CLEAR_TO 0xB0}平
+
+[gText_234Players] fdf8c7d8e0
+2名玩家\n3名玩家\n4名玩家
+
+[gText_BlenderMaxSpeedRecord] 766105252a width=180
+树果搅拌器\n最高速度纪录！
+
+[gText_SavingDontTurnOff2] 30607f964d width=208
+正在保存……\n请不要关闭电源。
+
+[gText_Powder] dc70ffc05d
+粉末
+
+[gText_BronzeCard] 264d71b402
+青铜
+
+[gText_CopperCard] 8eaf0145c8
+黄铜
+
+[gText_GoldCard] 81ff70acd7 width=36
+金色
+
+[gText_SilverCard] 462e8399a4
+银色
+
+[gText_NumPlayerLink] ae40f89f3f
+{STR_VAR_1}P连线
+
+[gText_ClearAllSaveData] 2978bb4f35 width=208
+要清空所有存档数据区域吗？
+
+[gText_ClearingData] e1bcf17623 width=208
+正在清空数据……\n请稍候。
+
+[gText_AnnouncingResults] 32dddfd736 width=208
+公布结果！
+
+[gText_CommunicationStandby] 795a08e0b9 width=208
+联机待机中……
+
+[gText_ContestantsMonWon] 96251a66d8 width=208
+{STR_VAR_1}的{STR_VAR_2}获胜！
+
+[gText_PreliminaryResults] 8c371957aa width=208
+预赛结果！
+
+[gText_Round2Results] 083e319f4a width=208
+第二轮结果！
+
+[gDaycareText_DontLikeOther] b9190d9a20 width=208
+这两只好像\n不太喜欢对方。
+
+[gDaycareText_GetAlong] cc3f94185d width=208
+这两只相处得不错。
+
+[gDaycareText_GetAlongVeryWell] 82b7744f02 width=208
+这两只相处得\n非常好。
+
+[gDaycareText_PlayOther] b02a6dbcd4 width=208
+这两只更喜欢和其他宝可梦玩，\n而不是和对方。
+
+[gText_Exit4] bb1b38004d
+退出
+
+[gText_DexNational] f949d8c363
+全国
+
+[gText_PokedexDiploma] 6f3ff93d8d
+PLAYER：{CLEAR 0x10}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\n兹证明\n你已成功完成\n{STR_VAR_1}图鉴。\n\n{CLEAR_TO 0x42}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+
+[gText_HatchedFromEgg] e3342a99db width=208
+{STR_VAR_1}从蛋里孵出来了！
+
+[gText_NicknameHatchPrompt] 57b47399b7 width=208
+要给刚孵出的{STR_VAR_1}\n起个昵称吗？
+
+[gText_CommunicationStandby5] 795a08e0b9 width=208
+联机待机中……
+
+[gText_ItGotAway] bbe5013e57 width=208
+它跑掉了……{PAUSE_UNTIL_PRESS}
+
+[gText_NotEvenANibble] 9ece9fcfba width=208
+连咬钩都没有……{PAUSE_UNTIL_PRESS}
+
+[gText_OhABite] 49f0becf52 width=208
+哦！有鱼上钩了！
+
+[gText_PokemonOnHook] afba777d72 width=208
+有宝可梦上钩了！{PAUSE_UNTIL_PRESS}
+
+[gText_PkmnFainted_FldPsn] 8e9f3ba62f width=208
+{STR_VAR_1}倒下了……\p\n
+
+[gText_0Pts] d7d0653ee0 width=48
+0分
+
+[gText_10Pts] d9f1abbd7f width=48
+10分
+
+[gText_20Pts] a530453732 width=48
+20分
+
+[gText_30Pts] 4455c5fd16 width=48
+30分
+
+[gText_40Pts] 7d312c9828 width=48
+40分
+
+[gText_50Pts] 29822be3a0 width=48
+50分
+
+[gText_60Pts] 4a8a95d7b2 width=48
+60分
+
+[gText_70Pts] 8e2c75f492 width=48
+70分
+
+[gText_80Pts] d8cba4ae6b width=48
+80分
+
+[gText_90Pts] 1b9779cc16 width=48
+90分
+
+[gText_100Pts] c48369f30b width=48
+100分
+
+[gText_Gold] 81ff70acd7 width=36
+金色
+
+[gText_Silver] 462e8399a4
+银色
+
+[gText_CantBeUsedOnPkmn] b675e7f468 width=208
+不能对那只宝可梦\n使用。{PAUSE_UNTIL_PRESS}
+
+[gText_Time] 64269f9bd2 width=30
+时间
+
+[gText_IDNumber] 8b9d3d695a
+ID
+
+[gText_QuizLady_Lady] fc40dd4181
+小姐
+
+[gText_ABtnRegistrationCounter] f7520bf96f width=208
+A键：登记柜台
+
+[gText_ABtnTitleScreen] 26077dbc6a width=208
+A键：标题画面
+
+[gText_CommErrorCheckConnections] 92f7fd4389 width=208
+通信错误……\n请检查所有连接，\n然后关闭电源再打开。
+
+[gText_CommErrorEllipsis] d00807d859 width=208
+通信错误……
+
+[gText_MoveCloserToLinkPartner] 0dbb401407 width=208
+请靠近你的连线伙伴。\n避免伙伴之间有障碍物。
+
+[gText_FromSpace] 6e9b4e1652
+来自
+
+[gText_Friend] 2394299d6f
+朋友
+
+[gText_MoveRelearnerAccuracy] 1019a88d18
+命中/
+
+[gText_MoveRelearnerAppeal] e1a476f66b width=50
+表现
+
+[gText_MoveRelearnerBattleMoves] 0e54668249 width=120
+战斗招式
+
+[gText_MoveRelearnerContestMovesTitle] fba5a778b9 width=120
+华丽大赛招式
+
+[gText_MoveRelearnerJam] 18951a64f6 width=40
+干扰
+
+[gText_MoveRelearnerPower] d7c4809515
+威力/
+
+[gText_MoveRelearnerAndPoof] c5b394e24b width=208
+{PAUSE 32}1、{PAUSE 15}2、{PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}啪！\p
+
+[gText_MoveRelearnerGiveUp] fcc93ff85a width=208
+要放弃教{STR_VAR_1}\n新招式吗？
+
+[gText_MoveRelearnerPkmnForgotMoveAndLearnedNew] eae286b1d3 width=208
+{STR_VAR_1}忘记了{STR_VAR_3}。\p然后……\p{STR_VAR_1}学会了{STR_VAR_2}。
+
+[gText_MoveRelearnerPkmnLearnedMove] d7bee1210f width=208
+{STR_VAR_1}学会了\n{STR_VAR_2}！
+
+[gText_MoveRelearnerPkmnTryingToLearnMove] 0e8c2591ff width=208
+{STR_VAR_1}想要学会\n{STR_VAR_2}。\p但{STR_VAR_1}最多只能\n学会四个招式。\p要忘记一个旧招式，\n记住{STR_VAR_2}吗？
+
+[gText_MoveRelearnerStopTryingToTeachMove] b8c99ebeb0 width=208
+要放弃教它\n{STR_VAR_2}吗？
+
+[gText_MoveRelearnerTeachMoveConfirm] 4f2999c7bd width=208
+要教它{STR_VAR_2}吗？
+
+[gText_MoveRelearnerWhichMoveToForget] a9aa99130d width=208
+要忘记哪个\n招式？\p
+
+[gText_TeachWhichMoveToPkmn] d6ad8d9e6b width=208
+要教{STR_VAR_1}哪个招式？
+
+[gText_DontRemoveCableTurnOff] 6e023dbb7c width=208
+请勿拔出连接线。\n请勿关闭电源。
+
+[gText_EventSafelyLoaded] bf0c58e8fd width=208
+活动已安全载入。
+
+[gText_LinkStandby2] 92c0cd8345 width=208
+等待连线……\n……B键：取消
+
+[gText_LoadErrorEndingSession] dd8ae66bce width=208
+载入错误。\n正在结束会话。
+
+[gText_LoadingEvent] 8f122ad7d5 width=208
+正在载入活动……
+
+[gText_PressAToLoadEvent] faa49070e5 width=208
+按A键载入活动。\n……B键：取消
+
+[gText_InGameClockUsable] 609f2c871f width=208
+游戏内时钟调整系统\n现在可以使用了。
+
+[gText_BoxName] da42769045 width=64
+箱子名称？
+
+[gText_MoveOkBack] 98ce8808e0 width=100
+{DPAD_NONE}移动  {A_BUTTON}确定  {B_BUTTON}返回
+
+[gText_PkmnsNickname] cd7efa00f7 width=160
+{STR_VAR_1}的昵称？
+
+[gText_TellHimTheWords] 371d137596 width=160
+告诉他那句话。
+
+[gText_YourName] 192c6610a8
+你的名字？
+
+[gText_ButtonTypeNormal] 835d9b0597
+{COLOR GREEN}{SHADOW LIGHT_GREEN}普通
+
+[gText_Var1AteTheVar2] 8540712ddf width=208
+{STR_VAR_1}吃掉了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_Var1DisdainfullyAteVar2] 33464235b1 width=208
+{STR_VAR_1}不情愿地吃掉了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_Var1HappilyAteVar2] df8278682e width=208
+{STR_VAR_1}开心地吃掉了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
+
+[gText_MixingRecords] fa5b9d21cd width=208
+正在混合记录……
+
+[gText_RecordMixingComplete] ed78553f6c width=208
+记录混合完成。\n感谢等待。
+
+[gText_Ferry] 09d2c81b84
+渡轮
+
+[gText_Hideout] 7d0108498f width=80
+秘密基地
+
+[gText_PokemonCenter] 9b055d9fe7 width=90
+宝可梦中心
+
+[gText_PokemonLeague] 1a11998b67
+宝可梦联盟
+
+[gText_SecretBase] ff13338a1b width=80
+秘密基地
+
+[gText_BackupMemoryDamaged] e2e93a6d8e width=208
+备份内存已损坏，或\n内置电池已耗尽。\n仍可游戏，但无法保存。
+
+[gText_CheckCompleted] 8ee89ec673 width=208
+检查完成。\n正在再次尝试保存。\n请稍候。
+
+[gText_GamePlayCannotBeContinued] 74ad34c353 width=208
+{COLOR RED}“无法继续游戏。\n即将返回标题画面……”
+
+[gText_SaveCompleteGameCannotContinue] 938c60b5ad width=208
+保存完成。\n{COLOR RED}“无法继续游戏。\n即将返回标题画面。”
+
+[gText_SaveCompletePressA] 7750f851c2 width=208
+保存完成。\n{COLOR RED}“请按A键。”
+
+[gText_SaveFailedCheckingBackup] 64519b1a71 width=208
+保存失败。正在检查备份\n内存……请稍候。\n{COLOR RED}“所需时间：约1分钟”
+
+[gText_ApostropheSBase] 9eb737e3e6
+的基地
+
+[gText_DelRegist] f71f86cf40
+删除登记
+
+[gText_NoRegistry] 0527d87a93 width=208
+没有登记记录。{PAUSE_UNTIL_PRESS}
+
+[gText_OkayToDeleteFromRegistry] a9b1011a2d width=208
+要把{STR_VAR_1}\n从登记中删除吗？
+
+[gText_RegisteredDataDeleted] bc0b5ea811 width=208
+已删除登记的数据。{PAUSE_UNTIL_PRESS}
+
+[gText_QuitTheGame] 993fdc1f69 width=208
+要退出游戏吗？
+
+[gText_ReelTimeHelp] ccc731cdf7
+转轴时间\n机会来了，瞄准并\n命中图案吧！\n转轴时间会持续\n奖励的旋转次数。\n最后以大奖结束。
+
+[gText_YouDontHaveThreeCoins] 586258c465 width=208
+你没有三枚代币。
+
+[gText_YouveGot9999Coins] 27841b18fd width=208
+你的代币达到了9,999枚。
+
+[gText_YouveRunOutOfCoins] 506eae46df width=208
+代币用完了。\n游戏结束！
+
+[gText_ByeByeVar1] 0c0e6d99e6 width=208
+再见，{STR_VAR_2}！
+
+[gText_TakeGoodCareOfX] cac06a8223 width=208
+请好好照顾{STR_VAR_3}！
+
+[gText_XSentOverY] 37b2a0e7b5 width=208
+{STR_VAR_1}送来了{STR_VAR_3}。
+
+[gText_XWillBeSentToY] 26dbde91ef width=208
+{STR_VAR_2}将被\n送到{STR_VAR_1}。
+
+[gText_BattleWasRefused] 3b1ac7a2be width=208
+对方拒绝了对战。{PAUSE 60}
+
+[gText_CommStandbyAwaitingOtherPlayer] de2a67f940 width=208
+等待通信……\n等待其他玩家选择。
+
+[gText_RefusedBattle] 7322c99ee1 width=208
+你拒绝了对战。{PAUSE 60}
+
+[gText_Peekaboo] 01b7103b18
+躲猫猫！
+
+[gText_Cancel4] 1507c40f04
+取消
+
+[gText_Confirm3] f6fda10d33
+确定
+
+[gText_IsThisTheCorrectTime] 784b662b37 width=208
+这个时间正确吗？
+
+[gText_PeopleBattling] 7b3c9203c6 width=130
+正在对战的人数：
+
+[gText_PeopleCommunicating] ea1cceae46 width=130
+正在通信的人数：
+
+[gText_PeopleInUnionRoom] 0b9c99530e width=150
+在联合房间的人数：
+
+[gText_PeopleTrading] a356095f3c width=130
+正在交换的人数：
+
+[gText_WirelessCommStatus] 10fe56ca0c width=200
+无线通信状况
+
+[gText_CombineFourWordsOrPhrases] cf03e0d33f width=184
+把4个词语组合起来
+
+[gText_AndMakeYourProfile] 11a027f53f width=184
+制作你的个人资料。
+
+[gText_CombineSixWordsOrPhrases] a40f33bb1b width=184
+把6个词语组合起来
+
+[gText_AndMakeAMessage] 43efeb2b23 width=184
+制作一条留言。
+
+[gText_FindWordsThatDescribeYour] 4b7285f026 width=184
+找出能表达你此刻
+
+[gText_FeelingsRightNow] 02eeeecf49 width=184
+心情的词语。
+
+[gText_CombineNineWordsOrPhrases] 2da22ca690 width=184
+把9个词语组合起来
+
+[gText_AndMakeAMessage2] 43efeb2b23 width=184
+制作一条留言。
+
+[gText_ChangeJustOneWordOrPhrase] 8150fa44e4 width=184
+只改动一个词语，
+
+[gText_AndImproveTheBardsSong] 54270deca0 width=184
+让吟游诗人的歌变得更好。
+
+[gText_YourProfile] c1c9cbe699 width=144
+你的个人资料
+
+[gText_YourFeelingAtTheBattlesStart] 62b14b15a2 width=184
+战斗开始时的心情
+
+[gText_WhatYouSayIfYouWin] 5c4b375e7f width=184
+获胜时说的话
+
+[gText_WhatYouSayIfYouLose] d775f2becf width=184
+失败时说的话
+
+[gText_TheAnswer] 7011b1a621 width=144
+答案
+
+[gText_TheMailMessage] 996acf0231 width=144
+邮件内容
+
+[gText_TheBardsSong2] 7aae18451e width=144
+新的歌词
+
+[gText_CombineTwoWordsOrPhrases] 85141b0c29 width=184
+把2个词语组合起来
+
+[gText_AndMakeATrendySaying] 8cdaaee2cf width=184
+制作一句流行语。
+
+[gText_TheTrendySaying] dde8ccdae8 width=144
+流行语
+
+[gText_IsAsShownOkay] f616d55360 width=184
+就是这样。可以吗？
+
+[gText_CombineTwoWordsOrPhrases2] 85141b0c29 width=184
+把2个词语组合起来
+
+[gText_ToTeachHerAGoodSaying] 237290257e width=184
+教她一句好话。
+
+[gText_FindWordsWhichFit] 4d0647abef width=184
+找出符合
+
+[gText_TheTrainersImage] fe61827ffe width=184
+这位训练家印象的词语。
+
+[gText_TheImage] abef2f6210 width=144
+印象：
+
+[gText_OutOfTheListedChoices] 1586179b80 width=184
+从下列选项中选择
+
+[gText_SelectTheAnswerToTheQuiz] 9663cb00f9 width=184
+测验的答案！
+
+[gText_AndCreateAQuiz] d1208bca9c width=184
+制作一道测验题！
+
+[gText_PickAWordOrPhraseAnd] fd0d531c51 width=184
+选一个词语，
+
+[gText_SetTheQuizAnswer] 9f5bb98cf3 width=184
+设定测验的答案。
+
+[gText_TheAnswerColon] 87e681d3a1 width=144
+答案：
+
+[gText_ApprenticePhrase] 5d494af039 width=144
+学徒的用语：
+
+[gText_QuitEditing] fea09776b1 width=184
+要结束编辑吗？
+
+[gText_StopGivingPkmnMail] 365dacb4a3 width=184
+要停止让宝可梦携带邮件吗？
+
+[gText_AndFillOutTheQuestionnaire] 6eff9089c9 width=184
+并填写问卷。
+
+[gText_LetsReplyToTheInterview] 0efcca9880 width=184
+来回答采访吧！
+
+[gText_AllTextBeingEditedWill] 03d3b8cdff width=184
+正在编辑的内容
+
+[gText_BeDeletedThatOkay] e6963b5023 width=184
+将被删除。可以吗？
+
+[gText_OnlyOnePhrase] 24e37a7426 width=184
+只能修改一个词语。
+
+[gText_OriginalSongWillBeUsed] 48970358a8 width=184
+将使用原来的歌词。
+
+[gText_CombineTwoWordsOrPhrases3] b74e2def82 width=184
+把两个词语组合起来。
+
+[gText_Profile] 79799fc6ec width=144
+个人资料
+
+[gText_AtTheBattlesStart] 7fa72007ad width=144
+战斗开始时：
+
+[gText_UponWinningABattle] b1ef1bab08 width=144
+获胜时：
+
+[gText_UponLosingABattle] 67114674c3 width=144
+失败时：
+
+[gText_TheBardsSong] 8d241611e3 width=144
+吟游诗人的歌
+
+[gText_WhatsHipAndHappening] ffc297ac07 width=144
+现在流行什么？
+
+[gText_Interview] 19ad8ec723 width=144
+采访
+
+[gText_GoodSaying] 66586533ac width=144
+好句子
+
+[gText_FansQuestion] c09606d1bf width=144
+粉丝的问题
+
+[gText_ApprenticesPhrase] d5306569bb width=144
+学徒的用语
+
+[gText_Questionnaire] de4b1837fb width=144
+问卷
+
+[gText_YouCannotQuitHere] 1ed118e56a width=184
+这里不能结束。
+
+[gText_SectionMustBeCompleted] 459b670a73 width=184
+这一部分必须填完。
+
+[gText_F700sQuiz] abcdf14cf1 width=144
+{DYNAMIC 0}的问题
+
+[gText_Lady] fc40dd4181
+小姐
+
+[gText_AfterYouHaveReadTheQuiz] e9a8ac573b width=184
+读完问题后，
+
+[gText_QuestionPressTheAButton] 6e1f59958a width=184
+请按A键。
+
+[gText_TheQuizAnswerIs] bf1fb1963b width=184
+问题的答案是？
+
+[gText_LikeToQuitQuiz] 50e3e30268 width=184
+要放弃这道题吗
+
+[gText_ChallengeQuestionMark] 85a4644a39 width=184
+？
+
+[gText_IsThisQuizOK] 4936593f59 width=184
+这道题可以吗？
+
+[gText_CreateAQuiz] e8ed502ef0 width=144
+出个问题！
+
+[gText_SelectTheAnswer] 04bcf0836e width=144
+选择答案！
+
+[gText_LyricsCantBeDeleted] 430e7a987d width=184
+歌词不能删除。
+
+[gEasyChatGroupName_Trainer] 6df205ccba width=72
+训练家
+
+[gEasyChatGroupName_Status] 7168833cc8 width=72
+状态
+
+[gEasyChatGroupName_Battle] ce9e1aaf32 width=72
+对战
+
+[gEasyChatGroupName_Greetings] e2c3787421 width=72
+问候
+
+[gEasyChatGroupName_People] 04c1b69737 width=72
+人物
+
+[gEasyChatGroupName_Voices] 36ea3bfd03 width=72
+声音
+
+[gEasyChatGroupName_Speech] 4ab47d93a1 width=72
+话语
+
+[gEasyChatGroupName_Endings] 73c16912b6 width=72
+结尾
+
+[gEasyChatGroupName_Feelings] d4de2fae6d width=72
+感情
+
+[gEasyChatGroupName_Conditions] c8ae8eb068 width=72
+状况
+
+[gEasyChatGroupName_Actions] bbb86bcb94 width=72
+行动
+
+[gEasyChatGroupName_Lifestyle] 3ec595e8e6 width=72
+生活方式
+
+[gEasyChatGroupName_Hobbies] fe0561fe64 width=72
+兴趣
+
+[gEasyChatGroupName_Time] 64269f9bd2 width=72
+游戏时间
+
+[gEasyChatGroupName_Misc] 367b0006c4 width=72
+其他
+
+[gEasyChatGroupName_Adjectives] 0415474144 width=72
+形容词
+
+[gEasyChatGroupName_Events] c5f548a22c width=72
+事件
+
+[gEasyChatGroupName_Move1] cd50cefcee width=72
+招式1
+
+[gEasyChatGroupName_Move2] f5450e0c29 width=72
+招式2
+
+[gEasyChatGroupName_TrendySaying] d0026a5b0f width=72
+流行语
+
+[gText_DelAll] 02edf59c87 width=56
+全部删除
+
+[gText_Cancel5] 1507c40f04
+取消
+
+[gText_Quiz] c3e61f52b9
+问题
+
+[gText_Answer] 64b080ec54
+答案
+
+[gText_ExpandedPlaceholder_Emerald] 55973449f3 width=120
+绿宝石
+
+[gText_Item] e849c5f964 width=120
+道具
+
+[gText_Mail] 0d8e8b084c width=120
+邮件
+
+[gText_Take] 06614e39f2 width=120
+取出
+
+[gText_Store] a022ae64c8 width=120
+存入
+
+[gText_Shift] 149b8de2b0 width=120
+切换
+
+[gText_SendOut] 64d10dc53e width=120
+派出
+
+[gText_Switch2] b02cbd93fe width=120
+替换
+
+[gText_Summary5] 1450844d24 width=120
+概要
+
+[gText_Enter] 54febf3139 width=120
+参赛
+
+[gText_NoEntry] b95a32a286 width=120
+未参赛
+
+[gText_Take2] 06614e39f2 width=120
+取出
+
+[gText_Read2] 0a3768425d width=120
+阅读
+
+[gText_Trade4] 91e044d0ff width=120
+交换
+
+[gText_ChoosePokemon] ba9981c402 width=160
+选择宝可梦。
+
+[gText_MoveToWhere] cf1c7b7156 width=160
+要移动到哪里？
+
+[gText_TeachWhichPokemon] f398afea9f width=160
+要教给哪只宝可梦？
+
+[gText_UseOnWhichPokemon] 8018485ca3 width=160
+要对哪只宝可梦使用？
+
+[gText_GiveToWhichPokemon] c8a226d0b1 width=160
+要交给哪只宝可梦？
+
+[gText_DoWhatWithPokemon] a4b41457dc width=160
+要对这只{PKMN}做什么？
+
+[gText_NothingToCut] 97df7496e9 width=160
+没有可以砍的东西。
+
+[gText_CantSurfHere] 40b2da38f5 width=160
+这里不能冲浪。
+
+[gText_AlreadySurfing] c1ce5660ac width=160
+已经在冲浪了。
+
+[gText_CantUseHere] 0046ae2d89 width=160
+这里不能使用。
+
+[gText_RestoreWhichMove] e428a8083d width=160
+要恢复哪个招式？
+
+[gText_BoostPp] 453300917f width=160
+要提高哪个招式的PP？
+
+[gText_DoWhatWithItem] f0b2ef22da width=160
+要对道具做什么？
+
+[gText_NoPokemonForBattle] c192d9c14e width=160
+没有可以战斗的宝可梦！
+
+[gText_ChoosePokemon2] ba9981c402 width=160
+选择宝可梦。
+
+[gText_NotEnoughHp] 2667a0f571 width=160
+HP不够……
+
+[gText_PokemonAreNeeded] b8eaec4ccb width=179
+需要{STR_VAR_1}只宝可梦。
+
+[gText_PokemonCantBeSame] 48ff3ea0ae width=160
+不能选择相同的宝可梦。
+
+[gText_NoIdenticalHoldItems] 6bd8ccc50c width=160
+不能携带相同的道具。
+
+[gText_CurrentIsTooFast] d77570c990 width=160
+水流太急了！
+
+[gText_DoWhatWithMail] a62ffe766f width=160
+要对邮件做什么？
+
+[gText_ChoosePokemonCancel] 6d5889975c width=160
+请选择宝可梦或取消。
+
+[gText_ChoosePokemonConfirm] 62f90e196f width=160
+选择宝可梦并确定。
+
+[gText_EnjoyCycling] d2edde0840 width=160
+尽情享受骑行吧！
+
+[gText_InUseAlready_PM] cf44934928 width=160
+这个已经有人在用了。
+
+[gText_AlreadyHoldingOne] 49025ab78e width=168
+{STR_VAR_1}已经持有\n一个{STR_VAR_2}了。
+
+[gText_NoUse] ed27f728fe width=160
+没有效果。
+
+[gText_Able] fee3999bd9 width=120
+可学
+
+[gText_First_PM] 2f20f7ce5f width=120
+第1个
+
+[gText_Second_PM] 739c9e403a width=120
+第2个
+
+[gText_Third_PM] a50aba57a0 width=120
+第3个
+
+[gText_Able2] fee3999bd9 width=120
+可学
+
+[gText_NotAble] 454e3f875d width=120
+不可学
+
+[gText_Able3] 06e0dbc687 width=120
+可学！
+
+[gText_NotAble2] 97c7186b88 width=120
+不可学！
+
+[gText_Learned] 18745fb931 width=120
+已学会
+
+[gText_Have] 3eeb2596cd width=120
+拥有
+
+[gText_DontHave] af28641b01 width=120
+未拥有
+
+[gText_Fourth] a778f3156e width=120
+第4个
+
+[gText_OtherTrainersPkmnCantBeTraded] f9d624b708 width=208
+对方训练家的宝可梦\n现在不能交换。
+
+[gText_OtherTrainerCantAcceptPkmn] 6c787b0003 width=208
+对方训练家现在\n不能接受那只宝可梦。
+
+[gText_CantTradeWithTrainer] 7629b5b1f8 width=208
+现在不能和那位\n训练家交换。
+
+[gText_NotPkmnOtherTrainerWants] 221c738b0e width=208
+那不是对方训练家\n想要的宝可梦。
+
+[gText_ThatIsntAnEgg] a7096539e1 width=208
+那不是蛋。
+
+[gText_Petalburg] bbb72d352a width=120
+橙华市
+
+[gText_Slateport] 5b45fe52b6 width=120
+凯那市
+
+[gText_Dewford] 764ce695c1 width=120
+武斗镇
+
+[gText_Enter2] 54febf3139 width=120
+参赛
+
+[gText_Info2] 9c9cf99982 width=120
+信息
+
+[gText_WhatsAContest] ea1d801db5 width=120
+什么是华丽大赛？
+
+[gText_TypesOfContests] 4e3c026e9e width=120
+华丽大赛的种类
+
+[gText_Ranks] 00926d0eca width=120
+级别
+
+[gText_CoolnessContest] 0496f8ef18 width=120
+帅气大赛
+
+[gText_BeautyContest] 5549cf9c36 width=120
+美丽大赛
+
+[gText_CutenessContest] c0258eb5ae width=120
+可爱大赛
+
+[gText_SmartnessContest] cac77fc5b8 width=120
+聪明大赛
+
+[gText_ToughnessContest] b4c313666d width=120
+强壮大赛
+
+[gText_Decoration2] 9cb976dd2f width=120
+装饰
+
+[gText_PackUp] f168e2d68a width=120
+收拾
+
+[gText_Registry] b14e18379b width=120
+登记
+
+[gText_Information] b8ff98db93 width=120
+信息
+
+[gText_Mach] ab604b250b width=120
+马赫
+
+[gText_Acro] 33a6e719e2 width=120
+技巧
+
+[gText_Psn] 6facc3332c width=120
+毒
+
+[gText_Par] e7df76d7a9 width=120
+麻
+
+[gText_Slp] d66ea66b50 width=120
+眠
+
+[gText_Brn] 7ee447790d width=120
+烧
+
+[gText_Frz] d8e9996159 width=120
+冻
+
+[gText_SawIt] 8961aabf8e width=120
+已见过
+
+[gText_NotYet] 8de95fd5b4 width=120
+未见过
+
+[gText_SingleBattle] a851771634 width=120
+单打对战
+
+[gText_DoubleBattle] 6e4774eec6 width=120
+双打对战
+
+[gText_MultiBattle] acbae79ba5 width=120
+多人对战
+
+[gText_Challenge] e9166b5b8a width=120
+挑战
+
+[gText_Info3] 9c9cf99982 width=120
+信息
+
+[gText_FreshWaterAndPrice] 001285dc44 width=120
+美味水{CLEAR_TO 0x48}¥200
+
+[gText_SodaPopAndPrice] 3c9c765194 width=120
+汽水{CLEAR_TO 0x48}¥300
+
+[gText_LemonadeAndPrice] a882260c4b width=120
+柠檬水{CLEAR_TO 0x48}¥350
+
+[gText_HowToRide] dfe778597a width=120
+骑行方法
+
+[gText_HowToTurn] 5a32e54e1f width=120
+转向方法
+
+[gText_SandySlopes] 11bd39e6c5 width=120
+沙坡
+
+[gText_Wheelies] c9ca21f537 width=120
+翘头
+
+[gText_BunnyHops] b151df4e86 width=120
+兔跳
+
+[gText_Jump] bb0d79b578 width=120
+跳起
+
+[gText_Satisfied] 154e46efcd width=120
+满意
+
+[gText_Dissatisfied] eac7a00ff7 width=120
+不满意
+
+[gText_Excellent2] 1aafbf548b width=120
+非常棒
+
+[gText_NotSoGood] 4b1821a11b width=120
+不太好
+
+[gText_Right] 954daa8b00 width=120
+右
+
+[gText_Left] 8ae1c34bd3 width=120
+左
+
+[gText_Normal] 21b3708ac8 width=120
+一般
+
+[gText_Super] 5004e32432 width=120
+超级
+
+[gText_Hyper] 98cfefccd4 width=120
+高级
+
+[gText_Master] 74ffc874ad width=120
+大师
+
+[gText_Cool2] 2991fd24ef width=120
+帅气
+
+[gText_Beauty2] bed48404f8 width=120
+美丽
+
+[gText_Cute2] 4b766bb69f width=120
+可爱
+
+[gText_Smart2] a4969f2088 width=120
+聪明
+
+[gText_Tough2] 1c4ae12ec4 width=120
+强壮
+
+[gText_Items] a5ef8f60cf width=120
+道具
+
+[gText_Key_Items] 0a6c54eddf width=120
+重要道具
+
+[gText_Poke_Balls] 45a1d46176 width=120
+精灵球
+
+[gText_TMs_Hms] a23cbc63df width=120
+招式学习器
+
+[gText_Berries2] fba348a585 width=120
+树果
+
+[gText_Opponent] 9749741ff0 width=120
+对手
+
+[gText_Tourney_Tree] 1d01eb2045 width=120
+对战树状图
+
+[gText_ReadyToStart] 3a2d035415 width=120
+准备开始
+
+[gText_NormalRank] 2e00ec3a78 width=120
+普通级别
+
+[gText_SuperRank] 61ce6c63c1 width=120
+超级级别
+
+[gText_HyperRank] 1d2de54f47 width=120
+高级级别
+
+[gText_MasterRank] 2a580e245e width=120
+大师级别
+
+[gText_Single2] 36fb236688 width=120
+单打
+
+[gText_Double2] 097274c5c7 width=120
+双打
+
+[gText_Multi] 73cadb41b4 width=120
+多人
+
+[gText_MultiLink] df3e91b734 width=120
+多人连线
+
+[gText_BattleBag] f701028b39 width=120
+对战背包
+
+[gText_HeldItem] e5f02d19c1 width=120
+持有道具
+
+[gText_LinkContest] 7b66c261c7 width=120
+连线大赛
+
+[gText_5BP] 65f4e63d52 width=120
+  5BP
+
+[gText_10BP] 722f2f9c6c width=120
+10BP
+
+[gText_15BP] 655917d575 width=120
+15BP
+
+[gText_RedTent] 1bc9a41979 width=120
+红色帐篷
+
+[gText_BlueTent] 5112184eea width=120
+蓝色帐篷
+
+[gText_ClawFossil] e15d0df7b0 width=120
+爪之化石
+
+[gText_RootFossil] 6c944b05fb width=120
+根之化石
+
+[gText_IllBattleNow] 957ac0833f width=120
+现在开始对战！
+
+[gText_IWon] 5df02f95a3 width=120
+我赢了！
+
+[gText_ILost] 23515c82df width=120
+我输了！
+
+[gText_IWontTell] 570c25ccb4 width=120
+不告诉你。
+
+[gText_TradeCenter] 66cb62425b width=120
+交换中心
+
+[gText_Colosseum] c2df12bd72 width=120
+竞技场
+
+[gText_RecordCorner] 64afe93a82 width=120
+记录角
+
+[gText_BerryCrush3] 8d9e34e09d width=120
+树果粉碎
+
+[gText_DodrioBerryPicking] 48026adc77 width=120
+嘟嘟利采果
+
+[gText_BecomeLeader] 9b7ea7add4 width=120
+成为领队
+
+[gText_JoinGroup] 5536418619 width=120
+加入队伍
+
+[gText_TwoStyles] 822c092ff9 width=120
+两种风格
+
+[gText_Lv50_3] 13f0a8a25c width=120
+50级
+
+[gText_OpenLevel2] 32c7557ca3 width=120
+自由等级
+
+[gText_MonTypeAndNo] 91f42b057b width=120
+{PKMN}的属性与编号
+
+[gText_HoldItems] 4244f7bc48 width=120
+持有道具
+
+[gText_Symbols2] fab167e9c6 width=120
+记号
+
+[gText_Record3] 31355a2868 width=120
+记录
+
+[gText_BattlePts] 7d69f0f930 width=120
+对战点数
+
+[gText_TowerInfo] 3488626287 width=120
+塔内信息
+
+[gText_BattleMon] bdb950e5dd width=120
+对战{PKMN}
+
+[gText_BattleSalon] 67576aa017 width=120
+对战沙龙
+
+[gText_MultiLink2] df3e91b734 width=120
+多人连线
+
+[gText_BattleRules] 65abe0a664 width=120
+对战规则
+
+[gText_JudgeMind] dc4e3e0446 width=120
+评审：心智
+
+[gText_JudgeSkill] b721f0f9fe width=120
+评审：技巧
+
+[gText_JudgeBody] c226a7df8d width=120
+评审：身体
+
+[gText_Matchup] ac535b81dd width=120
+对战组合
+
+[gText_TourneyTree] 1d01eb2045 width=120
+对战树状图
+
+[gText_DoubleKO] 3e298cae58 width=120
+同时倒下
+
+[gText_BasicRules] dd66af15b2 width=120
+基本规则
+
+[gText_SwapPartners] e4db167cb5 width=120
+交换：伙伴
+
+[gText_SwapNumber] 35a6706c52 width=120
+交换：数量
+
+[gText_SwapNotes] b30f439c57 width=120
+交换：备注
+
+[gText_OpenLevel3] 32c7557ca3 width=120
+自由等级
+
+[gText_PyramidPokemon] c76947f6d2 width=120
+金字塔：宝可梦
+
+[gText_PyramidTrainers] 4c223050ab width=120
+金字塔：训练家
+
+[gText_PyramidMaze] 28eb1a1326 width=120
+金字塔：迷宫
+
+[gText_BattleBag2] f701028b39 width=120
+对战背包
+
+[gText_PokenavAndBag] c5f7b16f30 width=120
+领航员与背包
+
+[gText_HeldItems] b081382a4d width=120
+持有道具
+
+[gText_PokemonOrder] 037ec3b5f9 width=120
+宝可梦的顺序
+
+[gText_BattlePokemon] fc2e01bafe width=120
+对战宝可梦
+
+[gText_GoOn] d2e5a765ac width=120
+继续
+
+[gText_Record2] 31355a2868 width=120
+记录
+
+[gText_Rest] cbaaa18133 width=120
+睡觉
+
+[gText_Retire] 0e25d55e0a width=120
+撤退
+
+[gText_LilycoveCity] fb61d4cde1 width=120
+水静市
+
+[gText_CaveOfOrigin] e8bcd346b2 width=120
+起源洞窟
+
+[gText_MtPyre] a7894f88c0 width=120
+送神山
+
+[gText_SkyPillar] 23b9e5dd45 width=120
+天空之柱
+
+[gText_DontRemember] cbe88c2ff2 width=120
+不记得了
+
+[gText_Ok] d9e172ae23 width=120
+好！
+
+[gText_Red] bb4e68e797 width=120
+红色
+
+[gText_Blue] c4f8490d87 width=120
+蓝色
+
+[gText_ContestLady_Coolness] 10fd644b5a width=120
+帅气
+
+[gText_ContestLady_Beauty] 874f5e379b width=120
+美丽
+
+[gText_ContestLady_Cuteness] 41b7dd4c84 width=120
+可爱
+
+[gText_ContestLady_Smartness] dbee94d60b width=120
+聪明
+
+[gText_ContestLady_Toughness] ef532ea6ec width=120
+强壮
+
+[gText_FavorLady_Slippery] b91b61fb06 width=120
+滑溜
+
+[gText_FavorLady_Roundish] bd49c331e8 width=120
+圆润
+
+[gText_FavorLady_Whamish] 4f77acfa1d width=120
+有冲击力
+
+[gText_FavorLady_Shiny] 0d48364405 width=120
+闪亮
+
+[gText_FavorLady_Sticky] 3e0fd166d4 width=120
+黏糊
+
+[gText_FavorLady_Pointy] 546b9719ff width=120
+尖利
+
+[gText_Hoenn] d53c3ebf40 width=120
+丰缘
+
+[gText_DexHoenn] d53c3ebf40 width=120
+丰缘
+
+[gText_BlueFlute2] f846f4bd34 width=120
+蓝色笛子
+
+[gText_YellowFlute2] e7455c6875 width=120
+黄色笛子
+
+[gText_RedFlute2] dc2ff90d20 width=120
+红色笛子
+
+[gText_WhiteFlute2] 96801c2c4d width=120
+白色笛子
+
+[gText_BlackFlute2] 7b34ba411f width=120
+黑色笛子
+
+[gText_GlassChair] 2f42d72c84 width=120
+玻璃椅
+
+[gText_GlassDesk] 1859487916 width=120
+玻璃桌
+
+[gText_RedShard] fe252d6765 width=120
+红色碎片
+
+[gText_YellowShard] 94dd7dc831 width=120
+黄色碎片
+
+[gText_BlueShard] 41a8fda545 width=120
+蓝色碎片
+
+[gText_GreenShard] 0fd452bf8e width=120
+绿色碎片
+
+[gText_DeepSeaTooth] b81cb37ff3 width=120
+深海之牙
+
+[gText_DeepSeaScale] f7cc0d6769 width=120
+深海鳞片
+
+[gText_MoveRelearnerPP] 612082b4ed width=120
+PP/
+
+[gText_AboutE_Mode] 06ae98ae80 width=120
+关于E模式
+
+[gText_AboutG_Mode] a3151d3531 width=120
+关于G模式
+
+[gText_E_Mode] 07567ce9e7 width=120
+E模式
+
+[gText_G_Mode] 46c32926e0 width=120
+G模式
+
+[gText_ExpandedPlaceholder_Sapphire] addbc6ca2a
+蓝宝石
+
+[gText_ExpandedPlaceholder_Ruby] a09b4dd641 width=60
+红宝石
+
+[gText_ExpandedPlaceholder_Aqua] 1eff4dcb23 width=60
+水舰队
+
+[gText_ExpandedPlaceholder_Magma] f857e4e195 width=60
+熔岩队
+
+[gText_ExpandedPlaceholder_Archie] d55cf8dde8
+水梧桐
+
+[gText_ExpandedPlaceholder_Maxie] 9101e2ba50 width=60
+赤焰松
+
+[gText_ExpandedPlaceholder_Kyogre] 771ebbd9d4
+盖欧卡
+
+[gText_ExpandedPlaceholder_Groudon] 6fa0e710bb
+固拉多
+
+[gText_ExpandedPlaceholder_Brendan] 175d79e21e
+祐树
+
+[gText_ExpandedPlaceholder_May] 18ae5317d4 width=60
+小遥
+
+[gText_Pokemon] 79892c9525
+宝可梦
+
+[gText_UpdatingSaveExternalData] 4e63b98a8b
+正在使用外部数据\n更新存档，请稍候。
+
+[gJPText_No1MSubCircuit] d4d4b773e2 width=120
+没有插入1M副基板！
+
+[gText_Player] 5055efde51
+玩家
+
+[gText_Pokedex] f1c591588f
+图鉴
+
+[gText_Badges] 0a93c8513e
+徽章
+
+[gText_AButton] 14d930be6a
+A键
+
+[gText_BButton] 24718db8c9
+B键
+
+[gText_RButton] a2c164547f
+R键
+
+[gText_LButton] cf22969000
+L键
+
+[gText_Start] 7196e7c29d width=60
+START键
+
+[gText_Select] a4942c26d0 width=60
+SELECT键
+
+[gText_ControlPad] 5e5034ad18
++ 十字键
+
+[gText_LButtonRButton] 483114ff19
+L键  R键
+
+[gText_Controls] c008f2c019
+操作说明
+
+[gText_PickOk] d139715d75 width=72
+{DPAD_UPDOWN}选择 {A_BUTTON}确定
+
+[gText_Next] 119780c651 width=48
+{A_BUTTON}下一步
+
+[gText_NextBack] 177c34dfe0 width=72
+{A_BUTTON}下一步 {B_BUTTON}返回
+
+[gText_DefaultNameStu] 29755d667f width=60
+斯图
+
+[gText_DefaultNameMilton] 1c2c314fd7
+米尔顿
+
+[gText_DefaultNameTom] 2aa6723708 width=60
+汤姆
+
+[gText_DefaultNameKenny] 6060bc4cd5
+肯尼
+
+[gText_DefaultNameReid] b2a1fbec56
+里德
+
+[gText_DefaultNameJude] f15c0c7ddf
+裘德
+
+[gText_DefaultNameJaxson] 0f06747705
+杰克森
+
+[gText_DefaultNameEaston] f1703c327b
+伊斯顿
+
+[gText_DefaultNameWalker] 26931966bd
+沃克
+
+[gText_DefaultNameTeru] 1d16978bcf
+特鲁
+
+[gText_DefaultNameJohnny] 85581bab61
+约翰尼
+
+[gText_DefaultNameBrett] 236c0d67d3 width=60
+布雷特
+
+[gText_DefaultNameSeth] 31fce98328
+塞斯
+
+[gText_DefaultNameTerry] 5b2132f9f6
+特里
+
+[gText_DefaultNameCasey] c005fc7bb1
+凯西
+
+[gText_DefaultNameDarren] d3c9192915
+达伦
+
+[gText_DefaultNameLandon] ce0e5922c3
+兰登
+
+[gText_DefaultNameCollin] a1a2406f9b
+科林
+
+[gText_DefaultNameStanley] 10aa6767b7
+斯坦利
+
+[gText_DefaultNameQuincy] 05ece5d3f9
+昆西
+
+[gText_DefaultNameKimmy] 64124b2396
+金米
+
+[gText_DefaultNameTiara] 9c7017a8a0 width=60
+蒂亚拉
+
+[gText_DefaultNameBella] 674b65cea0
+贝拉
+
+[gText_DefaultNameJayla] 2ca6381304
+杰拉
+
+[gText_DefaultNameAllie] 485e217911
+艾莉
+
+[gText_DefaultNameLianna] d5cb48a630
+莉安娜
+
+[gText_DefaultNameSara] 9f21d5ad1f
+莎拉
+
+[gText_DefaultNameMonica] 8314db4837
+莫妮卡
+
+[gText_DefaultNameCamila] 786dbd879b
+卡米拉
+
+[gText_DefaultNameAubree] 5cdefd419b
+奥布里
+
+[gText_DefaultNameRuthie] f615343e52
+露蒂
+
+[gText_DefaultNameHazel] 5f4fe007cd width=60
+海泽尔
+
+[gText_DefaultNameNadine] f88d482dbb
+娜丁
+
+[gText_DefaultNameTanja] 6a9f5b693d
+坦娅
+
+[gText_DefaultNameYasmin] 82bb269c33
+雅丝敏
+
+[gText_DefaultNameNicola] a823b9338e
+尼古拉
+
+[gText_DefaultNameLillie] 3caa6434ea
+莉莉
+
+[gText_DefaultNameTerra] 7d8bc35061
+泰拉
+
+[gText_DefaultNameLucy] f1eb7d1587
+露西
+
+[gText_DefaultNameHalie] 4acba5c658
+海莉
+
+[gText_5MarksPokemon] fffd020101
+?????宝可梦
+
+[gText_DexSearchAlphaSTU] 29755d667f
+STU
+
+[gText_HOFDexRating] f5a0b56f4c
+见过的宝可梦：{STR_VAR_1}！\n拥有的宝可梦：{STR_VAR_2}！\p小田卷博士的图鉴评价！\p小田卷博士：让我看看……\p
+
+[gText_HOFDexSaving] 30607f964d
+正在保存……\n请不要关闭电源。
+
+[gText_IdNumberSlash] dd58780e5d
+IDNo./
+
+[gText_Pokemon4] 79892c9525
+宝可梦
+
+[gText_Cancel7] 1507c40f04
+取消
+
+[gText_ThreeMarks] 2d86c2a659
+???
+
+[gText_FiveMarks] 8b71973e83
+?????
+
+[gText_Berry2] a49b15a8bf
+ 树果
+
+[gText_Var1DotVar2] 99fc151bf3 width=168
+{STR_VAR_1}.{STR_VAR_2}cm
+
+[gText_Tasty] 50ef2cccbc
+美味
+
+[gText_Feel] fca272339c
+口感
+
+[gText_Moves] 0790bd2602
+招式
+
+[gText_PkmnRegainhedHealth] c0fd54fda0
+{STR_VAR_1}恢复了健康。{PAUSE_UNTIL_PRESS}
+
+[gText_TeachWhichPokemon2] f398afea9f
+要教给哪只宝可梦？
+
+[gJPText_AreYouSureYouWantToSpinTradeMon] dc3e2a30a8
+{STR_VAR_1}要送去\n旋转交换，可以吗？
+
+[gText_Events] c5f548a22c
+事件
+
+[gText_MustBePlacedOnDesk] ead3169154
+不能摆在这里。\n必须放在桌子之类的地方。
+
+[gText_Tristan] df89d481a3 width=60
+特里斯坦
+
+[gText_Philip] 64cd1b1c20
+菲利普
+
+[gText_Dennis] 3302d642b3
+丹尼斯
+
+[gText_Roberto] 9be744c374
+罗贝托
+
+[gText_Wallace] 4349cc5238
+米可利
+
+[gText_Steven] 07d5ba1a18
+大吾
+
+[gText_Brawly] d54f05fe22
+藤树
+
+[gText_Winona] 27a01fdaa7
+娜琪
+
+[gText_Phoebe] 24ad57f120
+芙蓉
+
+[gText_Glacia] 34fde6e635
+小枫
+
+[gText_Littleroot] ee4061a1ce
+未白镇
+
+[gText_Lilycove] e28345f86e
+水静市
+
+[gText_Judging] d746165bae
+评审
+
+[gText_Count] e2bf90245c
+数量
+
+[gText_Toxic] 6edf872979
+剧毒
+
+[gText_Ok3] 9ce3bd4224 width=32
+确定
+
+[gText_Quit] 5860c84587
+离开
+
+[gText_Info4] 9c9cf99982
+信息
+
+[gText_MrBriney] 41939c625f width=72
+布里尼先生
+
+[gText_TreeckoDollAndPrice] c0028eb260
+木守宫玩偶 1,000代币
+
+[gText_TorchicDollAndPrice] c0864d0ea0
+火稚鸡玩偶 1,000代币
+
+[gText_MudkipDollAndPrice] 210bcb92e9
+水跃鱼玩偶   1,000代币
+
+[gText_50CoinsAndPrice] 9fcb239107
+  50代币    ¥1,000
+
+[gText_500CoinsAndPrice] 900471c0b7
+500代币  ¥10,000
+
+[gText_TM32AndPrice] 1e93f0651d
+TM32{CLEAR_TO 0x48}1,500代币
+
+[gText_TM29AndPrice] 4e9ad321ce
+TM29{CLEAR_TO 0x48}3,500代币
+
+[gText_TM35AndPrice] ac21ad728c
+TM35{CLEAR_TO 0x48}4,000代币
+
+[gText_TM24AndPrice] d33d3bd1f0
+TM24{CLEAR_TO 0x48}4,000代币
+
+[gText_TM13AndPrice] 67468371dd
+TM13{CLEAR_TO 0x48}4,000代币
+
+[gText_MenuOptionPokedex] f1c591588f
+图鉴
+
+[gText_MenuOptionPokemon] 79892c9525
+宝可梦
+
+[gText_MenuOptionPokenav] 099ac0c66b
+领航员
+
+[gText_PokemonJump] 7f695a7d9a
+宝可梦跳绳
+
+[gText_WhatWouldYouLikeToDo] 7b52603bb2
+要做什么？
+
+[gText_NoTrainersRegistered] a172a4992a
+没有登录任何训练家。
+
+[gText_Detail] 8bcfb951a5
+详情
+
+[gText_Call2] 1b3cb48469
+呼叫
+
+[gText_UnusedExit] bb1b38004d
+退出
+
+[gText_CantCallOpponentHere] 2c3a043ed2
+这里无法呼叫对手。
+
+[gText_Ribbons] b2f7afacb5
+奖章
+
+[gText_WithFourPhrases] 1ec965e01c
+用4个短语，
+
+[gText_TheMailSalutation] c04012e1ee
+邮件称呼
+
+[gText_TheQuizColon] 8db5a89235
+测验：
+
+[gText_QuitEditing2] fea09776b1 width=96
+要结束编辑吗？
+
+[gText_EditedTextWillNotBeSaved] d72fbb4287
+编辑的内容将不会保存。
+
+[gText_IsThatOkay] a94f234205
+可以吗？
+
+[gText_PleaseEnterPhraseOrWord] 18d919d5e5
+请输入词语或短句。
+
+[gText_EntireTextCantBeDeleted] a81e1a9aca
+不能把内容全部删除。
+
+[gText_ThatsTrendyAlready] 9c17ae76cf
+这已经很流行了！
+
+[gText_QuitGivingInfo] c0fe0da7c5
+结束填写信息吗？
+
+[gText_StopGivingPkmnMail2] 365dacb4a3
+要停止让宝可梦携带邮件吗？
+
+[gText_CreateAQuiz2] e8ed502ef0
+出个问题！
+
+[gText_SetTheAnswer] fe661c5eaa
+设定答案！
+
+[gText_CancelSelection] f154f81c74
+取消选择吗？
+
+[gJPText_WhatIsTheQuizAnswer] 1a07b71efd width=96
+猜谜的答案是？
+
+[gText_Marco] b48cbc686a width=60
+马尔科
+
+[gText_TrainerCardPokedex] f1c591588f
+图鉴
+
+[gText_Points] 027f4971dd
+ 分
+
+[gJPText_BattlePoints] 806a4b74d5 width=60
+游戏点数
+
+[gText_Facility] b25ab80793
+{STR_VAR_1}
+
+[gText_Others] dee9889ad6
+其他
+
+[gJPText_PlayersXPokemon] 9a407ceb25 width=144
+{DYNAMIC 0}的第{DYNAMIC 1}只：
+
+[gJPText_PlayersXPokmonDoesNotExist] 2f3df73c11
+{DYNAMIC 0}没有第{DYNAMIC 1}只
+
+[gText_Pokemon2] 79892c9525
+宝可梦
+
+[gText_MatchCallBrendan_Strategy] 95582f7bf2
+用知识来对战！
+
+[gText_MatchCallBrendan_Pokemon] b18362f739
+我会用各种各样的宝可梦。
+
+[gText_MatchCallBrendan_Intro1] b45145dbb1
+我要成为比我爸爸
+
+[gText_MatchCallBrendan_Intro2] 6204e56c62
+更厉害的宝可梦博士！
+
+[gText_MatchCallMay_Strategy] d82f334794
+我不太擅长对战。
+
+[gText_MatchCallMay_Pokemon] 3e912afa41
+什么宝可梦都可以！
+
+[gText_MatchCallMay_Intro1] 7160fe9faf
+我和我的宝可梦
+
+[gText_MatchCallMay_Intro2] ce069824e6
+帮爸爸做研究。
+
+[gText_StrVar1] b25ab80793
+{STR_VAR_1}
+
+[gText_UnusedCancel] 1507c40f04
+取消
+
+[gText_ContinueMenuPokedex] f1c591588f
+图鉴
+
+[gText_1Colon] cab9f3c712
+1:
+
+[gText_2Colon] ec416b7f4d
+2:
+
+[gText_3Colon] 9831625a9e
+3:
+
+[gText_4Colon] dba0821caf
+4:
+
+[gText_5Colon] 2c608f575c
+5:
+
+[gText_Pokemon3] b305a51567
+宝可梦
+
+[gJPText_MysteryGift] aa307864e6
+神秘礼物
+
+[gJPText_ReceiveMysteryGiftWithEReader] 37be5c7e33
+用卡片e读取器{PLUS}\n读取神秘礼物
+
+[gJPText_SelectConnectFromEReaderMenu] 45636d6574 width=160
+从卡片e读取器{PLUS}的菜单里\n选择“通信”
+
+[gJPText_SelectConnectWithGBA] 4a806b3655 width=160
+请选择\n“与游戏男孩前进通信”
+
+[gJPText_SelectConnectAndPressA] 773fdb01bd width=180
+请选择卡片e读取器{PLUS}的“通信”，\n然后按A键
+
+[gJPText_LinkIsIncorrect] 6241a1798c
+连接不正确
+
+[gJPText_CardReadingHasBeenHalted] dc09581ea6
+已中止\n读取卡片
+
+[gJPText_UnableConnectWithEReader] 1e9903e551 width=160
+无法与卡片e读取器{PLUS}\n通信
+
+[gJPText_Connecting] 7d8da3aa72
+正在通信
+
+[gJPText_ConnectionErrorCheckLink] 4005aa8fdb
+通信错误\n请检查连接
+
+[gJPText_ConnectionErrorTryAgain] ed70aaf806
+通信错误\n请从头重新操作
+
+[gJPText_AllowEReaderToLoadCard] afd1d19522 width=160
+请让卡片e读取器{PLUS}\n读取卡片
+
+[gJPText_ConnectionComplete] 70560c13b2
+通信结束！
+
+[gJPText_NewTrainerHasComeToHoenn] 328f7ba782
+新的训练家\n来到了丰缘！
+
+[gJPText_PleaseWaitAMoment] eca1e758c7
+请稍等
+
+[gJPText_WriteErrorUnableToSaveData] cc7adc38ab
+写入错误\n数据保存失败
+
+[gText_SoundMono] af3edb72af width=48
+{COLOR GREEN}{SHADOW LIGHT_GREEN}单声道
+
+[gText_FrameTypeNumber] 4b4f546bcf
+{COLOR GREEN}{SHADOW LIGHT_GREEN}
+
+[gText_ButtonTypeLR] 9ae786f2c3
+{COLOR GREEN}{SHADOW LIGHT_GREEN}LR
+
+[gText_ButtonTypeLEqualsA] 2b230e6ce5
+{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A
+
+[gText_Days] f6bb0f468a
+天
+
+[gText_TimeColon2] 179578fe1b width=48
+时间：
+
+[gText_GameTime] 53c00dd5cc
+游戏时间
+
+[gText_RTCTime] 2b6dfb93c7 width=96
+实时时钟时间
+
+[gText_UpdatedTime] 980471ac02
+更新时间
+
+[gText_MenuPokedex] f1c591588f
+图鉴
+
+[gText_MenuPokemon] 79892c9525
+宝可梦
+
+[gText_MenuPokenav] 099ac0c66b
+领航员
+
+[gJPText_Player] 197f0ff2be width=36
+玩家
+
+[gJPText_Sama] 5917b35081 width=36
+大人
+
+[gEasyChatGroupName_Pokemon] 79892c9525
+宝可梦
+
+[gEasyChatGroupName_Pokemon2] 2c795ded83
+宝可梦2
+
+[gText_ThreeQuestionMarks] 2d86c2a659
+???
+
+[gText_ContestLady_Handsome] 2831639eb9
+帅哥
+
+[gText_ContestLady_Vinny] 106a1c63db
+维尼
+
+[gText_ContestLady_Moreme] ea419067e3
+莫尔梅
+
+[gText_ContestLady_Ironhard] 58a1e487b8
+铁硬汉
+
+[gText_ContestLady_Muscle] 8920636089
+肌肉
+
+[gText_Swap2] 04841d4fdb
+交换
+
+[gText_Accept] 514158e803
+接受
+
+[gText_SavingPokedex] f1c591588f
+图鉴
+
+[gText_F700Players] d9e0fad6b8
+{DYNAMIC 0}人
+
+[gText_F701Players] 25854d60ce
+{DYNAMIC 1}人
+
+[gText_F702Players] 4edf72446d
+{DYNAMIC 2}人
+
+[gText_F703Players] b639ceada5
+{DYNAMIC 3}人
+
+[gText_CommunicationStandbyBButtonCancel] f89e780d36
+等待通信……\nB键：取消
+
+[gText_MoveRelearnedPkmnDidNotLearnMove] 2c47678922
+{STR_VAR_1}没有学会\n招式{STR_VAR_2}。
+
+[gText_MoveRelearnerType] 23b582f48e
+属性/
+
+[gText_Kira] fd63c9240b
+基拉
+
+[gText_Amy] 711dcee7ed width=60
+艾米
+
+[gText_John] 1cdcba5800
+约翰
+
+[gText_Roy] f5acd0c696 width=60
+罗伊
+
+[gText_Gabby] e58a9c1f98
+加比
+
+[gText_Anna] 7a914bfa4a
+安娜
+
+[gText_StevenMatchCallName] 07d5ba1a18
+大吾
+
+[gText_ScottMatchCallName] 7634fdc80a width=60
+斯科特
+
+[gText_NoWeather] a463a1c404
+无天气
+
+[gText_Sunny] 4813956f13
+晴天
+
+[gText_Sunny2] 116d374c91
+大晴天
+
+[gText_Rain] 18de44357e
+下雨
+
+[gText_Snow] 4bbd1caa53
+雪原
+
+[gText_Lightning] c57b11c144
+雷雨
+
+[gText_Fog] e1ef0ff902
+雾
+
+[gText_VolcanoAsh] 80696299b3
+火山灰
+
+[gText_Sandstorm] eea1dc9b32
+沙暴
+
+[gText_Fog2] a0ebb8d8ad
+浓雾
+
+[gText_Seafloor] 79ab1e4e59
+海底
+
+[gText_Cloudy] c4b5ee94b9
+多云
+
+[gText_Sunny3] 61c3e9f41e width=60
+强烈日照
+
+[gText_HeavyRain] 0776d60505
+暴雨
+
+[gText_Seafloor2] 2a25754987
+海底
+
+[gText_Ok2] 9ce3bd4224 width=32
+确定
+
+[gText_Berry] 72a331bd69
+果
+
+[gText_Berries] fba348a585
+果

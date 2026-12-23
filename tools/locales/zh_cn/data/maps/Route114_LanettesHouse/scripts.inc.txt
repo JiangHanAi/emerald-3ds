@@ -1,0 +1,20 @@
+[Route114_LanettesHouse_Text_EverythingClutteredKeepThis] 3e09114e39
+兰奈特：哦！{PLAYER}{KUN}！\p抱歉这里这么乱……\n我一钻进研究，\l就会变成这样……\p真不好意思……请替我\n保密，这个给你。$
+
+[Route114_LanettesHouse_Text_OrganizeYourBoxes] ec93e03d5c
+要我给点关于我的宝可梦\n存储系统的建议吗？\p你应该整理你的盒子，\n好知道里面都有哪些宝可梦。$
+
+[Route114_LanettesHouse_Text_ResearchNotesPage1] edccd8d715
+这是兰奈特的研究笔记。\n上面有关于盒子的信息。\p每个盒子设计成可容纳30只宝可梦。\p每位训练家应能在电脑系统上\n存储420只宝可梦。\p要继续读吗？$
+
+[Route114_LanettesHouse_Text_ResearchNotesPage2] 32fc8153e3
+应该加入标记系统，\n让宝可梦更容易整理。\p每个盒子的名称和壁纸设计\n都可以更改，以取悦\l存放的宝可梦。\p要继续读吗？$
+
+[Route114_LanettesHouse_Text_ResearchNotesPage3] 0692326157
+存放宝可梦时，应该被送到\n上次查看过的盒子。\p如果那个盒子满了，收到的\n宝可梦就存进下一个盒子。\p换句话说，当查看某个盒子时，\n它就自动被选为\l宝可梦被送入的盒子。$
+
+[Route114_LanettesHouse_Text_ClosedTheNotebook] 7908141e32
+{PLAYER}合上了笔记本。$
+
+[Route114_LanettesHouse_Text_EmailFromBill] d5a0f67659
+电脑上有一封\n某人发来的邮件。\p………………\p“你的存储系统比我的\n更方便。\p“它有很多方便用户的功能，\n既有趣又实用。\p“我很自豪自己参与了\n它的开发。\p“希望你能继续\n研究存储系统。\p“来自正辉\n……………………”$

@@ -1,0 +1,8 @@
+[FortreeCity_House5_Text_TreeHousesAreGreat] dcebd71149
+茵郁市的树屋真棒！\p我觉得这是最适合和宝可梦\n一起生活的小镇。$
+
+[FortreeCity_House5_Text_AdaptedToNature] d9dc6e4ff4
+宝可梦和人类为了生存\n适应了自然。\p没有必要让自然去迎合\n我们想要的生活方式。$
+
+[FortreeCity_House5_Text_Zigzagoon] fc4ef47010
+蛇纹熊：布呼！$

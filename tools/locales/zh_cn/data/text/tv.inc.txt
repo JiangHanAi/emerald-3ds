@@ -1,0 +1,1202 @@
+[LilycoveCity_ContestLobby_Text_InterviewRequest] 1e7e26d92f
+哦，你好！你参加过宝可梦\n华丽大赛吧？\l从你的宝可梦一眼就能看出来。\p我是记者，正在写一篇\n关于宝可梦华丽大赛的报道。\p如果可以，能请你\n回答几个问题吗？$
+
+[LilycoveCity_ContestLobby_Text_DescribeContest] f269c1fedb
+哦，你愿意吗？\n谢谢。\p简单地说，你刚才参加的那场\n华丽大赛，你会怎么形容？$
+
+[LilycoveCity_ContestLobby_Text_WhatImageWhenYouHearX] 39a20bb693
+啊，原来如此。\n这是很有启发的评价。\p能让人很好地感受到\n那场比赛的样子。\p我还有一个问题。\p听到“{STR_VAR_2}”这个词，\n你脑海中会浮现什么画面？$
+
+[LilycoveCity_ContestLobby_Text_ThatsAllForInterview] 72e405572a
+我明白了！\p原来你是这样理解\n“{STR_VAR_2}”这个概念的啊。\p谢谢你！\n你给了我很好的灵感。\p我想我现在能写出一篇好的\n宝可梦华丽大赛报道了。\p说不定这篇报道还会上电视。\l敬请期待吧！$
+
+[LilycoveCity_ContestLobby_Text_PleaseDoShareStoryWithMe] 1a7094b611
+哦，那太可惜了……\p如果你遇到好的故事，\n请一定来告诉我。$
+
+[LilycoveCity_ContestLobby_Text_LookingForwardToNextContest] 1e87e41d1e
+我会期待你参加\n下一次宝可梦华丽大赛的。$
+
+[gTVBravoTrainerText00] c044523ffc
+耶！\n又到了精彩训练家时间！\p今天我们要介绍一只属于\n{STR_VAR_1}的宝可梦。\p这只宝可梦在{STR_VAR_2}类别中\n拥有{STR_VAR_3}级别。$
+
+[gTVBravoTrainerText01] 9aa6662ff2
+介绍{STR_VAR_1}的\n{STR_VAR_2}！\p{STR_VAR_2}这个昵称……\p连昵称都散发着\n“{STR_VAR_3}”的气息！$
+
+[gTVBravoTrainerText02] e5a1919a77
+总之，当训练家{STR_VAR_1}\n带这只宝可梦参加华丽大赛时，\l我们设法得到了几句\l关于这位可靠伙伴的感言。$
+
+[gTVBravoTrainerText03] e676e089b1
+赛后问起比赛情况时，{STR_VAR_1}\n咧嘴笑着高兴地回答：\l“{STR_VAR_2}！”\p当然，{STR_VAR_1}的宝可梦\n在那场比赛中排在{STR_VAR_3}位。\p我觉得这句话\n正适合现在的{STR_VAR_1}！$
+
+[gTVBravoTrainerText04] 9e6b9ff68f
+赛后问起比赛情况时，{STR_VAR_1}\n带着一丝苦涩回答：\l“{STR_VAR_2}。”\p当然，{STR_VAR_1}的宝可梦\n在那场比赛中排在{STR_VAR_3}位。\p{STR_VAR_1}的失望\n一听就明白！$
+
+[gTVBravoTrainerText05] 85bb96899f
+你也想知道{STR_VAR_1}心中的\n{STR_VAR_2}是什么样的吧？\p我们当然想知道！\n所以就问了！\p答案被完美地浓缩成一句：\n“{STR_VAR_3}！”\p这就是{STR_VAR_2}对\n{STR_VAR_1}的意义！$
+
+[gTVBravoTrainerText06] 6a9f7b0241
+{STR_VAR_1}的{STR_VAR_2}\n最后使用的招式，\l完全就是“{STR_VAR_3}”！$
+
+[gTVBravoTrainerText07] b890084b50
+太棒了，{STR_VAR_1}！\n太棒了，{STR_VAR_2}！\p希望我们还能看到\n{STR_VAR_1}攀登更高的高峰！\p时间到了！\n下次见！$
+
+[gTVBravoTrainerText08] 72523c7302
+介绍训练家的{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerLobby_Text_InterviewRequest] 5a74b1d00b
+你好！你就是刚刚\n对战的训练家吧？\p我正在各地收集\n对训练家的采访。\p能请你谈谈\n对战的感想吗？$
+
+[BattleFrontier_BattleTowerLobby_Text_HowDidBattleTowerTurnOut] eaa4692bd9
+你愿意吗？真的？\n谢谢！\l那么，呃……\p今天在对战塔\n结果怎么样？\p你对这场对战满意吗？\n还是不满意？$
+
+[BattleFrontier_BattleTowerLobby_Text_SorryWeDisturbedYou] 51b1aa9003
+哦……\n抱歉打扰你了。\p下次来对战塔的时候，\n请再接受我们的采访。$
+
+[BattleFrontier_BattleTowerLobby_Text_ObviousYouHadGreatBattle] ac92b24d20
+嗯，当然！\p你脸上那份掩饰不住的满足……\p很明显你打了一场精彩的对战。$
+
+[BattleFrontier_BattleTowerLobby_Text_DifficultToMakeBattleTurnOutAsPlanned] 4387ba2d1a
+哦，原来如此……\p不过，要让对战完全按计划发展，\n确实很难。$
+
+[BattleFrontier_BattleTowerLobby_Text_DescribeYourBattle] 2a02c1eb0a
+哦，哦，能再问一个问题吗？\p如果要用一句话来形容\n你对这场对战的感想，\l你会怎么说？$
+
+[BattleFrontier_BattleTowerLobby_Text_ThatsGreatLine] e96de921e6
+哦，那真是帅极了！\p真是句好话！\n希望你下次也表现出色。\p期待再见到你！$
+
+[BattleFrontier_BattleTowerLobby_Text_SilentType] e3ca94f7b1
+哦，原来如此……\p不过，沉默寡言的类型\n也很酷，对吧？\p希望下次也能有机会\n听你分享感想！$
+
+[BattleFrontier_BattleTowerLobby_Text_LookingForwardToNextBattle] 51fd16fb89
+我会期待你的\n下一场对战！$
+
+[BravoTrainerBattleTower_Text_Intro] 8171365abe
+耶！\n又到了精彩训练家时间！\p今天我们要介绍挑战\n对战塔的{STR_VAR_1}！\p为了这次挑战，{STR_VAR_1}派出了\n一只很厉害的{STR_VAR_2}。$
+
+[BravoTrainerBattleTower_Text_NewRecord] 6721c0726d
+这对搭档在{STR_VAR_1}比赛中\n创下了连胜{STR_VAR_2}场的新纪录！\l太棒了，训练家！$
+
+[BravoTrainerBattleTower_Text_Lost] 57a480e7cf
+这对搭档最终在第{STR_VAR_2}场\n败给了{STR_VAR_1}。\l很努力了，训练家！\p不过，挑战刚开始就遇到\n{STR_VAR_1}，只能说是运气不好。\p我们向训练家询问了\n与{STR_VAR_1}对战的感想。$
+
+[BravoTrainerBattleTower_Text_Won] 16cd1be8eb
+这对搭档彻底击败了\n{STR_VAR_1}的{STR_VAR_2}，全部获胜。\l太棒了，训练家！\p连{STR_VAR_1}都能打倒……\n简直难以置信！太惊人了！\p我们向训练家询问了\n那荣耀时刻的感想。$
+
+[BravoTrainerBattleTower_Text_LostFinal] da3421303f
+连胜之后，这对搭档最终败给了\n{STR_VAR_1}的{STR_VAR_2}，\l倒在了最后一道难关前。\p很努力了，训练家！\p不过还是要说一句，\n像{STR_VAR_1}和{STR_VAR_2}这样\l有名的组合可不多见。\p我们向训练家询问了\n与这对著名搭档对战的感想。$
+
+[BravoTrainerBattleTower_Text_Satisfied] 19a09f359d
+训练家是这样说的：\n“我很满意！”\p这回答多爽快啊？\n太棒了，训练家！\p能打到完全满意，\n不是很了不起吗？\p当我听到训练家这么说时，\n我就知道他有多满意了：$
+
+[BravoTrainerBattleTower_Text_Unsatisfied] a03b69313b
+训练家是这样说的：\n“我不太满意……”\p说出这句话时，\n我们的训练家明显有些失落。\p不过，能打到完全满意\n本来就不容易，对吧？\p总之，当我听到这句话时，\n就明白他有多不满意了：$
+
+[BravoTrainerBattleTower_Text_None1] e980d81336
+没有$
+
+[BravoTrainerBattleTower_Text_None2] e980d81336
+没有$
+
+[BravoTrainerBattleTower_Text_None3] e980d81336
+没有$
+
+[BravoTrainerBattleTower_Text_None4] e980d81336
+没有$
+
+[BravoTrainerBattleTower_Text_Response] 82bf816a76
+“{STR_VAR_1}。”$
+
+[BravoTrainerBattleTower_Text_ResponseSatisfied] 9e60c42dda
+“{STR_VAR_1}。”\n这不是很棒吗？\p我觉得这很好地表达了\n{STR_VAR_2}的喜悦。\p最后和{STR_VAR_3}的那场对战……\n真可以说是“{STR_VAR_1}”！$
+
+[BravoTrainerBattleTower_Text_ResponseUnsatisfied] 9d07c3a02e
+“{STR_VAR_1}。”\n这不是很贴切吗？\p最后和{STR_VAR_3}的那场对战……\n除了“{STR_VAR_1}”，\l没有别的词能形容！\p{STR_VAR_2}的失望\n一听就明白！$
+
+[BravoTrainerBattleTower_Text_Outro] b890084b50
+太棒了，{STR_VAR_1}！\n太棒了，{STR_VAR_2}！\p希望我们还能看到\n{STR_VAR_1}攀登更高的高峰！\p时间到了！\n下次见！$
+
+[SlateportCity_PokemonFanClub_Text_InterviewRequestHasName] dfa054e7e6
+哇！\p看得出来，你对你的{STR_VAR_1}\n倾注了很多爱。\p好，它叫{STR_VAR_2}。\p能请你帮个忙吗？\p我是电视记者，\n正在做宝可梦的问卷调查。\p愿意回答几个\n简单的问题吗？$
+
+[SlateportCity_PokemonFanClub_Text_HereGoesQuickAnswers] 86ae1d8e15
+太好了！谢谢你！\p那么，开始吧。\n只要简短回答就好，可以吗？$
+
+[SlateportCity_PokemonFanClub_Text_DescribeFeelingsFirstMetMon] df29498103
+第一次见到{STR_VAR_1}时，\n你有什么感觉？\p当时的心情该怎么形容？$
+
+[SlateportCity_PokemonFanClub_Text_LikenMonToSomethingYouLike] a1fa60f971
+你的{STR_VAR_1}被照顾得很好。\p如果把它比作你喜欢的东西，\n会是什么呢？$
+
+[SlateportCity_PokemonFanClub_Text_WhatAttractedYouAboutMon] ebe34572ea
+这个问题也和你的宝贝\n{STR_VAR_1}有关。\p{STR_VAR_1}身上是什么\n吸引了你？$
+
+[SlateportCity_PokemonFanClub_Text_WhatDoPokemonMeanToYou] efec2c042c
+好，说得有道理。\p下一个问题可能有点\n难回答。\p那么……\p宝可梦对你来说是什么？$
+
+[SlateportCity_PokemonFanClub_Text_ThatsAllForInterview] e2ad601090
+原来如此！\p嗯嗯……\p好！\n谢谢你帮我。\p和你聊天既有趣又\n让人受益匪浅。\p我们的采访说不定会\n在电视上播出。请留意收看！\p那就这样。\n再见！$
+
+[SlateportCity_PokemonFanClub_Text_HereIfYouGetUrgeToTellMe] ab7171b119
+哦，好吧……\p如果你哪天想说\n宝可梦的事，我就在这里！$
+
+[SlateportCity_PokemonFanClub_Text_EnjoyDoingInterviews] aed0eda18d
+我很喜欢这份工作——\n做采访就能了解宝可梦。$
+
+[SlateportCity_PokemonFanClub_Text_InterviewRequest] cd71c47368
+你好，你似乎和你的{STR_VAR_1}\n非常亲密。\p你知道吗？\n我是电视记者。\p我四处旅行，\n采访关于宝可梦的事。\p不知道你是否愿意\n跟我聊聊你的{STR_VAR_1}？$
+
+[SlateportCity_PokemonFanClub_Text_TellMeAnythingAboutYourMon] daa1aa5a0c
+哇，谢谢你！\p那么，请随意说说\n你{STR_VAR_1}的事吧。$
+
+[SlateportCity_PokemonFanClub_Text_ThatsAllForInterview2] 84f8eaaef5
+哇……\n这故事真有意思。\p你确实和{STR_VAR_1}\n很亲近，对吧？\p我觉得你的故事\n能做成很好的电视节目。\p我保证把它做成\n有趣的节目。敬请期待。\p那就这样。\n再见！$
+
+[gTVFanClubOpinionsText00] a090f33284
+我们是宝可梦粉丝俱乐部！\p正在直播！\p在这个节目里，我们收集大家的\n看法，替你们大声喊出来！\l这不是很棒的创意吗？\p今天我们带来记者\n从宝可梦粉丝俱乐部\l发回的报道。\p那么，今天要介绍的\n宝可梦粉丝是谁呢？\p……………………\p{STR_VAR_1}！\p让我们听听{STR_VAR_1}对\n{STR_VAR_3}这只{STR_VAR_2}的\l爱与感言吧。\p然后，我会在电视上\n大声喊出来！\p呼哈！\p来喊吧！$
+
+[gTVFanClubOpinionsText01] deaa6fde08
+我们问{STR_VAR_1}：“第一次看到\n你的{STR_VAR_2}时，\l你最初的想法是什么？”\p“{STR_VAR_3}！”\p耶！这一喊真棒！\p是不是让你想起\n很久以前的日子了？$
+
+[gTVFanClubOpinionsText02] 99fdf2cfe3
+我们问{STR_VAR_1}：“如果要把\n你的{STR_VAR_2}比作什么，\l那会是……”\p……………………\p“{STR_VAR_3}！”\p哇哦，这想法真有创意！\p能感受到训练家对{STR_VAR_2}\n强烈的感情。$
+
+[gTVFanClubOpinionsText03] 500ec35be4
+让我看看……\n那只{STR_VAR_2}身上是什么\l吸引了{STR_VAR_1}呢？\p……………………\p“{STR_VAR_3}！”\p哇！多么惊人的宣言！\p训练家对{STR_VAR_2}的爱\n一听就明白！$
+
+[gTVFanClubOpinionsText04] f5afa9f9bd
+嗯？哦，还有更多。\n我们来看看！\p让我想想……\p我们问{STR_VAR_1}：“宝可梦\n对你来说是什么？”\p………………\p“{STR_VAR_3}！”\p太棒了！\p这是今天我听到最棒的喊声！\p“{STR_VAR_3}！”\p让人想一遍又一遍地\n大声喊出来！\p既然喊得这么棒，\n该说下次再见了！\p那么，大家一起最后喊一次！\n一起来……\p“{STR_VAR_3}！”$
+
+[gTVFanClubText00] 2b343be1c4
+我们是宝可梦粉丝俱乐部！\p正在直播！\p今天我们从宝可梦\n问卷调查环节开始。\p在宝可梦和训练家编织的\n众多故事中，\l今天会有什么惊人的新剧情\l吸引我们呢？\p让我看看……\p就这个！\p从这封信开始！\p这是{STR_VAR_1}写来的信，\n讲的是心爱的{STR_VAR_2}。\p让我们看看这位来信者\n对{STR_VAR_2}的爱有多深！\l嗯嗯……$
+
+[gTVFanClubText01] 96c6d2be05
+哇！\n多么惊人的一封信！$
+
+[gTVFanClubText02] 182fa0403c
+我很喜欢，所以再念一遍！$
+
+[gTVFanClubText03] 013b2ee0b2
+好信值得反复品读！$
+
+[gTVFanClubText04] d3995ef7de
+“{STR_VAR_3}”这一段，\n真的加强了情感冲击！\p这是一封很有深度、\n真情实感的好信！$
+
+[gTVFanClubText05] 2c83683432
+尤其是“{STR_VAR_3}”那一段！\p我很喜欢“{STR_VAR_3}”的用法！$
+
+[gTVFanClubText06] 01a4b22fc3
+顺便说一下，虽然不重要，\n但“{STR_VAR_3}”是句好话。\p最近我在对话里\n经常用“{STR_VAR_3}”。$
+
+[gTVFanClubText07] 73daa66b02
+如果要给这封信打分，\n我会给它{STR_VAR_3}分。\p下次我期待更好的信，\n{STR_VAR_1}！\p哎呀，看看时间！\n该说下次再见了！$
+
+[SlateportCity_OceanicMuseum_1F_Text_InterviewRequest] 171ae9374a
+哦？\n你也是喜欢宝可梦的人吧？\p我在为电视台做采访。\p我正在收集最近发生的\n宝可梦和训练家的故事。\p如果不介意，能跟我说说\n你自己的事吗？$
+
+[SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort] 3608a61002
+我正在收集最近发生的\n宝可梦和训练家的故事。\p如果不介意，能跟我说说\n你自己的事吗？$
+
+[SlateportCity_OceanicMuseum_1F_Text_TellMeExperienceInvolvingPokemon] 569ffd9cd3
+哦，你愿意吗？\n谢谢！\p那么请说说，你最近\n和宝可梦有关的\l什么有趣的经历吧。$
+
+[SlateportCity_OceanicMuseum_1F_Text_LetMeKnowIfYouHaveStory] a334f722c6
+哦，原来如此……\p如果你有什么有趣的故事，\n请一定告诉我。$
+
+[SlateportCity_OceanicMuseum_1F_Text_ThatsAllForInterview] 4a07b7ec09
+哦，多么振奋人心的故事！\p我一定会把你的故事\n搬上电视。\p应该会找个时间播出，\n敬请期待。$
+
+[SlateportCity_OceanicMuseum_1F_Text_BetterWriteUpStory] 64b9f8f857
+嗯……\n我拿到了适合做电视节目的好故事。\p我得赶紧把它写出来！$
+
+[gTVRecentHappeningsText00] 748dca3d3d
+你好，又到了近期事件时间。\p对宝可梦训练家来说，\n每一天都像故事书一样。\p我们想做的，就是把这些\n宝可梦故事介绍给大家。\p今天我们带来训练家\n{STR_VAR_1}的故事。\p{STR_VAR_1}最近经历了什么？\n我们来听听看。\p让我看看……$
+
+[gTVRecentHappeningsText01] 941308f79e
+是不是很有启发？\p这个故事让你清楚地了解\n{STR_VAR_1}最近经历了什么。\l就像我们亲眼见证一样！$
+
+[gTVRecentHappeningsText02] 03e6c64c95
+“{STR_VAR_3}。”这一句\n让故事更有味道、更有深度。$
+
+[gTVRecentHappeningsText03] 982e4b3df7
+“{STR_VAR_3}。”\n它给故事带来了现场感。\l让人能想象出故事的场景。$
+
+[gTVRecentHappeningsText04] e34dc78db1
+故事里“{STR_VAR_3}”\n这一段非常有表现力。$
+
+[gTVRecentHappeningsText05] c1d01881c6
+{STR_VAR_1}讲述了一个\n关于宝可梦的精彩故事。\p现在{STR_VAR_1}的故事也已经\n深深刻在你的心里。\p今天就到这里。\n请下次继续收看。$
+
+[gTVMassOutbreakText00] d68200c8e6
+大家好！\l又到了宝可梦新闻时间。\p我们刚刚收到一条\l罕见现象的消息。\p据报告，{STR_VAR_1}附近\n出现了{STR_VAR_2}的大规模出现。\p{STR_VAR_2}大家应该知道，\n是稀有而难见的宝可梦。\p看来这是个难得的机会，\n能在野外看到神秘的\l{STR_VAR_2}大规模出现。\p以上就是宝可梦新闻。$
+
+[gTV3CheersForPokeblocksText00] 3ea58316f5
+主持人：希望大家心情愉快，\n“为{POKEBLOCK}欢呼”节目开始了！\p今天我们来检查\n{STR_VAR_1}他们混合的{POKEBLOCK}。\p废话不多说，\n让我喂给我的美食家宝可梦溶食兽。\p………………\n………………$
+
+[gTV3CheersForPokeblocksText01] d860d947f4
+溶食兽：咕比！咕比！\p主持人：结果非常{STR_VAR_1}！\n溶食兽说味道“{STR_VAR_2}”！\p非常感谢，{STR_VAR_3}！$
+
+[gTV3CheersForPokeblocksText02] 06fb825be3
+{STR_VAR_1}的混合表现\n还有待提高。\p如果这位训练家能混合得更好，\n{POKEBLOCK}会好吃得多。$
+
+[gTV3CheersForPokeblocksText03] 904ddc3dbc
+溶食兽：咕比！咕比！\p主持人：嗯……太{STR_VAR_1}了。\n溶食兽说味道“{STR_VAR_2}”！\p看来{STR_VAR_3}的失误\n影响了混合的质量……$
+
+[gTV3CheersForPokeblocksText04] 5fc3a6137f
+很遗憾，{STR_VAR_1}的\n主导努力白费了。\p希望{STR_VAR_2}下次\n能有更好的表现！$
+
+[gTV3CheersForPokeblocksText05] 6f056fa1e7
+下次继续收看！\n我们的口号是“为{POKEBLOCK}欢呼”！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer] 294ef9da93
+你好！\p我是{STR_VAR_1}的超级粉丝。\n你觉得{STR_VAR_1}怎么样？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ThatsWhatYouThink] ac3fa9389b
+原来如此，原来如此。\n你对那位训练家是这么看的。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer] 3e62230fe4
+你已经把{STR_VAR_1}\n完全忘了吗？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer2] 50916b2230
+我是{STR_VAR_1}的超级粉丝。\n你觉得{STR_VAR_1}怎么样？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HowStrongRateTrainer] 9716a0384e
+如果满分是一百，\n你会给{STR_VAR_1}打多少分？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer2] 3e62230fe4
+你已经把{STR_VAR_1}\n完全忘了吗？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouShouldMeetTrainer] f28450aa83
+哦，原来如此！\n你该找个机会见见{STR_VAR_1}。\l我相信你也会成为粉丝！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ThankYouIllShareThisInfo] 3d18636aa8
+原来如此，原来如此。\p谢谢你！\n这信息很有用。\p我会把这条信息和其他\n{STR_VAR_1}的粉丝分享讨论。$
+
+[LilycoveCity_PokemonTrainerFanClub_HopeYouCatchTVSpecial] 9dd521c803
+很快会有关于{STR_VAR_1}\n的电视特别节目。\p希望你能收看！$
+
+[gTVTrainerFanClubSpecialText00] e8eb221767
+训练家粉丝俱乐部\n{STR_VAR_1}特辑！\p这是为丰缘各地\n{STR_VAR_1}的粉丝制作的特别节目！\p今天我们的问题是：\n“大家怎么看{STR_VAR_1}？”\p我们请{STR_VAR_2}\n作为训练家代表回答。\p我们问：“用一个词形容\n{STR_VAR_1}，会是什么？”\p回答是：“{STR_VAR_3}。”\p{STR_VAR_2}真了不起！\n多么有洞察力的看法！\p“{STR_VAR_3} {STR_VAR_1}。”\n听起来真不错！\p{STR_VAR_2}还给{STR_VAR_1}的实力\n打了个0到100的分数。$
+
+[gTVTrainerFanClubSpecialText01] 84b130523c
+分数是{STR_VAR_3}分！\n确实是相当高的分数！\p{STR_VAR_2}显然对{STR_VAR_1}\n评价非常高。$
+
+[gTVTrainerFanClubSpecialText02] cd5a87e8fb
+分数是{STR_VAR_3}分！\n这是个相当不错的分数。\p{STR_VAR_2}一定把{STR_VAR_1}\n当成对手。$
+
+[gTVTrainerFanClubSpecialText03] 9219349ac5
+分数是{STR_VAR_3}分！\n这分数相当低。\p{STR_VAR_2}一定把{STR_VAR_1}\n当成不起眼的跟班。$
+
+[gTVTrainerFanClubSpecialText04] 3cfc9dd002
+分数是{STR_VAR_3}分！\n这分数糟透了。\p{STR_VAR_2}一定把{STR_VAR_1}\n当成手下。$
+
+[gTVTrainerFanClubSpecialText05] 2f3c055323
+各位，就是这样！\p我想我们都对{STR_VAR_1}\n有了新的了解。\p最后，我用{STR_VAR_2}\n的话来收尾。\p{STR_VAR_3} {STR_VAR_1}！$
+
+[gTVNameRaterText00] d8944e0657
+接下来是……\n姓名鉴定师节目。\p我会从你给宝可梦起的昵称\n来占卜它的运势。\p我要给出建议，\n而且是有用的建议。\p今天，我来解读{STR_VAR_1}的\n宝可梦{STR_VAR_2}\l的昵称{STR_VAR_3}。\p嗯嗯……\p嗯……\n这个昵称是……$
+
+[gTVNameRaterText01] b170f563e4
+一个暗示着多方面才能的昵称。\p我建议这位训练家鼓起勇气，\n迎接各种挑战。$
+
+[gTVNameRaterText02] 9db0dccc03
+一个和训练家{STR_VAR_1}的名字\n完美搭配的昵称。\p它暗示你会把握精准的时机，\n结成良好的伙伴关系。$
+
+[gTVNameRaterText03] 54640f0902
+一个适合独特个体的宝可梦\n的昵称！\p如果好好培养，这只宝可梦的\n独特之处会尽情绽放！$
+
+[gTVNameRaterText04] 946cd64542
+一个能培养宝可梦体贴温柔\n一面的昵称。\p如果好好培养，这只宝可梦\n会展现出真正的温暖！$
+
+[gTVNameRaterText05] 234f504ad5
+一个暗示着未来成就的\n非常好的昵称。\p我很想看看这只宝可梦\n将来会怎样。$
+
+[gTVNameRaterText06] 870518591b
+一个好昵称，应该能让\n宝可梦健康强壮！\p那只宝可梦应该会长时间\n保持健康结实。$
+
+[gTVNameRaterText07] 22301cdec8
+一个好昵称，应该能让\n宝可梦非常活跃！\p我想这只宝可梦在对战中\n会有很强的表现。$
+
+[gTVNameRaterText08] bbac77e55c
+一个迷人的昵称，应该能让\n宝可梦非常有魅力！\p我不怀疑这只宝可梦会在\n华丽大赛中相当讨人喜欢。$
+
+[gTVNameRaterText09] c712040695
+昵称{STR_VAR_1}的核心是\n“{STR_VAR_3}”这个字。\p这个字由首字“{STR_VAR_2}”支撑，\n让这个昵称很有存在感。$
+
+[gTVNameRaterText10] 034df743c1
+昵称{STR_VAR_1}的形状\n非常讨喜。\p“{STR_VAR_2}”和“{STR_VAR_3}”两个字的\n存在——这真是太棒了！$
+
+[gTVNameRaterText11] 8510eccdc7
+昵称{STR_VAR_1}——\n它给人一种流畅优美的感觉。\p从首字“{STR_VAR_2}”到\n“{STR_VAR_3}”的过渡尤其出色。$
+
+[gTVNameRaterText12] ce67531d57
+我们来看看其他好昵称的\n例子，好吗？$
+
+[gTVNameRaterText13] 2c53e4f6dd
+试试这个例子。取训练家名字\n{STR_VAR_1}的一部分，\l最后组成好昵称{STR_VAR_2}{STR_VAR_3}。$
+
+[gTVNameRaterText14] cec2d21010
+昵称{STR_VAR_2}{STR_VAR_3}\n也同样很不错。$
+
+[gTVNameRaterText15] 14c84119de
+可以拿宝可梦的种类名\n{STR_VAR_2}作为基础，\l组成昵称{STR_VAR_1}{STR_VAR_3}。$
+
+[gTVNameRaterText16] 1ead8232dc
+{STR_VAR_1}{STR_VAR_3}也是一个\n有效的昵称。$
+
+[gTVNameRaterText17] 2d69177cff
+一定要避免的是使用\n其他宝可梦的种类名。\p比如，不要拿{STR_VAR_2}的名字\n组成昵称{STR_VAR_1}{STR_VAR_3}。\l这是不可以的。$
+
+[gTVNameRaterText18] 5f696926c9
+我不得不说，{STR_VAR_1}\n是个相当好的昵称。\p希望训练家继续用爱\n对待{STR_VAR_1}。\p今天的节目就到这里。\n我们下次再见。$
+
+[gTVPokemonAnglerText00] 394e60229f
+{STR_VAR_2}钓手\p播报员：大家好！今天我们来\n了解钓{STR_VAR_2}的技巧。\p大师，关于钓{STR_VAR_2}，\n您有什么建议？\p大师：嗯？钓{STR_VAR_2}？\n那我告诉你，要有耐心\l地等。这是关键。\p你看到那边的{STR_VAR_1}了吗？\n那位训练家就是个好例子。\p那位训练家已经有\n{STR_VAR_3}只宝可梦跑掉了。\p可{STR_VAR_1}还在等。绝不放弃。\n这就是钓{STR_VAR_2}的法则。\p播报员：原来如此……\p哦！{STR_VAR_1}终于钓到了\n一只难得的{STR_VAR_2}！\p那位训练家高兴得\n快哭出来了！\p看到那副欣喜的样子，\n我也手痒想去钓鱼了！\p观众朋友们，不如以此为契机，\n也去钓钓{STR_VAR_2}吧？\p下次播出之前，各位再见，\n祝你们钓鱼愉快！$
+
+[gTVPokemonAnglerText01] bae4c347a5
+{STR_VAR_2}钓手\p播报员：大家好！今天我们来\n了解钓{STR_VAR_2}的技巧。\p大师，关于钓{STR_VAR_2}，\n您有什么建议？\p大师：嗯？钓{STR_VAR_2}？\n那我告诉你，要用力\l挥动钓竿！\p你看到那边的{STR_VAR_1}了吗？\n看看那钓竿是怎么用的？\p那位训练家已经连续\n钓到{STR_VAR_3}只了。\p播报员：太惊人了！\n简直像风暴一样……\p看到那种水平的技术，\n我也手痒想去钓鱼了。\p观众朋友们，不如以此为契机，\n也去钓钓{STR_VAR_2}吧？\p下次播出之前，各位再见，\n祝你们钓鱼愉快！$
+
+[gTVPokemonTodayFailedText00] cd0c285093
+你好！\p又到了今日宝可梦时间！\p姐姐：嗨！大家今天\n都精神饱满吗？\p今天我们要看看{STR_VAR_1}的\n宝可梦{STR_VAR_2}！\p哥哥：对！我们今天\n就要做这个！$
+
+[gTVPokemonTodayFailedText01] 8de7b3f267
+哦！\n说到{STR_VAR_1}……\p姐姐，我亲眼\n看到那位训练家了！\p姐姐：哦，你看到什么了？\p哥哥：那个，我当时\n要去{STR_VAR_2}出差。\p就在那时我碰巧遇到了\n{STR_VAR_1}，\l当时正想抓宝可梦{STR_VAR_3}，可是……$
+
+[gTVPokemonTodayFailedText02] 47548a61be
+宝可梦逃走了！\p结果浪费了这么多\n精灵球：{STR_VAR_2}！\p你真该看看宝可梦跑掉时\n{STR_VAR_1}脸上\l那副懊恼的表情！$
+
+[gTVPokemonTodayFailedText03] 69fcfc93f0
+但{STR_VAR_1}失手把\n宝可梦打倒了！\p结果浪费了这么多\n精灵球：{STR_VAR_2}！\p你真该看看宝可梦倒下时\n{STR_VAR_1}脸上\l那副震惊失望的表情！$
+
+[gTVPokemonTodayFailedText04] 282e311e7b
+姐姐：喂，喂！\n这样可不好！\p不该拿别人的不幸\n来取笑！\p哦，可怜的{STR_VAR_1}。\n真让人同情！\p哥哥：说得对！\n抱歉，我笑了。$
+
+[gTVPokemonTodayFailedText05] bc4f08239c
+姐姐：呵呵呵……\p哥哥：喂！\n你刚才也笑了！\p姐姐：什么？！\p我没笑！\n真的，我没有！\p哦，可怜的{STR_VAR_1}。\n真让人同情！\p哥哥：……$
+
+[gTVPokemonTodayFailedText06] f370f1fde6
+姐姐：别再胡闹了！\n我们来看看今天的宝可梦……\p嗯？\n时间已经到了？\p哎呀！\n今天没能介绍宝可梦！\p哥哥：下次再见！\p姐姐：喂，别丢下我就\n结束节目啊！$
+
+[gTVPokemonTodaySuccessfulText00] cd0c285093
+你好！\p又到了今日宝可梦时间！\p姐姐：嗨！大家今天\n都精神饱满吗？\p今天我们要看看{STR_VAR_1}的\n宝可梦{STR_VAR_2}！\p哥哥：对！我们今天\n就要做这个！$
+
+[gTVPokemonTodaySuccessfulText01] d55a4eec4a
+姐姐：{STR_VAR_1}给{STR_VAR_2}\n起了“{STR_VAR_3}”这昵称！\p听上去{STR_VAR_3}正在得到\n很好、很细心的照顾！$
+
+[gTVPokemonTodaySuccessfulText02] 8a8b436c94
+哥哥：训练家扔了这么多\n精灵球才抓到它：{STR_VAR_3}！\p最后用一个{STR_VAR_2}\n就把它抓住了！$
+
+[gTVPokemonTodaySuccessfulText03] e41e30dbc9
+姐姐：如果那么容易就抓到，\n那一定是命运让\l{STR_VAR_1}和{STR_VAR_2}相遇的！$
+
+[gTVPokemonTodaySuccessfulText04] fe3c5cca2c
+姐姐：哇！真不错！\p不过俗话说，花很多功夫\n才抓到的宝可梦，\l才懂得主人的爱！$
+
+[gTVPokemonTodaySuccessfulText05] f7dec01f3a
+姐姐：{STR_VAR_1}的{STR_VAR_2}是只\n值得纪念的宝可梦，\l因为当初是用珍贵的\l大师球抓到的！\p哥哥：哇！太厉害了！\p姐姐：{STR_VAR_1}一定非常\n想要那只{STR_VAR_2}！$
+
+[gTVPokemonTodaySuccessfulText06] d85e3535a7
+哥哥：然后还给那只{STR_VAR_2}\n起了“{STR_VAR_3}”这个名字……\p真能看出{STR_VAR_1}的\n训练家品味。\p姐姐：我同意！$
+
+[gTVPokemonTodaySuccessfulText07] e0aa5f1ea0
+如果是我的话，我会把那个\n昵称给这样一只{STR_VAR_3}！\p哥哥：哇！这说不定\n能开创什么新潮流！$
+
+[gTVPokemonTodaySuccessfulText08] b1f91fdf1f
+{STR_VAR_1}的{STR_VAR_2}？\n听起来不是很完美吗？\p字形和发音——都\n很适合宝可梦\l{STR_VAR_1}！\p哥哥：对，没错！$
+
+[gTVPokemonTodaySuccessfulText09] 0a8191e799
+据我所知，还没有训练家\n给自己的{STR_VAR_1}\l起过“{STR_VAR_2}”这个名字！\p哥哥：这正说明那位训练家\n起名字的品味\l有多好！$
+
+[gTVPokemonTodaySuccessfulText10] a6864fc9b1
+下次我抓到宝可梦，\n也要给它起名{STR_VAR_2}。\p哥哥：嗯？我也要！\n我也要用{STR_VAR_2}这个昵称！$
+
+[gTVPokemonTodaySuccessfulText11] 89355464e6
+姐姐：哦，不好！\n看看时间！\p那么各位，今天就到这里。\n下次再见！\p哥哥：记住，下次被介绍的可能\n就是你的宝可梦！$
+
+[SmartShopper_Text_Intro] 3e207d085c
+你好！\p又到了今日精明购物时间。\p采访者：观众朋友们好吗？\p今天我们来{STR_VAR_2}\n的一家商店。\p让我们看看最近\n什么卖得最火。$
+
+[SmartShopper_Text_ClerkNormal] 21b82acb66
+我们来采访店员，\n了解一下详情。\p你好，生意怎么样？\p店员：哦，非常好。\p最近{STR_VAR_2}\n卖得特别好。\p就在前几天，一位叫{STR_VAR_1}的\n训练家买了{STR_VAR_3}。$
+
+[SmartShopper_Text_RandomComment1] 34f6de16e3
+采访者：那位训练家买了\n{STR_VAR_3}个{STR_VAR_2}？真是大手笔！\p要我说，{STR_VAR_1}一定是在\n为远行的长途旅行\l囤货。\p旅行的时候，{STR_VAR_2}\n太重要了！$
+
+[SmartShopper_Text_RandomComment2] d2eb520e5b
+采访者：说到{STR_VAR_2}这种道具，\n我最近也买了{STR_VAR_3}个。\p毕竟{STR_VAR_2}\l是很好的道具嘛！$
+
+[SmartShopper_Text_RandomComment3] 0ea5be1d08
+采访者：{STR_VAR_2}？！\n而且是{STR_VAR_3}个？！\p我没想到会有人\n买那么多。\p天哪，我一次也只买得起\n一两个……$
+
+[SmartShopper_Text_RandomComment4] 57e4d5956f
+采访者：有一次我买了\n一大堆{STR_VAR_2}。\p结果太多了，\n最后我很后悔……\p从那以后，我只买\n绝对需要的那一点……\p哎呀！\p说我自己有什么用！$
+
+[SmartShopper_Text_SecondItem] c54e2c4253
+店员：{STR_VAR_1}也大量买了\n{STR_VAR_2}这种道具，\l一下买了{STR_VAR_3}个。\p采访者：哦，真聪明。\n{STR_VAR_2}也是很好的道具。$
+
+[SmartShopper_Text_ThirdItem] 59ec0ac4c5
+店员：而且，那位训练家还买了\n{STR_VAR_3}个{STR_VAR_2}。$
+
+[SmartShopper_Text_DuringSale] ea97893371
+店员：再说，那还是在大减价期间。\n真是聪明的购物。$
+
+[SmartShopper_Text_OutroNormal] 1de455c288
+采访者：嗯……{STR_VAR_1}听起来\n是个很精明的捡便宜高手！\p总共算下来，{STR_VAR_1}花的钱是……\p{STR_VAR_2}元？！\n多么惊人的金额！\p哎呀！时间到了！\n下次播出再见！$
+
+[SmartShopper_Text_IsVIP] 5aa1d17a6d
+店员：{STR_VAR_1}是VIP级顾客，\n毫无疑问。$
+
+[SmartShopper_Text_ClerkMax] 0d3320a45d
+我们来采访店员，\n了解一下详情。\p你好，生意怎么样？\p店员：哦，生意好得难以置信。\n忙得几乎应付不过来。\p最近，一位叫{STR_VAR_1}的训练家\n大量购买了{STR_VAR_2}这种道具。\p那位训练家几乎清空了我们\n所有的{STR_VAR_2}库存。\p我从没想过会有顾客\n需要那么多{STR_VAR_2}。\l简直闻所未闻！\p采访者：那大概是卖了一百\n或者两百个？\p店员：哦，不，比那多得多！\p采访者：天哪！\n{STR_VAR_1}一定是个特别的顾客！\p店员：{STR_VAR_1}是VIP级顾客，\n毫无疑问。$
+
+[SmartShopper_Text_OutroMax] 83ba553b09
+采访者：嗯……\n真让人吃惊。\p可那位训练家为什么要\n买那么多呢？\p……\p谜团更深了，不过今天\n时间到了。\l下次播出再见！\p不过，{STR_VAR_1}真是个谜……$
+
+[gTVWorldOfMastersText00] f82e7af47d
+大师的世界\p观众朋友们，大家好。\p你也许知道一位叫{STR_VAR_1}的\n训练家。\p{STR_VAR_1}以擅长捕捉宝可梦\n而闻名。\p{STR_VAR_1}寻找宝可梦，\n全靠一步一步地仔细搜索。\p在值得纪念的一天里，\n那位训练家走了{STR_VAR_2}步。\p那天捕捉到的宝可梦总数\n达到了惊人的{STR_VAR_3}只！$
+
+[gTVWorldOfMastersText01] c189d079da
+这样了不起的壮举，一定是\n因为训练家和{STR_VAR_1}之间\l的信任才可能的。$
+
+[gTVWorldOfMastersText02] 25f946f88e
+那位大师在{STR_VAR_2}附近\n捉到了当天最后一只{STR_VAR_3}。\p那只宝可梦显然享有\n纪录保持者般的特殊地位。\p有实力的训练家\n应该来挑战这个好纪录。\p今天就到这里。\n请下次继续收看。$
+
+[gTVTodaysRivalTrainerText00] a5841716b1
+今日劲敌训练家！\p各位宝可梦训练家，大家好！\n今天感觉怎么样？\p今天也和平时一样，\n我们来检视一位劲敌！$
+
+[gTVTodaysRivalTrainerText07] cda50ab8ee
+今天的劲敌训练家是{STR_VAR_1}，\n现在大约{STR_VAR_3}。\p{STR_VAR_1}至今在图鉴中\n登记了{STR_VAR_2}只宝可梦。$
+
+[gTVTodaysRivalTrainerText08] 22e560815f
+今天的劲敌训练家是{STR_VAR_1}，\n现在在秘密基地里。\p{STR_VAR_1}至今在图鉴中\n登记了{STR_VAR_2}只宝可梦。$
+
+[gTVTodaysRivalTrainerText09] f8cd4aff9e
+今天的劲敌训练家是{STR_VAR_1}。\p{STR_VAR_1}至今在图鉴中\n登记了{STR_VAR_2}只宝可梦。$
+
+[gTVTodaysRivalTrainerText10] 574c15e750
+今天的劲敌训练家是{STR_VAR_1}，\n现在在渡轮上。\p{STR_VAR_1}至今在图鉴中\n登记了{STR_VAR_2}只宝可梦。$
+
+[gTVTodaysRivalTrainerText01] 5f1bd4a5ab
+那么我们的劲敌有几枚徽章？\n这个数字是{STR_VAR_1}！$
+
+[gTVTodaysRivalTrainerText02] 46fd988d26
+但我们的劲敌还一枚徽章\n都没拿到！$
+
+[gTVTodaysRivalTrainerText03] 594bdce5a5
+我们的劲敌还没有拿到\n任何一个对战开拓区的象征。$
+
+[gTVTodaysRivalTrainerText04] ed5c916d4c
+让我们看看我们的劲敌有几枚\n对战开拓区的象征。\p金象征：{STR_VAR_1}！\n银象征：{STR_VAR_2}！$
+
+[gTVTodaysRivalTrainerText05] 3705d7d208
+我们的劲敌在对战开拓区\n收集了{STR_VAR_1}点对战点数。$
+
+[gTVTodaysRivalTrainerText06] 02ca496618
+那么，和{STR_VAR_1}相比，\n你表现如何？\p冒险还在继续！\p各位训练家！\p我们都要继续前进，\n超过我们的劲敌！$
+
+[TrendWatcher_Text_Intro] 5541405e82
+武斗镇潮流观察网！\p主持人：怎么样？\n我们会带来武斗镇最新\l最潮的资讯。\p今天的嘉宾是这位老兄，\n他的名气来自他是\l武斗镇万事通。\p老人：很高兴来。\p主持人：我们直接进入正题吧。\p关于武斗镇的人们现在\n流行什么，您有什么说法？\p老人：{STR_VAR_1}{STR_VAR_2}。\p主持人：您是说\n{STR_VAR_1}{STR_VAR_2}？\p老人：不是。\p{STR_VAR_1}{STR_VAR_2}\n从来没流行起来过。\p你想听听吗？\p主持人：呃，不。我们想知道的是\n现在最流行的东西……$
+
+[TrendWatcher_Text_MaleTaughtMePhrase] e5abaf5fcc
+老人：{STR_VAR_1}{STR_VAR_2}\n是未白镇的{STR_VAR_3}\l教我的流行词……$
+
+[TrendWatcher_Text_FemaleTaughtMePhrase] e5abaf5fcc
+老人：{STR_VAR_1}{STR_VAR_2}\n是未白镇的{STR_VAR_3}\l教我的流行词……$
+
+[TrendWatcher_Text_PhraseWasHopeless] 91e1fd0728
+但完全没希望。\p{STR_VAR_1}{STR_VAR_2}节！\p{STR_VAR_1}{STR_VAR_2}大赛！\p我拼命想教大家，可是……\p也许{STR_VAR_1}那部分\n就是不对……\p主持人：呃，抱歉，老兄，我得听听\n现在流行什么……$
+
+[TrendWatcher_Text_MaleTellMeBigger] c366717774
+老人：{STR_VAR_3}！\n请告诉我比{STR_VAR_1}和\l{STR_VAR_2}更厉害的东西！$
+
+[TrendWatcher_Text_FemaleTellMeBigger] c366717774
+老人：{STR_VAR_3}！\n请告诉我比{STR_VAR_1}和\l{STR_VAR_2}更厉害的东西！$
+
+[TrendWatcher_Text_Outro] d27275638c
+主持人：……呃……那么，各位\n时髦的朋友们，就是这样！\p{STR_VAR_1}{STR_VAR_2}……呃……\n在武斗镇没有流行起来！\p时间到了。回头见！\p老人：{STR_VAR_1}{STR_VAR_2}！$
+
+[gTVHoennTreasureInvestigatorsText00] 3e3f502802
+丰缘寻宝调查队！\p大家好！\n最近找到什么秘密道具了吗？\p和往常一样，我们要检视\n来自各地的目击报告！\p从一封信开始。\n信上说：“发现了{STR_VAR_1}！”$
+
+[gTVHoennTreasureInvestigatorsText01] 02afe6bed8
+哇，这封信得好好看看！\n我念给大家听。\p……亲爱的调查队员们，\n你们好。\p我最近在{STR_VAR_3}附近\n看到了{STR_VAR_2}。\p那位训练家找到了道具\n{STR_VAR_1}。真让我羡慕。\p……干得好，{STR_VAR_2}！\p观众朋友们，也请你们拿起\n道具探知器去找找看！\p我等着你们的精彩消息！$
+
+[gTVHoennTreasureInvestigatorsText02] f2ce91b98f
+哇，这封信得好好看看！\n我念给大家听。\p……亲爱的调查队员们，\n你们好。\p我最近在渡轮上\n看到了{STR_VAR_2}。\p那位训练家找到了道具\n{STR_VAR_1}。真让我羡慕。\p……干得好，{STR_VAR_2}！\p观众朋友们，也请你们拿起\n道具探知器去找找看！\p我等着你们的精彩消息！$
+
+[gTVFindThatGamerText00] e6766a6fa0
+找出那位游戏玩家！\p嘿，各位玩家！\n你们的{STR_VAR_2}转得怎么样？\p和往常一样，我们要介绍一位\n少见的训练家，\l他来过游戏城！\p今天我们的第一号玩家是……\n{STR_VAR_1}！$
+
+[gTVFindThatGamerText01] 57bd14999c
+{STR_VAR_1}玩了{STR_VAR_2}游戏，\n赢了稀有的{STR_VAR_3}枚代币。\p“{STR_VAR_1}一来，我们就得\n确保代币够用。”\p游戏城的店员看到我们的玩家\n上场时，就会这样嘀咕！\p观众朋友们，去游戏城玩\n{STR_VAR_2}游戏时，\l最好像{STR_VAR_1}一样看好代币。\p这里是游戏城的现场直播——\n你能感受到那份兴奋！\p今天就到这里！$
+
+[gTVFindThatGamerText02] 209bd6abe3
+{STR_VAR_1}玩了{STR_VAR_2}游戏，\n输了{STR_VAR_3}枚代币。\p“{STR_VAR_1}一来，\n我们的代币销量就上去了。”\p我们的玩家上场时，\n游戏城的店员就会这样说！$
+
+[gTVFindThatGamerText03] d85688c5a9
+观众朋友们，去游戏城玩\n{STR_VAR_2}游戏时，\l最好像{STR_VAR_1}一样看好代币。\p这里是游戏城的现场直播——\n你能感受到那份兴奋！\p今天就到这里！$
+
+[gTVBreakingNewsText00] 463e9fda97
+突发新闻电视台！$
+
+[gTVBreakingNewsText01] ad99be04e0
+{STR_VAR_1}抓到了{STR_VAR_2}！\p我们在{STR_VAR_3}附近\n现场报道！\p{STR_VAR_1}刚才成功\n捕捉到了稀有的{STR_VAR_2}！$
+
+[gTVBreakingNewsText02] d1efe11ec8
+当{STR_VAR_1}遇到{STR_VAR_2}时，\n那位训练家派出了\l宝可梦{STR_VAR_3}。$
+
+[gTVBreakingNewsText03] 3678925280
+对战中，训练家扔出的\n精灵球数量是{STR_VAR_1}个。\p最终，稀有的宝可梦\n被最后使用的{STR_VAR_2}抓住了。$
+
+[gTVBreakingNewsText04] e3b7cb80fa
+那一刻，{STR_VAR_2}回荡起\n{STR_VAR_1}胜利的\l欢呼声。\p不得不说，我有点羡慕\n{STR_VAR_1}。我也想欢呼。\p……从幸福现场发回的直播\n到此结束！$
+
+[gTVBreakingNewsText05] 849b242386
+{STR_VAR_1}没捉到{STR_VAR_2}！\p我们在{STR_VAR_3}附近\n现场报道！\p就是在这里，{STR_VAR_1}\n没能捕捉到{STR_VAR_2}！$
+
+[gTVBreakingNewsText06] d1efe11ec8
+当{STR_VAR_1}遇到{STR_VAR_2}时，\n那位训练家派出了\l宝可梦{STR_VAR_3}。$
+
+[gTVBreakingNewsText07] f1e3136c47
+那位训练家让{STR_VAR_2}\n使用了招式{STR_VAR_1}。\p训练家无意间\n把稀有的宝可梦打倒了……$
+
+[gTVBreakingNewsText12] 5071232faa
+不过，{STR_VAR_1}看到稀有的\n{STR_VAR_2}时慌了神。\p在慌乱中，训练家下令\n{STR_VAR_3}发动攻击。\p训练家无意间\n把稀有的宝可梦打倒了。$
+
+[gTVBreakingNewsText08] e70875f151
+那一刻，{STR_VAR_2}回荡起\n{STR_VAR_1}懊恼的\l尖叫声……$
+
+[gTVBreakingNewsText09] e12d269785
+不过，{STR_VAR_1}的\n精灵球好像用完了。\p训练家只好中断了\n和稀有{STR_VAR_2}的对战。\p那一刻，{STR_VAR_3}回荡起\n{STR_VAR_1}懊恼的\l尖叫声……$
+
+[gTVBreakingNewsText10] 5981b60bd4
+不过，那只{STR_VAR_2}\n毫无预警地逃走了。\p那一刻，{STR_VAR_3}回荡起\n{STR_VAR_1}懊恼的\l尖叫声……$
+
+[gTVBreakingNewsText11] c426f77dc7
+不得不说，我为{STR_VAR_1}\n感到难过。\l连我都想尖叫了。\p……从这令人沮丧的现场\n发回的直播到此结束！$
+
+[gTVSecretBaseVisitText00] 722b339c50
+大家好！\n又到了秘密基地探访时间。\p今天我们去看看{STR_VAR_1}的\n秘密基地。\p{STR_VAR_1}把秘密基地\n布置成什么样了呢？\p我们来瞧瞧！\n………………$
+
+[gTVSecretBaseVisitText01] 377569a3e2
+哦！\n多么美妙！\p这个{STR_VAR_2}……\n没想到会在这里\l看到它！$
+
+[gTVSecretBaseVisitText02] 796dc1b24e
+哦！\n多么了不起！\p这里连一件家具或室内\n物品都没有！\p凡人根本无法模仿\n这种大胆的宣言！\p它很简单，却迸发出，\n是的，迸发出野性！\p我向你致敬，{STR_VAR_1}。\n只有你能做到！$
+
+[gTVSecretBaseVisitText03] 98408acc67
+哦！我明白了！\n我看得清清楚楚！\p这个{STR_VAR_2}放在这里……\n传达出有效的讯息！$
+
+[gTVSecretBaseVisitText04] f20e60cc4c
+哦！我明白了！\n我看得清清楚楚！\p这个空间故意\n留空不放室内物品！\p它传达出有效的讯息！$
+
+[gTVSecretBaseVisitText05] 00ff02b7e5
+哇——！\p{STR_VAR_2}和{STR_VAR_3}的\n搭配！\p这简直是梦幻组合！$
+
+[gTVSecretBaseVisitText06] e379ce1fdc
+哇——！\p把这个{STR_VAR_2}摆在这里……\p它的存在感充满了\n整个秘密基地！$
+
+[gTVSecretBaseVisitText07] ea6a784365
+哇——！\p这里什么都没摆。\p这片空白对整个秘密基地\n都产生了效果。$
+
+[gTVSecretBaseVisitText08] e676f0223e
+哦！\n{STR_VAR_1}来了！\l我们来挑战这位训练家！\p………………\n………………$
+
+[gTVSecretBaseVisitText09] c459d7b1f3
+唉……\n不得不佩服{STR_VAR_1}。\p那位训练家的宝可梦确实\n配得上冠军之名。\p它们充分证明了{STR_VAR_1}\n作为训练家的强悍。\p那只{STR_VAR_2}竟然会\n招式{STR_VAR_3}……\p这就能看出{STR_VAR_1}\n是个什么样的训练家。\p这真是一课！$
+
+[gTVSecretBaseVisitText10] c4b87da1fd
+哎呀！\n不得不佩服{STR_VAR_1}。\p那位训练家的宝可梦\n强悍得可怕！\p它们充分证明了{STR_VAR_1}\n作为训练家的顽强。\p那只{STR_VAR_2}竟然会\n招式{STR_VAR_3}……\p这就能看出{STR_VAR_1}\n是个什么样的训练家。\p这真是一课！$
+
+[gTVSecretBaseVisitText11] f6c0b2deef
+哇——！\n不得不佩服{STR_VAR_1}。\p那位训练家的宝可梦显然\n培养得非常均衡。\p它们充分证明了{STR_VAR_1}\n作为训练家的周到。\p那只{STR_VAR_2}竟然会\n招式{STR_VAR_3}……\p这就能看出{STR_VAR_1}\n是个什么样的训练家。\p这真是一课！$
+
+[gTVSecretBaseVisitText12] 45afa1b0dc
+哎呀呀！\n不得不佩服{STR_VAR_1}。\p那位训练家的宝可梦展现出\n未来成长的大好前景。\p它们代表着{STR_VAR_1}\n的希望和梦想。\p那只{STR_VAR_2}竟然会\n招式{STR_VAR_3}……\p这就能看出{STR_VAR_1}\n是个什么样的训练家。\p这真是一课！$
+
+[gTVSecretBaseVisitText13] b77cff8e6e
+不得不说，这真是个\n了不起的秘密基地！\p观众朋友们，有机会请一定\n去{STR_VAR_1}的秘密基地看看。\p下次再见，告辞！$
+
+[gTVPokemonLotteryWinnerFlashReportText00] b08474f8a2
+激动人心！\n充满戏剧性！\p这是宝可梦彩票\n中奖速报！\p大家好！我们在水静百货公司\n一楼的宝可梦彩票角\l为您现场直播！\p和往常一样，今天又出现了\n一位幸运的训练家！\p那位训练家的名字是……\n{STR_VAR_1}！\p{STR_VAR_1}中了{STR_VAR_2}奖，\n抱走了{STR_VAR_3}！\p{STR_VAR_1}！\n恭喜你！\p观众朋友们，别只是看着，\n也来参与吧！\p水静百货公司全体员工\n期待您的下次光临！\p这是水静百货公司的现场直播，\l这里有全丰缘\l最丰富的商品！$
+
+[gTVThePokemonBattleSeminarText00] e8be685735
+宝可梦对战讲座！\p我们通过分析对战，\n看看能从别人身上学到什么。\p今天的案例是{STR_VAR_1}的\n对战。\p{STR_VAR_1}的{STR_VAR_2}\n正在和一只{STR_VAR_3}对战……$
+
+[gTVThePokemonBattleSeminarText01] 7f4c9ae431
+然后它对{STR_VAR_2}使用了\n招式{STR_VAR_3}……\p嗯……{STR_VAR_1}！\n这么做可不对！$
+
+[gTVThePokemonBattleSeminarText02] 0e3196c861
+除了那个糟糕的招式，\n训练家的{STR_VAR_1}还会$
+
+[gTVThePokemonBattleSeminarText03] f58c6005b7
+招式{STR_VAR_1}、{STR_VAR_2}\n和{STR_VAR_3}。$
+
+[gTVThePokemonBattleSeminarText04] d769d91a12
+招式{STR_VAR_1}和\n{STR_VAR_2}。$
+
+[gTVThePokemonBattleSeminarText05] a812be87b2
+招式{STR_VAR_2}。$
+
+[gTVThePokemonBattleSeminarText06] 26040856c0
+那么在这种情况下，训练家\n应该用什么？\p………………\n招式{STR_VAR_1}！\p用{STR_VAR_1}肯定比\n{STR_VAR_2}好得多。\p观众朋友们，请从这个案例中\n学习，用脑子对战！\p下次再见，告辞！$
+
+[gTVTrainerFanClubText00] 382e1e8dcc
+大家一起喊！\n训练家粉丝俱乐部！\p主持人：大家好，今天心情如何？\n今天我们聚集了超人气训练家\l{STR_VAR_1}的粉丝们！\p粉丝们：呜哇啊啊啊！\p粉丝们：{STR_VAR_1}！\p主持人：各位！\n你们觉得{STR_VAR_1}怎么样？！\p粉丝们：我们爱{STR_VAR_1}！\p主持人：你们喜欢{STR_VAR_1}\n的哪一点？！$
+
+[gTVTrainerFanClubText01] 7aac0b0ed3
+粉丝们：他们扔精灵球的样子好帅！$
+
+[gTVTrainerFanClubText02] 50a8124c4d
+粉丝们：他们跑步的样子好可爱！$
+
+[gTVTrainerFanClubText03] b26623a6fd
+粉丝们：情况越艰难，\n他们就越坚强！$
+
+[gTVTrainerFanClubText04] d7c287dc2c
+粉丝们：他们对宝可梦\n的丰富知识！$
+
+[gTVTrainerFanClubText05] 6c4193114a
+粉丝们：他们对所有宝可梦\n的温柔！$
+
+[gTVTrainerFanClubText06] df60f2380c
+粉丝们：他们惊人的\n自行车技术！$
+
+[gTVTrainerFanClubText07] 9725af02c3
+粉丝们：他们买道具时\n那了不起的气派！$
+
+[gTVTrainerFanClubText08] d4336ef721
+粉丝们：他们给宝可梦起昵称时\n那迷人的品味！$
+
+[gTVTrainerFanClubText09] fe231ba831
+粉丝们：他们布置秘密基地时\n那利落的风格！$
+
+[gTVTrainerFanClubText10] be44d4cda4
+粉丝们：他们使用招式学习器\n时那大胆的做法！$
+
+[gTVTrainerFanClubText11] 7ffd57ae05
+主持人：正如大家所见，{STR_VAR_1}\n超火！火得烫手，哎呀！\p在{STR_VAR_1}的粉丝中间，\n有一句特别的口号！\p主持人：我说{STR_VAR_1}，\n你们就说……\p粉丝们：{STR_VAR_2}！\p粉丝们：{STR_VAR_3}！\p粉丝们：{STR_VAR_2}！\p粉丝们：{STR_VAR_3}！\p主持人：没错，当有人喊\n“{STR_VAR_1}”……\p就回一句“{STR_VAR_2}\n{STR_VAR_3}！”\p听起来多有特色！\n难怪大家会成为\l{STR_VAR_1}的粉丝！\p好，电视机前的你也加入吧！\n大家一起喊！\p主持人：我说{STR_VAR_1}，\n你们就说……\p粉丝们：{STR_VAR_2}！\p粉丝们：{STR_VAR_3}！\p粉丝们：{STR_VAR_2}！\p粉丝们：{STR_VAR_3}！\p主持人：谢谢各位狂热的\n{STR_VAR_1}粉丝的参与！\l节目到此结束！再见！\p主持人：我说{STR_VAR_1}，\n你们就说……\p粉丝们：{STR_VAR_2}！\p粉丝们：{STR_VAR_3}！$
+
+[TVSpotTheCuties_Text_Intro] 41556a3e4f
+发现可爱宝贝！\n戴着奖章的宝可梦！\p亲爱的观众朋友们，大家好！\p我相信你们一定同意，\n戴着奖章的宝可梦简直太美了！\p今天我想和大家分享一只\n我在城里散步时\l看到的可爱宝可梦。\p今天要介绍的漂亮宝可梦\n是{STR_VAR_1}的{STR_VAR_2}。$
+
+[TVSpotTheCuties_Text_RibbonsLow] 2d0c21fa73
+{STR_VAR_2}戴着的奖章\n数量是{STR_VAR_3}枚。\p这充分说明了{STR_VAR_1}\n有多疼爱这只宝可梦。$
+
+[TVSpotTheCuties_Text_RibbonsMid] b9a11d98a6
+{STR_VAR_2}戴着惊人的\n{STR_VAR_3}枚奖章！\p这说明{STR_VAR_1}对这只宝可梦\n付出了多大的心力！$
+
+[TVSpotTheCuties_Text_RibbonsHigh] fed008d42a
+{STR_VAR_2}戴着惊人的\n{STR_VAR_3}枚奖章！\p这展现出{STR_VAR_1}作为收藏家\n的全心投入！$
+
+[TVSpotTheCuties_Text_RibbonIntro] a51cd388ec
+让我们仔细看看{STR_VAR_2}\n戴着的众多奖章。$
+
+[TVSpotTheCuties_Text_RibbonChampion] f725c38d04
+冠军奖章尤其动人。\p{STR_VAR_2}是在进入名人堂时\n得到它的。\p它真正引出了{STR_VAR_2}\n的勇气。\p{STR_VAR_2}和冠军奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonCool] 6c42d5925a
+帅气奖章尤其动人。\p{STR_VAR_2}因为赢得\n帅气大赛而得到了它。\p它真正引出了{STR_VAR_2}\n的帅气。\p{STR_VAR_2}和帅气奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonBeauty] a9bb7fd4bd
+美丽奖章尤其动人。\p{STR_VAR_2}因为赢得\n美丽大赛而得到了它。\p它真正引出了{STR_VAR_2}\n的美丽。\p{STR_VAR_2}和美丽奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonCute] 135adb269e
+可爱奖章尤其动人。\p{STR_VAR_2}因为赢得\n可爱大赛而得到了它。\p它真正引出了{STR_VAR_2}\n的可爱。\p{STR_VAR_2}和可爱奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonSmart] d45d6955c8
+聪明奖章尤其动人。\p{STR_VAR_2}因为赢得\n聪明大赛而得到了它。\p它真正引出了{STR_VAR_2}\n的聪明。\p{STR_VAR_2}和聪明奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonTough] 4d5aabb399
+强壮奖章尤其动人。\p{STR_VAR_2}因为赢得\n强壮大赛而得到了它。\p它真正引出了{STR_VAR_2}\n的强壮。\p{STR_VAR_2}和强壮奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonWinning] 2e468ab3f2
+胜利奖章尤其动人。\p{STR_VAR_2}因为在对战塔\n的战绩得到了它。\p它真正引出了{STR_VAR_2}\n的强大。\p{STR_VAR_2}和胜利奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonVictory] 4050d76742
+连胜奖章尤其动人。\p{STR_VAR_2}因为在对战塔\n的战绩得到了它。\p它真正引出了{STR_VAR_2}\n惊人的强大。\p{STR_VAR_2}和连胜奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonArtist] de137acfce
+艺术家奖章尤其动人。\p{STR_VAR_2}因为给画家\n当模特而得到了它。\p它真正引出了{STR_VAR_2}\n明星般的魅力。\p{STR_VAR_2}和艺术家奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_RibbonEffort] a41f68f7f9
+努力奖章尤其动人。\p{STR_VAR_2}因为特别\n勤奋努力而得到了它。\p它真正引出了{STR_VAR_2}\n的决心。\p{STR_VAR_2}和努力奖章！\n这个组合效果绝佳！$
+
+[TVSpotTheCuties_Text_Outro] 8042c681b3
+……唉……\p奖章和宝可梦……\n它们真是绝配！\p在我晕过去之前，\n先告辞了！$
+
+[gTVPokemonNewsBattleFrontierText00] 63f7cdde29
+大家好！\n又到了宝可梦新闻时间。\p我们带来了来自对战开拓区\n的好消息。$
+
+[gTVPokemonNewsBattleFrontierText01] 4797675530
+训练家{STR_VAR_1}在挑战\n对战塔的单打对战房间时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText02] ad6a26be3d
+训练家{STR_VAR_1}在挑战\n对战塔的双打对战房间时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText03] d378756bb4
+训练家{STR_VAR_1}在挑战\n对战塔的多人对战房间时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText04] 04a517df2c
+训练家{STR_VAR_1}在挑战\n对战塔的联机多人对战房间时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText05] 2f7b363bfd
+训练家{STR_VAR_1}在参加\n对战巨蛋的单打对战锦标赛时，\l创下了连续夺冠{STR_VAR_2}次的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText06] cef90f266b
+训练家{STR_VAR_1}在参加\n对战巨蛋的双打对战锦标赛时，\l创下了连续夺冠{STR_VAR_2}次的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText07] b5ef512150
+训练家{STR_VAR_1}在挑战\n对战工厂的交换单打时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText08] c28187247e
+训练家{STR_VAR_1}在挑战\n对战工厂的交换双打时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText09] b9aa7c4b39
+{STR_VAR_1}在挑战对战管道的\n选择对战时，创下了\l通关{STR_VAR_2}个房间的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText10] d7f38c3c14
+训练家{STR_VAR_1}在参加\n对战竞技场的击倒锦标赛时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText11] 40a1766f37
+训练家{STR_VAR_1}在挑战\n对战宫殿的单打对战大厅时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText12] 57024c14fb
+训练家{STR_VAR_1}在挑战\n对战宫殿的双打对战大厅时，\l创下了连胜{STR_VAR_2}场的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText13] aa7793b443
+训练家{STR_VAR_1}在挑战\n对战金字塔的对战探索时，\l创下了通关{STR_VAR_2}层的新纪录。\p为{STR_VAR_1}喝彩！$
+
+[gTVPokemonNewsBattleFrontierText14] 44d11c1685
+也向这三只宝可梦，{STR_VAR_1}、\n{STR_VAR_2}和{STR_VAR_3}致意！\p恭喜你们\n创下纪录的表现！$
+
+[gTVPokemonNewsBattleFrontierText15] bb27a68f2e
+也向这两只宝可梦，{STR_VAR_1}\n和{STR_VAR_2}致意！\p恭喜你们\n创下纪录的表现！$
+
+[gTVPokemonNewsBattleFrontierText16] 77e551c286
+也向这四只宝可梦致意：{STR_VAR_1}！\p{STR_VAR_2}！\p{STR_VAR_3}！$
+
+[gTVPokemonNewsBattleFrontierText17] 7920c459d6
+还有{STR_VAR_1}！\p恭喜你\n创下纪录的表现！$
+
+[gTVPokemonNewsBattleFrontierText18] e3a2703b38
+希望{STR_VAR_1}和忠诚的宝可梦们\n再创佳绩！\p以上就是宝可梦新闻！$
+
+[gTVWhatsNo1InHoennTodayText00] 303038b76b
+今天丰缘的第一名是谁？\n没错，又到了这个时间！\p观众朋友们，大家好！\n你们有没有在任何事情上尽力而为？\p让我们看看今天表现得最棒的\n那位训练家！\p今天的头号训练家不是别人，\n正是{STR_VAR_1}！$
+
+[gTVWhatsNo1InHoennTodayText01] 9ea4b79a57
+一天之内，{STR_VAR_1}在游戏城\n转了{STR_VAR_2}次老虎机。\p据说玩的时候，{STR_VAR_1}\n还在嘀咕：“对我来说，\l转轮根本就不动……”\l是不是很有趣？$
+
+[gTVWhatsNo1InHoennTodayText02] 6904a48938
+一天之内，{STR_VAR_1}在游戏城\n玩了{STR_VAR_2}次轮盘。\p玩的时候，{STR_VAR_1}大喊：\n“让球来决定！”\p那位训练家目光专注，\n脸上写满了全神贯注。$
+
+[gTVWhatsNo1InHoennTodayText03] 056129a228
+一天之内，{STR_VAR_1}和野生宝可梦\n对战了{STR_VAR_2}次！\p看来{STR_VAR_1}的宝可梦\n变得无与伦比地强大。\p它们似乎随时随地\n都渴望战斗！$
+
+[gTVWhatsNo1InHoennTodayText04] ab583c0d84
+仅仅一天，{STR_VAR_1}就转了\n{STR_VAR_2}次树果混合器！\p到最后，连{STR_VAR_1}\n好像都头晕了。\p那位训练家走路摇摇晃晃，\n活像一只晃晃斑！$
+
+[gTVWhatsNo1InHoennTodayText05] 32d7d2b01e
+仅仅一天，{STR_VAR_1}就种下了\n{STR_VAR_2}颗树果！\p结果，{STR_VAR_1}的衣服\n沾满了泥巴。\p在那些地方，无数鲜花\n已经绽放。\p据说那些花能抚慰\n人们的心情。$
+
+[gTVWhatsNo1InHoennTodayText06] 5f1369e21a
+仅仅一天，{STR_VAR_1}就摘了\n{STR_VAR_2}颗树果！\p{STR_VAR_1}的背包被树果\n塞得满满的，\l后来连路都走不动了！$
+
+[gTVWhatsNo1InHoennTodayText07] 1509d78e66
+仅仅一天，{STR_VAR_1}就得到了\n{STR_VAR_2}点对战点数！\p后来听说{STR_VAR_1}为了\n用对战点数换一个帅气的道具\l还是换一件利落的室内装饰\l而纠结。\p据说那位训练家一边琢磨\n一边咧嘴笑。$
+
+[gTVWhatsNo1InHoennTodayText08] 71e20ee654
+哎呀，真了不起！\p{STR_VAR_1}！\n你就是今天的头号训练家！\p观众朋友们，从{STR_VAR_1}身上\n获得勇气吧！\l你也能每天当第一名！$
+
+[TVSecretBaseSecrets_Text_Intro] 315571dab3
+秘密基地的秘密！\p训练家们在秘密基地里\n都做些什么？\p今天我们来调查{STR_VAR_1}的\n秘密基地。\p哦？看来{STR_VAR_2}来串门了。\p我们偷偷看看吧！\p{STR_VAR_2}会做什么呢？$
+
+[TVSecretBaseSecrets_Text_WhatWillPlayerDoNext1] 5e36db8c05
+{STR_VAR_2}接下来会做什么？$
+
+[TVSecretBaseSecrets_Text_WhatWillPlayerDoNext2] 27c24b7d6c
+那么现在，{STR_VAR_2}会做什么？$
+
+[TVSecretBaseSecrets_Text_TookXStepsBeforeLeaving] 9756eb958d
+最后，{STR_VAR_2}在{STR_VAR_1}的秘密基地里\n走了{STR_VAR_3}步\l才离开。$
+
+[TVSecretBaseSecrets_Text_BaseFailedToInterestPlayer] 4b39d033c3
+嗯……\p看来{STR_VAR_1}的秘密基地\n没能引起{STR_VAR_2}的兴趣……$
+
+[TVSecretBaseSecrets_Text_PlayerEnjoyedBase] da673d7191
+{STR_VAR_2}似乎把{STR_VAR_1}\n的秘密基地看了个够。$
+
+[TVSecretBaseSecrets_Text_PlayerHugeFanOfBase] 184f034069
+{STR_VAR_2}似乎成了{STR_VAR_1}\n秘密基地的大粉丝。$
+
+[TVSecretBaseSecrets_Text_Outro] ab761cc6b6
+观众朋友们也许也该去看看\n{STR_VAR_1}的秘密基地。\p下次我们将探访另一个\n秘密基地！感谢收看！$
+
+[TVSecretBaseSecrets_Text_StoppedMoving1] b59fb9b569
+访客停下了！\p访客一动不动！\p{STR_VAR_1}的秘密基地\n就那么不起眼吗？$
+
+[TVSecretBaseSecrets_Text_StoppedMoving2] 0800cbb47e
+访客停下了！\p访客一动不动！\p是累了吗？\n访客是不是腻了？$
+
+[TVSecretBaseSecrets_Text_UsedChair] 2ca2577ba3
+访客坐到了椅子上！\n访客坐下了！\p看看那副高兴的样子！\p那把椅子一定非常舒服，\n才会有这种反应！$
+
+[TVSecretBaseSecrets_Text_UsedBalloon] db9d796bbf
+访客冲向了气球！\p它破了！\n天哪，它爆了！\p访客好像被这突如其来的\n声音吓了一跳！$
+
+[TVSecretBaseSecrets_Text_UsedTent] 3fe114f0a9
+访客钻进了帐篷！\p访客在里面跑来跑去！\p哎呀，访客在里面撒欢！\p访客好像对帐篷的大小\n很惊讶！$
+
+[TVSecretBaseSecrets_Text_UsedPlant] 2f2e25010c
+访客正在端详\n一盆植物！\p访客的品味出奇地\n成熟！$
+
+[TVSecretBaseSecrets_Text_UsedGoldShield] 3ddde8e7e8
+访客正在端详\n金盾！\p访客的眼睛好像\n因惊叹而发亮！$
+
+[TVSecretBaseSecrets_Text_UsedSilverShield] 2a1dbfdd83
+访客正在端详\n银盾！\p访客好像睁大了眼睛！$
+
+[TVSecretBaseSecrets_Text_UsedGlassOrnament] 176f97aec3
+访客正在端详\n玻璃装饰！\p哦，不好！\p访客用手摸了！\p上面沾满了\n指纹……$
+
+[TVSecretBaseSecrets_Text_UsedTV] fc2f797b03
+访客正在看电视！\p看来是个电视迷！$
+
+[TVSecretBaseSecrets_Text_UsedMudBall] ac5642fe65
+访客踩到了泥球！\p访客看起来很开心的样子！$
+
+[TVSecretBaseSecrets_Text_UsedBag] f9cb08ee8b
+……哦？\p访客伸手进自己的背包里\n翻找起来！\p访客掏出了\n一个{STR_VAR_2}！\p看访客举着{STR_VAR_2}\n笑得多开心！\p简直像在拍广告！$
+
+[TVSecretBaseSecrets_Text_UsedCushion] 814293b9c7
+访客抓起一个坐垫，然后……$
+
+[TVSecretBaseSecrets_Text_HitCushion] 0cf29316ba
+……开始拍打它！\p访客是不是压力很大？$
+
+[TVSecretBaseSecrets_Text_HuggedCushion] baf9cfe58a
+……紧紧抱住它！\p访客是不是有什么开心事？$
+
+[TVSecretBaseSecrets_Text_BattledWon] c0199be582
+访客正在和{STR_VAR_1}\n聊天！\p看来他们要打一场了！\p然后……\p是访客赢了！\n访客在客场取胜！\p访客正在跳\n胜利之舞！$
+
+[TVSecretBaseSecrets_Text_BattledLost] a9550de58d
+访客正在和{STR_VAR_1}\n聊天！\p看来他们要打一场了！\p然后……\p是{STR_VAR_1}赢了！\n访客输了！\p访客看起来很沮丧！$
+
+[TVSecretBaseSecrets_Text_DeclinedBattle] 39e203e60c
+访客正在和{STR_VAR_1}\n聊天！\p看来他们要打一场了！\p然后……\p不，访客拒绝了！\n结果并没有打起来！\p访客是不是觉得{STR_VAR_1}\n没什么意思？$
+
+[TVSecretBaseSecrets_Text_UsedPoster] 962f1ddbac
+访客正盯着\n一张海报！\p这张海报合访客的\n口味吗？\p……可是……访客的眼神\n让人有点不安。$
+
+[TVSecretBaseSecrets_Text_UsedNoteMat] 9547484229
+访客踩到了音阶踏板！\p……嗯……\n访客编出了一段有趣的曲子！$
+
+[TVSecretBaseSecrets_Text_BattledDraw] 6c37dafc81
+访客正在和{STR_VAR_1}\n聊天！\p看来他们要打一场了！\p然后……\p平局！\n什么结果都没有！\p两位训练家看起来都\n非常失望！$
+
+[TVSecretBaseSecrets_Text_UsedSpinMat] 448f471f3d
+访客踩到了\n旋转垫！\p访客好像头晕了！\p访客在摇摇晃晃！\n小心啊！$
+
+[TVSecretBaseSecrets_Text_UsedSandOrnament] 136ab0c298
+访客伸手去碰\n沙之装饰！\p哦！\p它碎了！\n它散掉了！\p访客一脸尴尬\n又内疚！$
+
+[TVSecretBaseSecrets_Text_UsedDesk] 0a0fc9d30d
+访客正用手指\n擦桌面！\p看来访客讨厌\n灰尘！\p访客原来这么在意\n整洁！$
+
+[TVSecretBaseSecrets_Text_UsedBrick] b20b7b9023
+访客正盯着砖块看！\p也许访客在想\n砖块上的那个东西。$
+
+[TVSecretBaseSecrets_Text_UsedSolidBoard] 1043a7086f
+访客正走过\n坚固板。\p访客一直低头看。\p访客原来出奇地\n胆小谨慎！$
+
+[TVSecretBaseSecrets_Text_UsedFence] fe14ea6c90
+访客正专注地看\n栅栏！\p是不是有新陷阱的点子\n蹦进了访客脑袋？$
+
+[TVSecretBaseSecrets_Text_UsedGlitterMat] 6fec1f7a28
+访客踩到了\n闪光垫！\p访客摆出了各种\n姿势！\p访客似乎在幻想自己\n成为偶像！$
+
+[TVSecretBaseSecrets_Text_UsedTire] f4ad282e67
+访客正专注地盯着\n轮胎！\p访客是不是在想\n什么样的车子会用上它？$
+
+[TVSecretBaseSecrets_Text_UsedStand] 83694dafa7
+访客爬上了架子！\p访客从高处俯瞰\n{STR_VAR_1}的基地！\p然后……\p放声吼叫！\n访客在吼叫！$
+
+[TVSecretBaseSecrets_Text_BrokeDoor] 9d07dc3d01
+访客一头撞上了\n易碎的门！\p访客正放声大笑！$
+
+[TVSecretBaseSecrets_Text_UsedDoll] bd44464ea8
+访客正在和玩偶说话！\p……有点吓人……$
+
+[TVSecretBaseSecrets_Text_UsedSlide] 3ed4db81e7
+访客正在爬滑梯的\n梯子！\p然后……\p访客滑了下来！\p看来访客玩得\n非常开心！$
+
+[TVSecretBaseSecrets_Text_UsedSlideButDidntGoDown] bdb1cf97cd
+访客正在爬滑梯的\n梯子！\p然后……\p访客又从梯子上\n下来了！\p访客是不是突然\n不敢滑了？$
+
+[TVSecretBaseSecrets_Text_UsedJumpMat] 7d96d37a19
+访客踩到了\n弹跳垫！\p访客跳了一次！\p跳了两次！\p而且落地很稳！\p访客在鼓掌！\n真是精彩的个人表演！$
+
+[gTVSafariFanClubText00] fe50937be3
+狩猎区粉丝俱乐部！\p记者：好吧，伙计们！\n在扔狩猎球吧？\p我可以肯定，我正待在满是\n厉害宝可梦的狩猎区里！\p我们来和这位好心的\n狩猎区向导聊聊！\p好吧，伙计，来访的训练家们\n表现怎么样？$
+
+[gTVSafariFanClubText01] 1ab9a7b63a
+向导：大家好像都很拼命。\p{STR_VAR_1}的表现特别好。\p刚才，{STR_VAR_1}就抓到了\n{STR_VAR_2}只宝可梦。$
+
+[gTVSafariFanClubText02] abf3cc5ef4
+那位训练家用{POKEBLOCK}很聪明。\n我记得那次用了{STR_VAR_2}个。$
+
+[gTVSafariFanClubText03] 907e4566dc
+那位训练家一个{POKEBLOCK}\n都没用！一个都没用！\p这才是高手。$
+
+[gTVSafariFanClubText04] 07c71a97ee
+记者：是这样吗？\p看来我们的{STR_VAR_1}\n是位老练的狩猎大师！\p向导：希望那位训练家再来，\n给我们展示一下那手好技术。$
+
+[gTVSafariFanClubText05] de78bc971e
+向导：大家好像都不太顺利。\p{STR_VAR_1}尤其惨。\p刚才那位训练家只\n抓到了{STR_VAR_2}只宝可梦。$
+
+[gTVSafariFanClubText06] f6610ad6fd
+向导：大家好像都不太顺利。\p{STR_VAR_1}尤其惨。\p刚才那位训练家一只宝可梦\n都没抓到！一只都没有！$
+
+[gTVSafariFanClubText07] ff028f4736
+那位训练家确实用了{POKEBLOCK}。\n我记得那次用了{STR_VAR_2}个。\p不过，我真希望他能\n再熟练一点。$
+
+[gTVSafariFanClubText08] 6886925200
+我觉得那位训练家要是用了\n{POKEBLOCK}，运气会好一些——\l那次他一个都没用。$
+
+[gTVSafariFanClubText09] 66d3dd7cac
+记者：是这样吗？\p看来我们的{STR_VAR_1}\n还得多练练狩猎的火候。\p向导：希望那位训练家多多\n来访，好好掌握诀窍。$
+
+[gTVSafariFanClubText10] c1b0dba85a
+记者：说得对！\n敢于挑战很重要！\p观众朋友们，也来狩猎区\n挑战一下吧！\p下次再见，回见！$
+
+[ContestLiveUpdates_Text_Intro] 72f1d77883
+“宝可梦华丽大赛现场报道！”\p主持人：感谢收看！\p我们正在刚刚结束的\n{STR_VAR_1}会场现场直播。\p会场里仍然挤满了\n不愿离去的观众。\p观众：{STR_VAR_2}！\p观众：{STR_VAR_3}！\p主持人：正如大家听到的，\n这场比赛的获胜者是\l{STR_VAR_3}的宝可梦{STR_VAR_2}。\p观众：{STR_VAR_2}！\n你是最棒的！\p观众：{STR_VAR_3}！\n干得好！\p主持人：让我们听听粉丝们\n对这场比赛有什么话说。$
+
+[ContestLiveUpdates_Text_WonBothRounds] 61f67a9f9c
+观众：那只{STR_VAR_2}在第一次评审\n和第二次评审里都是最棒的！\p那只{STR_VAR_2}还会一直赢下去！$
+
+[ContestLiveUpdates_Text_BetterRound2] 9a98a322e0
+观众：那只{STR_VAR_2}在第一次评审\n表现不好，\l但在第二次评审里大获全胜！\p那只{STR_VAR_2}真是奇迹般的\n大逆转。耶！$
+
+[ContestLiveUpdates_Text_EqualRounds] fee70be3f1
+观众：那只{STR_VAR_2}在第一次和\n第二次评审中\l表现始终稳定。\p{STR_VAR_3}和那只{STR_VAR_2}，\n可不是普通的组合！$
+
+[ContestLiveUpdates_Text_BetterRound1] a51333fd79
+观众：就{STR_VAR_1}来说，\n那只{STR_VAR_2}非常出色。\p不过我希望它下次\n能做更好的表演。$
+
+[ContestLiveUpdates_Text_GotNervous] c35a8230a4
+观众：那只{STR_VAR_2}紧张的时候，\n我忍不住大喊\l为它加油。\p我想对那只{STR_VAR_2}说：\n“恭喜你！”$
+
+[ContestLiveUpdates_Text_StartledFoes] f267caf8b8
+观众：那只{STR_VAR_2}的表演\n连我都吓了一跳！\p{STR_VAR_2}，你太棒了！$
+
+[ContestLiveUpdates_Text_UsedCombo] 1a639dc691
+观众：那只{STR_VAR_2}的组合\n表演太惊人了！\p我整个人都被震住了！$
+
+[ContestLiveUpdates_Text_ExcitingAppeal] 0e1775c38d
+观众：获胜的那只{STR_VAR_2}\n的表演让我心跳不已！$
+
+[ContestLiveUpdates_Text_WasCool] 04771bb0e3
+{STR_VAR_2}！\n你好帅！$
+
+[ContestLiveUpdates_Text_WasBeautiful] cf34f99074
+{STR_VAR_2}！\n你好美！$
+
+[ContestLiveUpdates_Text_WasCute] 1ff3303d26
+{STR_VAR_2}！\n你好可爱！$
+
+[ContestLiveUpdates_Text_WasSmart] bd6bb2659e
+{STR_VAR_2}！\n你好聪明！$
+
+[ContestLiveUpdates_Text_WasTough] b4d5383cd4
+{STR_VAR_2}！\n你好强壮！$
+
+[ContestLiveUpdates_Text_VeryExcitingAppeal] cfe536f8c9
+观众：获胜的那只{STR_VAR_2}\n的表演至今让我心跳不已！$
+
+[ContestLiveUpdates_Text_VeryCool] 282fc8721a
+{STR_VAR_2}！\n你是帅气的极致！$
+
+[ContestLiveUpdates_Text_VeryBeautiful] 927c62ba59
+{STR_VAR_2}！\n你是最美丽的！$
+
+[ContestLiveUpdates_Text_VeryCute] d48aa514c5
+{STR_VAR_2}！\n你就是最可爱的！$
+
+[ContestLiveUpdates_Text_VerySmart] b972f2f48f
+{STR_VAR_2}！\n你是聪明中的聪明！$
+
+[ContestLiveUpdates_Text_VeryTough] 676e22a2df
+{STR_VAR_2}！\n你是强壮中的强壮！$
+
+[ContestLiveUpdates_Text_TookBreak] 33b2a8719b
+观众：就算那只{STR_VAR_2}\n暂停表演的时候，\l我也无法把目光移开。\p我被那只{STR_VAR_2}迷住了。$
+
+[ContestLiveUpdates_Text_GotStartled] f5ce3ebd71
+观众：那只{STR_VAR_2}被别的宝可梦\n的表演吓到时，\l我差点哭出来。\p{STR_VAR_2}，你很坚强！\n干得好！$
+
+[ContestLiveUpdates_Text_MoveWonderful] de08040465
+观众：哦……\n那只{STR_VAR_2}的{STR_VAR_3}！\l{STR_VAR_2}的{STR_VAR_3}！\l{STR_VAR_2}的{STR_VAR_3}！\l怎么会这么精彩？$
+
+[ContestLiveUpdates_Text_TalkAboutAnotherMon] 0d0ece28ac
+主持人：就是这样。这里\n到处都是{STR_VAR_1}的粉丝！\p我还要提一下，另一只宝可梦，\n{STR_VAR_2}的{STR_VAR_3}，\l也引起了我的注意。\p{STR_VAR_2}的{STR_VAR_3}……$
+
+[ContestLiveUpdates_Text_FailedToAppeal] 21dfbfc680
+它因为紧张，在第二次评审中\n一次表演都没能做出来。\p下次我希望看到这只\n{STR_VAR_1}至少完成一次表演。$
+
+[ContestLiveUpdates_Text_LastInBothRounds] 97d1c67322
+它在第一次和第二次评审中\n都排在最后。\p希望{STR_VAR_1}重新训练这只\n{STR_VAR_2}，洗刷\l这次不折不扣的垫底之耻。$
+
+[ContestLiveUpdates_Text_NotExcitingEnough] 5fb9a0bad1
+它没能抓住观众兴奋的时机，\n做出合适的表演。\p希望{STR_VAR_1}下次学会把握观众\n的情绪，把气氛\l推向顶点。$
+
+[ContestLiveUpdates_Text_LostAfterWinningRound1] 6ebe214bd1
+它在第一次评审中排名第一，\n但第二次评审的表演\l没能得到认可。\p它惨遭逆转落败。\p我相信{STR_VAR_1}现在正在\n研究怎样做出更有效的表演。$
+
+[ContestLiveUpdates_Text_NeverExciting] 2970e920ee
+第二次评审时，观众\n始终没被它的表演点燃。\p希望它别再在意别的宝可梦，\n学会更多地面向观众\l做表演。$
+
+[ContestLiveUpdates_Text_LostBySmallMargin] 2ab6c19e58
+它只以很小的差距输给了\n{STR_VAR_1}的{STR_VAR_2}。\p离胜利那么近却失败，\n一定很心痛吧。\p就算{STR_VAR_3}为此痛哭，\n我也不会觉得奇怪。$
+
+[ContestLiveUpdates_Text_RepeatedAppeals] 2e0d802375
+它重复同样的表演，\n让评审失望了。\p在任何华丽大赛里这都是\n不可原谅的错误，它也付出了代价。\p{STR_VAR_1}该为这场\n糟糕的表现感到内疚。$
+
+[ContestLiveUpdates_Text_ValiantEffortButLost] 9b8d719927
+{STR_VAR_1}付出了英勇的努力，\n可是……\p全都白费了，排在最后。\p{STR_VAR_1}该从这次失败中学习，\n把教训用起来。$
+
+[ContestLiveUpdates_Text_Outro] cc41e9aa04
+我想用我们惯常的\n对获胜者的致意来结束节目。\p这次是{STR_VAR_1}和\n{STR_VAR_2}！\p主持人：大家都准备好了吗？\n一起来！\p观众：{STR_VAR_1}！{STR_VAR_2}！\n恭喜你们！\l你们是本次大赛的优胜者！$
+
+[gTVPokemonBattleUpdateText00] d0dcb570cf
+“宝可梦对战速报！”\p为您带来最新的\n宝可梦对战结果！$
+
+[gTVPokemonBattleUpdateText01] b3db886b9f
+训练家{STR_VAR_1}和\n{STR_VAR_2}在\l{STR_VAR_3}对战中对阵。\p这场比赛由{STR_VAR_1}获胜！$
+
+[gTVPokemonBattleUpdateText02] 96c1d078d9
+对战中，{STR_VAR_1}的\n{STR_VAR_2}使用{STR_VAR_3}，\l展现出强大的实力！$
+
+[gTVPokemonBattleUpdateText03] 0f27de65f1
+{STR_VAR_1}的{STR_VAR_2}\n表现不佳，拖了后腿。$
+
+[gTVPokemonBattleUpdateText04] 4e53198da7
+恭喜你获胜，\n{STR_VAR_1}！\p而落败的{STR_VAR_2}，\n我们希望下次有更好的结果！\p本期“宝可梦对战速报”\n到此结束！$
+
+[gTVPokemonBattleUpdateText05] 0561c5daa4
+训练家{STR_VAR_1}和{STR_VAR_2}\n的队伍在多人对战中相遇。\p这场比赛由{STR_VAR_1}的队伍获胜。$
+
+[gTVPokemonBattleUpdateText06] 5c8bb58ec9
+对战中，{STR_VAR_1}队伍里的\n{STR_VAR_2}使用{STR_VAR_3}，\l展现出强大的实力。$
+
+[gTVPokemonBattleUpdateText07] 8d43e08c7e
+{STR_VAR_2}队伍里的{STR_VAR_3}\n表现不佳，拖了后腿。\p恭喜你的队伍获胜，\n{STR_VAR_1}！\p至于落败的{STR_VAR_2}的队伍，\n我们希望下次有更好的结果！\p本期“宝可梦对战速报”\n到此结束！$
+
+[GabbyAndTy_Text_GabbyPreFirstBattle] 4e123e7939
+加比：哦！我们竟然在这种地方\n发现了一位看起来很厉害的训练家！\p好，摄影机开拍！\n我们来采访一下。$
+
+[GabbyAndTy_Text_GabbyIntro] 9eb0e187bb
+加比：哦！你是{PLAYER}！你好！\n你还记得我们上次见过吗？\p能让我们看看你变强了多少吗？\n好，采访开始！$
+
+[GabbyAndTy_Text_GabbyDefeatFirstTime] 745e2b3175
+加比：我的眼光没错！\n我果然发现了一位惊人的训练家！$
+
+[GabbyAndTy_Text_WhoAreYouInterview] 2fc505bfd8
+加比：太棒了！太棒了！\n你到底是谁？！\p我就知道一发现你\n就捡到宝了！\p哦，请让我解释一下。我们到处\n旅行，采访各种各样的训练家。\p那么，能占用你一点时间\n做个采访吗？$
+
+[GabbyAndTy_Text_QuoteFromLastInterview] 93e802c0fd
+加比：“{STR_VAR_1}！”\p记得吗？那是你上次\n作为收尾给我们的答话。\p这种事我从来、从来不会忘！$
+
+[GabbyAndTy_Text_YouStompedUsInterviewAgain] a7e867a4d7
+上次对战时，我们还没站稳\n就被你打趴下了……\p总之，你觉得怎么样？\n愿意再接受一次采访吗？$
+
+[GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain] 598c5397bf
+上次对战时，你是不是朝我们\n扔了个精灵球？\p我们吓坏了！所以我们把这件事\n告诉了所有人！\p总之，你觉得怎么样？\n愿意再接受一次采访吗？$
+
+[GabbyAndTy_Text_CleverItemSkillsInterviewAgain] abb45e1ab7
+上次对战时，你的道具运用\n巧妙地让我们吃了亏。\p总之，你觉得怎么样？\n愿意再接受一次采访吗？$
+
+[GabbyAndTy_Text_WeLookedRespectableInterviewAgain] cd1908d212
+上次对战时，我们好歹\n表现得还算体面。\p总之，你觉得怎么样？\n愿意再接受一次采访吗？$
+
+[GabbyAndTy_Text_InterviewAgain] 19b2b650ec
+总之，你觉得怎么样？\n愿意再接受一次采访吗？$
+
+[GabbyAndTy_Text_DescribeYourFeelings] e8a9772978
+你愿意吗？\n谢谢！\p好，请你形容一下对我们\n那场对战的感想，\l要简短有力。开始！$
+
+[GabbyAndTy_Text_PerfectWellBeSeeingYou] 34efdb1929
+加比：嗯，对！\n这就是完美的收尾！\p我感觉这能做成\n很棒的电视节目。\p说不定会在电视上播出，\n请一定留意我们！\p好！\n我们下次见！$
+
+[GabbyAndTy_Text_DontGiveUpKeepingEyeOut] ca613aae55
+加比：哦……\p好吧，不过别放弃！\n我们会继续关注你的！$
+
+[GabbyAndTy_Text_KeepingAnEyeOutForYou] 133256def2
+加比：我们会继续关注你的！$
+
+[GabbyAndTy_Text_GabbyNotEnoughMons] def7b01dc3
+加比：哪里有带着很多宝可梦的\n强大训练家吗？$
+
+[GabbyAndTy_Text_GiveUsAnInterviewThisTime] a7854b55cf
+加比：哇，你真了不起！\p自从上次对战，你变强了\n很多很多。\p我们当初看中你是位热门训练家，\n果然没错。\p那么，你觉得怎么样？\n这次愿意接受采访吗？$
+
+[GabbyAndTy_Text_GabbyDefeat] f134785ac0
+加比：那真是场激烈的对战！\n全都拍下来了吗？$
+
+[GabbyAndTy_Text_TyPreFirstBattle] bf55cc85be
+泰：嘿，看这里！竟然在这种地方\n有位看起来很厉害的训练家！\l摄影机开拍了！$
+
+[GabbyAndTy_Text_TyIntro] 69a3e1515d
+泰：嘿，看这里！\n我记得你！\p这场对战我要全部\n拍进这台摄影机里！$
+
+[GabbyAndTy_Text_TyPostBattle] 3d695c199c
+泰：你天生就该上镜！\n我这儿拍到好素材了！$
+
+[GabbyAndTy_Text_TyNotEnoughMons] fa1f303193
+泰：你只有这一只宝可梦，\n就这样？\p要是你有更多宝可梦，\n画面会更好看，不过……$
+
+[GabbyAndTy_Text_TyDefeatFirstTime] 3d5bc43e49
+泰：没错，我们确实发现了一位\n热门训练家。这可是大独家！$
+
+[GabbyAndTy_Text_TyDefeat] 2cb8c4c0f0
+泰：没错，全都拍到了。\n那场对战全在摄影机里。$
+
+[gTVInSearchOfTrainersText00] 734cebc447
+寻找训练家……\p加比：你好！今天我来到\n{STR_VAR_1}附近。\p我们想发掘一些\n正在崛起的新人才。\p今天我们把镜头对准了\n训练家{PLAYER}。\p这位训练家身上有某种\n让我们感兴趣的东西。$
+
+[gTVInSearchOfTrainersText01] 333ab64068
+我们以前和{PLAYER}对战过，\n我们可以保证，\l这位训练家确实比以前进步了很多。\p当初发现这位训练家时，\n我就知道我们遇到不一般的人物了！$
+
+[gTVInSearchOfTrainersText02] 1d00fdc5c8
+判断一个训练家有多强的\n最好方法……\p嗯，最快的方法就是对战。\n于是我们开始了调查！\p……\p我们就是这样和{PLAYER}\n打了起来。\p结果我们被彻底碾压，\n卷起来扔到一边！\p{PLAYER}强得不讲道理……\p以下是我们和本期特辑训练家\n对战后得到的感想。$
+
+[gTVInSearchOfTrainersText03] bad33b8076
+{STR_VAR_1}和{STR_VAR_3}的\n组合简直绝妙！\p看着它们——{STR_VAR_1}和\n{STR_VAR_3}——在对战最激烈时\l无私地互相支持……\p真是精彩的景象！\p{STR_VAR_2}是那位训练家\n在对战中最后使用的招式。\p{STR_VAR_2}这一招是{STR_VAR_1}\n和{STR_VAR_3}友谊的象征！$
+
+[gTVInSearchOfTrainersText04] e98eae87ae
+……因为这次相遇，\n我对自己失去了信心。\p我们连一次攻击都没能使出\n就被打败了。\l哦……呜呜……\p尽管如此，{PLAYER}的对战\n还是很值得一看。\p我推荐有自信的训练家\n去挑战{PLAYER}。$
+
+[gTVInSearchOfTrainersText05] a8d10a49b9
+只有一句话要说。\n在训练家对战中\l千万别扔精灵球！\p{PLAYER}确实很强，\n但完全不懂基本规则。\p我要向电视观众提个请求。\p如果你见到{PLAYER}，\n请提醒这位训练家！$
+
+[gTVInSearchOfTrainersText06] b3bcbba9bb
+{PLAYER}擅长读懂\n对手的行动。\p使用道具的时机\n效果好得惊人！$
+
+[gTVInSearchOfTrainersText07] a7aca72afe
+老实说，我以为自己\n可能还挺厉害的。\p虽然我们最后输了，\n但那确实是一场激烈的对战。\p不过，如果连对付我都吃力，\n那你还有很长的路要走，{PLAYER}！$
+
+[gTVInSearchOfTrainersText08] 84a0cd1c15
+对战之后，我们请{PLAYER}\n用一句话总结。\p那位训练家回答：“{STR_VAR_1}。”\p{PLAYER}的宝可梦{STR_VAR_2}和\n{STR_VAR_3}……\l还有“{STR_VAR_1}”……\p嗯！这话很深！这句话背后\n一定有深意！\p这不奇怪——好训练家\n总说得出好话。\p今天就到这里！\n下次播出再见！$
+
+[ContestLadyShow_Text_Intro] 69c359e9d7
+“宝可梦华丽大赛现场报道！”\p主持人：抱歉打断正常节目，\n感谢收看！\p我们在刚刚结束的\n{STR_VAR_1}现场\l为您直播！\p观众：？！！！！\p主持人：哦！看来参赛者\n正朝这边走来！\p我来替家里的观众\n试着做一次临时采访！\p观众：？！！！！\n？！！！！$
+
+[ContestLadyShow_Text_Won] 920fd734e3
+主持人：打扰一下！\n感谢你接受电视直播采访！\p请允许我恭喜你获胜？\p今天这场惊人胜利的\n关键是什么？\p美丽组：今天我和我的{STR_VAR_2}\n都尽了全力！\p不过，如果没有直到比赛前\n得到的各种帮助，\l我们肯定做不到！\p主持人：有没有特别的人\n想分享这份喜悦？\l让我们现场听听！\p美丽组：喂，那边的！\p{STR_VAR_3}！你在看吗？\n我们做到了！\l谢谢你！$
+
+[ContestLadyShow_Text_Lost] 39fdda3112
+主持人：打扰一下！\n感谢你接受电视直播采访！\p这样的结果一定让你很失望。\n你有什么想说的吗？\p美丽组：太让人心痛了……\n我和我的{STR_VAR_2}都尽了全力……\p但我觉得辜负了所有\n支持我们的人。\p主持人：虽然不好说，但这只宝可梦\n的毛色确实有点不足。\p美丽组：{STR_VAR_3}，对不起……\n我保证下次做得更好……\l……呜呜……哇啊！\p观众：看到了吗？\n可怜的女孩！\p主持人：呃……糟糕……\p呃……今天时间到了！\n感谢收看！$
+
+[ContestLadyShow_Text_LostBadly] e30b084737
+主持人：打扰一下！\n感谢你接受电视直播采访！\p你的比赛表现怎么样？\p美丽组：什么都不顺利……\n不知为什么，我的{STR_VAR_2}\l就是吸引不到人气。\p主持人：虽然不好说，但这只宝可梦\n的毛色确实有点不足。\p美丽组：………………\n……呜呜……哇啊！\p观众：看到了吗？\n可怜的女孩！\p主持人：呃……糟糕……\p呃……今天时间到了！\n感谢收看！$

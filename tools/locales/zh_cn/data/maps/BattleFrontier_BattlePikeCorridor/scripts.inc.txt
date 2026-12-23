@@ -1,0 +1,2 @@
+[BattleFrontier_BattlePikeCorridor_Text_YourChallengeHasBegun] 382712f4fd
+你的对战选择挑战\n现在开始了……$

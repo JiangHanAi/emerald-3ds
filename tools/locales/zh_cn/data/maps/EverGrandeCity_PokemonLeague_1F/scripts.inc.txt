@@ -1,0 +1,8 @@
+[EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges] 349c59e135
+从这里往前，只有集齐所有\n道馆徽章的训练家\l才被允许进入。\p训练家，让我们确认你拥有\n所有的道馆徽章。$
+
+[EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges] 807e749846
+你还没有获得所有徽章。\p如果你要去宝可梦联盟，\n必须带着它们回来。$
+
+[EverGrandeCity_PokemonLeague_1F_Text_GoForth] fd911838eb
+训练家！相信你自己和你的\n宝可梦，然后前进吧！$

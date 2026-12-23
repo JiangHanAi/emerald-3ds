@@ -1,0 +1,74 @@
+[gBirchDexRatingText_AreYouCurious] 0feb10b96e
+小田卷博士：啊，{PLAYER}{KUN}！\p你想知道你的\n宝可梦图鉴进展如何吗？$
+
+[gBirchDexRatingText_Cancel] e0caaecdb3
+嗯？哦，你抓到的宝可梦还不够\n多，还不到值得一看的程度。$
+
+[gBirchDexRatingText_SoYouveSeenAndCaught] 7c8f8cb07e
+嗯嗯……\p那么，你已经见过{STR_VAR_1}种，\n并且抓到了{STR_VAR_2}种宝可梦……$
+
+[gBirchDexRatingText_LessThan10] 388e9d4ad3
+多去草丛里走走，\n更仔细地寻找宝可梦吧。$
+
+[gBirchDexRatingText_LessThan20] f719938415
+看来你开始上手了。\n不过，从现在起会更难。$
+
+[gBirchDexRatingText_LessThan30] 8fccc3548e
+有些宝可梦只会在\n特定地区出现。\l你必须有耐心。$
+
+[gBirchDexRatingText_LessThan40] 2ae97626ee
+嗯，数量还能再多些，\n不过这已经越来越像\l一本宝可梦图鉴了。$
+
+[gBirchDexRatingText_LessThan50] 2f1d73b1d1
+进展相当不错。\n继续努力。$
+
+[gBirchDexRatingText_LessThan60] a63502cecb
+你在用钓竿吗？\n海里有许许多多的宝可梦。$
+
+[gBirchDexRatingText_LessThan70] 4473fc38cc
+与其只是抓宝可梦，\n不如也让它们进化看看？$
+
+[gBirchDexRatingText_LessThan80] fad4022e09
+这会成为一本极棒的\n宝可梦图鉴。\l我有这种感觉。$
+
+[gBirchDexRatingText_LessThan90] 56c685e453
+你已经收集到这么多……\n你的天赋真是惊人！$
+
+[gBirchDexRatingText_LessThan100] 28c6903bc9
+你去过狩猎区吗？\p我听说有些宝可梦\n只能在那里抓到。$
+
+[gBirchDexRatingText_LessThan110] d1a8b27e62
+你终于达到\n100种的大关了。\p这是一本令人赞叹的宝可梦图鉴！$
+
+[gBirchDexRatingText_LessThan120] 09cef88c2f
+也许有些宝可梦可以\n通过碎岩找到。$
+
+[gBirchDexRatingText_LessThan130] 210123f9f9
+你应该通过和别人交换\n来获得更多宝可梦。$
+
+[gBirchDexRatingText_LessThan140] 94325b2b35
+我听说过有些宝可梦会在\n完全爱上自己的\l训练家后进化。$
+
+[gBirchDexRatingText_LessThan150] 06881fa093
+我没想到丰缘地区\n竟然有这么多\l宝可梦种类。$
+
+[gBirchDexRatingText_LessThan160] c96dfe1b56
+偶尔会有一些宝可梦像爆发一样\n大量出现。\p不要错过那样的\n机会。$
+
+[gBirchDexRatingText_LessThan170] b8647f6b1a
+只要翻翻你的宝可梦图鉴，\n就能对丰缘地区的\l宝可梦有很好的了解。$
+
+[gBirchDexRatingText_LessThan180] 08d6b45b1f
+我得说，你已经够格被称为\n宝可梦博士了，而且是\l一位出色的博士！$
+
+[gBirchDexRatingText_LessThan190] 6567d4476d
+图鉴有这么完整，\n你在这行真是专业级了！$
+
+[gBirchDexRatingText_LessThan200] 69cb65ba28
+你离完成这本宝可梦图鉴\n已经很近了。\l我凭直觉能感觉到！$
+
+[gBirchDexRatingText_DexCompleted] 29ca072a2a
+恭喜！\n你的宝可梦图鉴完成了！$
+
+[gBirchDexRatingText_OnANationwideBasis] e0eb5096e8
+嗯嗯……\n就全国范围来说……\p你已经见过{STR_VAR_1}种宝可梦，\n并且抓到了{STR_VAR_2}种宝可梦……$

@@ -1,0 +1,264 @@
+Emerald 3DS changes to pret/pokeemerald 76463dac15cad36aca5e2b3f6366abf9e53f814f: Simplified Chinese double-byte text decoding and bitmap font hooks
+Applies after 0111-match-call-box-low.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/string_util.c b/src/string_util.c
+--- a/src/string_util.c
++++ b/src/string_util.c
+@@ -4,6 +4,9 @@
+ #include "strings.h"
+ #ifdef PORT_BRIDGE
+ #include "port_platform.h"
++#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++#include "3ds_zh_text.h"
++#endif
+ #endif
+ 
+ EWRAM_DATA u8 gStringVar1[0x100] = {0};
+@@ -35,8 +38,49 @@
+     1000000000,
+ };
+ 
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++static u8 *CopyZhBounded(u8 *dest, const u8 *src, u32 limit)
++{
++    u32 i;
++    bool8 isJpn = FALSE;
++
++    for (i = 0; i < limit; )
++    {
++        if (src[i] == EOS)
++        {
++            dest[i] = EOS;
++            return &dest[i];
++        }
++        if (src[i] == EXT_CTRL_CODE_BEGIN && i + 1 < limit)
++        {
++            if (src[i + 1] == EXT_CTRL_CODE_JPN)
++                isJpn = TRUE;
++            else if (src[i + 1] == EXT_CTRL_CODE_ENG)
++                isJpn = FALSE;
++        }
++        if (!isJpn && i + 1 < limit && CtrZh_IsPair(src[i], src[i + 1]))
++        {
++            dest[i] = src[i];
++            dest[i + 1] = src[i + 1];
++            i += 2;
++            continue;
++        }
++        if (!isJpn && i + 1 >= limit && CtrZh_IsLeadByte(src[i]))
++            break;
++        dest[i] = src[i];
++        i++;
++    }
++
++    dest[i] = EOS;
++    return &dest[i];
++}
++#endif
++
+ u8 *StringCopy_Nickname(u8 *dest, const u8 *src)
+ {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    return CopyZhBounded(dest, src, POKEMON_NAME_LENGTH);
++#else
+     u8 i;
+     u32 limit = POKEMON_NAME_LENGTH;
+ 
+@@ -50,6 +94,7 @@
+ 
+     dest[i] = EOS;
+     return &dest[i];
++#endif
+ }
+ 
+ u8 *StringGet_Nickname(u8 *str)
+@@ -67,6 +112,9 @@
+ 
+ u8 *StringCopy_PlayerName(u8 *dest, const u8 *src)
+ {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    return CopyZhBounded(dest, src, PLAYER_NAME_LENGTH);
++#else
+     s32 i;
+     s32 limit = PLAYER_NAME_LENGTH;
+ 
+@@ -80,6 +128,7 @@
+ 
+     dest[i] = EOS;
+     return &dest[i];
++#endif
+ }
+ 
+ u8 *StringCopy(u8 *dest, const u8 *src)
+diff --git a/src/text.c b/src/text.c
+--- a/src/text.c
++++ b/src/text.c
+@@ -14,6 +14,9 @@
+ #include "fonts.h"
+ #ifdef PORT_BRIDGE
+ #include "port_platform.h"
++#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++#include "3ds_zh_text.h"
++#endif
+ #endif
+ 
+ static u16 RenderText(struct TextPrinter *);
+@@ -1227,6 +1230,22 @@
+             return RENDER_FINISH;
+         }
+ 
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (!textPrinter->japanese
++         && currChar < 0x100
++         && CtrZh_IsLeadByte((u8)currChar))
++        {
++            u8 trail = *textPrinter->printerTemplate.currentChar;
++            uint16_t zhIndex = 0;
++
++            if (CtrZh_DecodePair((u8)currChar, trail, &zhIndex))
++            {
++                textPrinter->printerTemplate.currentChar++;
++                currChar = (u16)(CTR_ZH_GLYPH_BASE + zhIndex);
++            }
++        }
++#endif
++
+         switch (subStruct->fontId)
+         {
+         case FONT_SMALL:
+@@ -1446,6 +1465,9 @@
+     const u8 *bufferPointer;
+     int glyphWidth;
+     s32 width;
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    u8 activeFontId = fontId;
++#endif
+ 
+ #if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_JAPANESE
+     isJapanese = 1;
+@@ -1503,7 +1525,15 @@
+ #endif
+             while (*bufferPointer != EOS)
+             {
+-                glyphWidth = func(*bufferPointer++, isJapanese);
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++                if (!isJapanese && CtrZh_IsPair(bufferPointer[0], bufferPointer[1]))
++                {
++                    glyphWidth = CtrZh_GlyphWidth(activeFontId);
++                    bufferPointer += 2;
++                }
++                else
++#endif
++                    glyphWidth = func(*bufferPointer++, isJapanese);
+                 if (minGlyphWidth > 0)
+                 {
+                     if (glyphWidth < minGlyphWidth)
+@@ -1541,6 +1571,9 @@
+                 func = GetFontWidthFunc(*++str);
+                 if (func == NULL)
+                     return 0;
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++                activeFontId = *str;
++#endif
+                 if (letterSpacing == -1)
+                     localLetterSpacing = GetFontAttribute(*str, FONTATTR_LETTER_SPACING);
+                 break;
+@@ -1600,7 +1633,15 @@
+         case CHAR_PROMPT_CLEAR:
+             break;
+         default:
+-            glyphWidth = func(*str, isJapanese);
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++            if (!isJapanese && CtrZh_IsPair(str[0], str[1]))
++            {
++                glyphWidth = CtrZh_GlyphWidth(activeFontId);
++                ++str;
++            }
++            else
++#endif
++                glyphWidth = func(*str, isJapanese);
+             if (minGlyphWidth > 0)
+             {
+                 if (glyphWidth < minGlyphWidth)
+@@ -1810,6 +1851,26 @@
+     return sMenuCursorDimensions[fontId][whichDimension];
+ }
+ 
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++static bool32 DecompressGlyph_Chinese(u16 glyphId, u8 fontId)
++{
++    const u16 *glyphs;
++
++    if (glyphId < CTR_ZH_GLYPH_BASE)
++        return FALSE;
++    glyphs = (const u16 *)Port_ChineseGlyph(CtrZh_IsSmallFont(fontId), (u16)(glyphId - CTR_ZH_GLYPH_BASE));
++    if (glyphs == NULL)
++        return FALSE;
++    DecompressGlyphTile(glyphs, gCurGlyph.gfxBufferTop);
++    DecompressGlyphTile(glyphs + 0x8, gCurGlyph.gfxBufferTop + 8);
++    DecompressGlyphTile(glyphs + 0x10, gCurGlyph.gfxBufferBottom);
++    DecompressGlyphTile(glyphs + 0x18, gCurGlyph.gfxBufferBottom + 8);
++    gCurGlyph.width = CtrZh_GlyphWidth(fontId);
++    gCurGlyph.height = CtrZh_GlyphHeight(fontId);
++    return TRUE;
++}
++#endif
++
+ static void DecompressGlyph_Small(u16 glyphId, bool32 isJapanese)
+ {
+     const u16 *glyphs;
+@@ -1829,6 +1890,10 @@
+     }
+     else
+     {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (DecompressGlyph_Chinese(glyphId, FONT_SMALL))
++            return;
++#endif
+ #ifdef PORT_BRIDGE
+         glyphs = ResolveFontAssetBase(gFontSmallLatinGlyphs);
+ #else
+@@ -1881,6 +1946,10 @@
+     }
+     else
+     {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (DecompressGlyph_Chinese(glyphId, FONT_NARROW))
++            return;
++#endif
+ #ifdef PORT_BRIDGE
+         glyphs = ResolveFontAssetBase(gFontNarrowLatinGlyphs);
+ #else
+@@ -1933,6 +2002,10 @@
+     }
+     else
+     {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (DecompressGlyph_Chinese(glyphId, FONT_SMALL_NARROW))
++            return;
++#endif
+ #ifdef PORT_BRIDGE
+         glyphs = ResolveFontAssetBase(gFontSmallNarrowLatinGlyphs);
+ #else
+@@ -1987,6 +2060,10 @@
+     }
+     else
+     {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (DecompressGlyph_Chinese(glyphId, FONT_SHORT))
++            return;
++#endif
+ #ifdef PORT_BRIDGE
+         glyphs = ResolveFontAssetBase(gFontShortLatinGlyphs);
+ #else
+@@ -2039,6 +2116,10 @@
+     }
+     else
+     {
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++        if (DecompressGlyph_Chinese(glyphId, FONT_NORMAL))
++            return;
++#endif
+ #ifdef PORT_BRIDGE
+         glyphs = ResolveFontAssetBase(gFontNormalLatinGlyphs);
+ #else

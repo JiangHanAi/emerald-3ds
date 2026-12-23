@@ -1,0 +1,14 @@
+[SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll] e96239edb0
+你好！你是我们很久以来\n的第一位客人。\p你让我今天很开心，所以我送你\n一个巨大的吼吼鲸玩偶。$
+
+[SootopolisCity_House6_Text_TakeGoodCareOfIt] e73ff1fc6c
+请好好照顾它！$
+
+[SootopolisCity_House6_Text_IllHoldItForYou] 52cb80a028
+哦，你现在想要，但不能拿？\n好，那我就替你保管。$
+
+[SootopolisCity_House6_Text_DontWantThisDoll] 79ed2f55ed
+你确定吗？\n你不要这个玩偶？$
+
+[SootopolisCity_House6_Text_LovePlushDolls] 5a51221b9f
+我最爱毛绒玩偶了！$

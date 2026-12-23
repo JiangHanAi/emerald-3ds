@@ -1,0 +1,29 @@
+[Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened] ba8ed0c5f1
+{PLAYER}在门上写下了密码。\p“魔术大师很受欢迎。”\n……………………\p锁咔嗒一声开了！$
+
+[Route110_TrickHousePuzzle3_Text_JustinIntro] fb67f24854
+我又回到同一个地方了！$
+
+[Route110_TrickHousePuzzle3_Text_JustinDefeat] cffcea2e8e
+我已经够头疼了，\n你还非得打赢我？太不公平了！$
+
+[Route110_TrickHousePuzzle3_Text_JustinPostBattle] 07180ec8fc
+这里全是门！\n又小又黑！救命啊！$
+
+[Route110_TrickHousePuzzle3_Text_MarthaIntro] 27609c1400
+我不知道这里是怎么回事。\n我开始觉得难过了……$
+
+[Route110_TrickHousePuzzle3_Text_MarthaDefeat] dd6504bae2
+你……你太过分了！$
+
+[Route110_TrickHousePuzzle3_Text_MarthaPostBattle] d5f83a0c15
+我知道我很弱！\n而且我还没什么方向感！$
+
+[Route110_TrickHousePuzzle3_Text_AlanIntro] 2cb23e2aa5
+我真不明白。谁会想要\n这么奇怪的房子？$
+
+[Route110_TrickHousePuzzle3_Text_AlanDefeat] b7242d908b
+我真不明白。\n我怎么会输？$
+
+[Route110_TrickHousePuzzle3_Text_AlanPostBattle] c0ab57e333
+我真不明白。\n这栋房子里到底有多少机关？\p说不定解开这个谜的\n就是你。$

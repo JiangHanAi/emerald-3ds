@@ -1,0 +1,26 @@
+[SlateportCity_NameRatersHouse_Text_PleasedToRateMonNickname] ed001cbbe6
+嗨，嗨！我是姓名评定师！\n我是名字的占卜师！\p我很乐意评定你宝可梦的\n昵称。$
+
+[SlateportCity_NameRatersHouse_Text_CritiqueWhichMonNickname] 8913da8a84
+要评定哪只宝可梦的\n昵称？$
+
+[SlateportCity_NameRatersHouse_Text_FineNameSuggestBetterOne] 48b161cda6
+嗯……{STR_VAR_1}，是吗？你取的\n这个名字相当不错。\p不过！如果我说能给你一个\n稍好一点的名字，你觉得如何？$
+
+[SlateportCity_NameRatersHouse_Text_WhatShallNewNameBe] 77ece967e3
+啊，好。那么，新的\n昵称要叫什么？$
+
+[SlateportCity_NameRatersHouse_Text_MonShallBeKnownAsName] 1ce819e3d3
+好了！从今往后，这只宝可梦\n就叫{STR_VAR_1}！\p这比之前的名字更好！\n你真是走运！$
+
+[SlateportCity_NameRatersHouse_Text_DoVisitAgain] ca7845aa7e
+我明白了。\n请再来。$
+
+[SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior] e7c448526e
+好了！从今往后，这只宝可梦\n就叫{STR_VAR_1}！\p看起来和以前没什么不同，\n可实际上高明得多！\p你真是走运！$
+
+[SlateportCity_NameRatersHouse_Text_MagnificentName] 70fca19be1
+嗯……{STR_VAR_1}，是吗！\p这是个极好的昵称！\n完美得无可挑剔！\p从今往后你要好好珍惜你的\n{STR_VAR_1}。$
+
+[SlateportCity_NameRatersHouse_Text_ThatIsMerelyAnEgg] ec500d8c92
+别急，别急。\n那只是一颗蛋！$

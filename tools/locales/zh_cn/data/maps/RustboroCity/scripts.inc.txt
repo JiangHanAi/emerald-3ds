@@ -1,0 +1,143 @@
+[RustboroCity_Text_WeShortenItToDevon] f173294991
+得文公司……\n我们都简称它得文。\p那家公司制造各种\n方便的产品。$
+
+[RustboroCity_Text_SneakyLookingManWentAroundCorner] 6d7aa84099
+嗯？一个鬼鬼祟祟的男人？\p说起来，确实有个形迹可疑的\n家伙拐过了街角。$
+
+[RustboroCity_Text_HaveYouChallengedGym] c1bf7a48df
+你挑战过宝可梦道馆了吗？\p等你把闪闪发光的道馆徽章\n拿到手，训练家大概就会\l明白自己该做什么了。$
+
+[RustboroCity_Text_HeyThatsRustborosGymBadge] 7f646b8ae8
+嘿，那是卡那兹市的道馆徽章！\p在所有宝可梦道馆徽章里，\n卡那兹的最帅了。$
+
+[RustboroCity_Text_YoureNewAroundHere] 4ed9374199
+哦？你是哪位？\n在这一带没见过你。\p你是刚转学来宝可梦训练家\n学校的吗？$
+
+[RustboroCity_Text_GymLeaderIsntEasyWithFire] 1c9c50f57d
+我挑战了道馆馆主，可是……\p用我的火属性宝可梦\n想赢可不容易……\p火属性宝可梦对上\n岩石属性宝可梦很吃亏……$
+
+[RustboroCity_Text_MrBrineyWalksInTheTunnel] fa72f78024
+老水手布里尼先生住在\n海边的屋子里。\p他经常到那条隧道里\n散步。$
+
+[RustboroCity_Text_MrBrineyLovesPeeko] ba7d61d0e4
+……他说要去凯那市\n给他的小鸭嘴买东西。\p那位老水手，\n一定很疼那只小鸭嘴。$
+
+[RustboroCity_Text_WowYouHavePokemon] 669988b5b9
+哇，你也带着宝可梦。\p等我长大，我也要\n和宝可梦一起出门。$
+
+[RustboroCity_Text_CatchRarePokemonIfIGoToSchool] 716d8b79ac
+宝可梦训练家学校！\p上了这所学校，我就能\n轻松抓到稀有的宝可梦吗？$
+
+[RustboroCity_Text_PokemonCanChangeLookFromExp] 2d63a86cdb
+宝可梦在战斗中积累经验，\n有时候外形\l会发生变化。$
+
+[RustboroCity_Text_PokemonChangeShape] fb08ea3ada
+宝可梦会改变外形？\n要是真这样，我会吓一跳的！$
+
+[RustboroCity_Text_TradePokemonGrowFast] 3a6d053be5
+和别人交换来的宝可梦\n成长得很快。\p但如果没有相应的道馆徽章，\n它可能不会听你的话……$
+
+[RustboroCity_Text_OutOfTheWay] 10f78cc5f2
+让开！\n别挡路！$
+
+[RustboroCity_Text_WaitDontTakeMyGoods] 073e71272a
+等等！求求你了！\p别抢走我的货物！$
+
+[RustboroCity_Text_HelpMeIWasRobbed] 6afa9a5855
+哦，是你！\p你就是那位在橙华森林\n帮过我的训练家！\p帮帮我！我被水舰队抢了！\n我得把得文货物拿回来！\p不然的话……\n我可就麻烦大了。$
+
+[RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel] b19832e5dc
+那个可疑的家伙，\n好像往那边的隧道跑了。$
+
+[RustboroCity_Text_YouGotItThankYou] ac3b8f395e
+哦！怎么样了？\n得文货物呢？\p你做到了！\n你把它拿回来了！\p你真是了不起的训练家！\p我知道了！作为谢礼，\n我再送你一个超级球！$
+
+[RustboroCity_Text_YoureLoadedWithItems] 5e06127f5f
+你的道具已经满了，\n这个超级球给不了你。$
+
+[RustboroCity_Text_PleaseComeWithMe] b4ac49faaa
+不好意思，打扰一下！\n请跟我来！$
+
+[RustboroCity_Text_MayHiLetsRegister] f8480c9125
+小遥：哦，你好，{PLAYER}{KUN}！\p你让领航员装上了\n联络系统！\p我们把彼此登录进去，\n随时都能联系！\p………………$
+
+[RustboroCity_Text_RegisteredMay] f6041d5436
+把小遥登录到了\n领航员里。$
+
+[RustboroCity_Text_MayPassedBrineyWantToBattle] 0e2d163eb1
+小遥：对了，我在橙华森林\n碰到了布里尼先生。\p他大概是回海边\n自己的小屋去吧。\p你的图鉴收集得怎么样了，\n{PLAYER}{KUN}？我的还算不错哦！\p那么……\n要不要来比一场？$
+
+[RustboroCity_Text_MayOhHaventRaisedPokemonEnough] bea2ab92a3
+小遥：咦，怎么了？\p你还没怎么抓过或者\n培养过宝可梦吧？\p这样可不像个训练家哦！$
+
+[RustboroCity_Text_MayWantToBattle] f85bf52934
+小遥：怎么样？\n就在这里比一场吧？$
+
+[RustboroCity_Text_MayImNotGoingToLose] c49df1aa04
+小遥：你才刚当上训练家，\n{PLAYER}{KUN}。我可不会输！$
+
+[RustboroCity_Text_MayDefeat] 658b9a1c59
+哎呀！\n你比我想的厉害多了！$
+
+[RustboroCity_Text_MayMrBrineyHint] 0ce63aad9f
+小遥：对了，刚才我碰到的\n那位布里尼先生……\p{PLAYER}{KUN}，你刚搬来可能不知道，\n布里尼先生过去可是\l受人敬仰的老水手。$
+
+[RustboroCity_Text_BrendanHiLetsRegister] 9346fff083
+祐树：哦，嘿，{PLAYER}！\p你的领航员装上了联络系统！\l不错嘛！\p我们把彼此登录进去，\n随时都能联系！\p………………$
+
+[RustboroCity_Text_RegisteredBrendan] b315378813
+把祐树登录到了\n领航员里。$
+
+[RustboroCity_Text_BrendanPassedBrineyWantToBattle] e82d84e7f5
+祐树：对了，{PLAYER}，我在橙华森林\n遇到了布里尼先生。\p他肯定是回海边\n自己的小屋去。\p{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？\p我的可是很厉害。\p要不要打一场，\n试试你进步到什么程度了？$
+
+[RustboroCity_Text_BrendanNoConfidenceInPokemon] 0754344c67
+祐树：怎么了？\n对自己的宝可梦没信心吗？$
+
+[RustboroCity_Text_BrendanWantToBattle] d76835d346
+祐树：怎么了？\n要不要和我打一场？$
+
+[RustboroCity_Text_BrendanIWontGoEasy] 5a8fe1842d
+祐树：我知道你才刚当上训练家，\n但我可不会手下留情！$
+
+[RustboroCity_Text_BrendanDefeat] 25c927ce95
+嗯……\n你还挺厉害的。$
+
+[RustboroCity_Text_BrendanMrBrineyHint] 1d6721a883
+祐树：对了，你知道\n布里尼先生吗？就是刚才那位。\p{PLAYER}，你刚搬来大概不知道，\n布里尼先生过去可是\l了不起的水手。$
+
+[RustboroCity_Text_TunnelNearingCompletion] 922e4f681f
+“节省时间的隧道\n即将完工！”\p……牌子上是这么写的，\n但上面还被人用红漆\l画了一个大大的“X”……$
+
+[RustboroCity_Text_DevonCorpSign] 2c5f084f8e
+得文公司\p“为了生活的一切，\n我们无所不做。”$
+
+[RustboroCity_Text_GymSign] 8323181cf8
+卡那兹市宝可梦道馆\n馆主：杜鹃\p“热爱岩石的优等生！”$
+
+[RustboroCity_Text_DevonCorpBranchOfficeSign] ba280dcc1b
+得文公司分社\p“仅限得文员工\n及相关人员进入。”$
+
+[RustboroCity_Text_CitySign] 8ab25bc594
+卡那兹市\p“探索自然与科学\n融合的城市。”$
+
+[RustboroCity_Text_TrainersSchoolSign] 42721957f5
+宝可梦训练家学校\p“关于宝可梦的一切，\n我们都教！”$
+
+[RustboroCity_Text_CuttersHouse] 247330f033
+居合斩之家$
+
+[RustboroCity_Text_DevelopedNewPokenavFeature] e09aef509b
+我一直在给领航员开发\n一个新功能……\p结果做得非常成功！\p{PLAYER}，能让我看看那个领航员吗？\n就是社长给你的那个？$
+
+[RustboroCity_Text_AddedMatchCallPleaseCallMrStone] 33b4fcd280
+来，{PLAYER}！\p我给你的领航员加上了\n一个叫联络系统的新功能。\p有了联络系统，\n你就可以和登录在领航员里\l的人聊天了。\p{PLAYER}，我们的社长兹伏奇\n应该已经登录在\l你的领航员里了。\p试一下吧。\n给社长打个电话看看。$
+
+[RustboroCity_Text_PleaseSelectPokenav] c5fe21e8e0
+请选择领航员。$
+
+[RustboroCity_Text_IdBetterGetBackToWork] a7f4ba1317
+好，我该回去工作了。\n{PLAYER}，路上小心！$
+
+[RustboroCity_Text_YouCanHave2On2Battle] 79055d823b
+你知道吗？\p就算没有同伴，\n也能进行2对2的对战。\p如果你带着两只以上的宝可梦，\n被两名训练家同时盯上，\l他们就会一起向你挑战。\p一个人打赢两名训练家，\n不觉得很酷吗？$

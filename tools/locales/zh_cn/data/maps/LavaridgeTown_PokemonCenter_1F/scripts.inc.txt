@@ -1,0 +1,8 @@
+[LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether] b20ca1723f
+我觉得宝可梦和训练家\n相处久了就会更亲近。\p时间越长越好。\n我是这么想的。$
+
+[LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate] 082de5c0b6
+光是坐在温泉池里就能让人\n恢复精神，真有点神奇。\p真希望我也能让我的宝可梦\n泡一泡。$
+
+[LavaridgeTown_PokemonCenter_1F_Text_TrainersShouldRestToo] 20e3e8bb95
+呵呵呵！嘿，孩子，从这里\n就能去温泉。\p如果宝可梦在休息，\n训练家也该休息。$

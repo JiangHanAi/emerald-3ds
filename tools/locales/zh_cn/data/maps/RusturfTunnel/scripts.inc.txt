@@ -1,0 +1,47 @@
+[RusturfTunnel_Text_ComeAndGetSome] a4adead2ee
+什么，你也来了？\n那就来试试看吧！$
+
+[RusturfTunnel_Text_Peeko] 646c3158bc
+小鸭嘴：皮皮哟！$
+
+[RusturfTunnel_Text_GruntIntro] d4177e4e09
+可恶，真见鬼！\p抓来的那只宝可梦\n居然一点用都没有！\p我还以为能逃掉……\n结果逃进这条死胡同！\p喂！你！\n你是想和我打一场？$
+
+[RusturfTunnel_Text_GruntDefeat] aca0d80d53
+呜呜呜！我的犯罪生涯\n到头了！$
+
+[RusturfTunnel_Text_GruntTakePackage] c2e767a116
+这太不公平了……\p老大说这是件轻松\n又漂亮的好活。\p我只需要从得文公司\n偷个包裹。\p哼！\n你这么想拿回去，就拿去吧！$
+
+[RusturfTunnel_Text_PeekoGladToSeeYouSafe] 8e643939c7
+小鸭嘴！\n看到你平安无事，我真高兴！$
+
+[RusturfTunnel_Text_ThankYouLetsGoHomePeeko] 8971f89561
+小鸭嘴的命是你救的！\p别人都叫我布里尼先生。\n你是？\p……………………\n……………………\p哦，原来你是{PLAYER}{KUN}！\n我衷心感谢你！\p以后有什么麻烦，\n尽管来找我！\p你一般能在橙华森林附近\n海边的我的小屋里找到我。\p来吧，小鸭嘴，我们回家吧。\p小鸭嘴：皮哟！$
+
+[RusturfTunnel_Text_WhyCantTheyKeepDigging] a253b11703
+……\p他们为什么不能继续挖了？\n是岩层太硬了吗？\p我心爱的人就在\n前面不远的绿荫镇等我……\p要是这条隧道能把卡那兹市和\n绿荫镇连起来，我就能每天都去看她……\p可是这样……\n我该怎么办？$
+
+[RusturfTunnel_Text_ToGetToVerdanturf] 4bc15bae85
+要从卡那兹市去绿荫镇，\n得先去武斗镇，再经过\l凯那市和紫堇市……$
+
+[RusturfTunnel_Text_YouShatteredBoulderTakeHM] c015dd3da6
+哇！你把挡路的\n那块岩石打碎了。\p为了表示我的感谢，\n这个秘传学习器送给你。$
+
+[RusturfTunnel_Text_ExplainStrength] 83180dd84f
+那个秘传学习器里装着怪力。\p要是有强壮的宝可梦学会它，\n连巨大的岩石\l都能推动。$
+
+[RusturfTunnel_Text_WandaReunion] 0ddf4d077c
+旺达！\n现在我随时都能见到你了！\p旺达：那……太好了。\p请到我家休息一下吧。$
+
+[RusturfTunnel_Text_BoyfriendOnOtherSideOfRock] 21c5f0e5c0
+这块岩石的另一边……\n我的男朋友就在那里。\p他……他不只是\n为了见我才挖这条隧道的。\p他是为了大家，\n才把手磨得又粗又糙。$
+
+[RusturfTunnel_Text_MikeIntro] 38b1bec6b5
+山里的野人叫什么？\n叫山男，对吧？\p那为什么山里的宝可梦\n不叫山宝可梦？$
+
+[RusturfTunnel_Text_MikeDefeat] d1388a1857
+我的宝可梦……\n没力气了……$
+
+[RusturfTunnel_Text_MikePostBattle] ac0da68248
+为了保护宝可梦，\n他们停止了这里的开发，对吧？\l真是个暖心的故事！$

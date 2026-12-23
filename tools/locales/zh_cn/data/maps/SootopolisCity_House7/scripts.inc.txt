@@ -1,0 +1,5 @@
+[SootopolisCity_House7_Text_CityFromEruptedVolcano] bde1949b41
+一座海底火山喷发，\n从深处隆起。\p它的火山口露出海面，\n并积满了雨水。\p琉璃市就是这样\n形成的。$
+
+[SootopolisCity_House7_Text_CaveMadeToKeepSomething] ffd70ba2f0
+连接琉璃市与外界\n的那个洞窟……\p看起来那个洞窟是为了\n不让什么东西出来而造的。\p还是只是我多想了？$

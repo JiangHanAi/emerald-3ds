@@ -1,0 +1,5 @@
+[FortreeCity_House3_Text_MetStevenHadAmazingPokemon] d5dab3960e
+说到宝可梦图鉴，\n我想起了一件事。\p我找稀有石头的时候，\n遇到了一个叫大吾的训练家。\p哎哟，他带着的宝可梦\n真是了不得。\p它们不仅稀有，还被训练到了\n可怕的程度！\p他说不定比这个镇上的\n道馆馆主还强……$
+
+[FortreeCity_House3_Text_OhYouHavePokedex] 667acf31fc
+你那个东西是什么？\p………………\p哦，叫宝可梦图鉴？\n真厉害！$

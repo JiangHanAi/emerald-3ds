@@ -1,0 +1,44 @@
+[BerryBlender_Text_BlendWithTheBlendMaster] 70ddc21a2d
+搅拌大师：没错，就是我！\n我就是搅拌大师！\p和我一起搅拌，你就会见识到\n我所带来的搅拌绝技！$
+
+[BerryBlender_Text_SeeMyMasteryInAction] 2a202cc090
+搅拌大师：嗯！那么，你想\n见识我的绝技吗？$
+
+[BerryBlender_Text_TooBusyNowIsee] 6d25d93993
+嗯！\p那么，我看你现在太忙了！\p不过别担心！\n我会在这里待一整天！\l办完事快点回来！$
+
+[BerryBlender_Text_BlendMasterNoBerries] 3290ea042a
+嗯！\p你一颗树果都没有！\p我会在这里待一整天！\n带着树果快点回来！$
+
+[BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks] 0ab9e13573
+当然！\n当然！\p顺便问一下……\n你知道怎么用树果搅拌出\l{POKEBLOCK}吗？$
+
+[BerryBlender_Text_BlendMasterExplainBerryBlending] ac3c23da76
+嗯！\p啊，不过这是个简单的过程！\p当搅拌机的箭头来到\n你的标记处，只要按A键。\p你要做的就这些。\p等你看到我按A键有多精准，\n你就会明白了。$
+
+[BerryBlender_Text_BlendMasterLetsBerryBlender] 297e5571a6
+好！\p那我们开始吧！\p和搅拌大师一起，\n来搅拌树果吧！$
+
+[BerryBlender_Text_BlendMasterNoPokeblockCase] 0b3e6fec83
+嗯！\p你似乎还没有拿到\n{POKEBLOCK}盒！\p我会在这里待一整天！\n拿到{POKEBLOCK}盒就快点回来！$
+
+[BerryBlender_Text_BlendMasterPokeblockCaseFull] bcba33ab57
+嗯！\p你的{POKEBLOCK}盒似乎满了！\p我会在这里待一整天！\n用掉一些{POKEBLOCK}再快点回来！$
+
+[BerryBlender_Text_WhoaAwesome] 233a2d7788
+哇！\n太棒了！$
+
+[BerryBlender_Text_WickedlyFast] 87e329237f
+快得吓人！$
+
+[BerryBlender_Text_WhatAnExpert] e23a4a3380
+真是高手！$
+
+[BerryBlender_Text_MadeAmazingPokeblocksWithMaster] ceca0a498f
+我和大师一起搅拌时，\n做出了了不起的{POKEBLOCK}！$
+
+[BerryBlender_Text_QualitiesOfBlendMaster] 7adf0e7388
+以机械般的专注追踪箭头的眼睛……\p以钟表般的精准敲击A键的手……\p具备这些素质，才使得\n搅拌大师真正伟大。$
+
+[BerryBlender_Text_MasterWorksOnSkillsInMountains] 68e2e84fb5
+据说搅拌大师在深山里\n磨练自己的本领。\p有时他会来到水静市，\n一整天都在搅拌树果。$

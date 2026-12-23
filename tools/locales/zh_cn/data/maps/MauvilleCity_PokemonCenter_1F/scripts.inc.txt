@@ -1,0 +1,8 @@
+[MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings] 7dd4f1b419
+那边那个人，他总说些\n奇怪的话！\p他怪得好笑。\n我想我不会忘记他！$
+
+[MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner] 1012c98663
+我访问记录角时，\n武斗镇的热门数据\l被更新了。\p现在那条数据和\n我朋友的一样了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun] f472d26ae4
+宝可梦中心楼上开了\n一个记录角。\p我不知道那是干什么的，\n不过听起来很好玩。我去看看！$

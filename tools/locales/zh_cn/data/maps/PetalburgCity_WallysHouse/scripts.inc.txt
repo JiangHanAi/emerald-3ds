@@ -1,0 +1,23 @@
+[PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally] e2abb87c41
+你是……\n啊，你一定是{PLAYER}{KUN}，对吧？\p谢谢你刚才陪小胜玩。\p他从小就体弱多病。\p我们把他送到绿荫镇的\n亲戚家住一段时间。\p那里的空气比这里\n干净多了。\p什么？小胜在哪儿？\n他已经走了，我们家的小胜。\p不知道他现在走到\n哪里了？$
+
+[PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing] 5b37094533
+不知道我们家小胜\n过得怎么样？$
+
+[PetalburgCity_WallysHouse_Text_PleaseExcuseUs] 7e8c5957ee
+{PLAYER}{KUN}！抱歉这样\n把你硬拉过来。\p不过我们家小胜去了绿荫镇之后\n变得非常健康。\p这全都多亏了你！\p小胜离开镇子时，你帮他\n抓了一只宝可梦，对吧？\p我觉得那让小胜\n非常开心。\p其实不只是小胜。\n也让我这个当爸爸的很开心。\p我很高兴他交到了你\n这样了不起的朋友。\p这不算什么贿赂，不过\n我真的很希望你能收下这个。$
+
+[PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces] d5e45ef0dc
+如果你的宝可梦会冲浪，\n你就能去各种各样的地方。$
+
+[PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon] 236e9929c9
+小胜快回家了。\n我很期待那一天。$
+
+[PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity] 046358c377
+哦？你在彩幽市\n见到小胜了？\p哦，{PLAYER}{KUN}，别傻了。\p他也许是变健康了，但\n不可能一个人去\l那么远的地方。$
+
+[PetalburgCity_WallysHouse_Text_WallyWasReallyHappy] 1f3a721d99
+小胜告诉我们他抓到宝可梦时，\n真的非常开心。\p我已经很久没见过他\n那样笑了。$
+
+[PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling] 0dd1a13d07
+我希望你对我丈夫\n保守这个秘密……\p不过我们家小胜没告诉任何人\n就离开了绿荫镇。\p你知道，小胜虽然体弱，\n可他意外地意志坚强。\p我相信他总有一天会\n平安回来的！$

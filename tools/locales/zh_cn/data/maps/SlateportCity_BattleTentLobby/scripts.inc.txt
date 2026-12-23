@@ -1,0 +1,14 @@
+[SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe] 8437290003
+所以，我找不到适合我的\n宝可梦。\p所以我想，嘿，我该去\n找那里的人抱怨一下？\p可他根本不听我说，嘿！\n所以，真是太扫兴了，兄弟！\p嘿，就是你！别说话，行吗？\n就，你知道的，拿着这个！$
+
+[SlateportCity_BattleTentLobby_Text_ExplainTorment] ea690dafd6
+那是TM41，懂吗？\n嘿，是无理取闹，听见没？\p就是，它能让对方不能\n连续两次使用同一招，看到没？\p嘿，你听好了，我可不是\n在跟你无理取闹！$
+
+[SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons] 088e402e6a
+我不太喜欢虫属性的宝可梦，\n不过也许我会换换口味\l试着用一用。\p谁知道呢，说不定我还会喜欢上\n它们！$
+
+[SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons] a3a8289e2b
+就算你没有强硬的宝可梦，\n也能在这里尽情对战。$
+
+[SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection] fb930c2693
+要是他们的选择能再多一些，\n那该多好？$

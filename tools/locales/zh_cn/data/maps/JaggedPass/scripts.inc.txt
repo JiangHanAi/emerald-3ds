@@ -1,0 +1,80 @@
+[JaggedPass_Text_EricIntro] 62aa8c6392
+烟囱山的凹凸山道……\p这才是我一直想要的\n山路。\p这种凹凸不平的感觉……\n震撼我的灵魂！$
+
+[JaggedPass_Text_EricDefeat] 95cfbed205
+输了让我很不甘心！$
+
+[JaggedPass_Text_EricPostBattle] 5b4372656b
+是的，宝可梦对战我输了……\p但论对山的热爱，\n我可不会输给你！$
+
+[JaggedPass_Text_DianaIntro] 78294eb5d9
+这里可不是随便散步的地方。\n不适合野餐。$
+
+[JaggedPass_Text_DianaDefeat] 31c8f889b5
+哎呀，不好！\n地面太凹凸了……$
+
+[JaggedPass_Text_DianaPostBattle] fe7c578674
+你知道吗？\p有人很厉害，骑着自行车\n爬上这条颠簸得可怕的山道。$
+
+[JaggedPass_Text_DianaRegister] 964afcf420
+你还会再来这一带吗？\n如果再来，我想再和你打一场。$
+
+[JaggedPass_Text_DianaRematchIntro] cc32c458e9
+不管去哪里，野餐都开心。\n就像宝可梦一样！$
+
+[JaggedPass_Text_DianaRematchDefeat] f02be625a9
+我输只是因为地面太凹凸了！$
+
+[JaggedPass_Text_DianaPostRematch] 771a16f041
+输的事就忘掉吧，\n好好享受这条颠簸的山道。$
+
+[JaggedPass_Text_EthanIntro] 2bd3113d73
+凹凸山道很难走。\n是训练的好地方。$
+
+[JaggedPass_Text_EthanDefeat] 748627edf2
+我们还在找落脚点的时候，\n一切就结束了……$
+
+[JaggedPass_Text_EthanPostBattle] 9043980f21
+要是我有一辆越野自行车，\n就能跳过台阶了。$
+
+[JaggedPass_Text_EthanRegister] b844728e44
+等我习惯这种颠簸，\n我一定会赢！\p能把我登录到你的领航员里吗？$
+
+[JaggedPass_Text_EthanRematchIntro] 065b551464
+我习惯了这种颠簸。\n现在我一边唱歌一边爬。$
+
+[JaggedPass_Text_EthanRematchDefeat] 180f27403a
+在这么凹凸的地面上对战\n还是不容易……$
+
+[JaggedPass_Text_EthanPostRematch] 1d420c23aa
+我该去紫堇市找力先生\n买一辆越野自行车……$
+
+[JaggedPass_Text_GruntIntro] 15b3e57881
+哇！\n你在这里干什么？\p我为什么在这种地方？\p关你什么事？$
+
+[JaggedPass_Text_GruntDefeat] 41e9c1f09f
+呜……\p我该马上钻进\n我们的基地才对……$
+
+[JaggedPass_Text_GoWhereverYouWant] c3bf711626
+好，好！\n我承认——你很强！\p不用管我。\n你想去哪就去哪吧！$
+
+[JaggedPass_Text_BoulderShakingInResponseToEmblem] e603fd3ab3
+哦！这块岩石\n对熔岩徽章起了反应！$
+
+[JaggedPass_Text_JulioIntro] c5b68dd4e2
+呀啊！一口气冲下山\n太吓人了！$
+
+[JaggedPass_Text_JulioDefeat] 41a159756f
+我感觉自己快散架了……$
+
+[JaggedPass_Text_JulioPostBattle] f12bfa7a53
+自行车颠得太厉害，\n我屁股都疼了……$
+
+[JaggedPass_Text_AutumnIntro] fe90b4e09a
+我每天都爬这座山。\n我对自己的体力有信心！$
+
+[JaggedPass_Text_AutumnDefeat] 9d9adea2bf
+嗯……\n哪里出错了？$
+
+[JaggedPass_Text_AutumnPostBattle] 6935277a1a
+这上面不远处的\n那块奇怪的岩石是什么？$

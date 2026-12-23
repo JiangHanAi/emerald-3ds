@@ -1,0 +1,5 @@
+[PacifidlogTown_House1_Text_RegiStory] 1ee4f0db13
+在丰缘地区，有三只宝可梦\n分别代表岩石、冰，\l以及钢的力量。\p据说它们各自藏在\n洞窟深处。\p这是我还小的时候\n听来的故事。$
+
+[PacifidlogTown_House1_Text_SixDotsOpenThreeDoors] a2787bb2b8
+“六个点打开三扇门。”\p爷爷以前常这么说，\n可我不懂他是什么意思。$

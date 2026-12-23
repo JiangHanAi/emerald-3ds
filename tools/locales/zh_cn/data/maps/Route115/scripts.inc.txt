@@ -1,0 +1,8 @@
+[Route115_Text_NeverKnowWhenCavePokemonWillAppear] 3705f4cf4a
+在洞窟里探索和在道路上\n行走不一样。\p你永远不知道野生宝可梦会\n什么时候出现。充满悬念。$
+
+[Route115_Text_RouteSignRustboro] 4125a6ab7f
+115号道路\n{DOWN_ARROW} 卡那兹市$
+
+[Route115_Text_MeteorFallsSign] fd8344201a
+流星瀑布\n从这里通往秋叶镇$

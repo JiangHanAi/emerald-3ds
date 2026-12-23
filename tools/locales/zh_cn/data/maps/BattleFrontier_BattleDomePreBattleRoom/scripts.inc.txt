@@ -1,0 +1,77 @@
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1] 6e759df98f
+接下来是你的第一轮比赛。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2] f7675308c7
+接下来是你的第二轮比赛。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals] 67eae69ad7
+接下来是你的半决赛。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals] da6b1b48e4
+接下来是你的决赛。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons] a2a1112963
+请选择要出战的两只宝可梦。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay] b6e823d11a
+请这边走。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth] 217ac34b2b
+感谢你的参与！\p我会让你的宝可梦\n恢复全部体力。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete] 3dcc6f546f
+第一轮比赛已全部\n结束。\p这些是晋级的队伍！$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete] a558dcffcc
+第二轮比赛已全部\n结束。\p这些是晋级的队伍！$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete] 0e7499d1c0
+半决赛已全部\n结束。\p这些是晋级的队伍！$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2] 7c8836e038
+恭喜你通过\n第一轮。\p接下来是第二轮。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals] ad1d70ec45
+恭喜你晋级\n半决赛。\p四强队伍将在此轮相遇。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals] 6fed55e914
+恭喜你晋级\n决赛。\p你离冠军只差一场胜利。\n准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer] 40e0704ef1
+{PLAYER}的下一位对手\n就是这位训练家。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1] 3afd2b868c
+锦标赛进行到第一轮。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2] a7f86bc2fb
+锦标赛进行到第二轮。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals] d65108bdcc
+锦标赛进行到半决赛。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInFinals] 0a0d95083d
+锦标赛进行到决赛。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame] d6632fe4e1
+要保存并\n退出游戏吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge] 935469fdf7
+你想从对战锦标赛的\n挑战中退役吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait] 09cd7629b1
+我正在保存你的数据。\n请稍等。$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch] e19ca571cf
+要把你最近一场比赛记录到\n开拓区通行证上吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver] ed30d35af7
+恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋之星达克。\p准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold] ed30d35af7
+恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋之星达克。\p准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort] 91f58e3ce2
+接下来是你与达克的\n最后一战。准备好了吗？$
+
+[BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort] 91f58e3ce2
+接下来是你与达克的\n最后一战。准备好了吗？$

@@ -1,0 +1,98 @@
+[DewfordTown_Gym_Text_GymGuideAdvice] 13208af495
+嘿，未来的冠军{PLAYER}，\n过得怎么样？\p武斗镇的馆主藤树\n使用格斗属性的宝可梦。\p用一般属性的宝可梦去挑战他，\n可是自找麻烦。\p格斗宝可梦会让一般宝可梦\n吃大苦头，\l小心点！\p更麻烦的是，道馆里\n黑得像海底一样。\p不过打败挡路的训练家后，\n就会变亮。\p嘿，好，加油吧！$
+
+[DewfordTown_Gym_Text_GymGuidePostVictory] af7708d4d5
+哇！这里变得太亮了！\p你的未来也是一片光明！$
+
+[DewfordTown_Gym_Text_TakaoIntro] 285ea40da8
+力量就是正义！\n来吧！$
+
+[DewfordTown_Gym_Text_TakaoDefeat] 7bd3649e52
+力量不够……$
+
+[DewfordTown_Gym_Text_TakaoPostBattle] 4682acde90
+你的技巧胜过我的力量！\n手法值得称赞！$
+
+[DewfordTown_Gym_Text_JocelynIntro] 0f4c4ae541
+根本不需要藤树出场！\p我来碾碎你！$
+
+[DewfordTown_Gym_Text_JocelynDefeat] 39240b89ec
+但是……怎么会？\n我怎么会输得这么轻松？$
+
+[DewfordTown_Gym_Text_JocelynPostBattle] c1903804d5
+我不会白白输掉这一场。\n我要把它化作训练的动力！\p总有一天我要当上馆主……\p不，我要成为宝可梦联盟冠军！$
+
+[DewfordTown_Gym_Text_LauraIntro] 7fba008f89
+别小看我！\n哭了我可不管！$
+
+[DewfordTown_Gym_Text_LauraDefeat] 4c865d0d71
+哇啊啊啊！\n我输了！$
+
+[DewfordTown_Gym_Text_LauraPostBattle] c585aa073e
+我在黑暗中战斗，\n是为了让内心更坚强。\p可实在是太黑了，\n我从来没见过藤树的脸……$
+
+[DewfordTown_Gym_Text_LilithIntro] 1633880913
+呵呵……\n在黑暗里迷路了吗？$
+
+[DewfordTown_Gym_Text_LilithDefeat] a19b47897b
+哦，你……\n我可不想认识你！$
+
+[DewfordTown_Gym_Text_LilithPostBattle] 976eb2f621
+你就该继续迷路，\n再回到入口去！$
+
+[DewfordTown_Gym_Text_BrendenIntro] e456296bcb
+让你见识见识\n船夫的气魄！$
+
+[DewfordTown_Gym_Text_BrendenDefeat] 5f13c092f6
+怎么会这样？\n我可不会这样输掉！$
+
+[DewfordTown_Gym_Text_BrendenPostBattle] dcbeede35e
+哦！你够格见到\n我们的馆主了。$
+
+[DewfordTown_Gym_Text_CristianIntro] f861f52c27
+想过去，\n就得先过我这一关！$
+
+[DewfordTown_Gym_Text_CristianDefeat] 6efe2ad166
+唔唔唔！\n完全被压制了！$
+
+[DewfordTown_Gym_Text_CristianPostBattle] 5dea2cf086
+你赢了！\n去拿那枚徽章吧！$
+
+[DewfordTown_Gym_Text_BrawlyIntro] 90fc080cc4
+我就是藤树！\n武斗镇的馆主！\p我在这一带汹涌的海浪里磨练，\n又在漆黑的洞窟里\l变得更强！\p你想挑战我吗？\n让我看看你的本事！$
+
+[DewfordTown_Gym_Text_BrawlyDefeat] 77196aae56
+哇，哇！你比我预想的\n厉害多了！\p我被你彻底打败了！\p好，我认输。\n拿着这枚道馆徽章！$
+
+[DewfordTown_Gym_Text_ReceivedKnuckleBadge] 33b273f6c4
+{PLAYER}从藤树那里\n得到了拳击徽章。$
+
+[DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis] a172732fb1
+有了拳击徽章，30级以下的宝可梦，\n哪怕是交换来的，\l也会听话。\p而且，你还能在战斗外\n使用秘传招式闪光。\p如果你愿意，\n这个招式学习器也拿去吧。$
+
+[DewfordTown_Gym_Text_ExplainBulkUp] 08ecda6b70
+那个TM08里装着健美。\p是能同时提高攻击和防御\n的招式。\p………………$
+
+[DewfordTown_Gym_Text_RegisteredBrawly] b61ba49aba
+把道馆馆主藤树\n登录到了领航员里。$
+
+[DewfordTown_Gym_Text_BrawlyPostBattle] 103b357da4
+我能看到你的才能\n总有一天会化作巨浪，\l让训练家们震惊！$
+
+[DewfordTown_Gym_Text_GymStatue] 44fb35c30c
+武斗镇宝可梦道馆$
+
+[DewfordTown_Gym_Text_GymStatueCertified] 930c913be6
+武斗镇宝可梦道馆\p藤树认可的训练家：\n{PLAYER}$
+
+[DewfordTown_Gym_Text_BrawlyPreRematch] 4e407b9411
+藤树：浪再高也有退去的时候，\n但它总会回到岸边。\p像你这样有才能的巨浪……\n我就知道你会回来！\p让我看看你又长进多少！$
+
+[DewfordTown_Gym_Text_BrawlyRematchDefeat] 230967d490
+哇！\n又被你打败了！$
+
+[DewfordTown_Gym_Text_BrawlyPostRematch] 340078c512
+藤树：对战又广又深，\n看不到底。\l就像丰缘的大海一样！$
+
+[DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons] e50664b882
+藤树：浪再高也有退去的时候，\n但它总会回到岸边。\p像你这样有才能的巨浪……\n我就知道你会回来！\p哦？你能战斗的宝可梦\n只有一只啊。\p抱歉，请至少带上两只宝可梦\n再来吧。$

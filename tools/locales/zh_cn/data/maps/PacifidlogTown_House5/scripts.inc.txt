@@ -1,0 +1,8 @@
+[PacifidlogTown_House5_Text_CantSeeMirageIslandToday] 92d45fd488
+今天我看不到幻影岛……$
+
+[PacifidlogTown_House5_Text_CanSeeMirageIslandToday] 03f3f70b17
+哦！哦天哪！\n今天我能看到幻影岛了！$
+
+[PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather] 91dfced01d
+幻影岛……\p它一定是根据产生海市蜃楼的\n天气条件而出现和消失的。\p还是说它真的在\n出现和消失？$

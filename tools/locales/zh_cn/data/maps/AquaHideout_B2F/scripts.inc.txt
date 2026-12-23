@@ -1,0 +1,38 @@
+[AquaHideout_B2F_Text_MattIntro] c589354aa7
+嘿嘿嘿……\p你都已经到这里了？\n我们小看你了！\p不过到此为止了！\p我比之前那些小兵\n高一个档次。\p我可不是在拖延时间。\n我要把你碾碎！$
+
+[AquaHideout_B2F_Text_MattDefeat] f548e394c2
+嘿嘿嘿……\n看来我也输了……$
+
+[AquaHideout_B2F_Text_OurBossGotThroughHisPreparations] 252a84acd9
+嘿嘿嘿！\p就在我和你们周旋的时候，\n老大的准备工作已经完成了！$
+
+[AquaHideout_B2F_Text_MattPostBattle] 5cf6611fcd
+嘿嘿嘿！\p老大已经出发去\n海底的某个洞窟了！\p要追的话，就得去水静市\n外面那片广阔的大海\l好好找找。\p可你找得到吗？\n嘿嘿嘿！$
+
+[AquaHideout_B2F_Text_Grunt4Intro] 5bf2e88e00
+哇哈哈，我等得不耐烦了！\n你也得陪我打一场！$
+
+[AquaHideout_B2F_Text_Grunt4Defeat] 2f7f3d8c6b
+等得不耐烦……\n输了，头晕眼花……$
+
+[AquaHideout_B2F_Text_Grunt4PostBattle] b07616b2dc
+老大……\n这样够了吗？$
+
+[AquaHideout_B2F_Text_Grunt6Intro] 8a93f1a911
+传送板，基地的骄傲\n和乐趣！\p你完全不知道\n自己在哪儿吧？\p先把敌人搅得又慌又累，\n再一举收拾！这就是我们的计划！$
+
+[AquaHideout_B2F_Text_Grunt6Defeat] 8208f73286
+你怎么回事？\n一点都不累！$
+
+[AquaHideout_B2F_Text_Grunt6PostBattle] f0a31ca93b
+说起来……我想不起\n大师球放哪儿了。\p要是我看丢了，\n老大会骂死我的……$
+
+[AquaHideout_B2F_Text_Grunt8Intro] c4e255ac27
+我加入水舰队时，\n首先要学的就是\l这些传送板怎么连接。$
+
+[AquaHideout_B2F_Text_Grunt8Defeat] 8f9007584d
+我光顾着想传送板的事，$
+
+[AquaHideout_B2F_Text_Grunt8PostBattle] e19f3852d5
+我得学学怎么才能\n更有效地对战……$

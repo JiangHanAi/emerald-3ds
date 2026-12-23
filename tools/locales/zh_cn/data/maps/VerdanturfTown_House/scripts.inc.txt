@@ -1,0 +1,5 @@
+[VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague] 776eddf8d5
+在遥远的彩幽市深处，\n就是宝可梦联盟。\p聚集在那里的训练家\n都强得可怕。$
+
+[VerdanturfTown_House_Text_DefeatEliteFourInARow] 290630142b
+在宝可梦联盟，规则好像是\n你必须连续与\l四天王对战。\p如果你输给他们中的任何一个，\n就得从第一个重新开始\l你的挑战。$

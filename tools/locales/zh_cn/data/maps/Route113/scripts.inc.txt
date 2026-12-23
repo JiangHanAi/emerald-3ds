@@ -1,0 +1,17 @@
+[Route113_Text_AshCanBeFashionedIntoGlass] 0e6822ec95
+哇哈哈哈！今天的技术\n真是神奇！\p就拿这里的火山灰来说。\n它可以被制成玻璃。$
+
+[Route113_Text_FunWalkingThroughAsh] aab7da4f03
+踩着地上和草上的火山灰\n走路很有趣。\p你能看到自己走过的路——\n真的很棒！$
+
+[Route113_Text_RouteSign111] 298b1268aa
+113号道路\n{RIGHT_ARROW} 111号道路$
+
+[Route113_Text_RouteSignFallarbor] 5014514573
+113号道路\n{LEFT_ARROW} 秋叶镇$
+
+[Route113_Text_TrainerTipsRegisterKeyItems] d26b3c82e5
+训练家提示\p你可以把背包里的一个关键道具\n登录为SELECT键。\p只要按SELECT键就能方便地\n使用登录的道具。$
+
+[Route113_Text_GlassWorkshopSign] 00fdfe8e79
+玻璃工房\n“把火山灰变成玻璃制品”$

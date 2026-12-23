@@ -1,0 +1,26 @@
+[LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove] 48a48dd9bf
+呃……\n哦，对，我是招式遗忘师。\p我可以让宝可梦忘记招式。\p你想让我这么做吗？$
+
+[LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget] c3149430b8
+哪只宝可梦要忘记招式？$
+
+[LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten] 022372a9d5
+要忘记哪个招式？$
+
+[LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove] 92c0147b8f
+{STR_VAR_1}只会一个招式\n所以不能忘记……$
+
+[LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten] 604e961790
+嗯！{STR_VAR_1}的{STR_VAR_2}？\n要让那个招式被忘记？$
+
+[LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove] 3dd52fde80
+做得完美无缺！\p{STR_VAR_1}已经完全忘记了\n{STR_VAR_2}。$
+
+[LilycoveCity_MoveDeletersHouse_Text_ComeAgain] edcf92df3f
+如果有招式需要忘记，\n请再来。$
+
+[LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves] ab5c07b506
+什么？\n蛋不该会任何招式。$
+
+[LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf] 599766d941
+嗯！\p你的{STR_VAR_1}似乎不愿意\n忘记冲浪。$

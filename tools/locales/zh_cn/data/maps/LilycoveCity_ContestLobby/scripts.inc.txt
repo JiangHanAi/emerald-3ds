@@ -1,0 +1,50 @@
+[LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase] 140b9de6be
+太好了！\p接待台的女士送了我一个\n装{POKEBLOCK}的盒子！$
+
+[LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries] e56d7daa7a
+做出{POKEBLOCK}，\n放进盒子里吧。\p做{POKEBLOCK}的时候，\n每个人都要放入不同的树果。$
+
+[LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint] 12e81faf1e
+恭喜！\p为了纪念它的胜利，\n我画了你的宝可梦……\p其实，你的宝可梦表演得太精彩，\n让我画得比平时更好。\l你看，怎么样？$
+
+[LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum] c7e9dd373e
+你觉得怎么样？我对自己的作品\n很有信心，你喜欢吗？\p这种水平的作品，放在美术馆里\n也不会逊色。\p嗯？美术馆真的在征集画作？\p你觉得我该把它送过去吗？$
+
+[LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum] b53103bace
+什么，真的吗？那我这就\n把这幅画送过去。\p我也会给它起个正式的名字。\p希望他们喜欢，愿意展出它。\p请替我看看他们收下了没有。\n谢谢你！$
+
+[LilycoveCity_ContestLobby_Text_TakeMementoOfPainting] f154aa3e32
+哦，对了！\p为了纪念我画了你的宝可梦，\n请收下这个。$
+
+[LilycoveCity_ContestLobby_Text_ReceivedARibbon] 4830b688e8
+{PLAYER}得到了一个奖章。$
+
+[LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon] 47de684e7a
+{PLAYER}把奖章\n给了{STR_VAR_1}。$
+
+[LilycoveCity_ContestLobby_Text_OkaySeeYou] 3d5dad5ca8
+好，再见！$
+
+[LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum] 96ba55b964
+哦……那我就把这个\n带回家吧……\p不过，你知道吗，我还是很想\n把它送到美术馆去……可以吗？$
+
+[LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs] f6559f4618
+哦，好吧，那就这样吧。\n我会把它挂在自己家里。\p下次我得更努力才行。\n那么，再见。$
+
+[LilycoveCity_ContestLobby_Text_MasterRankHereICome] 136cade62a
+哎呀呀……大师级华丽大赛，\n我来了。\p我要让全世界知道，我最心爱的\n宝可梦是存在的万物中\l最可爱的。时机到了！\l嘿嘿嘿。$
+
+[LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere] e32c75d6f0
+在这里能看到\n各种各样的宝可梦。\p所以我把这里当成\n每天散步的固定一站。$
+
+[LilycoveCity_ContestLobby_Text_ContestFeastForEyes] b30231e15d
+哇，出来看一场华丽大赛，\n眼睛就饱餐一顿！\p你看看这些宝可梦，\n简直都在喊着让我画下来！$
+
+[LilycoveCity_ContestLobby_Text_ToughContestIsExtreme] 1104034afc
+强壮大赛真是太极端了！\p那些肌肉满满的表演……\n飞溅的汗水……我要晕了！$
+
+[LilycoveCity_ContestLobby_Text_LavishedCareOnMon] 185768a2ab
+日复一日，我把心血\n都倾注在这只宝可梦身上。\p它的状态正处在巅峰。\n今天，胜利属于我！$
+
+[LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily] 221b18036f
+我和妈妈、爸爸、姐姐一起\n做了{POKEBLOCK}。做得很好！\p人越多，一定能做出\n更细腻、更好的{POKEBLOCK}。$

@@ -1,0 +1,32 @@
+[gText_MysteryEventBerry] 1a459bd005
+获得了{STR_VAR_2}果！\n爸爸把它放在橙华道馆了。
+
+[gText_MysteryEventBerryTransform] 19f101d58a
+{STR_VAR_1}果变成了\n一个{STR_VAR_2}果。
+
+[gText_MysteryEventBerryObtained] c769e577a2
+{STR_VAR_1}果已经\n获得过了。
+
+[gText_MysteryEventSpecialRibbon] 53a58af3e8
+一枚特殊的奖章被授予了\n你队伍里的宝可梦。
+
+[gText_MysteryEventNationalDex] b25424f6d4
+宝可梦图鉴已升级为\n全国模式。
+
+[gText_MysteryEventRareWord] 735447a999
+一个稀有的词语已被添加。
+
+[gText_MysteryEventSentOver] 606d97cd6e
+{STR_VAR_1}已被传送过来！
+
+[gText_MysteryEventFullParty] 21eede6186
+你的队伍已满。\n{STR_VAR_1}无法传送过来。
+
+[gText_MysteryEventNewTrainer] 3bcd2be38e
+一位新的训练家来到了\n丰缘地区。
+
+[gText_MysteryEventNewAdversaryInBattleTower] a42a27be4e
+一位新的对手来到了\n对战塔。
+
+[gText_MysteryEventCantBeUsed] 651ed53e22
+这份数据无法在\n本版本中使用。

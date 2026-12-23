@@ -1,0 +1,5 @@
+[LavaridgeTown_Mart_Text_XSpeedFirstStrike] 0f39da9f0a
+在对战中使用速度强化，\n能提升宝可梦的速度。\p那能帮它抢到先手——\n是决定性的优势！$
+
+[LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney] 00df11eb77
+在烟囱山的山顶，有一种\n只有那里才能买到的特产。\p把它给宝可梦——它会非常高兴。$

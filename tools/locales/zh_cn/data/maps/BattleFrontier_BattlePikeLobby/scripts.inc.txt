@@ -1,0 +1,80 @@
+[BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike] 4374435269
+训练家们展现运气之处……\p欢迎来到对战管道……\p我是对战管道的向导……$
+
+[BattleFrontier_BattlePikeLobby_Text_TakeChallenge] 2eced089a7
+你想挑战对战\n选择吗？$
+
+[BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike] d99e1cd9c8
+我们在这里举办一个叫\n对战选择的活动。\p对战选择的规则非常\n简单……\p从三条路中选一条，一路走向\n对战管道尽头的\l终点房间。就这么简单。\p不过，选中的路上会发生什么，\n完全取决于挑战者的\l运气……\p如果你到达终点，就会\n获得对战点数作为奖励。\p如果你想中断挑战，请和\n沿途大房间里\l我们的工作人员说一声。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou] 24bcfad0ac
+我们期待在\n其他时候见到你……$
+
+[BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode] 8b6b67ad69
+你有两种路线可选，\n50级和自由级别。\l你要挑战哪一种？$
+
+[BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50] ab9492af4c
+恕我冒昧，不过……\p你没有三只符合对战选择\n活动条件的宝可梦。\p你必须拥有三只50级以下的\n不同宝可梦才能参加。\p它们还必须携带不同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后来见我……$
+
+[BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen] 11627d3815
+恕我冒昧，不过……\p你没有三只符合对战选择\n活动条件的宝可梦。\p你必须拥有三只不同的\n宝可梦才能参加。\p它们还必须携带不同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后来见我……$
+
+[BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons] e5dc660873
+请选择你想参加挑战的\n三只宝可梦……$
+
+[BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge] 4906c97eab
+在开始你的对战选择挑战前，\n我必须保存游戏。\l可以吗？$
+
+[BattleFrontier_BattlePikeLobby_Text_StepThisWay] 7d1f6011a4
+请这边走……$
+
+[BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults] a92503daee
+你的挑战结束了……\p我会记录你的结果。\n请稍等……$
+
+[BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance] bca537a7e9
+你完成了挑战……\p我必须说……你似乎拥有\n充沛的运气……$
+
+[BattleFrontier_BattlePikeLobby_Text_ShallRecordResults] 7e8ae8ca14
+我会记录你的结果。\n请稍等……$
+
+[BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2] 98a964af80
+为纪念你完成\n对战选择挑战，我们赠予\l你这些对战点数……$
+
+[BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit] c4ae5b3534
+你的对战点数似乎\n已达上限……\p请用一些对战点数兑换\n奖品后再来……$
+
+[BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting] 45be15c4bb
+恕我冒昧，不过……\p你上次退出挑战前\n没有保存。\p因此，你目前的挑战\n已被取消。抱歉……$
+
+[BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen] 832a374f32
+恭喜……\p你从管道女王手中夺得胜利，\n并通关了活动……$
+
+[BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints] ad00c7c13f
+为表彰你惊人的运气，\n我们赠予你这些对战点数……$
+
+[BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal] 95c70b1232
+啊！我错过了机会！\n我离终点只差一个房间！\p在这种地方，你最好小心\n中毒、冰冻之类的。$
+
+[BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer] 7c4dc8fc46
+我现在已经完成挑战十次了，\n可一次都没遇到\l训练家对战。$
+
+[BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere] df31cf12c2
+听着！听着！\p你不觉得宝可梦的\n特殊能力在这里很有用吗？$
+
+[BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose] a0ff3ee83f
+这是什么奇怪的地方？\n我完全搞不懂！\p我挑战过好多次了，可不管\n选哪条路，\l我碰到的都只是训练家。$
+
+[BattleFrontier_BattlePikeLobby_Text_RulesAreListed] e69801379a
+这里列出了对战选择的规则。$
+
+[BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules] a66a860adc
+在对战选择挑战中，\n不能使用背包和宝可梦导航器。$
+
+[BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules] 46f5f929df
+在对战选择挑战中，\n宝可梦携带的树果或香草\l只能生效一次。$
+
+[BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules] ee9a21a100
+在对战选择挑战中，\n宝可梦的出场顺序不能\l更改。\p顺序必须在开始挑战前\n确定好。$

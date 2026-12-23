@@ -1,0 +1,17 @@
+[GraniteCave_StevensRoom_Text_ImStevenLetterForMe] 76261ba60e
+我叫大吾。\p我对稀有的石头很感兴趣，\n所以四处旅行。\p哦？\n给我的信？$
+
+[GraniteCave_StevensRoom_Text_ThankYouTakeThis] bcb9369d87
+大吾：好，谢谢你。\p你费了这么多功夫来送信，\n我得感谢你。\p让我想想……\n我把这个招式学习器给你。\p里面是我最喜欢的招式，\n钢翼。$
+
+[GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister] 5440b19cd6
+大吾：你的宝可梦看起来\n相当能干。\p如果继续训练，有一天你甚至\n能成为宝可梦联盟的\l冠军。我是这么想的。\p既然我们互相认识了，\n不如在彼此的宝可梦导航器里\l登录对方吧。\p………………$
+
+[GraniteCave_StevensRoom_Text_RegisteredSteven] be7939502a
+在宝可梦导航器中登录了\n大吾。$
+
+[GraniteCave_StevensRoom_Text_IveGotToHurryAlong] 9bedb8f5a0
+好了，我得赶紧走了。$
+
+[GraniteCave_StevensRoom_Text_OhBagIsFull] b435e4d919
+哦，你的背包满了……\n那太可惜了。$

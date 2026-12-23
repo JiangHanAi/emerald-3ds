@@ -1,0 +1,26 @@
+[ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere] 4a3de214e0
+你打算到里面\n深处去吗？\p要不要给我带些浅滩海盐和\n浅滩贝壳回来？\p只要你有材料，我就能\n给你做点好东西。$
+
+[ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells] d455717bfc
+如果你给我四份浅滩海盐和\n四份浅滩贝壳，\l我就能给你做一只贝壳之铃……\p这些材料你每天都能\n采到。$
+
+[ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell] 0817ac6e1f
+哦，嘿！浅滩海盐和浅滩贝壳！\n而且数量足够！\p要我用它们给你做一只\n贝壳之铃吗？$
+
+[ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway] 298da3186c
+好嘞，那么！我马上\n就给你做一只贝壳之铃。\p……………………\n……………………\p好了！完成了！$
+
+[ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell] 409fe2dad3
+让一只宝可梦带上它。\n它一定会喜欢。\p为什么，那贝壳之铃的铃声……\n简直美极了！\p材料每天都能采到，\n所以我还能再给你做。$
+
+[ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell] a79f701b84
+哦……是这样啊……\n我本来想做一只贝壳之铃的……$
+
+[ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag] d9fa03627c
+如果我给你做的话，\n你的背包里没有空间。\p请腾出空间，再来\n拿贝壳之铃。$
+
+[ShoalCave_Text_WasShoalSaltNowNothing] 61284165fa
+这里原本有些浅滩海盐。\n不过现在已经没有了。$
+
+[ShoalCave_Text_WasShoallShellNowNothing] bdaa3fae23
+这里原本有浅滩贝壳。\n不过现在已经没有了。$

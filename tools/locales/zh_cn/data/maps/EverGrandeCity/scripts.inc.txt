@@ -1,0 +1,17 @@
+[EverGrandeCity_Text_EnteringVictoryRoad] 1d5cd5c69d
+进入冠军之路$
+
+[EverGrandeCity_Text_EnteringPokemonLeague] 8c68eff5d2
+进入宝可梦联盟\n中央大门$
+
+[EverGrandeCity_Text_CitySign] f0ccdfabf9
+彩幽市\p“花朵、大海，\n以及宝可梦的天堂。”$
+
+[EverGrandeCity_Text_GrandmotherShrineStory] 4e76667b32
+我小时候，奶奶曾对我讲过，\n群山旁的草地里藏着一座\l小神龛……\p她说森林的守护神在那里沉睡，\n醒来时花朵就会变成蓝色。\p甜美的香气，还有许愿之星……\n她说那些能将它唤醒。$
+
+[EverGrandeCity_Text_GrandmotherMeadowBlue] a820bf2545
+原来是真的啊……\p山脚边的花刚才短暂地\n变成了蓝色。\p森林的守护神一定就在\n这附近。$
+
+[EverGrandeCity_Text_OldShrine] ad88e6084f
+是一座古老的神龛……$

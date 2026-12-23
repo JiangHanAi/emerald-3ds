@@ -1,0 +1,56 @@
+[gRibbonDescriptionPart1_Champion] 448cd9618c width=126
+击败冠军，名人堂
+
+[gRibbonDescriptionPart2_Champion] 8d06f57867 width=126
+成员的奖章
+
+[gRibbonDescriptionPart1_CoolContest] 2d6517f7f7 width=126
+帅气大赛
+
+[gRibbonDescriptionPart1_BeautyContest] 5549cf9c36 width=126
+美丽大赛
+
+[gRibbonDescriptionPart1_CuteContest] ab70631f27 width=126
+可爱大赛
+
+[gRibbonDescriptionPart1_SmartContest] 4fa538371e width=126
+聪明大赛
+
+[gRibbonDescriptionPart1_ToughContest] 2a94fc5982 width=126
+强壮大赛
+
+[gRibbonDescriptionPart2_NormalRank] dcdd57ed09 width=126
+普通级别优胜！
+
+[gRibbonDescriptionPart2_SuperRank] 13e149c89c width=126
+超级级别优胜！
+
+[gRibbonDescriptionPart2_HyperRank] b4fc34cc7f width=126
+高级级别优胜！
+
+[gRibbonDescriptionPart2_MasterRank] e971f40104 width=126
+大师级别优胜！
+
+[gRibbonDescriptionPart1_Winning] b37a142ebd width=126
+在对战塔通过50级
+
+[gRibbonDescriptionPart2_Winning] e6508ad74e width=126
+的证明。
+
+[gRibbonDescriptionPart1_Victory] 535211be74 width=126
+在对战塔通过自由级别
+
+[gRibbonDescriptionPart2_Victory] e6508ad74e width=126
+的证明。
+
+[gRibbonDescriptionPart1_Artist] 2015d8c144 width=126
+作为超级素描
+
+[gRibbonDescriptionPart2_Artist] 156586abd9 width=126
+模特被选中的奖章。
+
+[gRibbonDescriptionPart1_Effort] 919cba1572 width=126
+授予通关全部
+
+[gRibbonDescriptionPart2_Effort] 358897898c width=126
+勤劳努力的证明。

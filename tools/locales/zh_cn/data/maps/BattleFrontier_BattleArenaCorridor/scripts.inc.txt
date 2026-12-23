@@ -1,0 +1,2 @@
+[BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn] 14ba057e5b
+你的对战将在\n下一个房间进行。请进！$

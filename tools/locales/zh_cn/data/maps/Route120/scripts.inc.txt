@@ -1,0 +1,35 @@
+[Route120_Text_StevenGreeting] aa7573ce96
+大吾：嗯？{PLAYER}{KUN}，你好。\n好久不见。\p这里有你看不见的东西，\n对吧？\p那么，如果我用这个装置\n对着那看不见的障碍……\p不，不。与其描述它，\n不如我直接演示给你看。\l那样更有趣。\p{PLAYER}{KUN}，你的宝可梦\n准备好对战了吗？$
+
+[Route120_Text_StevenIllWaitHere] 4d1fce5d53
+大吾：没有？\p我在这里等，你可以先去\n做好准备。$
+
+[Route120_Text_StevenReadyForBattle] 74928cec80
+大吾：{PLAYER}{KUN}，你的宝可梦\n准备好对战了吗？$
+
+[Route120_Text_StevenShowMeYourPower] 5b7128adf4
+大吾：{PLAYER}{KUN}，让我看看你\n作为训练家的真正实力！$
+
+[Route120_Text_StevenUsedDevonScope] 4c19b6f53d
+大吾使用了得文侦测镜。\p一只看不见的宝可梦\n完全显现出来了！\p受惊的宝可梦发动了攻击！$
+
+[Route120_Text_StevenGiveDevonScope] 00f523281a
+大吾：我明白了……\n你的战斗风格很有意思。\p从我第一次在武斗镇见到你\n以来，你的宝可梦明显成长了。\p我希望你收下这个\n得文侦测镜。\p谁知道呢，也许还有别的\n隐藏的宝可梦。$
+
+[Route120_Text_StevenGoodbye] ab48518abe
+大吾：{PLAYER}{KUN}。\p我喜欢看到宝可梦和训练家\n一起努力。\p我觉得你做得很好。\p那么，我们在某处再见吧。$
+
+[Kecleon_Text_SomethingUnseeable] 7d8966153b
+有看不见的东西挡着路。$
+
+[Kecleon_Text_WantToUseDevonScope] ceb2773fa9
+有看不见的东西挡着路。\p要使用得文观测镜吗？$
+
+[Kecleon_Text_UseDevonScopeMonAttacked] debcc3f5a1
+{PLAYER}使用了得文侦测镜。\p一只看不见的宝可梦\n完全显现出来了！\p受惊的宝可梦发动了攻击！$
+
+[Route120_Text_RouteSignFortree] d5f2db3fc1
+120号道路\n{LEFT_ARROW} 茵郁市$
+
+[Route120_Text_RouteSign121] ea54e4dd6b
+{RIGHT_ARROW} 121号道路\n{LEFT_ARROW} 120号道路$

@@ -1,0 +1,29 @@
+[Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened] 6332d3d34d
+{PLAYER}把暗号写在了\n门上。\p“戏法大师就是我的命。”\n……………………\p锁咔哒一声打开了！$
+
+[Route110_TrickHousePuzzle6_Text_SophiaIntro] 913bbe29d6
+听说有座奇怪的房子时，\n我就非来看看不可。$
+
+[Route110_TrickHousePuzzle6_Text_SophiaDefeat] 17cc482366
+我发现了一个难缠的训练家！$
+
+[Route110_TrickHousePuzzle6_Text_SophiaPostBattle] 3585cc6e6e
+来这里看看真是太开心了。\p我发现这是值得反复\n挑战的项目！$
+
+[Route110_TrickHousePuzzle6_Text_BennyIntro] 4da67be36f
+也许我可以让我的鸟宝可梦\n飞过这堵墙……$
+
+[Route110_TrickHousePuzzle6_Text_BennyDefeat] 8937ab5e35
+呜哇！我搞砸了！$
+
+[Route110_TrickHousePuzzle6_Text_BennyPostBattle] 7000e8b45f
+嘻嘻嘻……我想我是因为\n想作弊才输的。$
+
+[Route110_TrickHousePuzzle6_Text_SebastianIntro] d9de53e109
+这些旋转门转得我\n头晕……$
+
+[Route110_TrickHousePuzzle6_Text_SebastianDefeat] 6bcd37f809
+一切都转啊转的。\n我受不了了……$
+
+[Route110_TrickHousePuzzle6_Text_SebastianPostBattle] 8a1ad2316c
+你似乎完全不受影响。\n还是说你只是在装镇定？$

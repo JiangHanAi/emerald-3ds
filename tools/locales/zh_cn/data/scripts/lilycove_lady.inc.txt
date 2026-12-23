@@ -1,0 +1,155 @@
+[LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady] 505ee55612
+我是喜好夫人……$
+
+[LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing] 33f502e4d2
+我最近迷上了\n{STR_VAR_1}的东西……$
+
+[LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime] 5bc49b864d
+哦……\n谢谢你上次……$
+
+[LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing] e0fa318c02
+以前，我记得是{STR_VAR_3}……\p{STR_VAR_3}给了我{STR_VAR_2}，\n说那是{STR_VAR_1}的。\p可那根本不是{STR_VAR_1}。\n一点都不像。$
+
+[LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing] c5999f2c0f
+以前，{STR_VAR_3}给了我一个非常\n{STR_VAR_1}的{STR_VAR_2}。\p我现在很珍惜它。$
+
+[LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing] 1c31addd1c
+听着，如果你有什么\n{STR_VAR_1}的东西，\l愿意和我分享吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe] bf74a6a40e
+……真的吗？\n你要给我什么？$
+
+[LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye] 42c8340ef2
+是这样吗？\n那就再见吧……$
+
+[LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare] eba0cf5ead
+哦……\n你不愿意分享？$
+
+[LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt] 496279324c
+哦？\n那个{STR_VAR_2}是{STR_VAR_1}的？\p……哦，是吗？\p总之我还是要谢谢你。\n我会试着珍惜它……$
+
+[LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis] b0a7ed8673
+哦……\p那是个相当{STR_VAR_1}\n的{STR_VAR_2}……\p真好啊。\n像做梦一样……\p谢谢你……\n我会珍惜它的……$
+
+[LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis] 340f5d5e11
+……哦，哦，哦……\p太惊人了！\n这真的是{STR_VAR_1}的！\p我从不知道一个{STR_VAR_2}\n可以这么{STR_VAR_1}！\p谢谢你！\p我会用一生来珍视它！$
+
+[LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn] f17a2f326b
+为了回报你这份绝妙的礼物，\n我送你这个了不起的道具。\p希望你能珍惜它……$
+
+[LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt] 33e638d1bd
+哦，如果你没有空间，\n就拿不下它。\p等你把背包整理好\n再来找我……$
+
+[LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady] cafcd66251
+我是问答夫人！\n我最爱问答游戏了！$
+
+[LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz] 7e1a1d1a9a
+哦？\p我正在等挑战者来回答\n你出的问答。\p我们下次再聊，好吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger] 75cfbc70a4
+我正等着有人来挑战\n{STR_VAR_1}想出的问答！$
+
+[LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge] e446b89750
+如果你答对了，就能赢得\n精美的奖品！\p你要挑战这个问答吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer] e4bddd8be9
+………………\n………………$
+
+[LilycoveCity_PokemonCenter_1F_Text_HowBoringBye] fb8dd69004
+哦，真无聊！\n再见！$
+
+[LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit] e1d7f961fb
+哎呀！\n你要放弃吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime] b8df433b7a
+请下次再来挑战问答！$
+
+[LilycoveCity_PokemonCenter_1F_Text_YouGotItRight] b2da93e6f9
+你真厉害！答对了！\n你真是个机灵的人！$
+
+[LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize] 9dca1e4ec7
+恭喜！\n你答对了！\p你赢得了{STR_VAR_1}\n提供的奖品！$
+
+[LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY] d6e327acfa
+{STR_VAR_1}获得了\n一个{STR_VAR_2}！$
+
+[LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp] 7f97d831af
+哦？你的背包满了！\n等你有空间再来找我。$
+
+[LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs] bd1f941b55
+嗯……错了！\n正确答案是“{STR_VAR_3}”！$
+
+[LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize] 4017a0672b
+太可惜了！\p现在问答的奖品\n{STR_VAR_1}归我了！$
+
+[LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz] 5d9e7f2fae
+听着，听着！\n你想自己出一道问答吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime] 95c57588ec
+哦，是吗……\n那也许下次吧！$
+
+[LilycoveCity_PokemonCenter_1F_Text_PickYourPrize] 4c5e1cc923
+好，你首先要做的是选出\n给答对你问题的人\l的奖品。\p不过要小心，如果挑战问答的人\n答不对，奖品\l就归我了！$
+
+[LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize] ff747661a1
+如果你不选奖品，\n就不能出问答。\p你要放弃出问答吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz] 451c1662c1
+哦，真棒！\n那是份了不起的奖品！\p接下来，你需要写下你的问答\n问题和答案。$
+
+[LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion] d78ac7d56d
+你要放弃写问答\n问题吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer] 8219addc5c
+你要放弃选择问答\n答案吗？$
+
+[LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger] 0a516fcb93
+谢谢你！\n你出了一道不错的问答。\p我这就去找人来\n挑战你的问答。$
+
+[LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady] fc8ca14721
+我是华丽大赛夫人！\n我太爱华丽大赛了！$
+
+[LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock] e056550906
+谢谢你上次给的{POKEBLOCK}！$
+
+[LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality] be0a322f43
+这是我的朋友{STR_VAR_1}！\n它是{STR_VAR_2}的典范！\p不过我觉得它还能展现出\n更多的{STR_VAR_2}！$
+
+[LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase] 00f30e9210
+所以，我需要你的帮助！\p请给我一个{POKEBLOCK}好吗？\n我只要一个！\p……哦，可是……\n你没有{POKEBLOCK}盒吗？\l那可不行。下次吧！$
+
+[LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock] f11559ba87
+所以，我需要你的帮助！\p请给我一个{POKEBLOCK}好吗？\n我只要一个！$
+
+[LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock] 450c61e73a
+哎呀！\n我一个{POKEBLOCK}都拿不到吗？！$
+
+[LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate] 8d3e60f033
+哼！\n真是个小气鬼！$
+
+[LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock] aa4b8275fd
+耶！\n谢谢你！\p我马上就把你的{POKEBLOCK}\n喂给我的宝可梦。$
+
+[LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks] 4b6632b7f2
+……它看起来一点\n变化都没有……\p嗯……\p哦，好吧！\n非常感谢你！$
+
+[LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks] 89b2a7ba2d
+哦，太好了！\n它真的很高兴！\p我想这也真的提升了\n{STR_VAR_1}的{STR_VAR_2}品质。\p太感谢你了！$
+
+[LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests] 8313ad4a9e
+嗯……\p我想我们应该准备好\n参加华丽大赛了。\p如果你在哪里看到我们，\n希望你能为我们加油。$
+
+[LilycoveCity_PokemonCenter_1F_Text_Zigzagoon] 328ae5b127
+{STR_VAR_1}：咕咕！$
+
+[LilycoveCity_PokemonCenter_1F_Text_Kecleon] 17ca0cbd9d
+{STR_VAR_1}：咿咿咿！$
+
+[LilycoveCity_PokemonCenter_1F_Text_Poochyena] 21842d8c93
+{STR_VAR_1}：咩噜……$
+
+[LilycoveCity_PokemonCenter_1F_Text_Pikachu] 24049a11e3
+{STR_VAR_1}：皮卡！$
+
+[LilycoveCity_PokemonCenter_1F_Text_Skitty] da58ce3c87
+{STR_VAR_1}：呜喵——！$

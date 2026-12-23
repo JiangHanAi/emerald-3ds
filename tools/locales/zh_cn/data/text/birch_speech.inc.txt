@@ -1,0 +1,26 @@
+[gText_Birch_Welcome] 112022075b
+你好！让你久等了！\p欢迎来到宝可梦的世界！\p我的名字叫小田卷。\p不过大家都叫我\n宝可梦博士。\p$
+
+[gText_Birch_Pokemon] 5778e02c01
+这就是我们所说的“宝可梦”。\p\n$
+
+[gText_Birch_MainSpeech] 2dd85a97f5
+这个世界里生活着许多\n被称为宝可梦的生物。\p我们人类和宝可梦一起生活，\n有时是玩耍的伙伴，\l有时是互相帮助的同伴。\p有时我们也会结伴\n互相切磋。\p然而，尽管我们如此亲近，\n对宝可梦也并非无所不知。\p事实上，围绕宝可梦\n还有许许多多的谜团。\p为了解开宝可梦的谜团，\n我一直在做研究。\l这就是我的工作。\p$
+
+[gText_Birch_AndYouAre] a27b7d7097
+那么，你是？$
+
+[gText_Birch_BoyOrGirl] 904f2ae23a
+你是男孩子？\n还是女孩子？$
+
+[gText_Birch_WhatsYourName] 5c783a8a3c
+好的。\n你叫什么名字？$
+
+[gText_Birch_SoItsPlayer] cdbf0f59fc
+你叫{PLAYER}{KUN}，对吧？$
+
+[gText_Birch_YourePlayer] 677c021796
+啊，好的！\p你就是即将搬到我家乡\n未白镇的{PLAYER}{KUN}啊。\l我明白了！\p$
+
+[gText_Birch_AreYouReady] ec15b8e817
+好了，准备好了吗？\p属于你自己的冒险\n就要开始了。\p鼓起勇气，跃入宝可梦的世界吧，\n那里有梦想、\l冒险和友情在等着你！\p那么，我等着你。\n请到我的宝可梦研究所来找我。\p$

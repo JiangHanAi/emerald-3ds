@@ -1,0 +1,29 @@
+[EventTicket_Text_OldSeaMapTooFar] a64e8780a4
+怎么了，年轻人？\p什么，你就是那个据说有\n一张破旧地图的人？\p让我看看。\n………………\p哎呀，这可相当远啊。\n恐怕我帮不了你……$
+
+[EventTicket_Text_BrineyHoldOnASecond] b4d01f982d
+布里尼：等一下！\p我可是欠了他那么大的人情，\n怎么能把他拒之门外？$
+
+[EventTicket_Text_BrineyLetsSail] 67f987d5ed
+{PLAYER}{KUN}，真是对不起。\p你来找我帮忙，\n我们却差点把你赶走。\p好，让我把事情办妥。\p我们马上出海，当然！\p就照这张古代海图\n去找那座岛吧！$
+
+[EventTicket_Text_OddTicketGetOnBoard] c5d322feca
+是你带来了那张奇怪的\n船票吗？\p你要去的地方是座\n很远很远的岛。\p没人知道那里有什么在等着……\p光是想想就让我这航海人\n热血沸腾！\p上船吧，年轻人！$
+
+[FarawayIsland_Entrance_Text_SailorReturn] 34bd35c26c
+布里尼船长有时真是\n反复无常得让人头疼……\p你想回水静市吗？$
+
+[BirthIsland_Harbor_Text_SailorReturn] f1fd139f1b
+真是座形状怪异的岛，对吧？\n你想回水静市吗？$
+
+[EventTicket_Text_OddTicketsWhereTo] f7b95a607b
+是你带来了那些奇怪的\n船票吗？\p……嗯。\p这些船票能带你去\n很远很远的岛。\p没人知道那里有什么，\n也没人知道会发生什么。\p光是想想就让我这航海人\n热血沸腾！\p上船吧，年轻人！\n我们第一站去哪里？$
+
+[NavelRock_Harbor_Text_SailorReturn] ddae3365c1
+你……你听到了吗？\n从深处传来的低沉吼声。\p你确定这里安全吗？\n你觉得我们该离开吗？$
+
+[FarawayIsland_Entrance_Text_Sign] eb3e6ffcc3
+字迹正在褪色，像是\n很久以前写下的……\p“……月，第6天\n若有任何人……踏足此地……\l再次……愿是位心地善良之人……\l……怀着这份希望，我离去……”$
+
+[FarawayIsland_Interior_Text_Mew] 0df2235dc2
+喵呜……$

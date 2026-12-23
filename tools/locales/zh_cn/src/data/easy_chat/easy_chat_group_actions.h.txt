@@ -1,0 +1,233 @@
+[gEasyChatWord_Meets] 348c29f9cb width=72
+遇见
+
+[gEasyChatWord_Concede] a45a9e2c7a width=72
+认输
+
+[gEasyChatWord_Give] a5fae5b4e2 width=72
+交给
+
+[gEasyChatWord_Gives] 1a07becab1 width=72
+给
+
+[gEasyChatWord_Played] 03598adb2c width=72
+玩过
+
+[gEasyChatWord_Plays] e24caa3345 width=72
+玩
+
+[gEasyChatWord_Collect] 88b53a3018 width=72
+收集
+
+[gEasyChatWord_Walking] a7473727c5 width=72
+走着
+
+[gEasyChatWord_Walks] 93065bd1a9 width=72
+走
+
+[gEasyChatWord_Says] d9ee397507 width=72
+说
+
+[gEasyChatWord_Went] f64d6d1608 width=72
+去了
+
+[gEasyChatWord_Said] b40daa8a8b width=72
+说过
+
+[gEasyChatWord_WakeUp] 0e07674988 width=72
+醒来
+
+[gEasyChatWord_WakesUp] 19f5fc1803 width=72
+醒来
+
+[gEasyChatWord_Angers] 4a9dbf9e61 width=72
+惹人生气
+
+[gEasyChatWord_Teach] 02c534f2f9 width=72
+教
+
+[gEasyChatWord_Teaches] a620a44bbe width=72
+教
+
+[gEasyChatWord_Please] 03657eb5a2 width=72
+请
+
+[gEasyChatWord_Learn] 9345269c1a width=72
+学习
+
+[gEasyChatWord_Change] 07b1468122 width=72
+改变
+
+[gEasyChatWord_Story] 64ed8dd185 width=72
+故事
+
+[gEasyChatWord_Trust] 7e826f7af3 width=72
+相信
+
+[gEasyChatWord_Lavish] aceb8fbb40 width=72
+挥霍
+
+[gEasyChatWord_Listens] b267c903c4 width=72
+听
+
+[gEasyChatWord_Hearing] 066e3aeecc width=72
+听到
+
+[gEasyChatWord_Trains] d6be0c4966 width=72
+训练
+
+[gEasyChatWord_Choose] 9fd8325fca width=72
+选择
+
+[gEasyChatWord_Come] 27edce01a5 width=72
+来
+
+[gEasyChatWord_Came] 75f5f5633f width=72
+来了
+
+[gEasyChatWord_Search] a62a7a3d23 width=72
+搜索
+
+[gEasyChatWord_Make] 5f4395a75c width=72
+做
+
+[gEasyChatWord_Cause] 5b4f5ac2ca width=72
+造成
+
+[gEasyChatWord_Know] 36d7bfbbb6 width=72
+知道
+
+[gEasyChatWord_Knows] 6c52a9f35e width=72
+知道
+
+[gEasyChatWord_Refuse] cfe7187ddd width=72
+拒绝
+
+[gEasyChatWord_Stores] 8406f68746 width=72
+存放
+
+[gEasyChatWord_Brag] 526d008b8a width=72
+吹牛
+
+[gEasyChatWord_Ignorant] 36a84c31d4 width=72
+无知
+
+[gEasyChatWord_Thinks] c9fb6d4b97 width=72
+想
+
+[gEasyChatWord_Believe] f970be348c width=72
+相信
+
+[gEasyChatWord_Slide] f0a6df9ec7 width=72
+滑梯
+
+[gEasyChatWord_Eats] d2ac4fe694 width=72
+吃
+
+[gEasyChatWord_Use] 7dcf46a0ef width=72
+使用
+
+[gEasyChatWord_Uses] b4cd077d7d width=72
+使用
+
+[gEasyChatWord_Using] b0138e4f9d width=72
+使用中
+
+[gEasyChatWord_Couldnt] f94c813993 width=72
+做不到
+
+[gEasyChatWord_Capable] 0b994acb9f width=72
+有能力
+
+[gEasyChatWord_Disappear] 03690b8db1 width=72
+消失
+
+[gEasyChatWord_Appear] 0ec30b68ca width=72
+出现
+
+[gEasyChatWord_Throw] bb85491176 width=72
+扔
+
+[gEasyChatWord_Worry] 4383a6b2a6 width=72
+担心
+
+[gEasyChatWord_Slept] d954494ffb width=72
+睡过
+
+[gEasyChatWord_Sleep] 76995f08e2 width=72
+睡觉
+
+[gEasyChatWord_Release] f73b278fda width=72
+放生
+
+[gEasyChatWord_Drinks] a5f798ed8e width=72
+喝
+
+[gEasyChatWord_Runs] 0558cf1f34 width=72
+跑
+
+[gEasyChatWord_Run] ad173e04d8 width=72
+奔跑
+
+[gEasyChatWord_Works] e576403823 width=72
+工作
+
+[gEasyChatWord_Working] 92263e0878 width=72
+工作中
+
+[gEasyChatWord_Talking] d38164301c width=72
+聊着
+
+[gEasyChatWord_Talk] 911e4cb35f width=72
+聊天
+
+[gEasyChatWord_Sink] 70616ea46c width=72
+沉没
+
+[gEasyChatWord_Smack] 422e445dd2 width=72
+拍打
+
+[gEasyChatWord_Pretend] 8da8a9b8b8 width=72
+假装
+
+[gEasyChatWord_Praise] 7bc7cd9bad width=72
+夸奖
+
+[gEasyChatWord_Overdo] 543f16ed7a width=72
+做过头
+
+[gEasyChatWord_Show] 40ae6fd23e width=72
+查看
+
+[gEasyChatWord_Looks] 61c4487d7c width=72
+看
+
+[gEasyChatWord_Sees] 6fed7a760a width=72
+看见
+
+[gEasyChatWord_Seek] f2bfda8167 width=72
+寻找
+
+[gEasyChatWord_Own] 3f5bd9a4b9 width=72
+拥有
+
+[gEasyChatWord_Take] 06614e39f2 width=72
+取出
+
+[gEasyChatWord_Allow] 2b95120ccb width=72
+允许
+
+[gEasyChatWord_Forget] 7b025f3e0b width=72
+忘记
+
+[gEasyChatWord_Forgets] 67f6b8b829 width=72
+忘记
+
+[gEasyChatWord_Appears] eea9ed4fd7 width=72
+出现
+
+[gEasyChatWord_Faint] 0b752a4240 width=72
+倒下
+
+[gEasyChatWord_Fainted] e87dd0aec8 width=72
+倒下了

@@ -1,0 +1,179 @@
+[MtChimney_Text_MeteoriteWillActivateVolcano] 1e21634ecb
+陨石中蕴含的力量……\p用这台机器把它放大，\n烟囱山的火山活动\l就会瞬间加剧……\p能量会在火山口深处不断膨胀……\l呵呵呵……$
+
+[MtChimney_Text_MaxieIntro] 9f6b19f888
+赤焰松：嗯？\n你是谁？\p………………\n………………\p我听说水梧桐在抱怨\n有个小孩总来插手\l水舰队的事。\p他说的就是你吧。\p哼！这么说，你是想\n妨碍我们熔岩队？\p你听好了。\n很久很久以前，生物都是\l利用大地生活和成长的。\p所以大地才最为重要！\n它是一切生命的摇篮！\p所以熔岩队才致力于\n扩大陆地的面积。\p这是为了人类和宝可梦\n更进一步的发展！\p为此，我们需要\n沉睡在这座山里的力量……\p哦！你没必要\n知道这么多。\p不过，没关系！\n我就让你明白，插手我们宏伟计划\l会有什么下场！$
+
+[MtChimney_Text_MaxieDefeat] 04e23e3293
+什么？！\p我赤焰松居然被偷袭了？！$
+
+[MtChimney_Text_MaxieYouHaventSeenLastOfMagma] 4f61df3bdf
+赤焰松：不过，算了。\n这次我就先退一步。\p但别以为这就是\n熔岩队的最后一面。\p呵呵呵……\p就算没有陨石，只要拿到\n那颗宝珠……呵呵呵……$
+
+[MtChimney_Text_TabithaIntro] e4a2e83e52
+嘿嘿嘿！\p你居然一路追到这里来了！\p不过你太迟了！\n我已经把流星瀑布的陨石\l交给老大了！$
+
+[MtChimney_Text_TabithaDefeat] 5a2618a30b
+嘿嘿嘿……\p虽然我输了，但只要老大\n把那东西唤醒……$
+
+[MtChimney_Text_TabithaPostBattle] 70a3f12707
+老大，快！\n给它陨石的能量！\p嘿嘿嘿……$
+
+[MtChimney_Text_Grunt2Intro] 988124e364
+我们熔岩队是为了大家\n在拼命工作。\p比如，那东西的力量要是让陆地变多，\n能住的地方就更多了。\p大家都会幸福！$
+
+[MtChimney_Text_Grunt2Defeat] e5234939d0
+嗯？\n你说我输了是什么意思？$
+
+[MtChimney_Text_Grunt2PostBattle] 160d79edde
+我们老大说，\n“这会让所有人都幸福”。\p可为什么大家\n都来妨碍我们？$
+
+[MtChimney_Text_Grunt1Intro] 440b924e5b
+要是陆地变多，\n我就能有自己的一栋大房子！\p我要把它盖在凝固的岩浆上！$
+
+[MtChimney_Text_Grunt1Defeat] cd33700753
+我的大房子梦……$
+
+[MtChimney_Text_Grunt1PostBattle] 2e7993cab3
+像你这样的小孩，\n就该在浪花里扑腾去！$
+
+[MtChimney_Text_TeamAquaAlwaysMessingWithPlans] 3fdc9784e4
+那个讨厌的水舰队……\n总是来搅乱我们的计划！$
+
+[MtChimney_Text_MeteoritesPackAmazingPower] 5809443d7e
+陨石蕴含着惊人的力量！$
+
+[MtChimney_Text_YouBetterNotMessWithUs] 855d81dbe0
+你最好别来妨碍我们！\p我们是为了大家的利益\n在唤醒那东西！$
+
+[MtChimney_Text_AquasNameSimilar] be0301c845
+我们是熔岩队！\p他们是水舰队！\p他们用这么像的名字，\n真让我不爽！$
+
+[MtChimney_Text_DouseThemInFire] 752e81257d
+对！\n用火烤他们！$
+
+[MtChimney_Text_KeepMakingMoreLand] 036912d4c2
+我们要继续扩大陆地！$
+
+[MtChimney_Text_Bufoh] 00d577af8b
+呜吼！$
+
+[MtChimney_Text_ArchieGoStopTeamMagma] 7bdc360a44
+水梧桐：唔，{PLAYER}！\n我就猜到你会出现！\p你自己看看熔岩队那些\n狂人干了什么！\p他们想把偷来的陨石的力量\n注入火山！\p这么做会引发\n火山喷发的！$
+
+[MtChimney_Text_ArchieIHaveMyHandsFull] 063c757896
+水梧桐：唔……\p我想阻止那个赤焰松，\n可是做不到！\p我一个人同时对付三个，\n已经忙不过来了！$
+
+[MtChimney_Text_ArchieThankYou] 6abe80639a
+水梧桐：{PLAYER}！\n谢谢你！\p多亏你帮忙，我们挫败了熔岩队\n的破坏计划！\p不过……你……\n你到底是哪一边的？\p啊，算了。\p我们会继续提高警惕，\n追踪熔岩队。\p{PLAYER}，后会有期！$
+
+[MtChimney_Text_MagmaOutnumbersUs] 355ccb45b6
+可恶……熔岩队人多势众！\n我们比不过他们！$
+
+[MtChimney_Text_LessHabitatForWaterPokemon] d19f425de2
+要是陆地扩大，\n水属性宝可梦的栖息地就少了！$
+
+[MtChimney_Text_MagmasNameSimilar] 2199c09d6d
+我们是水舰队！\p他们是熔岩队！\p他们用这么容易混淆的名字，\n真让我火大！$
+
+[MtChimney_Text_Bushaa] 67594c6cc9
+呜沙！$
+
+[MtChimney_Text_LavaCookiesJust200] 9c238b75dd
+熔岩饼干是烟囱山的\n特产。\p尝尝吧，只要200元。$
+
+[MtChimney_Text_ThankYouDear] cde22e22e6
+谢谢你，亲爱的！$
+
+[MtChimney_Text_YouveNotGotTheMoney] 202d8c7e52
+哎呀，没钱的话\n什么都买不了哦。$
+
+[MtChimney_Text_OhFineThen] 4fe8e82459
+哦，那就算了。$
+
+[MtChimney_Text_MetoriteFittedOnMachine] 56fdd5b59e
+陨石被装在一台神秘的\n机器上……\p机器似乎正在把能量\n储存进陨石里。$
+
+[MtChimney_Text_RemoveTheMeteorite] b064c1eb29
+陨石被装在一台神秘的\n机器上……\p要把陨石取下来吗？$
+
+[MtChimney_Text_PlayerRemovedMeteorite] 28f9d8dfdc
+{PLAYER}从神秘的机器上\n取下了陨石。$
+
+[MtChimney_Text_PlayerLeftMeteorite] 15bca40695
+{PLAYER}把陨石\n留在了原处。$
+
+[MtChimney_Text_MachineMakesNoResponse] 3ddf6ff11e
+这台神秘的机器……\n完全没有反应。$
+
+[MtChimney_Text_RouteSign] c199356537
+{DOWN_ARROW}凹凸山道\n前方是釜炎镇$
+
+[MtChimney_Text_ShelbyIntro] fafd62f3fc
+我去泡过温泉，\n疲惫的骨头都舒缓了。\l现在我浑身是劲！$
+
+[MtChimney_Text_ShelbyDefeat] 93661865f2
+哎呀呀。\n你还真有两下子！$
+
+[MtChimney_Text_ShelbyPostBattle] 9339d9d4a0
+哎呀呀，我输了。\n这样可称不上专家了。$
+
+[MtChimney_Text_ShelbyRegister] 51bf8dc686
+谢谢你，孩子。真有意思，\n就像和自己的孩子对战一样。\p以后再来找我\n再打一场吧。$
+
+[MtChimney_Text_ShelbyRematchIntro] 66168b3779
+如果你能和宝可梦\n心意相通，就能成就大事。$
+
+[MtChimney_Text_ShelbyRematchDefeat] 93661865f2
+哎呀呀。\n你还真有两下子！$
+
+[MtChimney_Text_ShelbyPostRematch] afb69e6912
+也许你的心已经\n和宝可梦的心合为一体了。$
+
+[MtChimney_Text_MelissaIntro] 07d6bb2c47
+我心里像着了火，宝贝。\n我受不了了！必须对战！$
+
+[MtChimney_Text_MelissaDefeat] 0bd4f89162
+哦，那真是场火热的对战！$
+
+[MtChimney_Text_MelissaPostBattle] bf697d8f01
+烟囱山的热气\n让我浑身发热，宝贝！$
+
+[MtChimney_Text_SheilaIntro] 66ec1c6389
+我终于来到烟囱山了。\n我想让我的宝可梦战斗！$
+
+[MtChimney_Text_SheilaDefeat] 5bcb6a16fa
+你的打法……\n就像烟囱山喷发一样！$
+
+[MtChimney_Text_SheilaPostBattle] abf3031a0e
+我说过了，我终于来到\n烟囱山了。只观光一下\l太可惜了……\p我想打几场对战，\n再买点饼干当特产。$
+
+[MtChimney_Text_ShirleyIntro] 7b1acee0ca
+泡过温泉之后，\n我感觉好极了！\l我肯定能赢！$
+
+[MtChimney_Text_ShirleyDefeat] 7953b9a5f3
+哎呀！\n这水让我发冷。$
+
+[MtChimney_Text_ShirleyPostBattle] 9b2262eacd
+我得再去泡一次温泉。\n要不要一起来？\p开玩笑的！$
+
+[MtChimney_Text_SawyerIntro] 37f3095ae8
+这座山真不错！周围\n到处都是热情的人！$
+
+[MtChimney_Text_SawyerDefeat] 68e6d5eea2
+哦，你也是个火爆的人！$
+
+[MtChimney_Text_SawyerPostBattle] 7d5c561e71
+我该去釜炎温泉\n和当地人一起泡一泡！$
+
+[MtChimney_Text_SawyerRegister] 6ad909163d
+我喜欢你这样的小火球。\n让我把你登录到领航员里。$
+
+[MtChimney_Text_SawyerRematchIntro] 6a5bcf0fa4
+这一带周围都是热情的人，\n我很开心。我不会输！$
+
+[MtChimney_Text_SawyerRematchDefeat] 29afb7647b
+哎呀，你还是和以前一样\n火爆！$
+
+[MtChimney_Text_SawyerPostRematch] b8a02fa56c
+其实这里真的很热。\n我穿得太多了。$

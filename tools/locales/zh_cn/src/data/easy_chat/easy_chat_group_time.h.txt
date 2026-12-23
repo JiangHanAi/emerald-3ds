@@ -1,0 +1,134 @@
+[gEasyChatWord_Fall] cb9b50b507 width=72
+秋天
+
+[gEasyChatWord_Morning] d1bce2ddeb width=72
+早上
+
+[gEasyChatWord_Tomorrow] f08faee6ce width=72
+明天
+
+[gEasyChatWord_Last] 7e70d2e585 width=72
+上次
+
+[gEasyChatWord_Day] 9d1fece7b6 width=72
+白天
+
+[gEasyChatWord_Sometime] 0989ab36b7 width=72
+某时
+
+[gEasyChatWord_Always] ae0ecf3287 width=72
+总是
+
+[gEasyChatWord_Current] e6303ccf1c width=72
+本次
+
+[gEasyChatWord_Forever] e4633e6488 width=72
+永远
+
+[gEasyChatWord_Days] 55284f7808 width=72
+日子
+
+[gEasyChatWord_End] d205abee3d width=72
+结束
+
+[gEasyChatWord_Tuesday] 59ffd47bc9 width=72
+星期二
+
+[gEasyChatWord_Yesterday] a05fa5b3b2 width=72
+昨天
+
+[gEasyChatWord_Today] 7a46866bc7 width=72
+今天
+
+[gEasyChatWord_Friday] c1d6fd2d1d width=72
+星期五
+
+[gEasyChatWord_Monday] c1db390d16 width=72
+星期一
+
+[gEasyChatWord_Later] 4d38f661ca width=72
+稍后
+
+[gEasyChatWord_Earlier] da4a5e7105 width=72
+早些
+
+[gEasyChatWord_Another] 0edc437659 width=72
+另一个
+
+[gEasyChatWord_Time] 64269f9bd2 width=72
+游戏时间
+
+[gEasyChatWord_Finish] 2d355f8760 width=72
+结束
+
+[gEasyChatWord_Wednesday] a86e95a3de width=72
+星期三
+
+[gEasyChatWord_Soon] 540a681e8a width=72
+很快
+
+[gEasyChatWord_Start] 7196e7c29d width=72
+START键
+
+[gEasyChatWord_Month] d3bb0c3f4f width=72
+月
+
+[gEasyChatWord_Stop] 3259ad677e width=72
+停止
+
+[gEasyChatWord_Now] 9841c42093 width=72
+现在
+
+[gEasyChatWord_Final] 3acd080cfa width=72
+最后
+
+[gEasyChatWord_Next] 1992d5e8d5 width=72
+下一个
+
+[gEasyChatWord_Age] 4aaae5b2c1 width=72
+年龄
+
+[gEasyChatWord_Saturday] 16bef9735e width=72
+星期六
+
+[gEasyChatWord_Summer] 38b64509e7 width=72
+萨默
+
+[gEasyChatWord_Sunday] 7925aa41cf width=72
+星期日
+
+[gEasyChatWord_Beginning] 8a3171f81e width=72
+开始
+
+[gEasyChatWord_Spring] 27b2eec784 width=72
+春天
+
+[gEasyChatWord_Daytime] 21be90ade8 width=72
+白天
+
+[gEasyChatWord_Winter] 6ced44c7b5 width=72
+冬天
+
+[gEasyChatWord_Daily] 06b7689242 width=72
+每天
+
+[gEasyChatWord_Olden] 4017b1a7dc width=72
+从前
+
+[gEasyChatWord_Almost] 334b38b722 width=72
+几乎
+
+[gEasyChatWord_Nearly] 4624f8aa89 width=72
+将近
+
+[gEasyChatWord_Thursday] f197735989 width=72
+星期四
+
+[gEasyChatWord_Nighttime] 11f5d137b9 width=72
+夜间
+
+[gEasyChatWord_Night] 3737cd82c6 width=72
+夜晚
+
+[gEasyChatWord_Week] 3a79bc501d width=72
+星期

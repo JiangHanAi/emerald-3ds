@@ -1,0 +1,8 @@
+[EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad] 169af823a9
+宝可梦联盟就在冠军之路\n之后不远。\p既然你已经走到这里，除了\n继续前进还能有什么选择？$
+
+[EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon] a7441358a7
+漫长而艰辛的冠军之路……\p就像重温一个人走过的\n人生道路……\p相信你的宝可梦，\n全力以赴吧！$
+
+[EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou] 624a3d50ef
+斯科特：{PLAYER}{KUN}，你一路拼杀，\n终于要面对宝可梦联盟了！\p我为你高兴！\n我的加油没有白费！\p{PLAYER}{KUN}，如果你能成为\n宝可梦联盟冠军……\p到时我会再联系你。\p好，{PLAYER}{KUN}。\n去争取伟大吧！$

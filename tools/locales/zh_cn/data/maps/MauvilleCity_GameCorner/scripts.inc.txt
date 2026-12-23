@@ -1,0 +1,98 @@
+[MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner] b2ca55c023
+这里是紫堇游戏城。$
+
+[MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins] 0b8d330df2
+好，你是想要游戏用的代币吧？\p可是你没有装代币的\n代币盒。$
+
+[MauvilleCity_GameCorner_Text_WereYouLookingForCoins] 786535f33b
+你是在找代币吗？\p1000元换50枚代币。\n要来一些吗？$
+
+[MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins] 55f1219917
+非常感谢！\n这是您的代币！$
+
+[MauvilleCity_GameCorner_Text_DontHaveEnoughMoney] c88b0a1349
+嗯……您好像\n钱不够……$
+
+[MauvilleCity_GameCorner_Text_CoinCaseIsFull] 6b7654e96c
+哦？\n您的代币盒满了。$
+
+[MauvilleCity_GameCorner_Text_DontNeedCoinsThen] 4d64943361
+哦……那您不需要代币了？\n祝您冒险顺利！$
+
+[MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes] 9a713ea838
+欢迎光临。\p这里可以用代币\n兑换奖品。$
+
+[MauvilleCity_GameCorner_Text_WhichPrize] 37c2a0c641
+您想要哪个奖品？$
+
+[MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX] c8078956b4
+您选的是\n{STR_VAR_1}{STR_VAR_2}吗？$
+
+[MauvilleCity_GameCorner_Text_SendToYourHomePC] 0952776d30
+谢谢你！\n我们会把它送到你家里的电脑。$
+
+[MauvilleCity_GameCorner_Text_NotEnoughCoins] 9a2bafdaf7
+您的代币不够。$
+
+[MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor] 4ca8652e2d
+没有地方\n放{STR_VAR_1}了。$
+
+[MauvilleCity_GameCorner_Text_OhIsThatSo] fc47e82e2a
+哦，是吗？\n您得先攒些代币\l再来。$
+
+[MauvilleCity_GameCorner_Text_SoYourChoiceIsX] e8df32b718
+您选的是{STR_VAR_1}吗？$
+
+[MauvilleCity_GameCorner_Text_HereYouGo] 68d044bdb3
+给您！$
+
+[MauvilleCity_GameCorner_Text_CantCarryAnyMore] 8721895e78
+哦，您拿不了更多了。$
+
+[MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne] e3f3a01b37
+我弄错了，\n拿到了两个一样的玩偶。\p你要一个吗？$
+
+[MauvilleCity_GameCorner_Text_HereYouGo2] 68d044bdb3
+给您！$
+
+[MauvilleCity_GameCorner_Text_YouWantItButNotNow] 89f8ede840
+嗯？\n你想要，但现在不要？$
+
+[MauvilleCity_GameCorner_Text_DontBeNegative] 49dfac65be
+哦，别这么消极！\n这个给你！$
+
+[MauvilleCity_GameCorner_Text_CantWinJackpot] b8cdce6d53
+有想要的奖品，\n但抽不中头奖。$
+
+[MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor] 546ecee0e1
+嘿，小朋友，想在这里玩，\n需要代币盒哦。\p隔壁那位小姐好像有，\n去找她吧！$
+
+[MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins] 2320c73944
+我的运气也到头了。\n这对我来说太多了。\l来，拿些代币去吧！$
+
+[MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone] d35459de04
+紫堇市每个人\n都能找到乐趣。\p对我来说，就是游戏城。$
+
+[MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates] e09783bd05
+轮盘台的赔率各不相同。\p要选台子的话，\n先看看自己的代币吧。$
+
+[MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime] a410919796
+在这里很容易\n忘记时间。\l我该回去工作了。$
+
+[MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay] 2acef0869c
+在游戏城玩\n需要代币。$
+
+[MauvilleCity_GameCorner_Text_RouletteOnlyLuck] 8daca3afdf
+这个轮盘……\n要求挺高的。\p不管输赢，\n全凭运气。$
+
+[MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed] 5b58ebe44d
+最多可以使用三枚代币\n来玩老虎机。$
+
+[MauvilleCity_GameCorner_Text_DifficultToStopOn7] 8dee5a9ed4
+要让它在“7”上停下\n非常困难。\p如果在转动时间奖励游戏中\n停在“7”上，你就能获得额外代币。$
+
+[MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo] c66c058409
+给你一些关于老虎机的\n信息。\p你积累的闪电标记越多，\n获得的转动时间机会就越多。\p在一局拥有最多五次\n转动时间机会的游戏中……\p有可能获得四次普通奖励，\n然后是一次大奖励。\p那总共会是660枚代币，\n但非常难拿到。$
+
+[MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase] dda062e1d6
+如果没有代币盒，\n你就不能玩。$

@@ -1,0 +1,362 @@
+[DECOR_NONE] 88f37481c5 width=110
+小桌子
+
+[DECOR_SMALL_DESK] 88f37481c5 width=110
+小桌子
+
+[DECOR_POKEMON_DESK] 5e5bac37ef width=110
+宝可梦桌子
+
+[DECOR_HEAVY_DESK] 17bb5d8f6b width=110
+厚重桌子
+
+[DECOR_RAGGED_DESK] ca7372f9fa width=110
+破旧桌子
+
+[DECOR_COMFORT_DESK] 9c0af38588 width=110
+舒适桌子
+
+[DECOR_PRETTY_DESK] 40fb5c4655 width=110
+漂亮桌子
+
+[DECOR_BRICK_DESK] e031caa543 width=110
+砖块桌子
+
+[DECOR_CAMP_DESK] 7b0c54f9e8 width=110
+露营桌子
+
+[DECOR_HARD_DESK] 42cc970d1f width=110
+坚硬桌子
+
+[DECOR_SMALL_CHAIR] f79a6c05a8 width=110
+小椅子
+
+[DECOR_POKEMON_CHAIR] 788a432286 width=110
+宝可梦椅子
+
+[DECOR_HEAVY_CHAIR] 7e15d0efe7 width=110
+厚重椅子
+
+[DECOR_PRETTY_CHAIR] 92c6e87bee width=110
+漂亮椅子
+
+[DECOR_COMFORT_CHAIR] 3923e06843 width=110
+舒适椅子
+
+[DECOR_RAGGED_CHAIR] cadd0c44c8 width=110
+破旧椅子
+
+[DECOR_BRICK_CHAIR] 7e34334571 width=110
+砖块椅子
+
+[DECOR_CAMP_CHAIR] 1bc065ac0d width=110
+露营椅子
+
+[DECOR_HARD_CHAIR] 96fddb365b width=110
+坚硬椅子
+
+[DECOR_RED_PLANT] 46a97a5ba5 width=110
+红色植物
+
+[DECOR_TROPICAL_PLANT] e70eb7b814 width=110
+热带植物
+
+[DECOR_PRETTY_FLOWERS] 60ae48b4ef width=110
+美丽的花
+
+[DECOR_COLORFUL_PLANT] 8253e5391f width=110
+彩色植物
+
+[DECOR_BIG_PLANT] 67dbd93425 width=110
+大植物
+
+[DECOR_GORGEOUS_PLANT] 68d367c5c0 width=110
+华丽植物
+
+[DECOR_RED_BRICK] 34489bc696 width=110
+红砖
+
+[DECOR_YELLOW_BRICK] c64efa4229 width=110
+黄砖
+
+[DECOR_BLUE_BRICK] 61c185f27e width=110
+蓝砖
+
+[DECOR_RED_BALLOON] d12857bd6c width=110
+红气球
+
+[DECOR_BLUE_BALLOON] 172ee8d95d width=110
+蓝气球
+
+[DECOR_YELLOW_BALLOON] 54f76ea4e7 width=110
+黄气球
+
+[DECOR_RED_TENT] 1bc9a41979 width=110
+红色帐篷
+
+[DECOR_BLUE_TENT] 5112184eea width=110
+蓝色帐篷
+
+[DECOR_SOLID_BOARD] 46f7882f22 width=110
+坚固板
+
+[DECOR_SLIDE] f0a6df9ec7 width=110
+滑梯
+
+[DECOR_FENCE_LENGTH] 46f7dc5652 width=110
+长栅栏
+
+[DECOR_FENCE_WIDTH] b2c74735b9 width=110
+宽栅栏
+
+[DECOR_TIRE] c570287159 width=110
+轮胎
+
+[DECOR_STAND] 43e797176d width=110
+架子
+
+[DECOR_MUD_BALL] be2e153c13 width=110
+泥球
+
+[DECOR_BREAKABLE_DOOR] df7a3537cf width=110
+易碎的门
+
+[DECOR_SAND_ORNAMENT] 1544833d08 width=110
+沙之装饰
+
+[DECOR_SILVER_SHIELD] 0cfa4fb5b3 width=110
+银盾
+
+[DECOR_GOLD_SHIELD] 985dd519fd width=110
+金盾
+
+[DECOR_GLASS_ORNAMENT] 92dbdc6032 width=110
+玻璃装饰
+
+[DECOR_TV] 56ab49a5c6 width=110
+电视
+
+[DECOR_ROUND_TV] 76e4e0c92e width=110
+圆形电视
+
+[DECOR_CUTE_TV] bef8be4209 width=110
+可爱电视
+
+[DECOR_GLITTER_MAT] 4d2a9e8fd0 width=110
+闪光垫
+
+[DECOR_JUMP_MAT] 3ad7fe9f2c width=110
+弹跳垫
+
+[DECOR_SPIN_MAT] 8d8e7169a6 width=110
+旋转垫
+
+[DECOR_C_LOW_NOTE_MAT] b3e5de6c20 width=110
+低音C踏板
+
+[DECOR_D_NOTE_MAT] 0aad817c24 width=110
+音阶D踏板
+
+[DECOR_E_NOTE_MAT] c4c069398b width=110
+音阶E踏板
+
+[DECOR_F_NOTE_MAT] 43c6ebcc1f width=110
+音阶F踏板
+
+[DECOR_G_NOTE_MAT] ccfee56321 width=110
+音阶G踏板
+
+[DECOR_A_NOTE_MAT] 38ca0195b4 width=110
+音阶A踏板
+
+[DECOR_B_NOTE_MAT] 0d58fb40c9 width=110
+音阶B踏板
+
+[DECOR_C_HIGH_NOTE_MAT] ee3226712e width=110
+高音C踏板
+
+[DECOR_SURF_MAT] 8640664f51 width=110
+冲浪垫
+
+[DECOR_THUNDER_MAT] a871e28b00 width=110
+打雷垫
+
+[DECOR_FIRE_BLAST_MAT] 6e58c91439 width=110
+大字爆炎垫
+
+[DECOR_POWDER_SNOW_MAT] 33c556da09 width=110
+细雪垫
+
+[DECOR_ATTRACT_MAT] c756a21d7b width=110
+迷人垫
+
+[DECOR_FISSURE_MAT] 3b50d7e1f7 width=110
+地裂垫
+
+[DECOR_SPIKES_MAT] 260a74512f width=110
+撒菱垫
+
+[DECOR_BALL_POSTER] 7994fb59ec width=110
+球海报
+
+[DECOR_GREEN_POSTER] af5cfb5a44 width=110
+绿色海报
+
+[DECOR_RED_POSTER] 04f4ac5696 width=110
+红色海报
+
+[DECOR_BLUE_POSTER] c19d04c452 width=110
+蓝色海报
+
+[DECOR_CUTE_POSTER] d531b57ba2 width=110
+可爱海报
+
+[DECOR_PIKA_POSTER] 538e958e47 width=110
+皮卡海报
+
+[DECOR_LONG_POSTER] a084a0f07b width=110
+长海报
+
+[DECOR_SEA_POSTER] e56f7ea6be width=110
+大海海报
+
+[DECOR_SKY_POSTER] 4df7aaaa7b width=110
+天空海报
+
+[DECOR_KISS_POSTER] 9368b8b42a width=110
+亲吻海报
+
+[DECOR_PICHU_DOLL] bf0f92030a width=110
+皮丘玩偶
+
+[DECOR_PIKACHU_DOLL] b3bf86a21a width=110
+皮卡丘玩偶
+
+[DECOR_MARILL_DOLL] 0d4789fa1c width=110
+玛力露玩偶
+
+[DECOR_TOGEPI_DOLL] 2cba3628a3 width=110
+波克比玩偶
+
+[DECOR_CYNDAQUIL_DOLL] 51d32d1cb4 width=110
+火球鼠玩偶
+
+[DECOR_CHIKORITA_DOLL] 104913c131 width=110
+菊草叶玩偶
+
+[DECOR_TOTODILE_DOLL] 61ec3d65f9 width=110
+小锯鳄玩偶
+
+[DECOR_JIGGLYPUFF_DOLL] 32c4c71346 width=110
+胖丁玩偶
+
+[DECOR_MEOWTH_DOLL] 60cdd9d819 width=110
+喵喵玩偶
+
+[DECOR_CLEFAIRY_DOLL] 20fb1db950 width=110
+皮皮玩偶
+
+[DECOR_DITTO_DOLL] 7718536cc1 width=110
+百变怪玩偶
+
+[DECOR_SMOOCHUM_DOLL] e12d2606e5 width=110
+迷唇娃玩偶
+
+[DECOR_TREECKO_DOLL] f1391ca9f3 width=110
+木守宫玩偶
+
+[DECOR_TORCHIC_DOLL] 5b560ee3fe width=110
+火稚鸡玩偶
+
+[DECOR_MUDKIP_DOLL] b30d177305 width=110
+水跃鱼玩偶
+
+[DECOR_DUSKULL_DOLL] b7706cf276 width=110
+夜巡灵玩偶
+
+[DECOR_WYNAUT_DOLL] d0fdc0c762 width=110
+小果然玩偶
+
+[DECOR_BALTOY_DOLL] 39dbee2185 width=110
+天秤偶玩偶
+
+[DECOR_KECLEON_DOLL] 9bf6223638 width=110
+变隐龙玩偶
+
+[DECOR_AZURILL_DOLL] 1cc7329af2 width=110
+露力丽玩偶
+
+[DECOR_SKITTY_DOLL] 44b3eaa235 width=110
+向尾喵玩偶
+
+[DECOR_SWABLU_DOLL] d3c72cf915 width=110
+青绵鸟玩偶
+
+[DECOR_GULPIN_DOLL] e0ba6818e2 width=110
+溶食兽玩偶
+
+[DECOR_LOTAD_DOLL] 8c20a4fcd4 width=110
+莲叶童子玩偶
+
+[DECOR_SEEDOT_DOLL] 37ec026c73 width=110
+橡实果玩偶
+
+[DECOR_PIKA_CUSHION] 19158dbc3c width=110
+皮卡坐垫
+
+[DECOR_ROUND_CUSHION] e2354ea49c width=110
+圆形坐垫
+
+[DECOR_KISS_CUSHION] 07df9a9353 width=110
+亲吻坐垫
+
+[DECOR_ZIGZAG_CUSHION] 9a67a4d42d width=110
+锯齿坐垫
+
+[DECOR_SPIN_CUSHION] 54a8b5977c width=110
+旋转坐垫
+
+[DECOR_DIAMOND_CUSHION] 256f3ddbc7 width=110
+钻石坐垫
+
+[DECOR_BALL_CUSHION] 35476e1d40 width=110
+球坐垫
+
+[DECOR_GRASS_CUSHION] 75a0f19fd1 width=110
+草属性坐垫
+
+[DECOR_FIRE_CUSHION] 3435a126c6 width=110
+火属性坐垫
+
+[DECOR_WATER_CUSHION] 14d913076e width=110
+水属性坐垫
+
+[DECOR_SNORLAX_DOLL] 9661d014ed width=110
+卡比兽玩偶
+
+[DECOR_RHYDON_DOLL] 070ce7f0a4 width=110
+钻角犀兽玩偶
+
+[DECOR_LAPRAS_DOLL] b34ebbae0f width=110
+拉普拉斯玩偶
+
+[DECOR_VENUSAUR_DOLL] d498dd549f width=110
+妙蛙花玩偶
+
+[DECOR_CHARIZARD_DOLL] ae811e2ee0 width=110
+喷火龙玩偶
+
+[DECOR_BLASTOISE_DOLL] d9e589c173 width=110
+水箭龟玩偶
+
+[DECOR_WAILMER_DOLL] 0a19d79b59 width=110
+吼吼鲸玩偶
+
+[DECOR_REGIROCK_DOLL] afea792630 width=110
+雷吉洛克玩偶
+
+[DECOR_REGICE_DOLL] 486430eab1 width=110
+雷吉艾斯玩偶
+
+[DECOR_REGISTEEL_DOLL] d7775e29fb width=110
+雷吉斯奇鲁玩偶

@@ -1,0 +1,5 @@
+[sText_MysteryGiftVisitingTrainerInstructions] b66cb7c362
+感谢你使用神秘\n礼物系统。\p持有这张神秘卡片，你就能在\n宝可梦商店参加一项\l问卷调查。\p用这些问卷邀请训练家\n来到琉璃市。\p……让我给你一个用于问卷的\n暗号：\p“给我\n了不起的训练家”\p把它写进问卷，发送到无线\n通信系统。$
+
+[sText_MysteryGiftVisitingTrainerArrived] 5f0dfe8af5
+感谢你使用神秘\n礼物系统。\p一位训练家已经来到\n琉璃市找你。\p希望你能享受与来访训练家的\n对战。\p输入其他暗号还能邀请\n其他训练家。\p试着找找其他可能\n有效的暗号吧。$

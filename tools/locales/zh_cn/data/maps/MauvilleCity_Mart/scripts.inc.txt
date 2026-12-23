@@ -1,0 +1,5 @@
+[MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats] b413fbbdcd
+有些道具能暂时\n提升宝可梦的能力。\p我知道在对战中使用的有\n攻击强化和防御强化……\p我相信还有别的\n类似的东西。$
+
+[MauvilleCity_Mart_Text_DecisionsDetermineBattle] 0cb9c50d3a
+使用某个招式，或者用道具\n代替……\p我觉得训练家的决断\n决定了对战的结果。$

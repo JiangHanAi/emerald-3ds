@@ -1,0 +1,8 @@
+[MeteorFalls_B1F_2R_Text_Marks] b110f9e998
+岩壁上深深刻着古老的印记：\n先是一个耀眼的圆日，\l接着是一轮新月。\p“太阳居前。\n月亮随行。\l令二者携{STR_VAR_1}。”$
+
+[MeteorFalls_B1F_2R_Text_MarksResolve] 702ec141e3
+石壁上的印记感应到了你的\n宝可梦，发出了低沉的轰鸣……$
+
+[MeteorFalls_B1F_2R_Text_DoorOpened] 5da46bb042
+岩石裂开了，\n露出了深处隐藏的石室！$

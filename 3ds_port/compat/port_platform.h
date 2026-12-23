@@ -51,6 +51,7 @@ const void *Port_ResolveFontPointer(const void *ptr);
 void Port_TransformAsset(const char *path, unsigned char *data, unsigned size);
 void Port_TransformDecompressed(const void *source, void *data, unsigned size);
 const unsigned char *Port_LatinGlyph(unsigned font, unsigned char code, int *width);
+const unsigned char *Port_ChineseGlyph(bool small, u16 index);
 void Port_PreloadLatinFonts(void);
 u32 Port_GetDecompressedAssetSize(const void *ptr);
 const void *Port_ResolveEventPointer(const void *ptr);

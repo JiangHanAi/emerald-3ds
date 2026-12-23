@@ -1,0 +1,116 @@
+[LavaridgeTown_Gym_1F_Text_GymGuideAdvice] ab8bf3f2fd
+嘿，未来的冠军{PLAYER}，\n过得怎么样？\p釜炎镇的馆主亚莎\n使用火属性的宝可梦。\p她对宝可梦的热情\n比火山烧得还旺。\p别靠她太近——会被烫伤的！\n先用水把她浇灭再上！$
+
+[LavaridgeTown_Gym_1F_Text_GymGuidePostVictory] 93e47d5c50
+哎呀！真是一场火热的对战！$
+
+[LavaridgeTown_Gym_1F_Text_ColeIntro] 6ad5d451b8
+哎呀呀呀！\n好烫好烫！$
+
+[LavaridgeTown_Gym_1F_Text_ColeDefeat] a117d22357
+汗水流进眼睛里，\n什么都看不见了……$
+
+[LavaridgeTown_Gym_1F_Text_ColePostBattle] fde6290271
+埋在热沙里能促进血液循环。\p对缓解关节疼痛\n很有效。$
+
+[LavaridgeTown_Gym_1F_Text_AxleIntro] 25eacd2276
+我正想缓解压力。\n别过来给我添压力！$
+
+[LavaridgeTown_Gym_1F_Text_AxleDefeat] 0852ddeedb
+希望亚莎把你烧个透！$
+
+[LavaridgeTown_Gym_1F_Text_AxlePostBattle] 5046158508
+呼……哈……\p在热沙里埋太久，\n反而会累……$
+
+[LavaridgeTown_Gym_B1F_Text_KeeganIntro] 6fe701dd71
+你现在一定累了吧。\n想不想在热沙里休息一下？\p不过你要知道，\n保持意志力对所有训练家来说\l都是很重要的能力。$
+
+[LavaridgeTown_Gym_B1F_Text_KeeganDefeat] 8b01ec5d0e
+玩火自焚……$
+
+[LavaridgeTown_Gym_B1F_Text_KeeganPostBattle] 40045981e9
+你的实力是真的……\n但我们的馆主亚莎更强。\p不小心的话，\n你会被烧得很惨。$
+
+[LavaridgeTown_Gym_1F_Text_GeraldIntro] ebf85e7db5
+你的宝可梦能承受\n392度的高温吗？$
+
+[LavaridgeTown_Gym_1F_Text_GeraldDefeat] d242c9a326
+烧得还不够热……$
+
+[LavaridgeTown_Gym_1F_Text_GeraldPostBattle] 4202ae5894
+岩浆的温度是\n392度。\p你的宝可梦打败了我，\n那它们在岩浆里也能轻松活下来。$
+
+[LavaridgeTown_Gym_1F_Text_DanielleIntro] 2bfea4cb84
+呃……\n好吧，我和你打。$
+
+[LavaridgeTown_Gym_1F_Text_DanielleDefeat] 5e6247d784
+哦，不过你太强了。$
+
+[LavaridgeTown_Gym_1F_Text_DaniellePostBattle] 44ea4b55b8
+我要成为像亚莎那样\n又漂亮又强的训练家。$
+
+[LavaridgeTown_Gym_B1F_Text_JaceIntro] 9524dd7b20
+来吧，打起精神！\n趁我的热情还没凉，快点！$
+
+[LavaridgeTown_Gym_B1F_Text_JaceDefeat] 8bde16835c
+这么热，\n我的心却像被冰抓住了……$
+
+[LavaridgeTown_Gym_B1F_Text_JacePostBattle] d9aeb04c1a
+你心中燃烧的斗志，\n也许能和我们馆主一战。$
+
+[LavaridgeTown_Gym_B1F_Text_JeffIntro] 27787a3c22
+看到火焰在狂舞了吗？\n它们在为我的胜利而高涨！$
+
+[LavaridgeTown_Gym_B1F_Text_JeffDefeat] 9257e18e41
+有点不对劲。$
+
+[LavaridgeTown_Gym_B1F_Text_JeffPostBattle] 3dc24515cc
+那又怎么样？我说那又怎么样？\n我光脚都能在热炭上走！\p……你可千万别试！$
+
+[LavaridgeTown_Gym_B1F_Text_EliIntro] 6eafc61304
+我爱山，\n尤其爱火山。$
+
+[LavaridgeTown_Gym_B1F_Text_EliDefeat] 518a02ec9a
+嗯，看来我一直在被动挨打。$
+
+[LavaridgeTown_Gym_B1F_Text_EliPostBattle] 9b6149024a
+我留在这里，是因为\n我成了亚莎实力的粉丝。\p嘿嘿嘿。$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryIntro] 2228129d3d
+欢迎……不，等等。\p渺小的训练家，你能来到这里\n真是太好了！\p我受命掌管……\n不，等等。\p我是亚莎，\n这里的道馆馆主！\p呃……\n别小看我，虽然\l我当馆主还没多久！\p从我爷爷那里继承来的本领，\n我会，呃……让你见识\l我们在这片土地上磨练的热招！$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryDefeat] 4466f30db5
+哦……\n我大概太勉强自己了……\p我……我才刚当上\n道馆馆主。\p我太想成为\n不是自己的那种人了。\p我得按自己的方式来。\n不然我的宝可梦会迷惑的。\p谢谢你教会我这一点。\n为此，这个给你。$
+
+[LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge] 90924ce8f0
+{PLAYER}从亚莎那里\n得到了烈焰徽章。$
+
+[LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis] f3ba202cf2
+有了烈焰徽章，50级以下的宝可梦，\n包括从别人那里交换来的，\l都会完全听你的话。\p还能让宝可梦在对战之外\n使用秘传招式怪力。\p这是我的一点心意。\n请别客气，收下吧！$
+
+[LavaridgeTown_Gym_1F_Text_ExplainOverheat] a6f240ce42
+那个TM50里装着过热。\p这招会给对手造成\n严重伤害。\p但它也会大幅降低使用者的\n特攻。可能不太适合\l打持久战。$
+
+[LavaridgeTown_Gym_1F_Text_RegisteredFlannery] 7747fd43f3
+把道馆馆主亚莎\n登录到了领航员里。$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryPostBattle] bcd065515a
+你的实力让我想起一个人……\p哦！我知道了！\n你的打法像橙华市的馆主千里。$
+
+[LavaridgeTown_Gym_1F_Text_GymStatue] b7027ccd59
+釜炎镇宝可梦道馆$
+
+[LavaridgeTown_Gym_1F_Text_GymStatueCertified] 76393c830d
+釜炎镇宝可梦道馆\p亚莎认可的挑战者：\n{PLAYER}$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryPreRematch] f3dfddc5e9
+亚莎：输一场对战\n不会让我泄气。\p我喜欢宝可梦。\n我喜欢对战。\l而且……我喜欢这个道馆！\p下次再交换热招吧！$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat] 8a5d0f987e
+呼！\n差点就要喷发了！$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryPostRematch] 830bec4188
+亚莎：我输了，\n但我非常满足。\p能打得这么火热的机会\n可不多。\p以后再来一场这样的对战吧！$
+
+[LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons] d67ce14251
+亚莎：输一场对战\n不会让我泄气。\p我喜欢宝可梦。\n我喜欢对战。\l而且……我喜欢这个道馆！\p下次再交换热招吧！\p哦，等等。你只有一只\n能战斗的宝可梦？\p虽然不好意思说，\n但来找我的时候，\l请至少带两只宝可梦。$

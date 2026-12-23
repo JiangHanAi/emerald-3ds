@@ -1,0 +1,89 @@
+[SootopolisCity_Gym_B1F_Text_AndreaIntro] 576f1e2387
+我来让你见识一下从馆主亚当\n那里学到的绝妙技巧！$
+
+[SootopolisCity_Gym_B1F_Text_AndreaDefeat] bd8a30a6e7
+亚当，请原谅我……$
+
+[SootopolisCity_Gym_B1F_Text_AndreaPostBattle] d3a706232e
+看看把所有地砖都踩裂\n会发生什么吧。$
+
+[SootopolisCity_Gym_B1F_Text_CrissyIntro] 425009fed8
+你一路来到这里，\n但你是见不到亚当的。\p只要你输给我，就见不到！$
+
+[SootopolisCity_Gym_B1F_Text_CrissyDefeat] 17ba0a216f
+你很强！\n我被你可爱的外表骗了！$
+
+[SootopolisCity_Gym_B1F_Text_CrissyPostBattle] 1724934269
+你或许强到不会被亚当\n一击就打倒。$
+
+[SootopolisCity_Gym_B1F_Text_DaphneIntro] 1c6a919ece
+亚当指挥对战的那副样子……\p那份美丽促使我\n成为了训练家。$
+
+[SootopolisCity_Gym_B1F_Text_DaphneDefeat] 701bfc2c87
+你的对战比我展现出的\n更加美丽……$
+
+[SootopolisCity_Gym_B1F_Text_DaphnePostBattle] 854f10b253
+你在对战中展现的风度\n真是了不起。\p哦……能找到宝可梦，\n我真是太幸运了。$
+
+[SootopolisCity_Gym_B1F_Text_ConnieIntro] c7a00f5c40
+我该让你知道\n对战能有多残酷。$
+
+[SootopolisCity_Gym_B1F_Text_ConnieDefeat] 2439217e29
+哦。\n你很强。$
+
+[SootopolisCity_Gym_B1F_Text_ConniePostBattle] 68b3c54a92
+告诉你一件好事。\p想走到亚当那里，\n就要把每块地砖都踩一次。$
+
+[SootopolisCity_Gym_B1F_Text_BridgetIntro] c55203e32c
+丰缘地区水平最高的\n宝可梦道馆……\p就是琉璃道馆。$
+
+[SootopolisCity_Gym_B1F_Text_BridgetDefeat] 6884b59409
+你的水平真高！$
+
+[SootopolisCity_Gym_B1F_Text_BridgetPostBattle] 01934b4ccf
+待在强大的道馆里固然满足，\n但我想去别的地方训练会让你\l变得更强。\l而且，那样看起来更有趣。$
+
+[SootopolisCity_Gym_B1F_Text_OliviaIntro] ada5eae26e
+我和亚当一起\n训练我的宝可梦。\p别以为我是好对付的。$
+
+[SootopolisCity_Gym_B1F_Text_OliviaDefeat] fc28388728
+我被打败了……$
+
+[SootopolisCity_Gym_B1F_Text_OliviaPostBattle] 3f2f04280f
+我觉得你有潜力。\n不如留在这里和我们一起训练？$
+
+[SootopolisCity_Gym_B1F_Text_TiffanyIntro] deb1f9e156
+不越线地优雅滑过冰面……\p能做到这种表演的训练家\n才真是优雅美丽！$
+
+[SootopolisCity_Gym_B1F_Text_TiffanyDefeat] 7748e9159b
+什么，你说什么？！$
+
+[SootopolisCity_Gym_B1F_Text_TiffanyPostBattle] fdecd753c1
+这是明摆着的事，训练家\n强不强和年龄\l一点关系都没有。$
+
+[SootopolisCity_Gym_B1F_Text_BethanyIntro] 56a7ca9dcf
+和宝可梦在一起的时候，\n时间一晃就过去了，简直像“哎呀”一声。$
+
+[SootopolisCity_Gym_B1F_Text_BethanyDefeat] 17f8a1266b
+哎呀！$
+
+[SootopolisCity_Gym_B1F_Text_BethanyPostBattle] d1f6307fb3
+真希望我也能在“哎呀”一声之前\n就忘掉那些没希望的事。$
+
+[SootopolisCity_Gym_B1F_Text_AnnikaIntro] 6b3ef01c88
+如果你愿意，\n我可以拿很稀有的宝可梦和你对战。$
+
+[SootopolisCity_Gym_B1F_Text_AnnikaDefeat] 6b826e2f3b
+哦，好了！\n你好好看过我的宝可梦了吗？$
+
+[SootopolisCity_Gym_B1F_Text_AnnikaPostBattle] 3f63931c1f
+我来这个道馆，是因为亚当\n夸我宝贝宝可梦好。\p哦，要是我年轻几岁\n就遇到亚当该多好……$
+
+[SootopolisCity_Gym_B1F_Text_BriannaIntro] 1e9a4afd75
+嘻嘻……\n你严肃的样子真迷人。$
+
+[SootopolisCity_Gym_B1F_Text_BriannaDefeat] 9048efa181
+哎呀。\n我手下留情太多了。$
+
+[SootopolisCity_Gym_B1F_Text_BriannaPostBattle] 73ebfd6929
+你肯定碰不到亚当一根指头。\n嘻嘻……$

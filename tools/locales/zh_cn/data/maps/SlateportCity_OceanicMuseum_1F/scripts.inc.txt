@@ -1,0 +1,77 @@
+[SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter] fe6ec00150
+欢迎来到海洋博物馆。\p门票是50元。\n要进去吗？$
+
+[SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself] d4d7decbf3
+请慢慢参观。$
+
+[SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney] c6ea970748
+哦？抱歉，您的钱\n好像不够。$
+
+[SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup] 62690cb8e0
+哦？你是刚才那批人的\n同伴吧？\p就你一个人来晚了。\n快去追上他们吧！$
+
+[SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll] d5206f6dd9
+我们水舰队，\n是为了大家的幸福而存在的！$
+
+[SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere] 8f87bdc1b1
+我们接到命令在这里集合，\n所以就来了，可是……\p我们的老大，最关键的那个人\n却没来。$
+
+[SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich] 273da7519e
+要是我把这里的东西抢走，\n能发财吗？$
+
+[SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds] 3c40102c5d
+我在这里学到的，\n可以拿去做坏事……$
+
+[SlateportCity_OceanicMuseum_1F_Text_RustboroBungled] d748908fb1
+要不是我们的手下在卡那兹市\n搞砸了，我们也不用待在这儿！$
+
+[SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney] c0656f1cdd
+我没有50元，\n所以花了很久才绕过前台。$
+
+[SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling] 6a857fe1a7
+我想了解大海，\n把学到的用在对战上。$
+
+[SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel] 7597dfe64f
+一看到大海我就\n心潮澎湃！\p对我来说，库斯诺吉馆长是\n第一号的榜样！$
+
+[SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow] adc8649d5f
+大海无边无际，\n深不可测……\p一定还有很多我们\n不知道的宝可梦。$
+
+[SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon] bf4334afa6
+我想要一只海洋宝可梦。\p我觉得抱起来一定\n又凉又舒服。$
+
+[SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis] 835c70397c
+呀啊！\n你在这里干什么？\p我？我就是之前在卡绿隧道\n被你揍过的那个水舰队成员，\l记得吗？\p来，收下这个！\n你就原谅我吧！$
+
+[SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain] 951abfd15e
+那个招式学习器，\n给你比给我更合适。\p希望再也别见到你！\n哇哈哈哈！$
+
+[SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis] 2bc2005512
+哎呀，拜托！\n你就收下这个，放我一马吧！$
+
+[SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment] c16d8c699b
+蓝色的液体在玻璃容器里\n盘旋上升。\p“这是用风人工制造\n漩涡的实验。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment] 841683f1b9
+一个红色的球在玻璃容器里\n上下浮动。\p“这是利用球的浮力\n模拟瀑布的实验。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay] 50da3be706
+这是海底的土壤样本。\p“经过许多年，生物的遗骸\n沉积在海底，\l形成沉积层。\p“通过分析这些层，\n就能了解远古的过去。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay] 6c18922ade
+这是海滩沙子的样本。\p“山上的石头被河流冲下来，\n被打碎、磨小。\p“它们被磨成细粒，\n最后变成海滩上的沙子。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1] 15fdc6e4a4
+“海洋小知识1\n海水为什么是蓝色的？\p“光由许多颜色组成。\p“光穿过水时，\n大部分颜色都会失去。\p“但蓝光保留了颜色，\n所以大海看起来是蓝色的。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2] acedcf0aef
+“海洋小知识2\n海水为什么是咸的？\p“海水中溶解着以钠离子和\n氯离子形式存在的盐。\p“这些离子从岩石中渗出，\n被雨水带进大海。\p“溶解盐的浓度\n让海水变咸。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3] 74e6804d39
+“海洋小知识3\n海洋和陆地哪个更大？\p“海洋覆盖了地球约70%，\n其余是陆地。\p“所以海洋的面积\n是陆地的两倍以上。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_FossilDisplay] 4274af853b
+这是一块带有波浪状纹路的化石。\p“海底的泥土\n被潮水冲刷。\p“流动的海水在泥土上\n留下细小的波峰和波谷。\p“如果这些泥土变成化石，\n就叫波纹痕。”$
+
+[SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine] aa0f90c46b
+一台奇怪的机器在玻璃罩下\n转动着。\p也许是用来测量\n什么东西的深度……$

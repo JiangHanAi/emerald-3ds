@@ -1,0 +1,26 @@
+[MossdeepCity_StevensHouse_Text_YouveEarnedHMDive] ce5ca58044
+大吾：{PLAYER}{KUN}……\p如你所见，这里没什么东西，\n但这里是我的家。\p谢谢你做的一切。\p这是我的一点心意。\n是秘传学习器潜水。\p不用客气——这是你应得的\n秘传学习器。$
+
+[MossdeepCity_StevensHouse_Text_ExplainDive] d8b6d9d6c1
+大吾：使用冲浪时，你\n应该会注意到深色的水域。\p遇到那样的深水就用潜水。\n你会沉到海底。\p想回来的时候，再潜水一次。\p不过在有些地方，你是\n无法浮出水面的。$
+
+[MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis] 23783e2a92
+大吾：据说在\n绿岭市和琉璃市之间\l有一个海底洞窟。\p就是库斯诺吉馆长乘坐潜水艇\n发现的那个。$
+
+[MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum] ae09bf8513
+{PLAYER}查看了精灵球。\p里面装着宝可梦\n铁哑铃。\p要拿走精灵球吗？$
+
+[MossdeepCity_StevensHouse_Text_ObtainedBeldum] ec4d2bef60
+{PLAYER}获得了铁哑铃。$
+
+[MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon] 93b8757678
+没有空间再放一只宝可梦了。$
+
+[MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas] fdad41c840
+{PLAYER}把精灵球留在\n原处。$
+
+[MossdeepCity_StevensHouse_Text_LetterFromSteven] 72c32b57ce
+这是一封信。\p………………\p致{PLAYER}{KUN}……\p我决定静下心来，\n踏上旅途修行。\p我暂时不打算回家。\p我有件事想拜托你。\p我希望你拿走桌上\n的那个精灵球。\p里面是一只铁哑铃，\n是我最喜欢的宝可梦。\p就拜托你了。\p愿我们有一天能再相遇。\p大吾·斯通$
+
+[MossdeepCity_StevensHouse_Text_CollectionOfRareRocks] 07bccb33b1
+这是大吾收集的\n稀有岩石和石头的收藏。$

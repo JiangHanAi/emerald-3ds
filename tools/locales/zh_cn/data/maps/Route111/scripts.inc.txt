@@ -1,0 +1,89 @@
+[Route111_Text_BattleOurFamily] 85c8d46512
+你好！看来你是个旅行者。\p怎么样？要不要和我们一家四口\n轮流来几场\l宝可梦对战？$
+
+[Route111_Text_IsThatSo] af68bf6509
+是这样吗？\n改主意的话随时来！$
+
+[Route111_Text_VictorIntro] 372a674e60
+这才对嘛！我喜欢你！$
+
+[Route111_Text_VictorDefeat] 89343d8242
+哎呀！\n你比我预想的强多了！$
+
+[Route111_Text_VictorPostBattle] 04bcfdca68
+喂，大家！\n我找了个相当强的训练家！$
+
+[Route111_Text_VictoriaIntro] 57394d57b4
+哎呀呀！你还这么年轻？\p不过能打败我丈夫，\n你一定是位了不起的训练家。\p现在轮到我来对战了！$
+
+[Route111_Text_VictoriaDefeat] 845fea8bdb
+哎呀！\n你强得让我无法接受！$
+
+[Route111_Text_VictoriaPostBattle] a9d56f89ca
+这里有个很强的训练家！\n这位真的很强！$
+
+[Route111_Text_ViviIntro] f5d42c1f07
+你比妈妈还强？哇！\p不过我也很强！\n真的！我没骗你！$
+
+[Route111_Text_ViviDefeat] 00e57cdbf2
+咦？我刚刚输了吗？$
+
+[Route111_Text_ViviPostBattle] 2bd14eb51d
+真讨厌……\p……呜呜……奶奶！$
+
+[Route111_Text_VickyIntro] b7ca504881
+你竟敢把我孙女弄哭！\p为此我要好好教训你！\n准备输吧！$
+
+[Route111_Text_VickyDefeat] 710dd478e2
+哎呀！你很强……\n我孙女说得对……$
+
+[Route111_Text_VickyPostBattle] 804efbc66b
+你要是不赶时间，\n就来我们家坐坐吧。$
+
+[Route111_Text_ToughToKeepWinningUpTheRanks] b73010d7fa
+如果你的宝可梦再不多加培养，\n往后越往上打就越吃力。\p我听说宝可梦联盟的四天王\n比任何道馆馆主\l都强得多。$
+
+[Route111_Text_WinstrateFamilyDestroyedMe] 9e9d70e9e4
+我挑战了温斯特一家，\n可连打四场太吃力了……\l他们把我打得很惨。$
+
+[Route111_Text_RouteSignMauville] 119eba45e5
+111号道路\n{DOWN_ARROW}紫堇市$
+
+[Route111_Text_WinstrateHouseSign] 4372933346
+“我们一家心心相印！”\n温斯特之家$
+
+[Route111_Text_RouteSign112] b31af62803
+111号道路\n{LEFT_ARROW}112号道路$
+
+[Route111_Text_RouteSign113] 5213a62255
+111号道路\n{LEFT_ARROW}113号道路$
+
+[Route111_Text_OldLadysRestStopSign] 6ff644cacb
+老婆婆的休息站\n“进来歇歇你疲惫的身子吧。”$
+
+[Route111_Text_TrainerTipsSpAtkSpDef] ebd39371cf
+训练家提示\p衡量宝可梦强大程度的一项指标\n是特攻。它是\l“特殊攻击”的缩写。\p同样，特防是\n“特殊防御”的缩写。$
+
+[Route111_Text_ShouldBeMirageTowerAroundHere] 3448b77eb0
+这附近应该有一座\n沙子做成的塔。\p可不知为什么，它有时能看见，\n有时又看不见。\p所以我叫它幻影塔。$
+
+[Route111_Text_MirageTowerClearlyVisible] 5553dae4e6
+我看到了！\n那座沙之塔！\p那座被称为幻影的沙塔\n清清楚楚出现在眼前！\p可它看起来那么脆弱……\n随时都可能崩塌……\p我想进去看看，\n可就是鼓不起勇气……$
+
+[Route111_Text_ThatWasShockingSandRainedDown] c4479bba17
+哇……\n太吓人了。\p沙子突然大块大块地\n落下来。\p里面是什么样子？\n有沙子做的幽灵之类的吗？$
+
+[Route111_Text_MirageTowerHasntBeenSeenSince] 956c83cf44
+自从我和你说话之后，\n那座沙塔就再也看不见了。\p也许那真的是\n幻影塔……$
+
+[Route111_Text_ClawFossilDisappeared] 55bbbe99bd
+爪之化石消失在\n沙子里……$
+
+[Route111_Text_RootFossilDisappeared] 6691f89968
+根之化石消失在\n沙子里……$
+
+[Route111_Text_MauvilleUncleToldMeToTakeRockSmash] 27e0389396
+哎呀！\p我在紫堇市的叔叔说过，\n要去111号道路的话\l就得带上碎岩！\p我叔叔？他就住在紫堇市\n自行车店的对面。$
+
+[Route111_Text_TrainerHillSign] 72af7a6e71
+{RIGHT_ARROW}训练家之丘入口\p“向上攀登吧，\n热血沸腾的训练家们！”$

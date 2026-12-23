@@ -1,0 +1,26 @@
+[FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow] 824d7e237d
+索蓝斯博士：哦……\n我真不该被人骗着告诉\l熔岩队陨石能在哪里找到……\p那颗来自流星瀑布的陨石……\n现在永远不会是我的了……$
+
+[FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt] 5b41ce0aab
+哦！\n哈？\p那个东西……\p难道是？\p那就是熔岩队从流星瀑布\n抢走的陨石吗？\p求你，能把它给我吗？\p我不会白要的。\n用它换这个招式学习器怎么样？$
+
+[FallarborTown_CozmosHouse_Text_PleaseUseThisTM] 084075ec71
+索蓝斯博士：这个招式学习器\n代表着我的感激之情。\l请用吧！$
+
+[FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch] ed82149a6c
+索蓝斯博士：哦，我简直不敢相信。\n这真是太好了！\p这对我的研究真的很有帮助！$
+
+[FallarborTown_CozmosHouse_Text_CrushedWithDisappointment] 5808e5a63e
+索蓝斯博士：哦，可是……\n我失望透了……$
+
+[FallarborTown_CozmosHouse_Text_MayIHaveMeteorite] 441161bd6b
+索蓝斯博士：求你，能把那块\n陨石给我吗？\p我不会白要的。\n用它换这个招式学习器怎么样？$
+
+[FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls] 57354edbe0
+索蓝斯博士和熔岩队的几个人\n一起去了114号道路的\l流星瀑布。$
+
+[FallarborTown_CozmosHouse_Text_FeelSorryForCozmo] 822bd15555
+可怜的索蓝斯博士……\n他那么沮丧……我真替他难过。$
+
+[FallarborTown_CozmosHouse_Text_CozmoIsSoHappy] cf99df9115
+看看索蓝斯博士……\n他那么高兴！我觉得很可爱。$

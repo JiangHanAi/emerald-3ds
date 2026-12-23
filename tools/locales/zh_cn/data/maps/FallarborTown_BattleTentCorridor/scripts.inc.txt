@@ -1,0 +1,11 @@
+[FallarborTown_ContestHall_Text_DoAllRightInPreliminary] a031fc9f91
+我们在预选赛表现得不错，\n可从来赢不下审查表演……\p也许这表示我得看看\n其他参赛者是怎么做的……$
+
+[FallarborTown_ContestHall_Text_MonAllTheseRibbons] 3b7816484e
+看！\n我的宝可梦赢得了这些奖章！\p你的宝可梦有赢得奖章吗？\n你可以在宝可梦导航器里查看。$
+
+[FallarborTown_ContestHall_Text_CantWinEverywhere] 16d2a1bfe9
+我打不过道馆馆主……\p我赢不了任何华丽大赛……\p我来过这里、那里，到处都去过，\n可全都是白费……$
+
+[FallarborTown_ContestHall_Text_SuperRankStage] 4ec1aea4b2
+宝可梦华丽大赛\n超级级别舞台！$

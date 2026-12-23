@@ -1,0 +1,20 @@
+[Text_PictureBookShelf] aff5d7dfa2
+有一套宝可梦绘本。$
+
+[Text_BookShelf] b78840c513
+里面塞满了各种各样的书。$
+
+[Text_PokemonCenterBookShelf] 913df06658
+宝可梦杂志！\n宝可梦PAL……\p宝可梦手册……\n可爱宝可梦……$
+
+[Text_Vase] 0f747893de
+这个花瓶看起来很高档……\n往里面看了看……\p不过是空的。$
+
+[Text_EmptyTrashCan] 3c62558597
+它是空的。$
+
+[Text_ShopShelf] 58405315e6
+架子上摆满了各种各样的\n宝可梦周边。$
+
+[Text_Blueprint] 3a9f4288c6
+某种设计图？\n太复杂了！$

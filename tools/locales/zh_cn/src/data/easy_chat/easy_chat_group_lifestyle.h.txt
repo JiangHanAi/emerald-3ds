@@ -1,0 +1,134 @@
+[gEasyChatWord_Chores] 2263d31542 width=72
+家务
+
+[gEasyChatWord_Home] 7731962fb1 width=72
+家
+
+[gEasyChatWord_Money] 6bfef49ec2 width=72
+金钱
+
+[gEasyChatWord_Allowance] aef09d0b13 width=72
+零花钱
+
+[gEasyChatWord_Bath] 07cef740c7 width=72
+洗澡
+
+[gEasyChatWord_Conversation] 2897a7efa1 width=72
+聊天
+
+[gEasyChatWord_School] ce10ad44f3 width=72
+学校
+
+[gEasyChatWord_Commemorate] 9cf18866b0 width=72
+纪念
+
+[gEasyChatWord_Habit] 9db13b49a0 width=72
+习惯
+
+[gEasyChatWord_Group] ea5a383494 width=72
+团体
+
+[gEasyChatWord_Word] 986b96d045 width=72
+词语
+
+[gEasyChatWord_Store] a022ae64c8 width=72
+存入
+
+[gEasyChatWord_Service] 5f5cdfd63a width=72
+服务
+
+[gEasyChatWord_Work] ebc6242725 width=72
+工作
+
+[gEasyChatWord_System] 29d43743c4 width=72
+系统
+
+[gEasyChatWord_Train] 0cfd28214c width=72
+训练
+
+[gEasyChatWord_Class] bb95f17d92 width=72
+班级
+
+[gEasyChatWord_Lessons] cc12839571 width=72
+课程
+
+[gEasyChatWord_Information] b8ff98db93 width=72
+信息
+
+[gEasyChatWord_Living] 0e36bc5e95 width=72
+生活
+
+[gEasyChatWord_Teacher] a4e8dcd362 width=72
+老师
+
+[gEasyChatWord_Tournament] 48860f9260 width=72
+锦标赛
+
+[gEasyChatWord_Letter] 6dda178917 width=72
+给大吾的信
+
+[gEasyChatWord_Event] 7c90977a1d width=72
+活动
+
+[gEasyChatWord_Digital] 3260cdea5a width=72
+数码
+
+[gEasyChatWord_Test] 984816fd32 width=72
+考试
+
+[gEasyChatWord_DeptStore] 2deaeecc3c width=72
+百货公司
+
+[gEasyChatWord_Television] 9520661f5d width=72
+电视
+
+[gEasyChatWord_Phone] 34139ab68d width=72
+电话
+
+[gEasyChatWord_Item] e849c5f964 width=72
+道具
+
+[gEasyChatWord_Name] a9d371451b width=72
+名字
+
+[gEasyChatWord_News] 9f621eb5fd width=72
+新闻
+
+[gEasyChatWord_Popular] 18b9eed74b width=72
+受欢迎
+
+[gEasyChatWord_Party] aa17c13223 width=72
+派对
+
+[gEasyChatWord_Study] 8dc71f9da2 width=72
+学习
+
+[gEasyChatWord_Machine] 1d6e327716 width=72
+机械
+
+[gEasyChatWord_Mail] 0d8e8b084c width=72
+邮件
+
+[gEasyChatWord_Message] cfc6df9231 width=72
+留言
+
+[gEasyChatWord_Promise] 90630d91cd width=72
+约定
+
+[gEasyChatWord_Dream] 7765286b20 width=72
+梦想
+
+[gEasyChatWord_Kindergarten] fb8d481747 width=72
+幼儿园
+
+[gEasyChatWord_Life] 13a0b72ce4 width=72
+人生
+
+[gEasyChatWord_Radio] dc282bb7d7 width=72
+收音机
+
+[gEasyChatWord_Rental] 11a17a4910 width=72
+出租
+
+[gEasyChatWord_World] 1a5db92679 width=72
+世界

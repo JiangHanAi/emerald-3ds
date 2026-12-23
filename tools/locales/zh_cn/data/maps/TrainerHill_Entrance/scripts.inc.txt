@@ -1,0 +1,80 @@
+[TrainerHill_Entrance_Text_StillGettingReady] b987872cbd
+这里是训练家之丘，\n可以和大家一起享受\l多人组队对战。\p不好意思，我们还在\n做准备。请稍后再来！$
+
+[TrainerHill_Entrance_Text_WelcomeToTrainerHill] 2cbd703ec0
+欢迎！\p这里是训练家之丘，\n可以和大家一起享受\l多人组队对战！$
+
+[TrainerHill_Entrance_Text_SaveGameBeforeEnter] 8cc1246f0b
+这是您第一次来吗？\p进去之前，请先\n保存游戏。$
+
+[TrainerHill_Entrance_Text_TrainersUpToFloorX] 9234805206
+让我看看……\n现在这里的训练家……\p到第{STR_VAR_1}层为止。$
+
+[TrainerHill_Entrance_Text_TrainersInEveryRoom] 47482928f1
+让我看看……\n现在这里的训练家……\p看来每个房间都\n聚集了训练家。$
+
+[TrainerHill_Entrance_Text_LikeToChallengeTrainers] f4d96ebde5
+要挑战等待着的\n训练家们吗？$
+
+[TrainerHill_Entrance_Text_TimeProgessGetSetGo] 028cade63f
+我会为你计时。\n祝你好运！\p各就各位……\p预备……\p开始！$
+
+[TrainerHill_Entrance_Text_PleaseVisitUsAgain] 83604b5e1c
+请一定再来！$
+
+[TrainerHill_Entrance_Text_TooBadTremendousEffort] bd8e2b20ec
+那真是太遗憾了。\p我觉得你在对战中\n非常努力。\p请再来挑战一次！$
+
+[TrainerHill_Entrance_Text_HopeYouGiveItYourBest] 79805e1eab
+希望你全力以赴。$
+
+[TrainerHill_Entrance_Text_MovedReceptionHereForSwitch] 362f46537c
+训练家们换位置的时候，\n走动会很混乱。\p为了避免拥挤，我们把\n接待台搬到了这里。\p给你添麻烦了，很抱歉。$
+
+[TrainerHill_Entrance_Text_ThankYouForPlaying] 4c057a289e
+感谢你的游玩！$
+
+[TrainerHill_Entrance_Text_ExplainTrainerHill] 94a0fe8a3d
+在训练家之丘，我们举办\l一项叫计时挑战的活动。\p这是一场比赛，测量你从这个\n接待台到达楼顶\l主人那里需要多少时间。\p最快的时间会公布在\n计时板上——和朋友比比看吧。\p途中进行的训练家对战，\l不会获得经验值，也不会获得金钱。$
+
+[TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon] 78cd2603d0
+哦，抱歉，你好像只带了\n一只宝可梦。\p参加这项活动\n至少需要两只宝可梦。$
+
+[TrainerHill_Roof_Text_YouFinallyCameBravo] e8035b6f93
+嗯！嗯！\p你终于来了！\n对，你来了！\p等等！别说！\n我知道你为什么\l一个人跑到这里来！\p是因为你想见我，\n训练家之丘的主人，因为……\p你想和我组成搭档！\n哇呼！\p……呃？\n不是这样吗？\p总之，我看到了你上来的过程。\n精彩的对战！真是了不起！$
+
+[TrainerHill_Roof_Text_HaveTheMostMarvelousGift] 1c373eba47
+像你这么了不起的人，\n我要送上最了不起的礼物！$
+
+[TrainerHill_Roof_Text_FullUpBeBackLaterForThis] ac5949009f
+哦，不行，东西已经满了！\n这个你待会儿再来拿吧！$
+
+[TrainerHill_Roof_Text_GotHereMarvelouslyQuickly] 968227aba8
+哦，等等！你是不是\n特别快地就到这里了？\p太棒了！你没必要为了见我\n赶得这么急！\p真让人高兴。我会让接待台的\n计时板更新的！$
+
+[TrainerHill_Roof_Text_YouWerentVeryQuick] 4180abb917
+不过，哎呀……\n你来的速度不算快。$
+
+[TrainerHill_Roof_Text_ArriveZippierNextTime] 098716a32e
+下次你要是能更利落地到达，\n我会更高兴的。\p那样的话，我就愿意\n和你组成搭档！\p后会有期，朋友！$
+
+[TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner] f41e85c4e7
+我建这座训练家之丘，\n只为了一个原因！\p为了找到最合适的伙伴，\n和我组成搭档！$
+
+[TrainerHill_Entrance_Text_ChallengeTime] 2bba552c3e
+{STR_VAR_1}分{STR_VAR_2}.{STR_VAR_3}秒。$
+
+[TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead] 289181f87a
+谁知道前面会遇到什么样的训练家\n和宝可梦组合？\p我只知道，谁挡我的路，\n我就把谁撞开！$
+
+[TrainerHill_Entrance_Text_CantWaitToTestTheWaters] a7e726120c
+听说各地的强大训练家\n都会来这座训练家之丘。\p我迫不及待想试试深浅！\p谁挡我的路，我就把谁撞开！$
+
+[TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop] 8029f38edc
+你看到那边那块计时板了吗？\p我和朋友们在比谁用\n最少的时间爬到顶上。$
+
+[TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen] d7e77d8c6f
+你知道这里什么时候\n开放吗？\p我在这里等着，\n要当第一个挑战者！$
+
+[TrainerHill_Elevator_Text_ReturnToReception] c302b860d1
+要回到接待台吗？$

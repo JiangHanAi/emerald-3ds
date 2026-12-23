@@ -1,0 +1,386 @@
+[BattleFacility_TrainerBattle_PlaceholderText] 4f32b8f226
+这是一条示例消息。$
+
+[gText_BattlePyramidConfirmRest] 4eb823e9a8
+你的对战金字塔挑战将会\n保存，方便你暂时退出。\l可以吗？$
+
+[gText_BattlePyramidConfirmRetire] 40856d16fe
+你确定要放弃\n金字塔挑战吗？$
+
+[BattlePyramid_Text_ExitHintUp1] c7a44e91be
+本层的出口在\n那个方向：{UP_ARROW}$
+
+[BattlePyramid_Text_ExitHintLeft1] 8bcd7625c2
+本层的出口在\n那个方向：{LEFT_ARROW}$
+
+[BattlePyramid_Text_ExitHintRight1] 968611cdb3
+本层的出口在\n那个方向：{RIGHT_ARROW}$
+
+[BattlePyramid_Text_ExitHintDown1] 838cd75ba8
+本层的出口在\n那个方向：{DOWN_ARROW}$
+
+[BattlePyramid_Text_ExitHintUp2] 7771c8732d
+本层的出口在\n{UP_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintLeft2] 70a945ac9b
+本层的出口在\n{LEFT_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintRight2] f90ee5d2cd
+本层的出口在\n{RIGHT_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintDown2] 83f7c81859
+本层的出口在\n{DOWN_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintUp3] 6bf71f3540
+出口就在\n{UP_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintLeft3] 694ed460d7
+出口就在\n{LEFT_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintRight3] 01e9a51eed
+出口就在\n{RIGHT_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintDown3] 57ea98ee71
+出口就在\n{DOWN_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintUp4] 66b4216f22
+本层的出口就在\n{UP_ARROW}方向的某处。$
+
+[BattlePyramid_Text_ExitHintLeft4] 8c58ef19a6
+本层的出口就在\n{LEFT_ARROW}方向的某处。$
+
+[BattlePyramid_Text_ExitHintRight4] e901d23182
+本层的出口就在\n{RIGHT_ARROW}方向的某处。$
+
+[BattlePyramid_Text_ExitHintDown4] ec7a1ad7b1
+本层的出口就在\n{DOWN_ARROW}方向的某处。$
+
+[BattlePyramid_Text_ExitHintUp5] ba7f5b0524
+出口？\n就在{UP_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintLeft5] e3f1f78b93
+出口？\n就在{LEFT_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintRight5] 60d1615b8b
+出口？\n就在{RIGHT_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintDown5] 2b501f17d5
+出口？\n就在{DOWN_ARROW}那边。$
+
+[BattlePyramid_Text_ExitHintUp6] 61b121297d
+出口正好在\n{UP_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintLeft6] 5359203cfb
+出口正好在\n{LEFT_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintRight6] 5f87d5cf49
+出口正好在\n{RIGHT_ARROW}方向。$
+
+[BattlePyramid_Text_ExitHintDown6] 2c0b56b218
+出口正好在\n{DOWN_ARROW}方向。$
+
+[BattlePyramid_Text_EightItemsRemaining1] b3a58c9cbd
+你在找道具吗？\p还剩八件道具\n等待被发现。$
+
+[BattlePyramid_Text_SevenItemsRemaining1] e8a619f6df
+你在找道具吗？\p还剩七件道具\n等待被发现。$
+
+[BattlePyramid_Text_SixItemsRemaining1] 208fc25e34
+你在找道具吗？\p还剩六件道具\n等待被发现。$
+
+[BattlePyramid_Text_FiveItemsRemaining1] 6d6a4d68f7
+你在找道具吗？\p还剩五件道具\n等待被发现。$
+
+[BattlePyramid_Text_FourItemsRemaining1] d658c876e5
+你在找道具吗？\p还剩四件道具\n等待被发现。$
+
+[BattlePyramid_Text_ThreeItemsRemaining1] c720fdbbe2
+你在找道具吗？\p还剩三件道具\n等待被发现。$
+
+[BattlePyramid_Text_TwoItemsRemaining1] ef7e9e1ba9
+你在找道具吗？\p还剩两件道具\n等待被发现。$
+
+[BattlePyramid_Text_OneItemRemaining1] 4adfd7d8e0
+你在找道具吗？\p还剩一件道具\n等待被发现。$
+
+[BattlePyramid_Text_ZeroItemsRemaining1] fb900e3c31
+你在找道具吗？\p已经没有任何\n道具可找了！$
+
+[BattlePyramid_Text_EightItemsRemaining2] 7d33997178
+既然你赢了，我就告诉你\n一个小秘密！\p这里散落着\n八件道具。$
+
+[BattlePyramid_Text_SevenItemsRemaining2] 8c94a4fb73
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩七件道具\n散落着。$
+
+[BattlePyramid_Text_SixItemsRemaining2] f3a7de5b8b
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩六件道具\n散落着。$
+
+[BattlePyramid_Text_FiveItemsRemaining2] d30729f0b3
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩五件道具\n散落着。$
+
+[BattlePyramid_Text_FourItemsRemaining2] 87b9401fb3
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩四件道具\n散落着。$
+
+[BattlePyramid_Text_ThreeItemsRemaining2] a0b853c784
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩三件道具\n散落着。$
+
+[BattlePyramid_Text_TwoItemsRemaining2] 5928e4caf1
+既然你赢了，我就告诉你\n一个小秘密！\p这里还剩两件道具\n散落着。$
+
+[BattlePyramid_Text_OneItemRemaining2] f39bf4a6df
+既然你赢了，我就告诉你\n一个小秘密！\p这里还散落着\n一件道具。$
+
+[BattlePyramid_Text_ZeroItemsRemaining2] 7da103335c
+既然你赢了，我就告诉你\n一个小秘密！\p这里已经没有\n任何东西了。$
+
+[BattlePyramid_Text_EightItemsRemaining3] 97019569d4
+你的道具储备怎么样？\p我估计本层还剩八件道具\n等着被发现。$
+
+[BattlePyramid_Text_SevenItemsRemaining3] 721919b454
+你的道具储备怎么样？\p我估计本层还剩七件道具\n等着被发现。$
+
+[BattlePyramid_Text_SixItemsRemaining3] d9239367af
+你的道具储备怎么样？\p我估计本层还剩六件道具\n等着被发现。$
+
+[BattlePyramid_Text_FiveItemsRemaining3] 61c64ff54e
+你的道具储备怎么样？\p我估计本层还剩五件道具\n等着被发现。$
+
+[BattlePyramid_Text_FourItemsRemaining3] 016563ce54
+你的道具储备怎么样？\p我估计本层还剩四件道具\n等着被发现。$
+
+[BattlePyramid_Text_ThreeItemsRemaining3] e741d1c3bc
+你的道具储备怎么样？\p我估计本层还剩三件道具\n等着被发现。$
+
+[BattlePyramid_Text_TwoItemsRemaining3] cc8b11f702
+你的道具储备怎么样？\p我估计本层还剩两件道具\n等着被发现。$
+
+[BattlePyramid_Text_OneItemRemaining3] 218c3ba6f6
+你的道具储备怎么样？\p我估计本层只剩一件道具\n等着被发现。$
+
+[BattlePyramid_Text_ZeroItemsRemaining3] 5cc9408e29
+你的道具储备怎么样？\p我估计本层已经没有道具\n等着被发现了。\l你可要小心啊！$
+
+[BattlePyramid_Text_EightItemsRemaining4] 22eadd5a3b
+你很强，所以有资格\n得到一个提示！\p地上似乎还有八件\n道具。$
+
+[BattlePyramid_Text_SevenItemsRemaining4] ee60239024
+你很强，所以有资格\n得到一个提示！\p地上似乎还有七件\n道具。$
+
+[BattlePyramid_Text_SixItemsRemaining4] 7341cac1f5
+你很强，所以有资格\n得到一个提示！\p地上似乎还有六件\n道具。$
+
+[BattlePyramid_Text_FiveItemsRemaining4] d51a97137b
+你很强，所以有资格\n得到一个提示！\p地上似乎还有五件\n道具。$
+
+[BattlePyramid_Text_FourItemsRemaining4] bb1001fd90
+你很强，所以有资格\n得到一个提示！\p地上似乎还有四件\n道具。$
+
+[BattlePyramid_Text_ThreeItemsRemaining4] 74e2051a6e
+你很强，所以有资格\n得到一个提示！\p地上似乎还有三件\n道具。$
+
+[BattlePyramid_Text_TwoItemsRemaining4] ef7b49ed48
+你很强，所以有资格\n得到一个提示！\p地上似乎还有两件\n道具。$
+
+[BattlePyramid_Text_OneItemRemaining4] 40f94d6fe5
+你很强，所以有资格\n得到一个提示！\p地上似乎只剩一件\n道具了。$
+
+[BattlePyramid_Text_ZeroItemsRemaining4] 1361ef8990
+你很强，所以有资格\n得到一个提示！\p地上似乎没有\n更多道具了。$
+
+[BattlePyramid_Text_EightItemsRemaining5] 8ac3484876
+在这层金字塔里，\n我听说有八件道具……$
+
+[BattlePyramid_Text_SevenItemsRemaining5] 0ca48d8fab
+在这层金字塔里，\n我听说有七件道具……$
+
+[BattlePyramid_Text_SixItemsRemaining5] 7da8f9f7ca
+在这层金字塔里，\n我听说有六件道具……$
+
+[BattlePyramid_Text_FiveItemsRemaining5] 25c6d88f8b
+在这层金字塔里，\n我听说有五件道具……$
+
+[BattlePyramid_Text_FourItemsRemaining5] ee23003bb2
+在这层金字塔里，\n我听说有四件道具……$
+
+[BattlePyramid_Text_ThreeItemsRemaining5] 1375766d6b
+在这层金字塔里，\n我听说有三件道具……$
+
+[BattlePyramid_Text_TwoItemsRemaining5] 3c8ef2fb1b
+在这层金字塔里，\n我听说有两件道具……$
+
+[BattlePyramid_Text_OneItemRemaining5] 98837ddb9f
+在这层金字塔里，\n我听说有一件道具……$
+
+[BattlePyramid_Text_ZeroItemsRemaining5] 0d95cf60bb
+在这层金字塔里，\n我听说没有道具……$
+
+[BattlePyramid_Text_EightItemsRemaining6] b6511054d4
+你收集到道具了吗？\p我相信本层还有八件\n道具。$
+
+[BattlePyramid_Text_SevenItemsRemaining6] 5f158245b4
+你收集到道具了吗？\p我相信本层还有七件\n道具。$
+
+[BattlePyramid_Text_SixItemsRemaining6] dad8c87eee
+你收集到道具了吗？\p我相信本层还有六件\n道具。$
+
+[BattlePyramid_Text_FiveItemsRemaining6] db8a11d7ab
+你收集到道具了吗？\p我相信本层还有五件\n道具。$
+
+[BattlePyramid_Text_FourItemsRemaining6] c420cacdaa
+你收集到道具了吗？\p我相信本层还有四件\n道具。$
+
+[BattlePyramid_Text_ThreeItemsRemaining6] e9b85bcd56
+你收集到道具了吗？\p我相信本层还有三件\n道具。$
+
+[BattlePyramid_Text_TwoItemsRemaining6] 0984c7da6c
+你收集到道具了吗？\p我相信本层还有两件\n道具。$
+
+[BattlePyramid_Text_OneItemRemaining6] 1256735e09
+你收集到道具了吗？\p我相信本层还有一件\n道具。$
+
+[BattlePyramid_Text_ZeroItemsRemaining6] 933b87839b
+你收集到道具了吗？\p我相信本层已经没有\n更多道具了。$
+
+[BattlePyramid_Text_SevenTrainersRemaining1] f9de327a43
+你真的很厉害！\p但除我之外，还有七位\n强硬的训练家！$
+
+[BattlePyramid_Text_SixTrainersRemaining1] 724297597f
+你真的很厉害！\p但除我之外，还有六位\n强硬的训练家！$
+
+[BattlePyramid_Text_FiveTrainersRemaining1] 52f50269e1
+你真的很厉害！\p但除我之外，还有五位\n强硬的训练家！$
+
+[BattlePyramid_Text_FourTrainersRemaining1] a8d7e75fa1
+你真的很厉害！\p但除我之外，还有四位\n强硬的训练家！$
+
+[BattlePyramid_Text_ThreeTrainersRemaining1] b7f184a41d
+你真的很厉害！\p但除我之外，还有三位\n强硬的训练家！$
+
+[BattlePyramid_Text_TwoTrainersRemaining1] 49faa478e1
+你真的很厉害！\p但除我之外，还有两位\n强硬的训练家！$
+
+[BattlePyramid_Text_OneTrainersRemaining1] fc0be8f81a
+你真的很厉害！\p但除我之外，还有一位\n强硬的训练家！$
+
+[BattlePyramid_Text_ZeroTrainersRemaining1] ad5ab4ac55
+你真的很厉害！\p已经没有人\n能打败你了！$
+
+[BattlePyramid_Text_SevenTrainersRemaining2] 6fb2505d33
+真让人不痛快！\p但还剩七位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_SixTrainersRemaining2] c901485797
+真让人不痛快！\p但还剩六位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_FiveTrainersRemaining2] f1d68c0a4b
+真让人不痛快！\p但还剩五位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_FourTrainersRemaining2] 3b06fa8aeb
+真让人不痛快！\p但还剩四位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_ThreeTrainersRemaining2] 297f355548
+真让人不痛快！\p但还剩三位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_TwoTrainersRemaining2] f7597d3e82
+真让人不痛快！\p但还剩两位训练家！\n总会有人让你低头！$
+
+[BattlePyramid_Text_OneTrainersRemaining2] f5be3dc430
+真让人不痛快！\p但还剩一位训练家！\n我相信你会被人教训的！$
+
+[BattlePyramid_Text_ZeroTrainersRemaining2] 3725662e78
+真让人不痛快！\p但已经没有训练家\n能和你交手了！$
+
+[BattlePyramid_Text_SevenTrainersRemaining3] 3fd3c036ab
+真厉害！\p但本层还有七位训练家。\n你能全部击败吗？$
+
+[BattlePyramid_Text_SixTrainersRemaining3] 3d72ada0ee
+真厉害！\p但本层还有六位训练家。\n你能全部击败吗？$
+
+[BattlePyramid_Text_FiveTrainersRemaining3] 5239c2141e
+真厉害！\p但本层还有五位训练家。\n你能全部击败吗？$
+
+[BattlePyramid_Text_FourTrainersRemaining3] 0ef6bcf635
+真厉害！\p但本层还有四位训练家。\n你能全部击败吗？$
+
+[BattlePyramid_Text_ThreeTrainersRemaining3] c8db805969
+真厉害！\p但本层还有三位训练家。\n你能全部击败吗？$
+
+[BattlePyramid_Text_TwoTrainersRemaining3] a247622f98
+真厉害！\p但本层还有两位训练家。\n你能两个都击败吗？$
+
+[BattlePyramid_Text_OneTrainersRemaining3] 1dbc1fd126
+真厉害！\p但本层还剩一位训练家。\n你能取胜吗？$
+
+[BattlePyramid_Text_ZeroTrainersRemaining3] 8be265481e
+真厉害！\p你已经击败了本层的\n所有训练家。$
+
+[BattlePyramid_Text_SevenTrainersRemaining4] 19804ce9d1
+也许你可以横扫本层\n剩下的七位训练家。$
+
+[BattlePyramid_Text_SixTrainersRemaining4] ce86c2f798
+也许你可以横扫本层\n剩下的六位训练家。$
+
+[BattlePyramid_Text_FiveTrainersRemaining4] 6f6a5fef74
+也许你可以横扫本层\n剩下的五位训练家。$
+
+[BattlePyramid_Text_FourTrainersRemaining4] 4bee4f521f
+也许你可以横扫本层\n剩下的四位训练家。$
+
+[BattlePyramid_Text_ThreeTrainersRemaining4] db85b47d93
+也许你可以横扫本层\n剩下的三位训练家。$
+
+[BattlePyramid_Text_TwoTrainersRemaining4] 240e76f85a
+也许你可以横扫本层\n剩下的两位训练家。$
+
+[BattlePyramid_Text_OneTrainersRemaining4] aed49f9537
+也许你可以用本层剩下的\n这位训练家来完成横扫。$
+
+[BattlePyramid_Text_ZeroTrainersRemaining4] 908e4256f8
+现在已经没有人\n能打败你了……$
+
+[BattlePyramid_Text_SevenTrainersRemaining5] e4fde9c144
+也许你有实力击败\n剩下的七位高手训练家。$
+
+[BattlePyramid_Text_SixTrainersRemaining5] 5b49c6c361
+也许你有实力击败\n剩下的六位高手训练家。$
+
+[BattlePyramid_Text_FiveTrainersRemaining5] fd4d477c1c
+也许你有实力击败\n剩下的五位高手训练家。$
+
+[BattlePyramid_Text_FourTrainersRemaining5] 169518610a
+也许你有实力击败\n剩下的四位高手训练家。$
+
+[BattlePyramid_Text_ThreeTrainersRemaining5] 47fa0a3854
+也许你有实力击败\n剩下的三位高手训练家。$
+
+[BattlePyramid_Text_TwoTrainersRemaining5] a64f476180
+也许你有实力击败\n剩下的两位高手训练家。$
+
+[BattlePyramid_Text_OneTrainersRemaining5] 46a6ce1959
+也许你有实力击败\n剩下的这一位高手训练家。$
+
+[BattlePyramid_Text_ZeroTrainersRemaining5] f36552330f
+你的身手无可挑剔。\p这里已经没有能有机会\n打败你的训练家了。$
+
+[BattlePyramid_Text_SevenTrainersRemaining6] 8136b517f8
+你能继续赢过\n剩下的七位训练家吗？$
+
+[BattlePyramid_Text_SixTrainersRemaining6] c0eea88ea2
+你能继续赢过\n剩下的六位训练家吗？$
+
+[BattlePyramid_Text_FiveTrainersRemaining6] e0d2b3036d
+你能继续赢过\n剩下的五位训练家吗？$
+
+[BattlePyramid_Text_FourTrainersRemaining6] 829c097e57
+你能继续赢过\n剩下的四位训练家吗？$
+
+[BattlePyramid_Text_ThreeTrainersRemaining6] e6d1b7dc74
+你能继续赢过\n剩下的三位训练家吗？$
+
+[BattlePyramid_Text_TwoTrainersRemaining6] c5e54b11ee
+你能继续赢过\n剩下的两位训练家吗？$
+
+[BattlePyramid_Text_OneTrainersRemaining6] 47722024a4
+你能继续赢过\n最后一位训练家吗？$
+
+[BattlePyramid_Text_ZeroTrainersRemaining6] e8707c1b32
+现在已经没有训练家\n能接受你的挑战了……$

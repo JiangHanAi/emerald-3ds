@@ -1,0 +1,5 @@
+[FortreeCity_DecorationShop_Text_MerchandiseSentToPC] f1d827f461
+你在这里买的商品会被送到\n你自己的电脑里。\p太棒了！真希望他们也能\n那样把我送回家。$
+
+[FortreeCity_DecorationShop_Text_BuyingDeskForDolls] 5ed9d89b94
+我要买一张漂亮的桌子，\n把我可爱的玩偶摆上去。\p不然的话，等我装饰秘密基地时，\n我的玩偶会变脏\l或者被木刺扎到。$

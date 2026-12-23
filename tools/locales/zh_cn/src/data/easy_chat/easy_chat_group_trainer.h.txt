@@ -1,0 +1,80 @@
+[gEasyChatWord_IChooseYou] da9d88d42f width=72
+就决定是你
+
+[gEasyChatWord_Gotcha] fb939d7dad width=72
+抓住
+
+[gEasyChatWord_Trade] 91e044d0ff width=72
+交换
+
+[gEasyChatWord_Sapphire] addbc6ca2a width=72
+蓝宝石
+
+[gEasyChatWord_Evolve] 335cf572d6 width=72
+进化
+
+[gEasyChatWord_Encyclopedia] ae4c08382a width=72
+图鉴
+
+[gEasyChatWord_Nature] b2f6d8e9d5 width=72
+性格
+
+[gEasyChatWord_Center] c7eb0f35af width=72
+中心
+
+[gEasyChatWord_Egg] 715a2d4c2e width=72
+蛋
+
+[gEasyChatWord_Link] c1bbd9d8f7 width=72
+联机
+
+[gEasyChatWord_SpAbility] f6f25e9274 width=72
+特性
+
+[gEasyChatWord_Trainer] 6df205ccba width=72
+训练家
+
+[gEasyChatWord_Version] b33892fbdd width=72
+版本
+
+[gEasyChatWord_Pokenav] 099ac0c66b width=72
+领航员
+
+[gEasyChatWord_Pokemon] 79892c9525 width=72
+宝可梦
+
+[gEasyChatWord_Get] f030bbbd32 width=72
+得到
+
+[gEasyChatWord_Pokedex] f1c591588f width=72
+图鉴
+
+[gEasyChatWord_Ruby] a09b4dd641 width=72
+红宝石
+
+[gEasyChatWord_Level] f481cc60f1 width=72
+等级
+
+[gEasyChatWord_Red] bb4e68e797 width=72
+红色
+
+[gEasyChatWord_Green] 5becf070a5 width=72
+绿色
+
+[gEasyChatWord_Bag] 332c000cf7 width=72
+背包
+
+[gEasyChatWord_Flame] 80e80e6263 width=72
+火焰
+
+[gEasyChatWord_Gold] 81ff70acd7 width=72
+金色
+
+[gEasyChatWord_Leaf] 78a833a943 width=72
+莉芙
+
+[gEasyChatWord_Silver] 462e8399a4 width=72
+银色
+
+[gEasyChatWord_Emerald] 55973449f3 width=72
+绿宝石

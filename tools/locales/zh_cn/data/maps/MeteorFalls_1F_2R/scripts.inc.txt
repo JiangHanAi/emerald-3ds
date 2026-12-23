@@ -1,0 +1,71 @@
+[MeteorFalls_1F_2R_Text_NicolasIntro] d5cae43d1f
+这里是我们这些\n龙属性使用者训练的地方。\p连冠军都会来。\n现在你知道这里有多特别了吧？$
+
+[MeteorFalls_1F_2R_Text_NicolasDefeat] 2c51e23749
+唔！\n没想到你这么强！$
+
+[MeteorFalls_1F_2R_Text_NicolasPostBattle] dac9e64080
+前方的路又长又艰难。\p我和我的宝可梦什么时候\n才能成为最强的？$
+
+[MeteorFalls_1F_2R_Text_NicolasRegister] b1784810e9
+我想更多地了解你的实力。\n让我把你登录到领航员里吧。$
+
+[MeteorFalls_1F_2R_Text_NicolasRematchIntro] dd08ffb7b2
+自从我们相遇，我们就以第一\n为目标拼命训练。\p让我们看看我们变得\n有多强吧！$
+
+[MeteorFalls_1F_2R_Text_NicolasRematchDefeat] 2c51e23749
+唔！\n没想到你这么强！$
+
+[MeteorFalls_1F_2R_Text_NicolasPostRematch] d65cbdb319
+你显然一直没放下\n宝可梦的训练。\p只要你保持强大，\n我也能变得更强！$
+
+[MeteorFalls_1F_2R_Text_JohnIntro] c490fee6a6
+约翰：我们两个人一直\n一起和宝可梦对战。\l我们对自己很有信心。$
+
+[MeteorFalls_1F_2R_Text_JohnDefeat] 14e7b89d2a
+约翰：哎呀。\n亲爱的老伴，我们输了。$
+
+[MeteorFalls_1F_2R_Text_JohnPostBattle] d9c7a6ada9
+约翰：我们结婚五十年了。\p说起来，我还从来没在对战中\n赢过我亲爱的老伴。$
+
+[MeteorFalls_1F_2R_Text_JohnNotEnoughMons] fc6d073c94
+约翰：哎呀呀，年轻的训练家！\p要和我们打一场吗？不过你得\n多带几只宝可梦再来。$
+
+[MeteorFalls_1F_2R_Text_JohnRegister] 1abab08884
+约翰：年轻的训练家，\n有机会的话，再和我们打一场吧？$
+
+[MeteorFalls_1F_2R_Text_JayIntro] cebf211908
+杰伊：我们结婚五十年了。\p我们夫妻之间的羁绊，\n是绝不会断的。$
+
+[MeteorFalls_1F_2R_Text_JayDefeat] 326a19111f
+杰伊：哎呀。\n亲爱的老伴，我们输了。$
+
+[MeteorFalls_1F_2R_Text_JayPostBattle] 2bd4cd78fa
+杰伊：五十年的婚姻……\p我们一吵架，就总是用\n宝可梦对战来决出胜负……$
+
+[MeteorFalls_1F_2R_Text_JayNotEnoughMons] bb97d87ed0
+杰伊：哎呀呀，多年轻的\n训练家啊。\p要是想和我们打一场，\n得多带几只宝可梦再来。$
+
+[MeteorFalls_1F_2R_Text_JohnRematchIntro] c490fee6a6
+约翰：我们两个人一直\n一起和宝可梦对战。\l我们对自己很有信心。$
+
+[MeteorFalls_1F_2R_Text_JohnRematchDefeat] 14e7b89d2a
+约翰：哎呀。\n亲爱的老伴，我们输了。$
+
+[MeteorFalls_1F_2R_Text_JohnPostRematch] be7a1fd5cb
+约翰：结婚五十年……\p回想起来，我和老伴\n天天都在对战……$
+
+[MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons] fc6d073c94
+约翰：哎呀呀，年轻的训练家！\p要和我们打一场吗？不过你得\n多带几只宝可梦再来。$
+
+[MeteorFalls_1F_2R_Text_JayRematchIntro] ba0b4b83c0
+杰伊：我们结婚五十年了。\p这些年我们一直互相支持。\n我们让自己变得很强。$
+
+[MeteorFalls_1F_2R_Text_JayRematchDefeat] 326a19111f
+杰伊：哎呀。\n亲爱的老伴，我们输了。$
+
+[MeteorFalls_1F_2R_Text_JayPostRematch] 7fbbc287fe
+杰伊：五十年的婚姻……\n发生过很多事。\p希望以后我们还能一起\n留下幸福的回忆。$
+
+[MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons] bb97d87ed0
+杰伊：哎呀呀，多年轻的\n训练家啊。\p要是想和我们打一场，\n得多带几只宝可梦再来。$

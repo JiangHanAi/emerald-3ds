@@ -1,0 +1,83 @@
+[BattleFrontier_Lounge5_Text_NatureGirlGreeting] a0c9540309
+嘻嘻！\n我能看出宝可梦在想什么！\p请！\n能让我看看你的宝可梦吗？$
+
+[BattleFrontier_Lounge5_Text_NatureGirlNoneShown] 927ca53a59
+嘘！\n小气鬼！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlHardy] 94ac501e20
+嗯嗯……\p这只说它喜欢对战！\n就算受了很多伤，\l它也会对战！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlLonely] a8bb5cff4e
+嗯嗯……\p这只说它喜欢偷袭！\n但如果受了足够多的伤，\l它就会反击！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlBrave] d8f899ab85
+嗯嗯……\p这只说它喜欢对战！\n但如果受了足够多的伤，\l它就会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlAdamant] 94ac501e20
+嗯嗯……\p这只说它喜欢对战！\n就算受了很多伤，\l它也会对战！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlNaughty] d051111e74
+嗯嗯……\p这只说它会照顾自己！\n但如果受了足够多的伤，\l它就会反击！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlBold] b2051a2951
+嗯嗯……\p这只说它喜欢偷袭！\n但如果受了足够多的伤，\l它就会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlDocileNaiveQuietQuirky] 94ac501e20
+嗯嗯……\p这只说它喜欢对战！\n就算受了很多伤，\l它也会对战！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlRelaxed] a8bb5cff4e
+嗯嗯……\p这只说它喜欢偷袭！\n但如果受了足够多的伤，\l它就会反击！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlImpish] d8f899ab85
+嗯嗯……\p这只说它喜欢对战！\n但如果受了足够多的伤，\l它就会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlLax] e311f7489a
+嗯嗯……\p这只说它喜欢偷袭！\n它说就算受了很多伤，\l它也喜欢偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlTimid] f39ff67060
+嗯嗯……\p这只说它喜欢对战！\n但如果受了足够多的伤，\l它就会变得爱偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlHasty] 94ac501e20
+嗯嗯……\p这只说它喜欢对战！\n就算受了很多伤，\l它也会对战！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlSerious] e311f7489a
+嗯嗯……\p这只说它喜欢偷袭！\n它说就算受了很多伤，\l它也喜欢偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlJolly] b2051a2951
+嗯嗯……\p这只说它喜欢偷袭！\n但如果受了足够多的伤，\l它就会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlModest] 2981417b03
+嗯嗯……\p这只说它会照顾自己！\n它说不论是否受了很多伤，\l它都会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlMild] 7503f0ee09
+嗯嗯……\p这只说它会照顾自己！\n但如果受了足够多的伤，\l它就会变得爱偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlBashful] 564ad1f142
+嗯嗯……\p这只说它会照顾自己！\n它说就算受了很多伤，\l它也会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlRash] e311f7489a
+嗯嗯……\p这只说它喜欢偷袭！\n它说就算受了很多伤，\l它也喜欢偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlCalm] 564ad1f142
+嗯嗯……\p这只说它会照顾自己！\n它说就算受了很多伤，\l它也会担心自己！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlGentle] d051111e74
+嗯嗯……\p这只说它会照顾自己！\n但如果受了足够多的伤，\l它就会反击！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlSassy] f39ff67060
+嗯嗯……\p这只说它喜欢对战！\n但如果受了足够多的伤，\l它就会变得爱偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlCareful] 7503f0ee09
+嗯嗯……\p这只说它会照顾自己！\n但如果受了足够多的伤，\l它就会变得爱偷袭！$
+
+[BattleFrontier_Lounge5_Text_NatureGirlEgg] 1b1df65cb2
+真笨！蛋在睡觉！\n我没法跟它说话！$
+
+[BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon] f3b934f729
+真可爱！\n那位小姑娘说她能\l听懂宝可梦！$
+
+[BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound] 7eec78d283
+我总觉得那个小女孩\n在说些很深奥的话。$
+
+[BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot] ac390a33a8
+我知道一件事！\p那个小女孩经常在\n红色的房子那里玩！$

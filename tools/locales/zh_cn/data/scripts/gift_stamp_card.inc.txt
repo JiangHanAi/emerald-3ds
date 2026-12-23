@@ -1,0 +1,2 @@
+[sText_MysteryGiftStampCard] bdb81b4766
+感谢你使用集章卡\n系统。\p你还需要收集{STR_VAR_1}个\n才能填满集章卡。$

@@ -1,0 +1,29 @@
+[gText_WouldYouLikeToRestYourPkmn] d3e82f7875
+你好，欢迎来到\n宝可梦中心。\p我们会让你疲惫的宝可梦\n恢复全部体力。\p要让你的宝可梦休息一下吗？$
+
+[gText_IllTakeYourPkmn] 5a2247027c
+好的，请把宝可梦\n交给我几秒钟。$
+
+[gText_RestoredPkmnToFullHealth] 1a4ec100f7
+感谢你的等待。\p我们已经让你的宝可梦\n恢复全部体力。$
+
+[gText_WeHopeToSeeYouAgain] 407712edb8
+期待再次见到你！$
+
+[gText_WelcomeCutShort] de3ae202ed
+你好，欢迎来到\n宝可梦中心。\p我们会让你疲惫的宝可梦\n恢复全部体力。\p你想……$
+
+[gText_NoticesGoldCard] 97bda7925c
+那、那张卡……\n难道是……黄金卡？！\p哦，金色的光泽真耀眼！\n那四颗星星好像在闪光！\p我以前见过好几位带着\n白银卡的训练家，不过，{PLAYER}，\l你是我见过的第一位\l带着黄金卡的训练家！\p好，{PLAYER}，请让我\n荣幸地为你的宝可梦提供休息！$
+
+[gText_YouWantTheUsual] 43369e159b
+很高兴见到你，{PLAYER}！\n老规矩，对吧？$
+
+[gText_IllTakeYourPkmn2] 5a2247027c
+好的，请把宝可梦\n交给我几秒钟。$
+
+[gText_ThankYouForWaiting] 609b561c07
+感谢你的等待。$
+
+[gText_WeHopeToSeeYouAgain2] 407712edb8
+期待再次见到你！$

@@ -1,0 +1,20 @@
+[FortreeCity_House2_Text_HiddenPowersArousedByNature] 00bf5a7acc
+人类……宝可梦……\p它们潜藏的力量会因\n生活在自然环境中而被唤醒……$
+
+[FortreeCity_House2_Text_CoinInWhichHand] 0d57d45c3e
+让这老太婆看看你的潜藏\n力量有没有觉醒……\p我手里握着一枚硬币。\p那么，告诉我，我把它藏在了\n右手？还是左手？$
+
+[FortreeCity_House2_Text_CorrectTryAgainWhichHand] b7cfd4077a
+哦！对，答对了！\p我们再试一次。\p我把硬币藏在了哪只手里？\n右手还是左手？$
+
+[FortreeCity_House2_Text_CorrectTryAgainWhichHand2] b7cfd4077a
+哦！对，答对了！\p我们再试一次。\p我把硬币藏在了哪只手里？\n右手还是左手？$
+
+[FortreeCity_House2_Text_YourHiddenPowerHasAwoken] 51b49e3083
+哦！太棒了！\n你的潜藏力量已经觉醒！\p来，拿着这个，唤醒你宝可梦的\n潜藏力量。$
+
+[FortreeCity_House2_Text_ExplainHiddenPower] 9d6c7abed6
+觉醒力量是随宝可梦不同\n而变化的招式。$
+
+[FortreeCity_House2_Text_YouGuessedWrong] da8abc76da
+不，太可惜了。\n你猜错了。$

@@ -1,0 +1,14 @@
+[SkyPillar_Outside_Text_DoorIsClosed] 26b27eaf88
+门关着。$
+
+[SkyPillar_Outside_Text_OpenedDoorToSkyPillar] 6768d22b2f
+米可利：哦，天哪，非常抱歉！\p我太急了，没注意到\n把你留在了后面！\p我已经打开了天空之柱的\n锁住的门。\p{PLAYER}{KUN}，我们走吧！$
+
+[SkyPillar_Outside_Text_EarthquakeNotMomentToWaste] e926cf6465
+米可利：是地震！\p一刻也不能耽搁了！\n我们得赶快！$
+
+[SkyPillar_Outside_Text_SituationGettingWorse] 96cd6365b8
+米可利：嗯……\n情况越来越糟了……$
+
+[SkyPillar_Outside_Text_GotToGoBackForSootopolis] 08d2c1d680
+米可利：这可不好……\p天气的混乱连这里\n都扩散到了……\p{PLAYER}{KUN}。\p烈空坐应该在这上面\n更远的地方。\p我担心琉璃市。\n我得回去。\p现在一切都交给你了。\n别让我们失望！$

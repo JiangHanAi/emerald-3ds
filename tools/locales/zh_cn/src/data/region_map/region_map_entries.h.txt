@@ -1,0 +1,587 @@
+[sMapName_ABANDONED_SHIP] 3d6407afad width=120
+废弃船
+
+[sMapName_ALTERING_CAVE] a16da11bcf width=120
+变幻洞窟
+
+[sMapName_ANCIENT_TOMB] 82be77fc48 width=120
+古代坟墓
+
+[sMapName_AQUA_HIDEOUT] 470f894261 width=120
+水舰队基地
+
+[sMapName_ARTISAN_CAVE] 1b4f07a9a1 width=120
+工匠洞窟
+
+[sMapName_BATTLE_FRONTIER] 50cfeb960e width=120
+对战开拓区
+
+[sMapName_BIRTH_ISLAND] 8d9285fdd2 width=120
+诞生之岛
+
+[sMapName_CAVE_OF_ORIGIN] e8bcd346b2 width=120
+起源洞窟
+
+[sMapName_DESERT_RUINS] 7bff2fc873 width=120
+沙漠遗迹
+
+[sMapName_DESERT_UNDERPASS] 9b5f36fab6 width=120
+沙漠地道
+
+[sMapName_DEWFORD_TOWN] 4cbe97e48a width=120
+武斗镇
+
+[sMapName_EVER_GRANDE_CITY] 04484d2f28 width=120
+彩幽市
+
+[sMapName_FALLARBOR_TOWN] 680f6e8595 width=120
+秋叶镇
+
+[sMapName_FARAWAY_ISLAND] 527c87e057 width=120
+遥远小岛
+
+[sMapName_FIERY_PATH] 39df5f55b7 width=120
+炎热小径
+
+[sMapName_FORTREE_CITY] ee8b73d5a3 width=120
+茵郁市
+
+[sMapName_GRANITE_CAVE] e348becb34 width=120
+石之洞窟
+
+[sMapName_INSIDE_OF_TRUCK] 108d245b52 width=120
+搬家卡车
+
+[sMapName_ISLAND_CAVE] 5b97b40355 width=120
+岛屿洞窟
+
+[sMapName_JAGGED_PASS] 99413136e3 width=120
+崎岖山道
+
+[sMapName_LAVARIDGE_TOWN] e7c637b187 width=120
+釜炎镇
+
+[sMapName_LILYCOVE_CITY] fb61d4cde1 width=120
+水静市
+
+[sMapName_LITTLEROOT_TOWN] 0d0be40159 width=120
+未白镇
+
+[sMapName_MAGMA_HIDEOUT] 27f813f86a width=120
+熔岩队藏身处
+
+[sMapName_MARINE_CAVE] ba5b1dfe35 width=120
+海之洞窟
+
+[sMapName_MAUVILLE_CITY] 8b1c0b129f width=120
+紫堇市
+
+[sMapName_METEOR_FALLS] b2b9b65f79 width=120
+流星瀑布
+
+[sMapName_MIRAGE_ISLAND] 586deee96f width=120
+幻影岛
+
+[sMapName_MIRAGE_TOWER] 47c4f4c025 width=120
+幻影塔
+
+[sMapName_MOSSDEEP_CITY] bfb7ab18d9 width=120
+绿岭市
+
+[sMapName_MT__CHIMNEY] 07e5adf726 width=120
+烟囱山
+
+[sMapName_MT__PYRE] a7894f88c0 width=120
+送神山
+
+[sMapName_NAVEL_ROCK] 5deb0fc318 width=120
+脐之岩
+
+[sMapName_NEW_MAUVILLE] 6ef562a2f4 width=120
+新紫堇
+
+[sMapName_OLDALE_TOWN] a3f78a9a97 width=120
+古玫镇
+
+[sMapName_PACIFIDLOG_TOWN] 7cbf6e80fe width=120
+比奇镇
+
+[sMapName_PETALBURG_CITY] 6a9ef23e22 width=120
+橙华市
+
+[sMapName_PETALBURG_WOODS] 637c1852dc width=120
+橙华森林
+
+[sMapName_ROUTE_101] 3885e8af5f width=120
+101号道路
+
+[sMapName_ROUTE_102] de3424ea1c width=120
+102号道路
+
+[sMapName_ROUTE_103] 3a99f13514 width=120
+103号道路
+
+[sMapName_ROUTE_104] 281e5656bc width=120
+104号道路
+
+[sMapName_ROUTE_105] 89243e5713 width=120
+105号道路
+
+[sMapName_ROUTE_106] d5f4c03e74 width=120
+106号道路
+
+[sMapName_ROUTE_107] 7a8c5e73b3 width=120
+107号道路
+
+[sMapName_ROUTE_108] cba446a52b width=120
+108号道路
+
+[sMapName_ROUTE_109] cf1b9f36b9 width=120
+109号道路
+
+[sMapName_ROUTE_110] c980828252 width=120
+110号道路
+
+[sMapName_ROUTE_111] 2f40cee298 width=120
+111号道路
+
+[sMapName_ROUTE_112] 966b18ceb6 width=120
+112号道路
+
+[sMapName_ROUTE_113] 8dc1a1afaa width=120
+113号道路
+
+[sMapName_ROUTE_114] 043fb684da width=120
+114号道路
+
+[sMapName_ROUTE_115] fda8e82832 width=120
+115号道路
+
+[sMapName_ROUTE_116] feec33efd0 width=120
+116号道路
+
+[sMapName_ROUTE_117] d2d26f6317 width=120
+117号道路
+
+[sMapName_ROUTE_118] f43a61e0c1 width=120
+118号道路
+
+[sMapName_ROUTE_119] 1a238e8f47 width=120
+119号道路
+
+[sMapName_ROUTE_120] 2db7f9d080 width=120
+120号道路
+
+[sMapName_ROUTE_121] f131788474 width=120
+121号道路
+
+[sMapName_ROUTE_122] 8cae2734dc width=120
+122号道路
+
+[sMapName_ROUTE_123] 7dbe75617b width=120
+123号道路
+
+[sMapName_ROUTE_124] b01a7fd4a1 width=120
+124号道路
+
+[sMapName_ROUTE_125] 75df1e002f width=120
+125号道路
+
+[sMapName_ROUTE_126] 299f227bde width=120
+126号道路
+
+[sMapName_ROUTE_127] 02462445a5 width=120
+127号道路
+
+[sMapName_ROUTE_128] a6acd2dcbe width=120
+128号道路
+
+[sMapName_ROUTE_129] 2c25a1813a width=120
+129号道路
+
+[sMapName_ROUTE_130] 38c7684466 width=120
+130号道路
+
+[sMapName_ROUTE_131] 1135ebb7f8 width=120
+131号道路
+
+[sMapName_ROUTE_132] 6635a47307 width=120
+132号道路
+
+[sMapName_ROUTE_133] b6f8bd0ab8 width=120
+133号道路
+
+[sMapName_ROUTE_134] d40a02ca00 width=120
+134号道路
+
+[sMapName_RUSTBORO_CITY] 43baa8a0a8 width=120
+卡那兹市
+
+[sMapName_RUSTURF_TUNNEL] f1f54b3082 width=120
+卡绿隧道
+
+[sMapName_SAFARI_ZONE] 67ef112027 width=120
+狩猎地带
+
+[sMapName_SCORCHED_SLAB] def5b7f768 width=120
+焦岩
+
+[sMapName_SEAFLOOR_CAVERN] 467c314328 width=120
+海底洞窟
+
+[sMapName_SEALED_CHAMBER] 18e2fd5a4f width=120
+封印之间
+
+[sMapName_SECRET_BASE] ff13338a1b width=120
+秘密基地
+
+[sMapName_SHOAL_CAVE] 792dccf2fd width=120
+浅滩洞穴
+
+[sMapName_SKY_PILLAR] 23b9e5dd45 width=120
+天空之柱
+
+[sMapName_SLATEPORT_CITY] 071676fc3b width=120
+凯那市
+
+[sMapName_SOOTOPOLIS_CITY] 02dc584e92 width=120
+琉璃市
+
+[sMapName_SOUTHERN_ISLAND] 900820999a width=120
+南方孤岛
+
+[sMapName_TERRA_CAVE] 2d2cab7415 width=120
+大地洞窟
+
+[sMapName_TRAINER_HILL] 05b3f31a9b width=120
+训练家之丘
+
+[sMapName_UNDERWATER] 9763336fe2 width=120
+海底
+
+[sMapName_VERDANTURF_TOWN] a17dc62c57 width=120
+绿荫镇
+
+[sMapName_VICTORY_ROAD] 9144369a52 width=120
+冠军之路
+
+[sMapName__AQUA__HIDEOUT_Clone] 4c529ba4c2 width=120
+{AQUA}基地
+
+[sMapName_PALLET_TOWN] faa3472da1
+真新镇
+
+[sMapName_VIRIDIAN_CITY] 3743199f7d
+常磐市
+
+[sMapName_PEWTER_CITY] 54082adeb0
+尼比市
+
+[sMapName_CERULEAN_CITY] 11d08b7a30
+华蓝市
+
+[sMapName_LAVENDER_TOWN] 69e3699785
+紫苑镇
+
+[sMapName_VERMILION_CITY] 4c3a39a096
+枯叶市
+
+[sMapName_CELADON_CITY] 83ffe34790
+玉虹市
+
+[sMapName_FUCHSIA_CITY] 21ef8b96a3
+浅红市
+
+[sMapName_CINNABAR_ISLAND] ae498f0779
+红莲岛
+
+[sMapName_INDIGO_PLATEAU] 99d88493c5
+石英高原
+
+[sMapName_SAFFRON_CITY] 4b3e215b67
+金黄市
+
+[sMapName_ROUTE_4_Clone] 4bcdb183c0
+4号道路
+
+[sMapName_ROUTE_10_Clone] eeee566e26
+10号道路
+
+[sMapName_ROUTE_1] 86449ddc2c
+1号道路
+
+[sMapName_ROUTE_2] f861166704
+2号道路
+
+[sMapName_ROUTE_3] 47b413e5bb
+3号道路
+
+[sMapName_ROUTE_4] 4bcdb183c0
+4号道路
+
+[sMapName_ROUTE_5] 32a539d5d2
+5号道路
+
+[sMapName_ROUTE_6] df41af58d2
+6号道路
+
+[sMapName_ROUTE_7] 490b5832d3
+7号道路
+
+[sMapName_ROUTE_8] 4a9b49c42c
+8号道路
+
+[sMapName_ROUTE_9] d94e0c69d2
+9号道路
+
+[sMapName_ROUTE_10] eeee566e26
+10号道路
+
+[sMapName_ROUTE_11] 63c1af0022
+11号道路
+
+[sMapName_ROUTE_12] b59efa6473
+12号道路
+
+[sMapName_ROUTE_13] e8c9156617
+13号道路
+
+[sMapName_ROUTE_14] c7a6d44aec
+14号道路
+
+[sMapName_ROUTE_15] a1b799d238
+15号道路
+
+[sMapName_ROUTE_16] fa9d6b2c6c
+16号道路
+
+[sMapName_ROUTE_17] 5ca16bc4de
+17号道路
+
+[sMapName_ROUTE_18] 7fe531f717
+18号道路
+
+[sMapName_ROUTE_19] 26855001d9
+19号道路
+
+[sMapName_ROUTE_20] 437bf35e06
+20号道路
+
+[sMapName_ROUTE_21] 1a1da1cb14
+21号道路
+
+[sMapName_ROUTE_22] 2a7bbd3422
+22号道路
+
+[sMapName_ROUTE_23] 0a3efcf064
+23号道路
+
+[sMapName_ROUTE_24] 8dfcfc6ffd
+24号道路
+
+[sMapName_ROUTE_25] 219e3d9949
+25号道路
+
+[sMapName_VIRIDIAN_FOREST] 4f88304e9a
+常磐森林
+
+[sMapName_MT__MOON] dbf35cdab9
+月见山
+
+[sMapName_S_S__ANNE] b0b67a1491
+圣安奴号
+
+[sMapName_UNDERGROUND_PATH] bcddf5fcb2
+地下通道
+
+[sMapName_UNDERGROUND_PATH_Clone] bcddf5fcb2
+地下通道
+
+[sMapName_DIGLETT_S_CAVE] ee0fac3c82
+地鼠洞
+
+[sMapName_VICTORY_ROAD_Clone] 9144369a52
+冠军之路
+
+[sMapName_ROCKET_HIDEOUT] e32782e977
+火箭队基地
+
+[sMapName_SILPH_CO_] 02c6bf9414
+西尔佛公司
+
+[sMapName_POK__MON_MANSION] 9b4fb425c7
+宝可梦屋
+
+[sMapName_SAFARI_ZONE_Clone] 67ef112027
+狩猎地带
+
+[sMapName_POK__MON_LEAGUE] 1a11998b67
+宝可梦联盟
+
+[sMapName_ROCK_TUNNEL] bdf47c763e
+岩山隧道
+
+[sMapName_SEAFOAM_ISLANDS] 1d800a9d5c
+双子岛
+
+[sMapName_POK__MON_TOWER] 973b5dfc27
+宝可梦塔
+
+[sMapName_CERULEAN_CAVE] 56ca91d04b
+华蓝洞
+
+[sMapName_POWER_PLANT] 9699819415
+无人发电厂
+
+[sMapName_ONE_ISLAND] 8283879cb4
+一之岛
+
+[sMapName_TWO_ISLAND] df6f6d3d69
+二之岛
+
+[sMapName_THREE_ISLAND] 7fec14d6b4
+三之岛
+
+[sMapName_FOUR_ISLAND] 2a9fd2705f
+四之岛
+
+[sMapName_FIVE_ISLAND] f96526a597
+五之岛
+
+[sMapName_SEVEN_ISLAND] eb1047899e
+七之岛
+
+[sMapName_SIX_ISLAND] 7c715af1c8
+六之岛
+
+[sMapName_KINDLE_ROAD] 516a533bd0
+火焰之路
+
+[sMapName_TREASURE_BEACH] b79d1f8b58
+宝藏海滩
+
+[sMapName_CAPE_BRINK] 8a99d404d3
+海角悬崖
+
+[sMapName_BOND_BRIDGE] e6d76f4471
+羁绊桥
+
+[sMapName_THREE_ISLE_PORT] 989a838c18
+三之岛港口
+
+[sMapName_SEVII_ISLE_6] 33dd56fbd5
+七岛6
+
+[sMapName_SEVII_ISLE_7] 2c311bc50e
+七岛7
+
+[sMapName_SEVII_ISLE_8] 4479d1d7c7
+七岛8
+
+[sMapName_SEVII_ISLE_9] ef8ed1afd1
+七岛9
+
+[sMapName_RESORT_GORGEOUS] bcddb302d1
+豪华度假村
+
+[sMapName_WATER_LABYRINTH] 9ab8969c28
+水路迷宫
+
+[sMapName_FIVE_ISLE_MEADOW] ba39bbcbae
+五之岛草原
+
+[sMapName_MEMORIAL_PILLAR] 7e8560105a
+纪念柱
+
+[sMapName_OUTCAST_ISLAND] cb55dab95f
+被弃之岛
+
+[sMapName_GREEN_PATH] dc448d312d
+绿色之路
+
+[sMapName_WATER_PATH] c08e11f0be
+水路
+
+[sMapName_RUIN_VALLEY] 968037b178
+遗迹山谷
+
+[sMapName_TRAINER_TOWER] 708e7b5fc7
+训练家塔
+
+[sMapName_CANYON_ENTRANCE] 32089c9270
+峡谷入口
+
+[sMapName_SEVAULT_CANYON] d102e20ead
+塞沃特峡谷
+
+[sMapName_TANOBY_RUINS] 73556d13e2
+泰诺比遗迹
+
+[sMapName_SEVII_ISLE_22] d35e2c992d
+七岛22
+
+[sMapName_SEVII_ISLE_23] 6ecfa83877
+七岛23
+
+[sMapName_SEVII_ISLE_24] 8bd610dd95
+七岛24
+
+[sMapName_MT__EMBER] b944fb787f
+焰山
+
+[sMapName_BERRY_FOREST] 4c887cc037
+树果森林
+
+[sMapName_ICEFALL_CAVE] aaa6f4995e
+冰瀑洞窟
+
+[sMapName_ROCKET_WAREHOUSE] d7d1a0e89c
+火箭队仓库
+
+[sMapName_TRAINER_TOWER_Clone] 708e7b5fc7
+训练家塔
+
+[sMapName_DOTTED_HOLE] 86014e1de8
+斑点洞窟
+
+[sMapName_LOST_CAVE] 79c8c44905
+迷失洞窟
+
+[sMapName_PATTERN_BUSH] ded04d3567
+花纹灌木
+
+[sMapName_TANOBY_CHAMBERS] b31ffb12a5
+泰诺比密室
+
+[sMapName_THREE_ISLE_PATH] 0468a83ab2
+三之岛之路
+
+[sMapName_TANOBY_KEY] ba385c9641
+泰诺比钥匙
+
+[sMapName_MONEAN_CHAMBER] 2b35aea169
+莫内亚密室
+
+[sMapName_LIPTOO_CHAMBER] b054f385d4
+利普托密室
+
+[sMapName_WEEPTH_CHAMBER] ff8fb8b0e7
+维普斯密室
+
+[sMapName_DILFORD_CHAMBER] f0a1391890
+迪尔福德密室
+
+[sMapName_SCUFIB_CHAMBER] b786830761
+斯库菲布密室
+
+[sMapName_RIXY_CHAMBER] 7ad967fca1
+里克斯密室
+
+[sMapName_VIAPOIS_CHAMBER] ee36c64537
+维亚波伊斯密室
+
+[sMapName_EMBER_SPA] 01aaec56fa
+焰山温泉
+
+[sMapName_SPECIAL_AREA] e303b3439c
+特殊区域

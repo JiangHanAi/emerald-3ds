@@ -21,6 +21,7 @@
 #include "3ds_save_io.h"
 #include "../../include/constants/global.h"
 #include "3ds_audio.h"
+#include "3ds_zh_text.h"
 #include "gba/flash_internal.h"
 #include "characters.h"
 
@@ -360,12 +361,88 @@ const unsigned char *Port_LatinGlyph(unsigned font, unsigned char code, int *wid
 #endif
 }
 
+#if CTR_LANG_ZH_CN
+static struct {
+    const char *path;
+    u8 *raw;
+    u32 size;
+    bool failed;
+} sChineseFonts[2] = {
+    { "engine/fonts/chinese_normal.latfont", NULL, 0, false },
+    { "engine/fonts/chinese_small.latfont",  NULL, 0, false },
+};
+
+static bool LoadChineseFont(unsigned slot)
+{
+    FILE *file;
+    long size;
+
+    if (slot >= ARRAY_COUNT(sChineseFonts))
+        return false;
+    if (sChineseFonts[slot].raw != NULL)
+        return true;
+    if (sChineseFonts[slot].failed)
+        return false;
+    file = CtrFs_OpenAsset(sChineseFonts[slot].path);
+    if (file == NULL)
+    {
+        sChineseFonts[slot].failed = true;
+        PORT_LOG("[ERROR] chinese font missing: %s\n", sChineseFonts[slot].path);
+        return false;
+    }
+    if (fseek(file, 0, SEEK_END) != 0 || (size = ftell(file)) <= 0
+     || fseek(file, 0, SEEK_SET) != 0
+     || (u32)size < CTR_ZH_GLYPH_COUNT * CTR_ZH_GLYPH_BYTES)
+    {
+        sChineseFonts[slot].failed = true;
+        fclose(file);
+        PORT_LOG("[ERROR] chinese font invalid size: %s\n", sChineseFonts[slot].path);
+        return false;
+    }
+    sChineseFonts[slot].raw = malloc((size_t)size);
+    if (sChineseFonts[slot].raw == NULL
+     || fread(sChineseFonts[slot].raw, 1, (size_t)size, file) != (size_t)size)
+    {
+        free(sChineseFonts[slot].raw);
+        sChineseFonts[slot].raw = NULL;
+        sChineseFonts[slot].failed = true;
+        fclose(file);
+        PORT_LOG("[ERROR] chinese font unreadable: %s\n", sChineseFonts[slot].path);
+        return false;
+    }
+    fclose(file);
+    sChineseFonts[slot].size = (u32)size;
+    return true;
+}
+#endif
+
+const unsigned char *Port_ChineseGlyph(bool small, u16 index)
+{
+#if CTR_LANG_ZH_CN
+    unsigned slot = small ? 1u : 0u;
+
+    if (index >= CTR_ZH_GLYPH_COUNT || !LoadChineseFont(slot))
+        return NULL;
+    if ((u32)(index + 1u) * CTR_ZH_GLYPH_BYTES > sChineseFonts[slot].size)
+        return NULL;
+    return sChineseFonts[slot].raw + (u32)index * CTR_ZH_GLYPH_BYTES;
+#else
+    (void)small;
+    (void)index;
+    return NULL;
+#endif
+}
+
 void Port_PreloadLatinFonts(void)
 {
     unsigned i;
 
     for (i = 0; i < ARRAY_COUNT(sLatinFonts); i++)
         LoadLatinFont(i);
+#if CTR_LANG_ZH_CN
+    LoadChineseFont(0u);
+    LoadChineseFont(1u);
+#endif
 }
 
 /* ── Save storage ───────────────────────────────────────────────────────────

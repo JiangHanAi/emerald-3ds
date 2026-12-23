@@ -1,0 +1,128 @@
+[Route110_Text_WeCantTalkAboutAquaActivities] d3d1095a37
+水舰队的活动……\n现在还无可奉告。$
+
+[Route110_Text_KickUpARuckus] 55288b34ec
+我想赶紧去凯那市\n大闹一场！$
+
+[Route110_Text_MyFirstJobInAqua] 51cecf7916
+这是我加入水舰队后的\n第一份工作。有点害怕。$
+
+[Route110_Text_AquaActionsBringSmiles] 487727b727
+水舰队的行动应该\n给人们带来笑容！$
+
+[Route110_Text_MayLetsBattle] 3346ef32e4
+小遥：嗨，{PLAYER}{KUN}，好久不见！\p我一边寻找别的宝可梦，\n一边把宝可梦练强了。\p那么……\n要不要来比一场？$
+
+[Route110_Text_MayDefeated] 658b9a1c59
+哎呀！\n你比我想的厉害多了！$
+
+[Route110_Text_MayTakeThis] be9829b43f
+小遥：{PLAYER}{KUN}，你也一直在\n忙着训练吧？\p我觉得该给你个奖励！\n这个就送给你！$
+
+[Route110_Text_MayExplainItemfinder] 274d3c4c84
+小遥：那是道具探知器。\p试试看吧。附近有看不见的道具时，\n它就会发出声音。\p好了，{PLAYER}{KUN}，我们再见吧！\p虽然由我来说有点奇怪，\n但下次见面之前，\l你最好再多练练哦。$
+
+[Route110_Text_BrendanLetsBattle] 042afcfecb
+祐树：嘿，{PLAYER}。\n原来你在这里啊。\l最近怎么样？\p你的宝可梦有没有好好培养？\n我来帮你看看。$
+
+[Route110_Text_BrendanDefeated] 25c927ce95
+嗯……\n你还挺厉害的。$
+
+[Route110_Text_BrendanTakeThis] 405d721478
+祐树：{PLAYER}，你不知不觉间\n已经变强了……\p可以了！\n这个给你。$
+
+[Route110_Text_BrendanExplainItemfinder] 165f0c1d86
+祐树：那是道具探知器。\p用它就能找出\n看不见的道具。\p如果感觉到什么，\n它就会发出声音。\p好了，我要去找\n新的宝可梦了。$
+
+[Route110_Text_RideBikeAtFullSpeed] e46f3f1661
+在自行车道上全速骑行，\n不是很爽吗？$
+
+[Route110_Text_HairStreamsBehindMe] 59aaf8b450
+你看我这头乌黑的头发\n在身后飘扬的样子怎么样？\p我可是为了这个\n才把头发留长的。$
+
+[Route110_Text_YouGotBikeFromRydel] 8a0729212f
+哦，嘿，你的自行车是从\n力先生那里拿的吧！\p哦，太明显了。\n车身上写得清清楚楚……\p力先生、力先生、力先生、力先生、\n力先生、力先生、力先生、力先生、\p力先生、力先生、力先生、力先生、\n力先生、力先生、力先生、力先生、\p力先生、力先生、力先生、力先生、\n力先生、力先生、力先生、力先生、\p力先生、力先生、力先生、力先生、\n力先生、力先生、力先生、力先生、\p力先生、力先生、力先生、力先生、\n力先生、力先生、力先生、力先生、\l这个名字到处都是。\p你应该骑着它到处跑——\n那可是很好的广告！$
+
+[Route110_Text_TwoRoads] 363addd574
+上下两条路……\p一条给人，一条给宝可梦。\n也许那样才公平合理。$
+
+[Route110_Text_WalkOnTheLowRoad] f6b355971c
+我没有自行车，\n所以就在下面的路上慢慢走。$
+
+[Route110_Text_BikeTechniques] 01a65409c2
+学会技巧后，\n骑自行车会更有趣。\p有些地方只有用\n自行车的技巧才能到达。$
+
+[Route110_Text_WhichShouldIChoose] b30d03a1a0
+我该选哪个呢？\p在自行车道上直奔紫堇市，\n还是走下面的路\l去找宝可梦？$
+
+[Route110_Text_CyclingChallengeResultSummary] 43bf2f39f8
+碰撞次数：\n……{STR_VAR_1}！\p总用时：\n……{STR_VAR_2}！$
+
+[Route110_Text_ChallengeReactionBest] 7c6904be06
+太棒了！精彩的表现！\p你对骑行的热爱\n发自内心深处。\l我被深深打动了！$
+
+[Route110_Text_ChallengeReactionGood] 5819f6e23c
+你的技巧很出色。\p建议你在避免碰撞的同时\n再加快一点速度。$
+
+[Route110_Text_ChallengeReactionOk] fbbc3e0d06
+在我看来，你还\n有待提高。\p不过，希望你别忘了\n骑行本身的乐趣。$
+
+[Route110_Text_ChallengeReactionBad] 58c889e704
+哎呀……你的车技\n简直有点吓人。\p你确实需要\n多加练习。$
+
+[Route110_Text_ChallengeReactionWorst] d0c338c350
+……我震惊了……\p你也许不太适合\n这项可惜的骑行事业。\p你该认真考虑一下\n把那辆自行车还给莱德尔。$
+
+[Route110_Text_RatedForNumberOfCollisions] 6b1f9680fb
+这里是自行车道。\p如果骑着音速自行车从紫堇市\n骑到凯那市，就会按碰撞次数\l和总用时给你评级。$
+
+[Route110_Text_AlwaysAimHigher] a52a7bf0b4
+不管结果如何，\n我都期待你更多的挑战。\l要永远追求更高！$
+
+[Route110_Text_AcroBikesDoNotQualify] d8d84c2175
+在这条自行车道上，\n骑音速自行车的人会按碰撞次数\l和总用时被评级。\p越野自行车不参加评级。\n因为它转弯太容易，不公平。$
+
+[Route110_Text_SlateportCitySign] 7a9bffd9b9
+110号道路\n{DOWN_ARROW}凯那市$
+
+[Route110_Text_CyclingRoadSign] 977b11ebc3
+海滨自行车道$
+
+[Route110_Text_AquaWasHere] 87f7364172
+“水舰队来过这里！”\p有人在这块牌子上涂了这句话，\n后来又被别人涂掉了。\p现在写的是\n“熔岩队最强！”。$
+
+[Route110_Text_Route103Sign] 610e2e0ffe
+110号道路\n{LEFT_ARROW}103号道路$
+
+[Route110_Text_SeasideParkingSign] e6b80830cd
+海滨停车区$
+
+[Route110_Text_MauvilleCitySign] 8c7dcfe956
+110号道路\n{UP_ARROW}紫堇市$
+
+[Route110_Text_TrainerTipsPrlzSleep] 12d5381066
+训练家提示\p让对手麻痹或睡着，\n就能让它无法行动。\p这是宝可梦对战中\n重要的技巧。$
+
+[Route110_Text_TrainerTipsRegisterItems] 700b06a3cd
+训练家提示\p按SELECT键可以\n整理背包里的道具。$
+
+[Route110_Text_TrickHouseSign] a26bda7b49
+“向右三步{RIGHT_ARROW}再向上两步{UP_ARROW}\n就能到神奇小屋。”$
+
+[Route110_Text_BestRecord] 6b755116b3
+目前最好的记录……\p碰撞次数：{STR_VAR_1}\p用时：{STR_VAR_2}$
+
+[Route110_Text_ThereIsNoRecord] a6826cce14
+目前最好的记录……\p似乎还没有人来挑战过。\n没有记录……$
+
+[Route110_Text_ImagineSeeingYouHere] aeba21c90b
+小田卷博士：哦，{PLAYER}{KUN}！\n没想到在这里遇见你！\p我的{RIVAL}呢？$
+
+[Route110_Text_HeardYouInstallMatchCall] 53111d016b
+哦，原来如此！\n你们俩是分开行动的。\l那也好。\p对了，我听说你的领航员\n装了联络系统。\p那么，我也把你登录到\n我的领航员里吧。\p这样即使分开，\n我也能随时评价你的图鉴。\p………………$
+
+[Route110_Text_RegisteredBirchInPokenav] 2510c06e13
+把小田卷博士\n登录到了领航员里。$
+
+[Route110_Text_KeepAnEyeOutForRival] 46893d3c08
+小田卷博士：{PLAYER}{KUN}……\p请替我留意我的{RIVAL}。\n………………\p好，我该走了。\n{PLAYER}{KUN}，再见！$

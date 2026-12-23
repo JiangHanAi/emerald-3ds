@@ -1,0 +1,35 @@
+[MagmaHideout_2F_1R_Text_Grunt14Intro] ce52b07251
+什么，什么，什么？\p这里只有熔岩队成员\n才能进来！\p可你身上穿的不是熔岩队\n的制服……\p你真可疑！\n和我打一场！$
+
+[MagmaHideout_2F_1R_Text_Grunt14Defeat] 3c9de610c5
+哎呀呀……\n我作为熔岩队成员的骄傲……$
+
+[MagmaHideout_2F_1R_Text_Grunt14PostBattle] 4061583905
+你要是怕冷，\n就该加入熔岩队。$
+
+[MagmaHideout_2F_1R_Text_Grunt3Intro] a5f6da2c51
+站住！\p你不会以为我会闭嘴，\n让你大摇大摆走过去吧？$
+
+[MagmaHideout_2F_1R_Text_Grunt3Defeat] ea835477bd
+哦哦！\n我认输！$
+
+[MagmaHideout_2F_1R_Text_Grunt3PostBattle] 4ec4a0ad4d
+也许我什么都不管，\n直接放你过去会更好……$
+
+[MagmaHideout_2F_1R_Text_Grunt4Intro] d78938ae6c
+啊哈！\n有入侵者！$
+
+[MagmaHideout_2F_1R_Text_Grunt4Defeat] 0eb30b0f5f
+呜哇！$
+
+[MagmaHideout_2F_1R_Text_Grunt4PostBattle] a8a6471216
+我已经输了。\p我真的还得\n继续绕圈子吗？$
+
+[MagmaHideout_2F_1R_Text_Grunt5Intro] 35147e36a4
+哦，哦！\n有入侵者！$
+
+[MagmaHideout_2F_1R_Text_Grunt5Defeat] f6e0286db6
+嘀咕……$
+
+[MagmaHideout_2F_1R_Text_Grunt5PostBattle] ae2f72cff5
+其实，我并不擅长对战……$

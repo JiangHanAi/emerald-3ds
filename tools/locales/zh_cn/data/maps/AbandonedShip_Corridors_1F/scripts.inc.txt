@@ -1,0 +1,11 @@
+[AbandonedShip_Corridors_1F_Text_CharlieIntro] 7e307e8529
+我把救生圈带上船有什么\n好笑的？$
+
+[AbandonedShip_Corridors_1F_Text_CharlieDefeat] f0e831282b
+哇，你把我彻底打倒了！$
+
+[AbandonedShip_Corridors_1F_Text_CharliePostBattle] 407a425b4e
+一边抓住救生圈一边扔精灵球\n可不容易！$
+
+[AbandonedShip_Corridors_1F_Text_IsntItFunHere] 6ae42cf853
+这里很好玩吧？\n光是待在这里我就很兴奋！$

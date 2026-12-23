@@ -1,0 +1,113 @@
+[LilycoveCity_PokemonTrainerFanClub_Text_OhWowItsPlayer] e3021aa858
+哎呀，哇！\n是{PLAYER}！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HeardAboutYouImYourFan] 80e88e0687
+我听说消息了！\n你真的很强，对吧？\p我们在这里总是在争论\n谁是最强的训练家。\p所以听说你的事之后，\n我决定当你的粉丝！\p希望你继续和强大的训练家\n对战下去。\p这样我们就能看到更多\n你火热的对战。\p这也会让这里的其他人看到\n你有多厉害。\p记住，我在为你加油，\n{PLAYER}！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YoureOneWeWantToWin] ac466b9839
+哟，{PLAYER}！\n你就是我们希望赢的那个人！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_OthersDontKnowYoureTheBest] 9d869d8aa6
+其他人不知道\n你是最强的中的最强！\p对吧，{PLAYER}？\n让他们看看你的胆量！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_TrainersPowerIsOutOfTheOrdinary] 4465689f0a
+虽然不好意思说，但大家\n都在谈论的训练家\l毫无疑问就是{STR_VAR_1}！\p那位训练家的实力……\n非同寻常。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsBestNoOneWantsToListen] e81bce2131
+可恶……我一直在跟人说\n现在{STR_VAR_1}最强……\p可谁都不愿意听……$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HearingAboutToughNewTrainer] e8d72baf39
+我一直听说有个\n很厉害的新训练家。\p据说那位训练家\n连道馆馆主都能打败。\p你知道这位新训练家\n的事吗？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou] e04e172895
+哦！\n{PLAYER}！\p加油！\n我支持你！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan] 41b95bc053
+唉……\n藤树……\p哦，不！等等！\n不对！不行不行不行！\p我永远都是你的粉丝！\p所以让我为你骄傲吧！\n加油！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ICantHelpLikingBrawly] e88a445b27
+我没办法，\n就是只喜欢藤树……$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly] f6bb94a633
+没人理解藤树的魅力……\p我不在乎！\p就算只有我一个人，\n我也会一直为藤树加油！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly] 18990c5bfd
+不管别人怎么说，我最喜欢的\n训练家就是武斗镇的道馆馆主\l藤树！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather] 3a7957a80f
+你在各方面都超越了你父亲！\p我这么说，就绝不会有错！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YourFatherNeverGaveUpSoKeepOnBattling] 5ba792fdff
+就算形势再糟，\n你父亲也从没放弃过。\p这一点我很清楚。\p就算输了你也从不放弃！\n所以继续对战下去吧！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman] 3e6248b78f
+千里在对战时比你更有力量、\n更有魅力、更有风度。\p虽然大家可能都说\n你很强……\p但和你父亲相比，\n你还差得远。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouAndNormanAreDifferent] 6ac98598ae
+你开始有千里那种\n令人敬畏的气场了。\p但你身上有某种东西\n和千里截然不同。\p我说不清那是什么。\n你得自己去找。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers] be5a4ee25d
+我们这里的每一个人，\n都是宝可梦对战的超级粉丝。\p我们会讨论谁才是\n最强的训练家。\p如果你出名了，\n说不定我们也会成为你的粉丝！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_OhWoweeItsPlayer] 6657a28f1f
+哇，哇！是{PLAYER}！\n真的耶！\p请和我握手，请和我握手！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_AlwaysCheerForYou] 9de8ca8532
+我会一直为你加油，{PLAYER}！\n永远，永远！\p我希望你永远都不要输，\n{PLAYER}。\p因为我知道你真的、\n真的很强，{PLAYER}！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_EveryoneThinksTrainerIsCool] 27168cd21a
+{STR_VAR_1}真的很帅……\p大家都这么觉得，对吧，对吧？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsReallyCoolItsJustMe] 5f59bce286
+{STR_VAR_1}真的很帅，\n你不觉得吗？\p就算只有我一个人，我也会\n一直为我最喜欢的训练家加油。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_WishThereWasTrainerLikeThat] d3b9941efd
+我最喜欢的训练家是……\p帅气……\p强大……\p而且非常温柔……\p真希望有这么一位训练家……$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_WantToBeStrongLikeYou] 2bb225cd80
+哇！是{PLAYER}！\n太厉害了！\p等我长大，我要像你\n一样强，{PLAYER}！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_OnlyOneWhoCheersForYou] 3d5cc864b2
+就算只有我一个人……\p我永远只为你加油，\n{PLAYER}！\p因为我相信你，{PLAYER}！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsWickedlyCool] 73ae68de55
+{STR_VAR_1}真是太帅了……\n我想和我的偶像握手。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_NeverGoingToStopBeingTrainersFan] 4d036d3fe8
+就算只有我一个人……\p我也永远不会停止\n当{STR_VAR_1}的粉丝！\p因为我听说，{STR_VAR_1}\n从来不会输！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YoureAmazingAfterAll] fdbfad7221
+{PLAYER}！\n你果然很厉害！\p从我看到你的那一刻起，\n我就知道你很了不起。\p看来我的眼睛没有看错。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner] 999a5ab217
+管别人怎么说。\n我站你这边！\p你不用担心。就像平时\n那样去对战吧。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne] 727c94e7cd
+我觉得你是位相当不错的\n训练家。\p但我也觉得现在{STR_VAR_1}\n才是第一。\p这只是我的看法。\n你别太在意。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YoureMaybeStrongerThanTrainer] 121b3674fe
+哇，你真的很强。\n也许比{STR_VAR_1}还强。\p但{STR_VAR_1}需要我。\p如果我不为{STR_VAR_1}加油，\n还有谁会呢？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouChangedMyMind] e4f1757f7d
+你让我改变想法了！\n你真的很强，对吧？\p能不能告诉我，\n你是怎么变得这么强的？$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouBattleAttractivelyInToughSituation] 2b83543903
+形势越艰难，\n你的对战就越精彩。\p我迫不及待想看你的\n下一场对战！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout] fad29d2800
+在最近火起来的训练家中，\n{STR_VAR_1}最出色。\p那种强，简直不正常。\p你打得还不错，但你和{STR_VAR_1}\n不是一个级别的。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_NoOneCanKnockYouButTrainerStronger] 48ee769dee
+你真的很受欢迎……\p又强，又爱护宝可梦。\n谁都说不出你的坏话。\p不过，我相信{STR_VAR_1}。\p{STR_VAR_1}肯定更强！\n我确信！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YouImpressive] be934709ed
+你……\p真让人佩服！$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_OnlyIRecognizeYourTrueWorth] a3f874611b
+你的真正价值，\n就算只有我看出来也没关系。\p别人恐怕不会明白\n你内心蕴藏的力量。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential] df5eec1038
+是的，我从你眼中\n看到了力量。\p但是！\p你还没有意识到\n自己的潜力。$
+
+[LilycoveCity_PokemonTrainerFanClub_Text_YourePowerfulButNotTrueStrength] c9f6bb5cf8
+你确实强大得惊人。\p但是！\n我能看出来……\p那种力量还不能算是\n真正的强大！\p真正的强大是……！\n……\p其实，我也不知道。$

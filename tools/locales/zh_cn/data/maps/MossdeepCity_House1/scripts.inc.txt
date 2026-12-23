@@ -1,0 +1,11 @@
+[MossdeepCity_House1_Text_HmmYourPokemon] 15edc25c9d
+嗯！\n你的{STR_VAR_1}……$
+
+[MossdeepCity_House1_Text_ItLikesXPokeblocks] 4d2f6c3bc6
+它喜欢{STR_VAR_1}，\n对吧？\p不，我敢肯定！它绝对\n喜欢{STR_VAR_1}！$
+
+[MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks] 7f48b25d7f
+它似乎既不喜欢也不讨厌\n任何{POKEBLOCK}。$
+
+[MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes] 7ad2ad2010
+我丈夫一眼就能看出\n宝可梦喜欢哪种{POKEBLOCK}。$

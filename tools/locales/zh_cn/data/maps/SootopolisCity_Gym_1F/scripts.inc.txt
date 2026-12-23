@@ -1,0 +1,47 @@
+[SootopolisCity_Gym_1F_Text_GymGuideAdvice] 7351bc75d7
+哟！过得怎么样，\n未来的冠军{PLAYER}？\p琉璃市的道馆馆主亚当是\n水属性宝可梦的高手。\p而且要到亚当那里，\n冰面会阻碍你前进……\p听着，抱歉，我能给的\n建议就这些。\p剩下的路，\n你得靠自己了！$
+
+[SootopolisCity_Gym_1F_Text_GymGuidePostVictory] 02f5a50596
+哎呀！你连据说丰缘最强的\n亚当都打败了！\p好！看看你的训练家卡。\p如果徽章都集齐了，\n你就可以去挑战宝可梦联盟了！$
+
+[SootopolisCity_Gym_1F_Text_JuanIntro] 116b1921ff
+我问你。\n你知道吗？\l啊，我不该这么绕弯子。\p是我教会了米可利\n关于宝可梦的一切。\p我曾经放弃过\n道馆馆主的身份。\p我把道馆托付给了\n米可利。\p但是，有个不得不让我\n复出的理由。\p啊，闲话就说到这里。\n我们来开始对战吧？\p请见证我们的艺术。\p由宝可梦和我塑造出的\n宏伟的水之幻象！$
+
+[SootopolisCity_Gym_1F_Text_JuanDefeat] f7d380aac1
+啊哈哈哈，好极了！\n好，你是胜者。\p我从你身上感受到了\n足以战胜一切的才华之光。\p不过，和我、甚至和米可利相比，\n你都还缺少优雅。\p也许我该把我的衣服\n借给你穿？\p………………\n………………\p哈哈哈，我开玩笑的！\p比起我的衣服，我就用这个\n奖励你吧，雨滴徽章！$
+
+[SootopolisCity_Gym_1F_Text_ReceivedRainBadge] e7899f97ad
+{PLAYER}从亚当那里\n得到了雨滴徽章。$
+
+[SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis] 12bc451a46
+有了雨滴徽章，你的宝可梦\n就会完全听从\l你的每一个命令。\p雨滴徽章还能让你使用秘传招式\n攀瀑，攀上\l倾泻而下的水墙。\p另外，为了让你不忘我们\n这一战，收下这个……$
+
+[SootopolisCity_Gym_1F_Text_ExplainWaterPulse] d57310255d
+我给你的那个招式学习器里\n装着水之波动。\p使用它时，有时会用超声波\n让目标陷入混乱。\p………………$
+
+[SootopolisCity_Gym_1F_Text_RegisteredJuan] ebc38d42c0
+把道馆馆主亚当\n登录到了领航员里。$
+
+[SootopolisCity_Gym_1F_Text_JuanPostBattle] 9d59793c68
+集齐了丰缘所有道馆徽章的\n训练家，该前往\l最终的目的地了。\p宝可梦联盟。\p去丰缘最东边的\n彩幽市吧。\p在那里，你会找到\n宝可梦联盟。$
+
+[SootopolisCity_Gym_1F_Text_GoGetFortreeBadge] 8ebb6cac12
+丰缘就只剩一枚徽章\n还没拿到了。\p想挑战宝可梦联盟的话，\n你必须去茵郁道馆\l拿到最后一枚徽章。$
+
+[SootopolisCity_Gym_1F_Text_GymStatue] 063ffe51d3
+琉璃市宝可梦道馆$
+
+[SootopolisCity_Gym_1F_Text_GymStatueCertified] 4957d2d4a6
+琉璃市宝可梦道馆\p亚当认可的挑战者：\n{PLAYER}$
+
+[SootopolisCity_Gym_1F_Text_JuanPreRematch] 1bbfabe2e1
+亚当：啊，这座道馆\n总算恢复了往日的宁静……\p可我们年轻的台风又回来了，\n再次来考验我们！\p好，我的朋友，当然可以！\p只要你愿意，我随时都\n乐意与你共舞！$
+
+[SootopolisCity_Gym_1F_Text_JuanRematchDefeat] 5fe3e92424
+啊哈哈哈，你是胜者！\n你又打败了我！$
+
+[SootopolisCity_Gym_1F_Text_JuanPostRematch] 78e76b21c6
+亚当：如果我说要收你为徒，\n你一定会拒绝。\p我想把我的外套\n送给你。\p但你也一定会拒绝。\n我想一定如此。\p我的朋友，那正是\n高贵品格的证明！$
+
+[SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons] 17138caa29
+亚当：啊，这座道馆\n总算恢复了往日的宁静……\p可我们年轻的台风又回来了，\n再次来考验我们！\p好，我的朋友，当然可以！\n我随时都乐意与你共舞……\p啊，不行不行。\n你只带了一只宝可梦。\p希望你带两只，\n或者更多宝可梦再来。$

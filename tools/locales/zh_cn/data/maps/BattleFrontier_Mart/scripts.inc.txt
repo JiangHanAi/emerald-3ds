@@ -1,0 +1,8 @@
+[BattleFrontier_Mart_Text_ChaperonGrandson] 1287aee35d
+我们是来陪孙子的。\p不过既然来了，我们想\n买些纪念品。$
+
+[BattleFrontier_Mart_Text_ProteinMakeNiceGift] 49af1afed1
+亲爱的，你觉得这个怎么样？\n这会不会是个不错的礼物？\p这是……攻……击……\n增强剂？听起来很好吃，对吧？$
+
+[BattleFrontier_Mart_Text_FacilitiesDontAllowItems] cc96c313a3
+对战开拓区的很多设施\n在对战中不允许使用\l道具。\p那条规则让本来就艰难的事\n变得更具挑战！$

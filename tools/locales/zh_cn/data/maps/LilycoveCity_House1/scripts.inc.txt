@@ -1,0 +1,5 @@
+[LilycoveCity_House1_Text_PokemonPartnersNotTools] 2818db53ee
+宝可梦是人类的伙伴。\n它们不是我们的工具。\p遗憾的是，有些人\n并不明白这一点……$
+
+[LilycoveCity_House1_Text_Kecleon] 49c151c696
+变隐龙：噜噜噜？$

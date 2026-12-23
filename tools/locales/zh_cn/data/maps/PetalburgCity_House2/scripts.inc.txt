@@ -1,0 +1,5 @@
+[PetalburgCity_House2_Text_NormanBecameGymLeader] d7baa64817
+千里成了我们镇的\n新道馆馆主。\p听说他把家人\n从很远的地方接了过来。$
+
+[PetalburgCity_House2_Text_BattledNormanOnce] 9dac3aedcd
+我和千里对战过一次，\n不过，哎呀，他太强了。\p怎么说呢？\p我就是觉得，他这个人\n是为宝可梦而活的。$

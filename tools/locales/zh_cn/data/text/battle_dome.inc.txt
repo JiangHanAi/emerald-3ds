@@ -1,0 +1,341 @@
+[BattleDome_Text_Potential1] cca478103e
+最有冠军相的队伍！$
+
+[BattleDome_Text_Potential2] 2ad4c45f1e
+稳进决赛的队伍。$
+
+[BattleDome_Text_Potential3] ded2dbf739
+很可能是前三名的队伍。$
+
+[BattleDome_Text_Potential4] ee4ee14040
+有希望拿下第一的队伍。$
+
+[BattleDome_Text_Potential5] f7f80d743a
+具备顶级潜力的队伍。$
+
+[BattleDome_Text_Potential6] 7375258dc9
+本届比赛的黑马队伍。$
+
+[BattleDome_Text_Potential7] 2664506114
+水平略高于平均的队伍。$
+
+[BattleDome_Text_Potential8] 32504f1e2f
+本届比赛的平均水平队伍。$
+
+[BattleDome_Text_Potential9] d5062f6a22
+潜力平平的队伍。$
+
+[BattleDome_Text_Potential10] abf25f6143
+水平略低于平均的队伍。$
+
+[BattleDome_Text_Potential11] 4621fbfa5c
+正在寻求首胜的队伍。$
+
+[BattleDome_Text_Potential12] b7624645db
+只要赢一场就值得骄傲的队伍。$
+
+[BattleDome_Text_Potential13] bf5dfa4675
+整体偏弱的队伍。$
+
+[BattleDome_Text_Potential14] 1f174a430a
+潜力非常低的队伍。$
+
+[BattleDome_Text_Potential15] a668656b75
+不太可能夺冠的队伍。$
+
+[BattleDome_Text_Potential16] ad5183d626
+最不可能夺冠的队伍。$
+
+[BattleDome_Text_PotentialDomeAceTucker] a245d52577
+完美的无敌超级明星！$
+
+[BattleDome_Text_StyleRiskDisaster] 766016aa91
+有时不惜冒险一败涂地。$
+
+[BattleDome_Text_StyleEndureLongBattles] 27462fa0c7
+擅长打持久战。$
+
+[BattleDome_Text_StyleVariesTactics] deb0f02891
+会根据对手改变战术。$
+
+[BattleDome_Text_StyleToughWinningPattern] 72fb0117f5
+有顽强的取胜模式。$
+
+[BattleDome_Text_StyleUsesVeryRareMove] d2591e3c98
+偶尔会使出非常稀有的招式。$
+
+[BattleDome_Text_StyleUsesStartlingMoves] c131b9b5a8
+会使用让人吃惊的干扰招式。$
+
+[BattleDome_Text_StyleConstantlyWatchesHP] 4ad6df53a5
+对战中时刻留意HP。$
+
+[BattleDome_Text_StyleStoresAndLoosesPower] a01c9b82dd
+擅长蓄力后爆发。$
+
+[BattleDome_Text_StyleEnfeeblesFoes] 8f595c88ad
+擅长削弱对手。$
+
+[BattleDome_Text_StylePrefersLuckTactics] 3d961a8ef3
+偏好靠运气的战术。$
+
+[BattleDome_Text_StyleRegalAtmosphere] 51d0c27706
+以王者气度进攻。$
+
+[BattleDome_Text_StylePowerfulLowPPMoves] eef0c7ba69
+用威力大、PP少的招式进攻。$
+
+[BattleDome_Text_StyleEnfeebleThenAttack] 0d72133f3b
+擅长先削弱再进攻。$
+
+[BattleDome_Text_StyleBattlesWhileEnduring] 2463533433
+一边承受攻击一边战斗。$
+
+[BattleDome_Text_StyleUpsetsFoesEmotionally] 489136a47b
+擅长扰乱对手情绪。$
+
+[BattleDome_Text_StyleStrongAndStraightforward] 9f544d2f74
+使用强力直接的招式。$
+
+[BattleDome_Text_StyleAggressivelyStrongMoves] e89749d1d8
+积极使用强力招式。$
+
+[BattleDome_Text_StyleCleverlyDodgesAttacks] f5b88a9a69
+巧妙地躲开攻击战斗。$
+
+[BattleDome_Text_StyleUsesUpsettingMoves] 41710c0298
+擅长使用令人烦躁的攻击。$
+
+[BattleDome_Text_StyleUsesPopularMoves] 51c53d0f9d
+使用很多常见的招式。$
+
+[BattleDome_Text_StyleHasPowerfulComboMoves] 5eaf802aa0
+有用作强力连招的招式。$
+
+[BattleDome_Text_StyleUsesHighProbabilityMoves] e61d576132
+使用命中率高的招式。$
+
+[BattleDome_Text_StyleAggressivelySpectacularMoves] 7b74fd9f3b
+积极使用华丽的招式。$
+
+[BattleDome_Text_StyleEmphasizesOffenseOverDefense] e4b283e429
+重攻轻守。$
+
+[BattleDome_Text_StyleEmphasizesDefenseOverOffense] 37d400383c
+重守轻攻。$
+
+[BattleDome_Text_StyleAttacksQuicklyStrongMoves] 1897015959
+用强力招式快速进攻。$
+
+[BattleDome_Text_StyleUsesAddedEffectMoves] 6eeaf1d596
+常使用带附加效果的招式。$
+
+[BattleDome_Text_StyleUsesBalancedMixOfMoves] 4b96aafae6
+招式搭配非常均衡。$
+
+[BattleDome_Text_StyleSampleMessage1] acd5de5824
+这是示例消息1。$
+
+[BattleDome_Text_StyleSampleMessage2] cc0bbd9c71
+这是示例消息2。$
+
+[BattleDome_Text_StyleSampleMessage3] b5a7ea8818
+这是示例消息3。$
+
+[BattleDome_Text_StyleSampleMessage4] 4466a7e62a
+这是示例消息4。$
+
+[BattleDome_Text_EmphasizesHPAndAtk] 60231b9c68
+侧重HP和攻击。$
+
+[BattleDome_Text_EmphasizesHPAndDef] 49ac5dbd5a
+侧重HP和防御。$
+
+[BattleDome_Text_EmphasizesHPAndSpeed] ca957b2558
+侧重HP和速度。$
+
+[BattleDome_Text_EmphasizesHPAndSpAtk] 07517a9056
+侧重HP和特攻。$
+
+[BattleDome_Text_EmphasizesHPAndSpDef] f9fbe005b9
+侧重HP和特防。$
+
+[BattleDome_Text_EmphasizesAtkAndDef] 8c1809f28b
+侧重攻击和防御。$
+
+[BattleDome_Text_EmphasizesAtkAndSpeed] 58dee1a8b8
+侧重攻击和速度。$
+
+[BattleDome_Text_EmphasizesAtkAndSpAtk] 97cb158c68
+侧重攻击和特攻。$
+
+[BattleDome_Text_EmphasizesAtkAndSpDef] 398f0adb53
+侧重攻击和特防。$
+
+[BattleDome_Text_EmphasizesDefAndSpeed] 6327d439fa
+侧重防御和速度。$
+
+[BattleDome_Text_EmphasizesDefAndSpAtk] a0b44f0809
+侧重防御和特攻。$
+
+[BattleDome_Text_EmphasizesDefAndSpDef] ab03a343e9
+侧重防御和特防。$
+
+[BattleDome_Text_EmphasizesSpeedAndSpAtk] 27dca75b24
+侧重速度和特攻。$
+
+[BattleDome_Text_EmphasizesSpeedAndSpDef] ce791f13e4
+侧重速度和特防。$
+
+[BattleDome_Text_EmphasizesSpAtkAndSpDef] 4d422ec6b1
+侧重特攻和特防。$
+
+[BattleDome_Text_EmphasizesHP] b3dc0d3672
+侧重HP。$
+
+[BattleDome_Text_EmphasizesAtk] ba0aeaa7cf
+侧重攻击。$
+
+[BattleDome_Text_EmphasizesDef] ab92041b23
+侧重防御。$
+
+[BattleDome_Text_EmphasizesSpeed] bcbe137d65
+侧重速度。$
+
+[BattleDome_Text_EmphasizesSpAtk] fa8c61b940
+侧重特攻。$
+
+[BattleDome_Text_EmphasizesSpDef] f0f060b24c
+侧重特防。$
+
+[BattleDome_Text_NeglectsHPAndAtk] 6bed0ca16e
+忽视HP和攻击。$
+
+[BattleDome_Text_NeglectsHPAndDef] 7601024873
+忽视HP和防御。$
+
+[BattleDome_Text_NeglectsHPAndSpeed] 33a95b6f69
+忽视HP和速度。$
+
+[BattleDome_Text_NeglectsHPAndSpAtk] 225fe70869
+忽视HP和特攻。$
+
+[BattleDome_Text_NeglectsHPAndSpDef] 0bea551a4a
+忽视HP和特防。$
+
+[BattleDome_Text_NeglectsAtkAndDef] b6b576f6bb
+忽视攻击和防御。$
+
+[BattleDome_Text_NeglectsAtkAndSpeed] 136831226d
+忽视攻击和速度。$
+
+[BattleDome_Text_NeglectsAtkAndSpAtk] 613ef5e581
+忽视攻击和特攻。$
+
+[BattleDome_Text_NeglectsAtkAndSpDef] 29c29e5108
+忽视攻击和特防。$
+
+[BattleDome_Text_NeglectsDefAndSpeed] ee6767e36a
+忽视防御和速度。$
+
+[BattleDome_Text_NeglectsDefAndSpAtk] 24506848e5
+忽视防御和特攻。$
+
+[BattleDome_Text_NeglectsDefAndSpDef] 776c2bd0ec
+忽视防御和特防。$
+
+[BattleDome_Text_NeglectsSpeedAndSpAtk] c012bf2042
+忽视速度和特攻。$
+
+[BattleDome_Text_NeglectsSpeedAndSpDef] a0bd83fe6d
+忽视速度和特防。$
+
+[BattleDome_Text_NeglectsSpAtkAndSpDef] e30cea1d32
+忽视特攻和特防。$
+
+[BattleDome_Text_NeglectsHP] 3ee83bdc09
+忽视HP。$
+
+[BattleDome_Text_NeglectsAtk] 2a65b91477
+忽视攻击。$
+
+[BattleDome_Text_NeglectsDef] 1070e8b2f8
+忽视防御。$
+
+[BattleDome_Text_NeglectsSpeed] f41819106a
+忽视速度。$
+
+[BattleDome_Text_NeglectsSpAtk] 87c7be5d47
+忽视特攻。$
+
+[BattleDome_Text_NeglectsSpDef] a585203fcb
+忽视特防。$
+
+[BattleDome_Text_RaisesMonsWellBalanced] 18316b1265
+均衡地培养宝可梦。$
+
+[BattleDome_Text_LetTheBattleBegin] 7062a1c1ce
+对战开始！$
+
+[BattleDome_Text_TrainerWonUsingMove] 143ac2a4e6
+{STR_VAR_1}用{STR_VAR_2}赢了！$
+
+[BattleDome_Text_TrainerBecameChamp] 154b6a3cd5
+{STR_VAR_1}成为了冠军！$
+
+[BattleDome_Text_TrainerWonByDefault] efe61d8a88
+{STR_VAR_1}因对手弃权获胜！$
+
+[BattleDome_Text_TrainerWonOutrightByDefault] 1eeb2d30d4
+{STR_VAR_1}因对手弃权直接获胜！$
+
+[BattleDome_Text_TrainerWonNoMoves] 68fd5e8ce2
+{STR_VAR_1}没用招式就赢了！$
+
+[BattleDome_Text_TrainerWonOutrightNoMoves] c8ed16da22
+{STR_VAR_1}没用招式直接获胜！$
+
+[BattleDome_Text_Round1Match1] 915ccc4ace
+第1轮 第1场$
+
+[BattleDome_Text_Round1Match2] 58f92f2dc6
+第1轮 第2场$
+
+[BattleDome_Text_Round1Match3] e68cff084b
+第1轮 第3场$
+
+[BattleDome_Text_Round1Match4] ea9a76accc
+第1轮 第4场$
+
+[BattleDome_Text_Round1Match5] 1ef4ed3792
+第1轮 第5场$
+
+[BattleDome_Text_Round1Match6] 20f2362703
+第1轮 第6场$
+
+[BattleDome_Text_Round1Match7] cbd68aa6ea
+第1轮 第7场$
+
+[BattleDome_Text_Round1Match8] c3fd80192a
+第1轮 第8场$
+
+[BattleDome_Text_Round2Match1] be91c6b31d
+第2轮 第1场$
+
+[BattleDome_Text_Round2Match2] cf2b325cc3
+第2轮 第2场$
+
+[BattleDome_Text_Round2Match3] 478db86a7f
+第2轮 第3场$
+
+[BattleDome_Text_Round2Match4] 48b9e0a74c
+第2轮 第4场$
+
+[BattleDome_Text_SemifinalMatch1] f12e28f754
+半决赛 第1场$
+
+[BattleDome_Text_SemifinalMatch2] 3cd53c7c4d
+半决赛 第2场$
+
+[BattleDome_Text_FinalMatch] e014ae69ca
+决赛$

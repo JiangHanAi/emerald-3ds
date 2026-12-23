@@ -1,0 +1,44 @@
+[RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor] 62995cc1dc
+我是得文公司的\n社长兹伏奇。\p我刚听说了你的事！\p你不只救了我们员工一次，\n而是两次！\p我想拜托你这么了不起的人\n一件事。\p我听说你要把一个包裹\n送到凯那市的造船厂。\p那么，路上能不能\n顺便去一趟武斗镇？\p我希望你把一封信\n交给武斗镇的大吾。$
+
+[RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis] 5e7db99fe2
+兹伏奇：你要知道，\n我是个很了不起的社长。\p所以我绝不会白白\n让人帮忙。\p因此，这个我想给你！$
+
+[RustboroCity_DevonCorp_3F_Text_ReceivedPokenav] 489777a70a
+{PLAYER}得到了领航员。$
+
+[RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp] f3a8017845
+兹伏奇：那个装置……\p是宝可梦导航器，\n简称领航员。\p对冒险中的训练家来说，\n它是必不可少的工具。\p里面有丰缘地区的地图。\p你可以轻松查看\n武斗镇和凯那市的位置！\p对了，我听说有一伙\n邪恶的罪犯——\l好像叫熔岩队和水舰队——\l在各地闹事。\p出发前，你最好\n先休息一下。$
+
+[RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare] f3e5cdd8f6
+兹伏奇：那么，{PLAYER}{KUN}，\n路上小心！$
+
+[RustboroCity_DevonCorp_3F_Text_CountingOnYou] 54cff0fc14
+兹伏奇：那就拜托你了！$
+
+[RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter] cf3c8f3078
+兹伏奇：你把我的信送到了？\n太感谢了！\p这是我的一点谢意。\n应该对你这训练家有用。$
+
+[RustboroCity_DevonCorp_3F_Text_ExplainExpShare] 5c63f502d9
+兹伏奇：持有学习装置的宝可梦\n会分到战斗中的\l一部分经验值。\p就算没有实际参战，\n它也能得到经验值。\p可以说，学习装置\n对培养弱小的宝可梦很有用。$
+
+[RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends] d9d3955736
+兹伏奇：我从小\n就埋头工作。\p所以，我对流行之类的东西\n并不了解。\p不过，年轻人是不是都想成为\n宝可梦联盟的训练家呢？$
+
+[RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere] 119824ef3e
+这是得文公司的三楼。\p社长的办公室\n就在这一层。\p对了，真是太感谢你了。\p嗯……顺便说一下，\n你帮我们找回来的那个包裹……\p能不能拜托你送到\n凯那市的造船厂去？\p要是那些强盗又来抢\n可就糟了。\p呃……嘿嘿，那么，\n能拜托你吗？\p哦，对了。\n请你在这里等一下。$
+
+[RustboroCity_DevonCorp_3F_Text_WordWithPresidentComeWithMe] 98133e20a8
+我们社长想和你谈谈。\p请跟我来。$
+
+[RustboroCity_DevonCorp_3F_Text_PleaseGoAhead] 33b5f73ed7
+请进。$
+
+[RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard] 06d65b9734
+如果你去凯那市的造船厂，\n就去见见库斯诺吉馆长吧。$
+
+[RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular] 8b1f47c38f
+得文的新产品重复球和计时球\n在训练家中大受欢迎。$
+
+[RustboroCity_DevonCorp_3F_Text_RareRocksDisplay] 7fdf37bbaa
+这是社长收集的\n稀有岩石和石头的收藏。$

@@ -1,0 +1,128 @@
+[BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth] 48de2b6c7d
+欢迎……\n你必须为你的好运受到称赞……\p你的宝可梦将\n恢复全部体力……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge] f744d58a07
+我建议你享受接下来的\n对战选择挑战……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon] 4a3e452e24
+啊，你是个幸运儿。\n我现在心情还不错。\p我将让你的其中一只宝可梦\n恢复全部体力。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell] 6e8a25b800
+祝你好运。\n再会。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons] a036be3d74
+打扰一下……\p要不要来一场对战？\n如果你赢了，我就恢复你的宝可梦。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe] 3f0b65a474
+很好……\n那么，开始吧？$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou] 25c17e0fd8
+我明白了……\n你真没风度……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised] b911281d75
+精彩……\p如约，我将让你的宝可梦\n恢复全部体力。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2] 6e8a25b800
+祝你好运。\n再会。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_WatchOut] 10b3aea727
+哎呀！\p小心！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop] 1cb67d4e14
+喂，喂！\n奇鲁莉安，住手！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop] 61ed3d111a
+喂，喂！\n彷徨夜灵，住手！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic] 8b6f7d37a8
+奇鲁莉安使用了剧毒！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis] 4ebdf652e4
+奇鲁莉安使用了催眠术！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave] 6918d9ff9f
+奇鲁莉安使用了电磁波！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp] 3711d68ae8
+奇鲁莉安使用了鬼火！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp] 88a26af59e
+彷徨夜灵使用了鬼火！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam] 42d48a1d7b
+彷徨夜灵使用了冰冻光束！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough] 1e53eeed4d
+喂！\n够了！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia] 5741e4c17b
+我必须向你道歉……\p我的奇鲁莉安是胆小\n的性格……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops] be4087426d
+我必须向你道歉……\p我的彷徨夜灵是胆小\n的性格……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled] 9118e2e43e
+如果被其他人吓到，它会\n不由分说地发动攻击……\p你和你的宝可梦没事吧？$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine] 1bb82673c0
+我为刚才发生的事道歉……\n希望你的宝可梦没事。$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_Silence] e4bddd8be9
+………………\n………………$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer] 2fc4c617f6
+欢迎……\p在这里，我们要让你和一位\n有些强的训练家对战……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth] 9bceeef4a2
+太棒了……\p为纪念你的胜利，你的宝可梦\n将恢复全部体力……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2] f744d58a07
+我建议你享受接下来的\n对战选择挑战……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen] 8a88432956
+我是露西……\n我是这里的法律……\l因为我是管道女王……\p你早就知道，但要想前进，\n你必须击败我……\p……我不喜欢闲聊。\n快点。来吧……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck] d6fd85019f
+你的运气……\n希望你没在这里用完……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass] 388798d093
+露西：………………\n让我看看你的开拓区通行证……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol] ca11d488f6
+运气象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear] d3184adc8b
+……就这些……\n快消失吧……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain] d45b8f8926
+露西：……又是你……\p………………\p……我踏过花朵、顶着风暴\n才走到今天……\p我可不想一直\n输给同一个对手……\p………………\n好吧……我来……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn] b3aea0b29d
+来吧！\n上啊！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass] 05b2fbed7b
+露西：………………\p……开拓区通行证……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine] 513feb02c2
+运气象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_IWontForget] 8fb4610b4f
+……你，我不会忘记……\n永远……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal] ab881801bb
+欢迎你……\p嘻嘻……\n你似乎没什么运气……\p要是你没选这个房间，\n你的宝可梦本可以被治好的……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne] 50633f94a9
+欢迎你……\p既然你选了这个房间，我就让\n一只宝可梦恢复全部体力……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo] 21e4b77b93
+欢迎你……\p既然你选了这个房间，我就让\n两只宝可梦恢复全部体力……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons] 42c06394f8
+欢迎你……\p嘻嘻……\n你该感谢你的幸运星……\p既然你选了这个房间，\n你的所有宝可梦都会恢复……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster] 7b1f88d986
+我去把我们的主人请来……$
+
+[BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons] dcbd238cdf
+啊，你是个幸运儿！\n我现在心情很好。\p我将让两只宝可梦\n恢复全部体力！$

@@ -1,0 +1,5 @@
+[sText_CategoryPrefix] da39a3ee5e width=45
+
+
+[sText_CategorySuffix] d97c0c4cf0
+宝可梦

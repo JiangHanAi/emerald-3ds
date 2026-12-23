@@ -1,0 +1,20 @@
+[VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves] 5c101d6b95
+如果宝可梦讨厌某个招式，\n它会不愿意使用。\p不管那个招式有多强，\n都一样。\p比如，性格温和的宝可梦\n大概不会喜欢伤害\l对手。\p如果它似乎无法发挥实力，\n那大概是因为它在违心地\l使用讨厌的招式。$
+
+[VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry] 92299aa3d0
+我姐姐平时很温和。\n可她一生气，\l就真的、真的非常可怕！\p我敢说温和的宝可梦\n生起气来也会很可怕！$
+
+[VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep] ba11ffbfea
+我对我的宝可梦的感情……\n这份吸引力很深……\p哦，嗨，你什么都没看到吧？\n嗯，没关系。\p这个招式学习器给你的宝可梦\n怎么样？$
+
+[VerdanturfTown_BattleTentLobby_Text_AttractionMutual] 3d2172ac5d
+我对我的宝可梦的感情……\n我相信这份吸引力是相互的！\p它们完全按我希望的\n方式去战斗！$
+
+[VerdanturfTown_BattleTentLobby_Text_TaughtWhatKindsOfMoves] 4efc7c09a7
+你教了你的宝可梦\n哪些招式？\p我觉得如果它们懂得\n回复或保护自己，\l你会更有优势。$
+
+[VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers] 29261617c7
+斯科特：嘿，{PLAYER}{KUN}！\n我猜会在这里见到你。\p对战帐篷是能遇到\n强硬训练家的地方。\p规则是什么、对战怎么打，\n都不重要。\p{PLAYER}{KUN}，我期待你\n尽力而为！$
+
+[VerdanturfTown_BattleTentLobby_Text_ScottVisitRegularly] f4411ad4b7
+斯科特：我经常来这里，\n希望看到强硬训练家在\l各种情境下的表现。$

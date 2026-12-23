@@ -1,0 +1,11 @@
+[Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother] a2c6d5c480
+我哥哥是化石狂……\n他是个喜欢化石的好人……\p他也喜欢挖洞……\n这个洞是他一个人挖的……\p这个给你，这样你就能像我哥哥\n一样挖洞了……$
+
+[Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance] 1bab42f557
+如果你让宝可梦在洞窟里使用挖洞，\n你会被送回入口……$
+
+[Route114_FossilManiacsHouse_Text_RocksFillDisplayCase] 2e1c611d3c
+展示柜里摆满了\n形状奇特的岩石……$
+
+[Route114_FossilManiacsHouse_Text_CrammedWithBooks] 352f4db13a
+地层的构成……\n雨水如何塑造大地……\l石头、土壤与岩石……\p书塞得满满的。$

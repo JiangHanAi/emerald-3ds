@@ -1,0 +1,95 @@
+[BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena] 66cd978c25
+训练家们展现斗志之处！\p欢迎来到对战竞技场！\p我是定点击倒锦标赛的向导！$
+
+[BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge] 5f70035f42
+那么，你想挑战\n对战竞技场吗？$
+
+[BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge] 2fc893949e
+我们期待你在\n其他时候的挑战！$
+
+[BattleFrontier_BattleArenaLobby_Text_ExplainChallenge] dd160b1d3f
+在对战竞技场，我们举办\n定点击倒锦标赛。\p所有参赛者都带一支\n三只宝可梦的队伍。\p这三只宝可梦必须按出场\n顺序排好。\p对战中，宝可梦会按预设顺序\n一只一只出场。\p一只宝可梦一旦出场，就必须\n留在场上直到分出胜负。\p如果三回合后仍未分出胜负，\n就交由判定。\p如果你想中断挑战，\n请保存游戏。\p如果没有保存，你就无法\n继续你的挑战。\p如果你能连续击败七位训练家\n达成壮举，\l我们将赠予你对战点数。$
+
+[BattleFrontier_BattleArenaLobby_Text_OkayToSave] 1aaaa2af9a
+在带你去对战竞技场之前，\n你必须保存。可以吗？$
+
+[BattleFrontier_BattleArenaLobby_Text_WhichLevelMode] aa1652f7b8
+对战竞技场提供两种挑战级别，\n50级和自由级别。\l你选哪一个？$
+
+[BattleFrontier_BattleArenaLobby_Text_SelectThreeMons] 4944b81f5b
+很好，现在请选择你的\n三只宝可梦。$
+
+[BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen] a05a7eb110
+我亲爱的挑战者！\p你没有参赛所需的\n三只宝可梦。\p要符合资格，你必须带来三只\n不同种类的宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p当你做好准备后，\n请务必回来。$
+
+[BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50] e8a9c2c3eb
+我亲爱的挑战者！\p你没有参赛所需的\n三只宝可梦。\p要符合资格，你必须带来三只\n不同种类的宝可梦。\p这三只不同的宝可梦\n都必须在50级以下。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p当你做好准备后，\n请务必回来。$
+
+[BattleFrontier_BattleArenaLobby_Text_GuideYouToArena] e28f166275
+我现在带你前往\n对战竞技场。$
+
+[BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown] 26dc4307a0
+我亲爱的挑战者！\p你关闭游戏前\n没有保存吧？\p很遗憾，这导致你\n被取消了挑战资格。\p当然，你可以重新开始\n一次新的挑战。$
+
+[BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins] 0e5a7509c3
+我们恭喜你连续击败\n七位训练家的辉煌战绩！$
+
+[BattleFrontier_BattleArenaLobby_Text_RecordAchievement] 3c7e533b6c
+你的成就将被记录下来。\n请稍候，我正在保存游戏。$
+
+[BattleFrontier_BattleArenaLobby_Text_PresentYouWithPrize] 25eeb106f1
+为纪念你的七连胜，\n我们赠予你这份奖品。$
+
+[BattleFrontier_BattleArenaLobby_Text_ReceivedPrize] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[BattleFrontier_BattleArenaLobby_Text_BagFullReturnForPrize] 9c713cca83
+哦？\n你的背包似乎满了。\p请腾出空间，\n再来领取你的奖品。$
+
+[BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave] 3d7057aeb6
+非常感谢你的参与！\p请稍候，我正在保存游戏。$
+
+[BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2] 2fc893949e
+我们期待你在\n其他时候的挑战！$
+
+[BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame] b9dbf18fe1
+我们一直期待\n你的到来。\p在带你去对战竞技场之前，\n我必须保存游戏。\l请稍等。$
+
+[BattleFrontier_BattleArenaLobby_Text_RecordLastMatch] 49b43b00d4
+要把你最近一场对战竞技场的\n比赛记录到开拓区通行证上吗？$
+
+[BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack] c06514d52f
+我因为裁判的判定输了……\p我觉得只用防守招式、\n完全不攻击不是好主意……$
+
+[BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked] 9e48418ca3
+我在判定中赢了！\p持续命中对手的\n宝可梦起了作用！$
+
+[BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw] dede4776eb
+我们的比赛被判为平局。\p时间用尽时，我的宝可梦\n和对手的宝可梦\l剩余HP差不多。$
+
+[BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant] 630dc2669e
+在对战竞技场，宝可梦的\n出场顺序非常重要。\p比如，如果你的第一只宝可梦\n有什么属性上的弱点，\l那就试着让第二只宝可梦\l学会对第一只效果绝佳的招式。\p我觉得这是组建有效队伍的\n好办法。$
+
+[BattleFrontier_BattleArenaLobby_Text_RulesAreListed] 24acd37071
+这里列出了定点击倒锦标赛的规则。$
+
+[BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules] 24d4d1e069
+定点击倒锦标赛有不同于\n普通对战的特殊规则。\p首先，一场对战只有\n三个回合。\p如果三回合后仍未决定结果，\n就交由判定。\p裁判会根据宝可梦的表现\n来选择获胜者。\p另外，在分出胜负之前，\n宝可梦不能替换下场。$
+
+[BattleFrontier_BattleArenaLobby_Text_ExplainMindRules] 24b243ecef
+第一项判定因素是“心”。\n这一项评估对战者的\l进攻性。\p判定依据是训练家下令使用\n攻击招式的频繁程度。$
+
+[BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules] 59fcbc7621
+第二项判定因素是“技”。\n这一项评估宝可梦招式的\l使用效率。\p如果招式成功生效，\n技的评分就会上升。\p如果招式失败，\n技的评分就会下降。\p如果是攻击招式，当招式\n“效果绝佳”时技的评分上升，\l“效果不佳”时则下降。\p像守住和看穿这样的招式\n不会提高技的评分。\p如果对手使用了守住或看穿，\n而你的宝可梦招式未能命中，\l它的技评分\l也不会下降。$
+
+[BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules] dcae0e4939
+第三项判定因素是“体”。\n这一项依据对战结束时\l剩余的HP。\p评分会考虑宝可梦在对战开始\n时的HP，以及结束时\l剩余的HP。$
+
+[BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon] 6e6ae94422
+从竞技场大亨手中夺得的胜利，\n以及横扫七位训练家！\p我们恭喜你完成了\n最精彩的挑战！$
+
+[BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints] b2c554f52f
+我亲爱的挑战者，为表彰你\n不屈不挠的斗志，请\l收下这些对战点数。$

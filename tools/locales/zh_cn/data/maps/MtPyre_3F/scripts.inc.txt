@@ -1,0 +1,38 @@
+[MtPyre_3F_Text_WilliamIntro] d52485608b
+这座山浓郁的气息\n提升了我的超能力！\p像你这样的小孩……\n还想赢？$
+
+[MtPyre_3F_Text_WilliamDefeat] 9811984b2b
+我沉浸在自怜里……$
+
+[MtPyre_3F_Text_WilliamPostBattle] 4853f3e3bc
+我的超能力肯定增长了\n好几倍，可是……$
+
+[MtPyre_3F_Text_KaylaIntro] c13f0978ae
+啊哈哈哈！\p这里不是小孩该来的地方，\n尤其是你！$
+
+[MtPyre_3F_Text_KaylaDefeat] 1a9f1333e9
+我输得真干脆……$
+
+[MtPyre_3F_Text_KaylaPostBattle] 7c177d7025
+这说明我的修行\n还远远不够……\p我还得继续向着顶峰努力……\p加油，我！$
+
+[MtPyre_3F_Text_GabrielleIntro] c11ba74c73
+你为什么来这里？$
+
+[MtPyre_3F_Text_GabrielleDefeat] 43360fd20d
+那太精彩了！\n你是位很特别的训练家。$
+
+[MtPyre_3F_Text_GabriellePostBattle] e514bfe9f4
+已经不在这个世界的宝可梦。\n现在陪在你身边的宝可梦。\p还有你将来会遇见的\n宝可梦……\p它们都该被同样珍视。\n请你记住这一点。$
+
+[MtPyre_3F_Text_GabrielleRegister] 3539b2818d
+等你的宝可梦再长大些，\n我还想看看它们……\p请把领航员借我一下。$
+
+[MtPyre_3F_Text_GabrielleRematchIntro] 0bb9f262c5
+哦，是你……\p你是来让我看看\n长大了的宝可梦吗？$
+
+[MtPyre_3F_Text_GabrielleRematchDefeat] 43f765f658
+真了不起！\n你是个特别的人。$
+
+[MtPyre_3F_Text_GabriellePostRematch] 3d11744b95
+已经不在这个世界的宝可梦。\n现在陪在你身边的宝可梦。\p还有你将来会遇见的\n宝可梦……\p它们都该被同样珍视。\n看来你已经记住了这一点。$

@@ -1,0 +1,14 @@
+[MossdeepCity_House4_Text_BrotherLikesToFindBases] 8bd84a0aa0
+我弟弟说他喜欢去\n找别人的秘密基地。$
+
+[MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle] 652dfbd10e
+我弟弟说他喜欢去参观\n别人的秘密基地，\l还和人进行宝可梦对战。$
+
+[MossdeepCity_House4_Text_YouMadeSecretBaseNearX] 1e7bc917d9
+在{STR_VAR_1}附近建了\n秘密基地的是你吗？$
+
+[MossdeepCity_House4_Text_MakeSecretBase] 3b04a5df49
+你应该在某个地方建个\n秘密基地。我会去找的！$
+
+[MossdeepCity_House4_Text_Skitty] 6eb0a20ef1
+向尾喵：咪呀？$

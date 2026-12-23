@@ -1,0 +1,47 @@
+[SSTidalCorridor_Text_ScottBattleFrontierInvite] 950b5aa832
+斯科特：嗨，嗨！\n{PLAYER}{KUN}，{PLAYER}{KUN}！\p我有点事要下船了，\n但能见到你真是太好了！\p恭喜你，联盟冠军！\p有个地方，我想邀请\n像你这样的人去。\p那就是……\n对战开拓区！\p那地方是什么样的？\n你去了就明白！\p我已经和船长谈过了。\p下次你坐渡轮的时候，\n就能航行到\l对战开拓区了。\p好，{PLAYER}{KUN}，我在对战开拓区\n等你！$
+
+[SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage] 6ea1cdf70d
+这艘渡轮是为了穿越湍急的\n水流而建造的。\p希望您旅途愉快。\n请随意在船上走动。$
+
+[SSTidal_Text_HopeYouEnjoyVoyage] 1574fb17c0
+希望您旅途愉快。$
+
+[SSTidal_Text_MadeLandInSlateport] 9ebdd190f4
+我们已在凯那市靠岸。\n感谢您乘坐本次渡轮。$
+
+[SSTidal_Text_MadeLandInLilycove] c6e7cafc3d
+我们已在水静市靠岸。\n感谢您乘坐本次渡轮。$
+
+[SSTidalCorridor_Text_CanRestInCabin2] dadf7fdbc5
+我看还要过一阵子\n才会靠岸。\p想休息的话，可以在船舱里休息。\n您的船舱是2号。\p里面的床又软又舒服。\n我可以保证有多舒服！$
+
+[SSTidalCorridor_Text_WeveArrived] a46a78a865
+我们到了！$
+
+[SSTidalCorridor_Text_VisitOtherCabins] fdd46839e5
+去看看别的船舱吧。\n坐船坐腻了的训练家\l肯定都手痒想对战了。$
+
+[SSTidalCorridor_Text_EnjoyYourCruise] 126f6842de
+祝您旅途愉快！$
+
+[SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole] f3eb62386c
+舷窗外，海平线\n一直延伸到远方。$
+
+[SSTidalCorridor_Text_BrineyWelcomeAboard] fdccca57de
+布里尼先生：欢迎登船，{PLAYER}{KUN}！\p他们让我当潮汐号的\n名誉船长！\p现在你可以叫我布里尼船长！\p你知道吗，我以前退休过一次，\n可看到这艘雄伟的船……\p我只能说，它唤醒了我\n沉睡的水手之魂！$
+
+[SSTidalCorridor_Text_Peeko] 7444de52ef
+小鸭嘴：皮哟皮哟哟……$
+
+[SSTidalCorridor_Text_Cabin1] d956781017
+1号船舱$
+
+[SSTidalCorridor_Text_Cabin2] e5a623381c
+2号船舱$
+
+[SSTidalCorridor_Text_Cabin3] eb2c034955
+3号船舱$
+
+[SSTidalCorridor_Text_Cabin4] daca6094ac
+4号船舱$

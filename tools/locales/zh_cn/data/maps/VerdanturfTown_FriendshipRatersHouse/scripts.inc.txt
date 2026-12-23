@@ -1,0 +1,26 @@
+[VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou] bd66050bfa
+让我看看你的宝可梦。\n我来看看它有多喜欢你。\p哦。\n你的宝可梦……$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou] 963bee7989
+它非常爱你。\n它不可能更爱你了。\l连我看着都觉得高兴。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy] f4c6447bb8
+它似乎非常幸福。\n它显然非常喜欢你。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot] cc7563d8bb
+它相当喜欢你。\n它似乎想被多宠一点。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou] 1596d54460
+它开始习惯你了。\n它似乎相信你。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou] 1134c4310c
+它还没怎么习惯你。\n既不爱也不讨厌你。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_VeryWary] b19e823680
+它非常警惕。\n它眼中有可怕的凶性。\l它一点都不喜欢你。$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou] a08f803477
+这话有点难说出口……\p你的宝可梦就是讨厌你。\n你不觉得不自在吗？$
+
+[VerdanturfTown_FriendshipRatersHouse_Text_Pikachu] 4e81dc0826
+皮卡丘：皮卡皮卡！$

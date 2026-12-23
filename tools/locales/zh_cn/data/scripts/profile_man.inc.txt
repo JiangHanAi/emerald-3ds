@@ -1,0 +1,35 @@
+[ProfileMan_Text_CollectTrainerProfiles] 9aeb25d171
+你好，训练家！\n你的笑容真不错。\p我有个爱好——收集宝可梦\n训练家的个人简介。$
+
+[ProfileMan_Text_MayISeeYourProfile] 1e81673f57
+那么，怎么样？\n能让我看看你的简介吗？$
+
+[ProfileMan_Text_EasyChatExplanation] ae0a2f66ca
+你的个人简介由四个词或短语\n组合而成。\p来，我举个例子，用四段文字\n组成的简介。\p你可以把那四段文字随意换成\n其他文字，做出自己的\l个人简介。\p可以使用的文字有很多。\p它们按宝可梦、生活方式、爱好\n等分组排列，方便查找。\p所以，首先选一个文字分组，\n就会显示选项列表。\p然后，挑出你想要的那一项。\p其余的文字也这样选，\n你就有了自己的个人简介。$
+
+[ProfileMan_Text_LetsSeeItThen] c96ad96777
+好！谢谢你！\n那我们来看看吧。$
+
+[ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile] a191eca403
+哦，不，真的吗？\p我想你这样的人一定会有\n很棒的简介……$
+
+[ProfileMan_Text_NotIntoItRightNow] e81f7e30db
+哦？你现在不想弄？\n嗯，我随时都行！$
+
+[ProfileMan_Text_YouHaveWonderfulSmile] 3072463cb8
+你好，训练家！\n你的笑容真不错。$
+
+[ProfileMan_Text_MayISeeYourNewProfile] cb2faea2c3
+能让我看看你的新简介吗？$
+
+[ProfileMan_Text_EvenBetterThanLastProfile] e192fa08eb
+好！谢谢你！\p希望它比你之前给我看的\n简介更好。$
+
+[ProfileMan_Text_LikeProfileWayItIs] 22e6713c9b
+哦，你更喜欢现在的简介。\p我不怪你——现在的简介\n确实很棒。$
+
+[ProfileMan_Text_FantasticProfile] 741071bf8c
+太、太棒了！\p你的简介，真精彩！\n它真正说明了你是谁。\p听到这段简介的人\n都会被你吸引！\p谢谢你！$
+
+[ProfileMan_Text_YouKnowSecretSaying] 648a92161a
+哦？\n你知道那句暗语！\p那说明你现在是神秘事件\n俱乐部的成员了！$

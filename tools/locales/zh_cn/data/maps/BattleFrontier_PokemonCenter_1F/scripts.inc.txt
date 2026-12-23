@@ -1,0 +1,11 @@
+[BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon] b7d6e9bd9a
+这里曾有个人用着一只我\n从没见过的宝可梦。\p至少我在训练家学校\n从没学过它。\p不知道那种宝可梦\n能在哪里抓到。$
+
+[BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena] dec2b93a2c
+好！下一站，对战竞技场！\n我最好从电脑存储系统\l里取出合适的宝可梦。$
+
+[BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge] 2826e5e6b0
+嘻嘻……我要只用这个小宝贝\n挑战所有项目！$
+
+[BattleFrontier_PokemonCenter_1F_Text_Skitty] 2adb0c758a
+向尾喵：喵——！$

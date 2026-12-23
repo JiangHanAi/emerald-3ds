@@ -1,0 +1,35 @@
+[PetalburgCity_Text_WhereIsWally] 12b55c9386
+我们家小胜跑到哪儿去了？\p我们马上就要\n搬去秋叶镇了……$
+
+[PetalburgCity_Text_AreYouRookieTrainer] a0a4a80b64
+你好！你该不会……\n是个新人训练家吧？\p你知道宝可梦训练家\n到了新城镇会先做什么吗？\p他们会先去看看\n镇上有什么样的道馆。$
+
+[PetalburgCity_Text_ThisIsPetalburgGym] 1cc0be671a
+看，这就是橙华市的道馆。$
+
+[PetalburgCity_Text_ThisIsGymSign] f257560d37
+这是道馆的招牌。\n找道馆的时候认准它。$
+
+[PetalburgCity_Text_WaterReflection] 47023d4e94
+水面上映出了我的脸。\p那是充满希望、闪闪发光的笑容……\p又或者是与恐惧抗争的\n沉重沉默……\p你的脸上映出的是什么呢？$
+
+[PetalburgCity_Text_FullPartyExplanation] daf409c547
+假设你有6只宝可梦。\n如果再抓到一只……\p它就会通过电脑连接，\n自动送进寄存箱里。$
+
+[PetalburgCity_Text_GymSign] 672591e83d
+橙华市宝可梦道馆\n馆主：千里\l“追求力量的男人！”$
+
+[PetalburgCity_Text_CitySign] 91bf07c03f
+橙华市\n“人与自然交融的城市。”$
+
+[PetalburgCity_Text_WallyHouseSign] 0df157bc3e
+小胜的家$
+
+[PetalburgCity_Text_AreYouATrainer] 94f1b0e2a7
+打扰一下！\p我猜猜，看你的打扮，\n你是宝可梦训练家吧？$
+
+[PetalburgCity_Text_WellMaybeNot] e23d36d82b
+…………\p嗯，也许不是。\n你的衣服不怎么脏。\p你大概是个新人训练家，\n或者只是个普通的孩子吧。$
+
+[PetalburgCity_Text_ImLookingForTalentedTrainers] da04193a75
+我正在各地寻找\n有才能的训练家。\p抱歉打扰你了。$

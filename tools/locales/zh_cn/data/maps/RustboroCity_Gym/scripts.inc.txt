@@ -1,0 +1,74 @@
+[RustboroCity_Gym_Text_GymGuideAdvice] 5675436bf9
+哟，最近怎么样？\p朋友，听我说！\n你想成为冠军吗？\p我不是训练家，不过\n给你点获胜的建议倒是没问题。\p那就这么定了！我们一起\n以宝可梦冠军为目标吧！\p收集道馆徽章是\n训练家的工作，对吧？\p不过道馆馆主可不是好惹的！\p所以就需要我出场了！\n我来给你提供专业的建议！\p道馆馆主杜鹃使用的是\n岩石属性的宝可梦。\p岩石属性非常结实，\n但最怕水属性和\l草属性的招式。\p要是你打赢了道馆馆主，\n再来找我吧。\p好，加油！$
+
+[RustboroCity_Gym_Text_GymGuidePostVictory] b24584b432
+哇！真是场惊心动魄的胜利！\n一定是我加油起了作用！\p太棒了！\n看看你的训练家卡。\p你拿到的岩石徽章\n应该已经记在上面了。\p也就是说……\p你踏上了通往冠军\n阶梯的第一级！\p感觉一定很爽吧！$
+
+[RustboroCity_Gym_Text_JoshIntro] cffecc2a3f
+别小看我们道馆训练家！\n我来让你明白我们强在哪里！$
+
+[RustboroCity_Gym_Text_JoshDefeat] f2ea23ab51
+你太强了……$
+
+[RustboroCity_Gym_Text_JoshPostBattle] 5bc5bdbd84
+你还没见识过\n岩石属性真正的可怕之处！$
+
+[RustboroCity_Gym_Text_TommyIntro] 7cc13a6644
+连我都打不过，\n你根本不是杜鹃的对手！$
+
+[RustboroCity_Gym_Text_TommyDefeat] 10dbe1ed69
+哇！你挺有潜力的嘛！$
+
+[RustboroCity_Gym_Text_TommyPostBattle] 254adb93e9
+杜鹃比我强好几倍。\p你最好打起精神来！$
+
+[RustboroCity_Gym_Text_MarcIntro] 84d72cd976
+我们虽然在城镇中央，\n那又怎么样？\p我的岩石宝可梦\n需要地方大闹一场！$
+
+[RustboroCity_Gym_Text_MarcDefeat] afbacb8497
+哎呀呀！\n我们这个挑战者可真够凶的！$
+
+[RustboroCity_Gym_Text_MarcPostBattle] 569f18b026
+不得不佩服我们的馆主。\p她这么年轻就选中了岩石属性，\n真是聪明又有眼光。$
+
+[RustboroCity_Gym_Text_RoxanneIntro] 07b2e3de0c
+你好，我是卡那兹市\n宝可梦道馆的馆主杜鹃。\p我成为道馆馆主，是想把在\n宝可梦训练家学校学到的东西\l用在战斗里。\p能请你让我见识一下\n你是怎么战斗、\l用哪些宝可梦的吗？$
+
+[RustboroCity_Gym_Text_RoxanneDefeat] 316b317a1c
+这样啊……\n我输了……\p看来我要学的东西\n还有很多……\p我明白了。\p按照宝可梦联盟的规定，\n打败道馆馆主的训练家\l可以得到这个。\p请收下宝可梦联盟\n正式颁发的岩石徽章。$
+
+[RustboroCity_Gym_Text_ReceivedStoneBadge] b6b7d5b3d2
+{PLAYER}从杜鹃那里\n得到了岩石徽章。$
+
+[RustboroCity_Gym_Text_StoneBadgeInfoTakeThis] 897c936007
+岩石徽章能提升\n宝可梦的攻击力。\p还能让它们在对战之外\n使用秘传招式居合斩。\p这个也请一起收下。$
+
+[RustboroCity_Gym_Text_ExplainRockTomb] b31ce03553
+那个招式学习器，TM39，\n里面装着岩石封锁。\p它不仅能砸落岩石造成伤害，\n还能降低对手的速度。\p招式学习器可以立刻\n让宝可梦学会招式。\p记住，招式学习器只能用一次，\n用之前要想清楚。$
+
+[RustboroCity_Gym_Text_RoxannePostBattle] fdfac25ce0
+你这么强，\n应该去挑战其他道馆馆主。\p和许多训练家对战，\n你会学到很多东西。$
+
+[RustboroCity_Gym_Text_GymStatue] b774bebf06
+卡那兹市宝可梦道馆$
+
+[RustboroCity_Gym_Text_GymStatueCertified] d8b85813b2
+卡那兹市宝可梦道馆\p杜鹃认可的挑战者：\n{PLAYER}$
+
+[RustboroCity_Gym_Text_RoxanneRegisterCall] ac30ab0657
+………………\n…………滴！\p杜鹃：哦，你好，{PLAYER}？\n我是卡那兹市的杜鹃。\p我听藤树说，你正以惊人的速度\n在训练家之路上成长。\p我可不想认输。\p我保证会好好整顿道馆，\n随时欢迎你再来挑战。\p希望你能和我一样\n期待那一天的到来！\p………………\n…………咔嚓！$
+
+[RustboroCity_Gym_Text_RegisteredRoxanne] 906d329684
+把道馆馆主杜鹃\n登录到了领航员里。$
+
+[RustboroCity_Gym_Text_RoxannePreRematch] 26e1646569
+杜鹃：真高兴又见到你。\n我是这里的馆主杜鹃。\p自从上次见面，我们一定\n都经历了无数场战斗。\p我想看看我们各自\n进步了多少。来对战吧！$
+
+[RustboroCity_Gym_Text_RoxanneRematchDefeat] c0a950d074
+唔……\n我又输了……$
+
+[RustboroCity_Gym_Text_RoxannePostRematch] 7326be2576
+杜鹃：在宝可梦对战上，\n我还有太多要学的。\p正因为如此，\n我才更热爱对战！$
+
+[RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons] 4727ec0921
+杜鹃：真高兴又见到你。\n我是这里的馆主杜鹃。\p自从上次见面，我们一定\n都经历了无数场战斗。\p我想看看我们各自\n进步了多少……\p哦，不行……\n你身上只有一只宝可梦？\p请至少再带一只宝可梦\n回来吧。$

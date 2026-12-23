@@ -74,6 +74,7 @@ SOURCES += src/3ds_encounters.c
 # The part of the overworld on screen, for the map objects.
 SOURCES += src/3ds_field_view.c
 SOURCES += src/3ds_gen5_sprite_decode.c src/3ds_gen5_sprite_battle.c
+SOURCES += src/3ds_zh_text.c
 # The credited #68 battle compositor (OPTIONS > 3D > POKéMON, off until the
 # player turns it on), with the author's depth packs in assets/stereo.
 # STEREO_BATTLE=0 leaves out its modules, hooks and packs entirely.
@@ -163,17 +164,25 @@ endif
 CPPFLAGS += -DCTR_SHOW_FPS=$(SHOW_FPS)
 GAMEFLAGS += -DCTR_SHOW_FPS=$(SHOW_FPS)
 # The port's own interface: en follows the game's language, pt_br shows it in
-# Brazilian Portuguese over the English game (include/3ds_locale.h).
+# Brazilian Portuguese and zh_cn shows Simplified Chinese over the English game
+# (include/3ds_locale.h).
 PORT_LANG ?= en
 ifeq ($(PORT_LANG),pt_br)
 CTR_LANG_PT_BR := 1
+CTR_LANG_ZH_CN := 0
+else ifeq ($(PORT_LANG),zh_cn)
+CTR_LANG_PT_BR := 0
+CTR_LANG_ZH_CN := 1
+SOURCES += src/3ds_zh_ui.c
+OBJECTS += build/3ds_zh_ui.o
 else ifeq ($(PORT_LANG),en)
 CTR_LANG_PT_BR := 0
+CTR_LANG_ZH_CN := 0
 else
-$(error PORT_LANG must be en or pt_br)
+$(error PORT_LANG must be en, pt_br or zh_cn)
 endif
-CPPFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR)
-GAMEFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR)
+CPPFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR) -DCTR_LANG_ZH_CN=$(CTR_LANG_ZH_CN)
+GAMEFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR) -DCTR_LANG_ZH_CN=$(CTR_LANG_ZH_CN)
 CPPFLAGS += -DCTR_DATA_BACKEND=$(DATA_BACKEND)
 # Legacy code has existing warnings; platform code remains -Werror.
 GAMECFLAGS := $(filter-out -Werror,$(CFLAGS)) -fsigned-char -fno-strict-aliasing
@@ -346,13 +355,34 @@ stereo-prune:
 $(TARGET).3dsx release: stereo-prune
 endif
 
+# Simplified Chinese bitmap fonts (scripts/gen_zh_font.py): staged under
+# romfs/engine/fonts/ when PORT_LANG=zh_cn, outside emerald3ds.pak and abi.bin.
+ifeq ($(CTR_LANG_ZH_CN),1)
+ROMFS_ZH_FONTS := romfs/engine/fonts/chinese_normal.latfont romfs/engine/fonts/chinese_small.latfont romfs/engine/fonts/OFL.txt
+romfs/engine/fonts/chinese_normal.latfont: assets/fonts/chinese_normal.png scripts/gen_zh_font.py
+	@mkdir -p $(@D)
+	"$(PYTHON)" scripts/gen_zh_font.py --latfont-in $< --latfont-out $@
+romfs/engine/fonts/chinese_small.latfont: assets/fonts/chinese_small.png scripts/gen_zh_font.py
+	@mkdir -p $(@D)
+	"$(PYTHON)" scripts/gen_zh_font.py --latfont-in $< --latfont-out $@
+romfs/engine/fonts/OFL.txt: assets/fonts/OFL.txt
+	@mkdir -p $(@D)
+	cp $< $@
+else
+ROMFS_ZH_FONTS :=
+.PHONY: zh-fonts-prune
+zh-fonts-prune:
+	@rm -rf romfs/engine/fonts
+$(TARGET).3dsx release: zh-fonts-prune
+endif
+
 $(TARGET).3dsx: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin $(EMBED_MARKER) \
-	$(ROMFS_FOLLOWERS)
+	$(ROMFS_FOLLOWERS) $(ROMFS_ZH_FONTS)
 	$(DEVKITPRO)/tools/bin/3dsxtool $< $@ --smdh=$(TARGET).smdh --romfs=romfs
 
 # Release: the executable with engine files only. Its game data is the data
 # pack the player's builder generates.
-release: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin
+release: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin $(ROMFS_ZH_FONTS)
 	"$(PYTHON)" $(SCRIPTS)/staging.py engine --romfs romfs --out build/romfs_release
 	@mkdir -p dist
 	$(DEVKITPRO)/tools/bin/3dsxtool build/$(TARGET)_3dsx.elf dist/$(APP_FILE).3dsx \
@@ -561,14 +591,22 @@ build/pak_test.exe: tests/pak_test.c src/3ds_pak.c include/3ds_pak.h
 # Checks that ran only in CI or by hand, so a change could break one unseen
 # (the stereo runtime fixture did): synthetic data and extracted functions,
 # none needs the ROM or the build's assets.
-VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime
-.PHONY: verify-gen5-sprite verify-gen5-runtime
+VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text
+.PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text
 verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
 	./build/gen5_sprite_test$(EXESUFFIX)
 	"$(PYTHON)" -B tests/gen5_sprites_test.py --c-bin ./build/gen5_sprite_test$(EXESUFFIX)
 
 verify-gen5-runtime:
 	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/gen5_runtime_test.py
+
+verify-zh-text: build/zh_text_test$(EXESUFFIX)
+	./build/zh_text_test$(EXESUFFIX)
+	"$(PYTHON)" -B tests/zh_font_test.py --c-bin ./build/zh_text_test$(EXESUFFIX) --cc "$(HOSTCC)"
+
+build/zh_text_test$(EXESUFFIX): tests/zh_text_test.c src/3ds_zh_text.c src/3ds_zh_ui.c include/3ds_zh_text.h include/3ds_zh_font_data.h include/3ds_locale_text.h
+	@mkdir -p $(@D)
+	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/zh_text_test.c src/3ds_zh_text.c src/3ds_zh_ui.c -o $@
 
 build/gen5_sprite_test$(EXESUFFIX): tests/gen5_sprite_test.c src/3ds_gen5_sprite_decode.c src/3ds_video_decode.c include/3ds_gen5_sprite.h include/3ds_video.h
 	@mkdir -p build

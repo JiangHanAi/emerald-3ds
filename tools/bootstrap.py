@@ -9,6 +9,7 @@
     python tools/bootstrap.py --make --italian-rom smeraldo.gba    # Italian (BPEI) build
     python tools/bootstrap.py --make --japanese-rom emerald-ja.gba # Japanese (BPEJ) build
     python tools/bootstrap.py --make --port-lang pt_br   # Brazilian Portuguese over the English game
+    python tools/bootstrap.py --make --port-lang zh_cn   # Simplified Chinese over the English game
     python tools/bootstrap.py --make --german-rom smaragd.gba      # German (BPED) build
 
 1. Reads upstream.lock and fetches exactly that commit of pret/pokeemerald into
@@ -27,9 +28,11 @@
    tools/localize_japanese.py (docs/JAPANESE.md) stages the texts and graphics
    of that language from the player's clean ROM.
    Switching language back and forth resets the tree.
-6. With --port-lang pt_br: the port's own interface (bottom screen labels,
-   extras, data pack errors) in Brazilian Portuguese, and the game's texts
-   from tools/locales/pt_br (tools/localize_portuguese.py, docs/PORTUGUESE.md).
+6. With --port-lang pt_br / zh_cn: the port's own interface (bottom screen
+   labels, extras, data pack errors) in Brazilian Portuguese or Simplified
+   Chinese (PORT_LANG=), and for pt_br the game's texts from tools/locales/pt_br
+   (tools/localize_portuguese.py, docs/PORTUGUESE.md); for zh_cn, charmap_zh.txt
+   is appended to charmap.txt with the Simplified Chinese fonts.
 """
 
 from __future__ import annotations
@@ -131,6 +134,22 @@ def sync_overlay(tree: Path) -> None:
     temporary.replace(manifest)
 
 
+def stage_chinese_charmap(tree: Path) -> None:
+    """Append Simplified Chinese double-byte entries to charmap.txt using Unix LF."""
+    charmap_path = tree / "charmap.txt"
+    zh_path = tree / "3ds_port" / "assets" / "fonts" / "charmap_zh.txt"
+    base = charmap_path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    marker = "@ Simplified Chinese (Fusion Pixel)"
+    idx = base.find(marker)
+    if idx >= 0:
+        base = base[:idx]
+    zh_text = zh_path.read_text(encoding="utf-8").replace("\r\n", "\n").lstrip("\n")
+    merged = base.rstrip("\n") + "\n\n" + marker + "\n" + zh_text
+    if not merged.endswith("\n"):
+        merged += "\n"
+    charmap_path.write_bytes(merged.encode("utf-8"))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dir", type=Path, default=ROOT / "build" / "upstream")
@@ -139,17 +158,17 @@ def main() -> int:
     ap.add_argument("--french-rom", type=Path, help="stage the French data from a clean BPEF ROM")
     ap.add_argument("--italian-rom", type=Path, help="stage the Italian data from a clean BPEI ROM")
     ap.add_argument("--japanese-rom", type=Path, help="stage the Japanese data from a clean BPEJ ROM")
-    ap.add_argument("--port-lang", choices=["en", "pt_br"], default="en",
+    ap.add_argument("--port-lang", choices=["en", "pt_br", "zh_cn"], default="en",
                     help="language of the port's own interface (PORT_LANG=)")
     ap.add_argument("--german-rom", type=Path, help="stage the German data from a clean BPED ROM")
     ap.add_argument("--make", action="store_true", help="build the tools and the 3DSX afterwards")
     ap.add_argument("-j", "--jobs", type=int, default=4)
     ap.add_argument("--python", default=sys.executable, help="Python the build calls (PYTHON=)")
     args = ap.parse_args()
-    if args.port_lang == "pt_br" and (args.spanish_rom or args.french_rom or args.italian_rom
-                                      or args.german_rom or args.japanese_rom):
-        ap.error("--port-lang pt_br goes over the English game, not the Spanish, French, Italian, "
-                 "German or Japanese one")
+    if args.port_lang in ("pt_br", "zh_cn") and (args.spanish_rom or args.french_rom or args.italian_rom
+                                                  or args.german_rom or args.japanese_rom):
+        ap.error("--port-lang %s goes over the English game, not the Spanish, French, Italian, "
+                 "German or Japanese one" % args.port_lang)
 
     lock = tomllib.loads((ROOT / "upstream.lock").read_text(encoding="utf-8"))
     repo, commit = lock["pokeemerald"]["repository"], lock["pokeemerald"]["commit"]
@@ -168,6 +187,7 @@ def main() -> int:
     elif args.japanese_rom:
         locale = ("japanese", args.japanese_rom, "localize_japanese.py", "japanese.json.gz")
     portuguese = args.port_lang == "pt_br"
+    chinese = args.port_lang == "zh_cn"
     patches = sorted((ROOT / "patches" / "pokeemerald").glob("*.patch"))
     marker = tree / ".emerald3ds-patches"
     digest = patch_digest(patches)
@@ -177,12 +197,12 @@ def main() -> int:
         head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=tree, capture_output=True,
                               text=True).stdout.strip()
     stale = not marker.exists() or marker.read_text().strip() != digest
-    if args.clean or locale or portuguese or previous_locale or head != commit or stale:
+    if args.clean or locale or portuguese or chinese or previous_locale or head != commit or stale:
         if head != commit:
             fetch(tree, repo, commit)
         run(["git", "reset", "-q", "--hard", commit], cwd=tree)
         (tree / ".emerald3ds-locale").unlink(missing_ok=True)
-        if locale or portuguese or previous_locale:
+        if locale or portuguese or chinese or previous_locale:
             # Objects and staged data of the other language must not be
             # reused: rebuild every native object when the language changes.
             shutil.rmtree(tree / "3ds_port/build", ignore_errors=True)
@@ -221,6 +241,9 @@ def main() -> int:
 
     sync_overlay(tree)
     shutil.copy2(ROOT / "upstream.lock", tree / "upstream.lock")
+    if chinese:
+        stage_chinese_charmap(tree)
+        (tree / ".emerald3ds-locale").write_text("ZH-CN\n", encoding="utf-8")
     print("bootstrap: tree ready at %s" % tree)
 
     if args.make or locale:
@@ -231,6 +254,8 @@ def main() -> int:
              "--rom", locale[1].resolve()])
     if portuguese:
         run([args.python, ROOT / "tools/localize_portuguese.py", "--tree", tree])
+    if chinese:
+        run([args.python, ROOT / "tools/localize_chinese.py", "--tree", tree])
     if args.make:
         run(["make", "-C", "3ds_port", "-j%d" % args.jobs, "PYTHON=%s" % args.python,
              "PORT_LANG=%s" % args.port_lang], cwd=tree)

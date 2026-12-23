@@ -1,0 +1,8 @@
+[SootopolisCity_House4_Text_AncientTreasuresWaitingInSea] 5e6c0c9626
+听好了，我告诉你一件好事。\p这一带的海里据说有\n一处古代遗迹。\p那里说不定正有宝藏\n等着被发现。$
+
+[SootopolisCity_House4_Text_StrollUnderwaterWithPokemon] 0d329fc649
+古代的宝藏……\p如果真有就好了，不过就算没有，\n和我的宝可梦一起在水下\l漫步也会很美妙。$
+
+[SootopolisCity_House4_Text_Azumarill] 1ad1c1d471
+玛力露丽：玛露哩。$

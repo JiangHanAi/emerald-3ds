@@ -1,0 +1,56 @@
+[LavaridgeTown_Text_MayNiceBadgesTakeThis] de393536c4
+小遥：{PLAYER}{KUN}！好久不见！\p哦？我去泡温泉的时候，\n你拿到了釜炎道馆的徽章。\p你一定收集了\n不少好宝可梦……\l不，我相信你培养了不少。\p这个给你应该没问题。$
+
+[LavaridgeTown_Text_MayExplainGoGogglesChallengeDad] df8426b131
+小遥：有那副防沙护目镜，\n穿过111号道路附近的沙漠\l就没问题了。\p不过，哇，{PLAYER}{KUN}……\n你在挑战道馆……\p我猜你这么努力，\n是不想输给我吧！\p{PLAYER}{KUN}，我想我也该去\n挑战橙华道馆的你爸爸了。\p再见！$
+
+[LavaridgeTown_Text_BrendanNiceBadgesTakeThis] c3fe47a021
+祐树：{PLAYER}，嘿，好久不见。\n最近怎么样？\p嗯……\n徽章收得不错嘛。\p好吧。\n这个给你也无妨。$
+
+[LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad] 43fbff5fa0
+祐树：如果打算去111号道路\n附近的沙漠，就带上这个吧。\p那里应该有只住在沙漠里的\n宝可梦。\l你可以去找找看。\p至于我……\n我在考虑去挑战橙华市的\l道馆馆主千里。\p{PLAYER}，和你不一样，\n你爸爸看起来真的很强。\p回头见！$
+
+[LavaridgeTown_Text_HaveEggWillYouTakeIt] dd944f0ccd
+我这里有一颗蛋。\p我本想把它埋在温泉边\n的热沙里孵化。\l但这样好像还不够……\p听说最好是让它和宝可梦\n待在一起，\l带着它到处走。\p你是训练家吧？\n而且你的宝可梦看起来很有活力。\p那么，怎么样？\n愿意把这颗蛋拿去孵化吗？$
+
+[LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg] 3611faa871
+好！希望你能带着这颗蛋\n多走走！$
+
+[LavaridgeTown_Text_ReceivedTheEgg] 928f041303
+{PLAYER}得到了蛋。$
+
+[LavaridgeTown_Text_NoRoomForThisEgg] 1662305f7d
+哦？你的宝可梦太多了。\n没有位置放这颗蛋……$
+
+[LavaridgeTown_Text_AsYouWishThen] 95e07a3055
+那就随你吧……\p如果你改变主意想孵化这颗蛋，\n我就在这里。$
+
+[LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare] 32cb49bc34
+偶尔会在宝可梦寄养屋\n发现蛋。\p至少传言是这么说的。$
+
+[LavaridgeTown_Text_HotSpringsNeverRunDry] a4770d1bce
+我们想用多少热水就用多少，\n可温泉从来不会干涸。\p是不是很神奇？\p这些温泉出现在活火山附近。\n地下的水脉被岩浆加热，\l涌上来就成了温泉。$
+
+[LavaridgeTown_Text_PokemonNippedBackside] 93afdb10d8
+埋在这热沙里……\n唉……\p又暖又舒服，\n像在天堂一样……\p哎？呀啊！好痛！\p有宝可梦咬了我的屁股！$
+
+[LavaridgeTown_Text_OhYouLikeHotSprings] 298c0a60f9
+哦，你喜欢温泉，对吧？\p你这么年轻，\n真让人意外。$
+
+[LavaridgeTown_Text_BatheInHotSpringsEveryDay] f7d53eaffc
+我每天都泡温泉。\p我想成为像亚莎那样\n又美丽又强的道馆馆主。$
+
+[LavaridgeTown_Text_IfPokemonInHotSprings] 487d317a3f
+要是人们把宝可梦放进温泉，\n那可真是够奇怪的。\p说不定会变成电击浴、\n泡泡浴，甚至熔岩浴……$
+
+[LavaridgeTown_Text_HotSpringsClaims] d8381a3670
+据说这些温泉能消除神经紧张、\n缓解肌肉酸痛、\l解决恋爱烦恼，\l还能招财……$
+
+[LavaridgeTown_Text_TownSign] c843e1e9d3
+釜炎镇\p“宝可梦中心温泉\n绝佳的放松之地！”$
+
+[LavaridgeTown_Text_GymSign] 4174e6fe45
+釜炎镇宝可梦道馆\n馆主：亚莎\l“热情如火，燃烧不息！”$
+
+[LavaridgeTown_Text_HerbShopSign] c2fb611370
+宝可梦药草商店\n“苦口良药！”$

@@ -1,0 +1,8 @@
+[LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM] e776208c5f
+嗯……\p攻击招式……\n还是防守招式……\p该教宝可梦哪些招式学习器\n可不是件容易的事……$
+
+[LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs] 459de1b10e
+招式学习器的招式有好多\n不同的种类。\p我读的目录上说有\n五十种。$
+
+[LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves] 13a2aa825a
+我想收集所有不同的招式学习器，\n可一只宝可梦只能学四个招式。$

@@ -1,0 +1,32 @@
+[AbandonedShip_Rooms_1F_Text_TakingALookAround] bfa7492c5d
+这种船很少见，\n所以我四处看看。\p嗯嗯……\n好像还有别的船舱……$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaIntro] b6c799e702
+到底是什么让你来这里？\n你一定很好奇！$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaDefeat] 30e11db875
+不只是好奇，\n还很厉害……$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaPostBattle] 162eba6435
+隔壁那个人……\p他说只是来观光，\n可我看不像。$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaRegister] 493263a2d3
+你真是个很强的训练家！\n让我把你登录下来做个纪念！$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro] 3df84a9a23
+到底是什么让你又回来了？\n你一定非常好奇！$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat] 0f244293e8
+你是不是太强了点？$
+
+[AbandonedShip_Rooms_1F_Text_ThaliaPostRematch] db453c88ac
+那个人一定在搞什么名堂！\n他的样子就很可疑！$
+
+[AbandonedShip_Rooms_1F_Text_DemetriusIntro] bc9c40a636
+哇啊！\n被发现了！……嗯？$
+
+[AbandonedShip_Rooms_1F_Text_DemetriusDefeat] 281a2a10fa
+哦，你不是我妈妈。$
+
+[AbandonedShip_Rooms_1F_Text_DemetriusPostBattle] cc0a43230a
+我跟妈妈闹了别扭就跑了。\n别告诉别人我在哪儿！$

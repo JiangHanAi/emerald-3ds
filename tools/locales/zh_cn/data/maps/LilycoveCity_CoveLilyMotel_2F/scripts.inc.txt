@@ -1,0 +1,26 @@
+[LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex] eb79f068bf
+我是游戏设计师。\p哦，是吗？\n你在做宝可梦图鉴？\p要完成它很辛苦，\n但别放弃。\p如果你真的完成了，请来\n给我看看。$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis] 9f9949671e
+哇！太厉害了！\n没错，真是了不起！\p这本宝可梦图鉴已经完全填满了！\n你一定非常喜欢宝可梦！\p我太佩服了！\p让我送你点东西，\n作为你成就的纪念！$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_ImTheProgrammer] 5f1ed88a21
+我？你在跟我说话？\n我是程序员。\p不知道这里的老虎机\n是什么样。$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist] bcb750a9fd
+我是美术设计师！丰缘的宝可梦\n是不是很有意思？$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute] 9d6e83a0fc
+那些泳圈女孩，很可爱吧？\n和可爱的泳圈女孩对战……\p哇，太棒了！\p还有双胞胎！她们不可爱吗？\n和双胞胎来一场2对2对战……\p哇，好玩得受不了！$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart] 840ed4e571
+海风轻抚着我的心。\n这里感觉真棒！$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy] 63c8022cba
+你永远不知道别人会在何时何地\n向你挑战。\p所以我出门从不落下\n我的掌上游戏机。$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles] 2e13d883d7
+斯科特：………………\n…………Zzz……\p…………嗯？！\n哦，抱歉，抱歉！我在打瞌睡！\p我是来看看这个宝可梦\n华丽大赛的。\p我承认，它看起来确实\n挺有意思，不过……\p就当我是个纯粹派吧——我更喜欢\n对战和强硬的训练家。\p不过那只是我个人的喜好。\p{PLAYER}{KUN}，希望你能享受\n道馆、华丽大赛、对战帐篷\l等等这一切！$
+
+[LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy] 464768dbd3
+斯科特：我觉得要赢下华丽大赛\n确实需要策略。\p想出华丽大赛的策略，也是\n成为更好训练家的一条路。$

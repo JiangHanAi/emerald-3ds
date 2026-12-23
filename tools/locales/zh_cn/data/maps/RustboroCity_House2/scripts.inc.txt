@@ -1,0 +1,5 @@
+[RustboroCity_House2_Text_TrainerSchoolExcellent] 2dee3a4279
+训练家学校非常出色。\p如果你在那里学习，甚至\n能成为道馆馆主。$
+
+[RustboroCity_House2_Text_RoxanneKnowsALot] 91b36de0f3
+道馆馆主杜鹃对宝可梦\n真的很了解。\p她也很强！$

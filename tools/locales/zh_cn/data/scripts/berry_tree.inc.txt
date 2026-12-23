@@ -1,0 +1,56 @@
+[BerryTree_Text_ItsSoftLoamySoil] a13e9980eb
+这是松软的沃土。$
+
+[BerryTree_Text_WantToPlant] 651bdc0363
+这是松软的沃土。\n要种下一颗树果吗？$
+
+[BerryTree_Text_PlantedOneBerry] 658fbaea28
+{PLAYER}在松软的沃土里\n种下了一颗{STR_VAR_1}。$
+
+[BerryTree_Text_BerryGrowthStage1] b0cd4efc40
+这里种下了一颗{STR_VAR_1}。$
+
+[BerryTree_Text_BerryGrowthStage2] 712ecddfd6
+{STR_VAR_1}果发芽了。$
+
+[BerryTree_Text_BerryGrowthStage3] feb1514e97
+这株{STR_VAR_1}果长得更高了。$
+
+[BerryTree_Text_BerryGrowthStage4] 090c3c2bb1
+这株{STR_VAR_1}果的花正\n{STR_VAR_2}绽放着。$
+
+[BerryTree_Text_CareAdverbGreat] 840a42a108
+非常美丽地$
+
+[BerryTree_Text_CareAdverbPoor] 432af45641
+可爱地$
+
+[BerryTree_Text_CareAdverbGood] 04f2086070
+漂亮地$
+
+[BerryTree_Text_WantToPick] a0e8f088f3
+你找到了{STR_VAR_2}颗{STR_VAR_1}！\p要摘下这些\n{STR_VAR_1}吗？$
+
+[BerryTree_Text_PickedTheBerry] 3bb56eadfe
+{PLAYER}摘下了{STR_VAR_2}颗{STR_VAR_1}。$
+
+[BerryTree_Text_PutAwayBerry] d60632d474
+{PLAYER}把{STR_VAR_1}\n放进了背包的树果袋。\p土壤恢复了松软的\n状态。$
+
+[BerryTree_Text_BerryPocketFull] 74a54605e8
+背包的树果袋满了。\p无法拿走{STR_VAR_1}。$
+
+[BerryTree_Text_BerryLeftUnpicked] e0397e5e64
+{PLAYER}没有摘下\n{STR_VAR_1}。$
+
+[BerryTree_Text_WantToWater] ee30759398
+要用吼吼鲸喷壶给{STR_VAR_1}\n浇水吗？$
+
+[BerryTree_Text_WateredTheBerry] 5c8ba816e4
+{PLAYER}给{STR_VAR_1}浇了水。$
+
+[BerryTree_Text_PlantIsDelighted] 107f5b5cc2
+这株植物看起来很欢喜。$
+
+[BerryTree_Text_ExclamationPoint] 35d6e21021
+!$

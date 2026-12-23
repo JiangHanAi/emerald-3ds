@@ -1,0 +1,14 @@
+[BattleFrontier_Lounge6_Text_WouldYouLikeToTrade] aa398e8e3d
+我的宝可梦是{STR_VAR_2}。\n你认识它吗？\l它相当可爱，也挺不错的。\p这个小家伙，我可以自豪地\n拿它来交换！\p你愿意用一只{STR_VAR_1}\n换我的{STR_VAR_2}吗？$
+
+[BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt] d31950ba5e
+哦，它真可爱！\n谢谢你！\l我保证会好好待它！\p哦！希望你也好好待\n我的{STR_VAR_2}！$
+
+[BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon] ab324e5717
+哦，抱歉！\n除了{STR_VAR_1}，\l我不打算换别的东西。$
+
+[BattleFrontier_Lounge6_Text_WellThatsFineToo] 6c3aa9e2c9
+哦，你不愿意？\n嗯，那也没关系。\l请再来找我们。$
+
+[BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined] 635685f256
+嘻嘻！\n向尾喵比我原来想象的\l可爱多了。我真高兴！$

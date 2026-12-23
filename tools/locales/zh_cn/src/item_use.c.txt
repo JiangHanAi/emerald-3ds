@@ -1,0 +1,5 @@
+[gText_UseAnotherRepel] 68b7fef80f width=168
+再用一瓶{STR_VAR_1}吗？
+
+[sText_UseFieldHmNow] d98fd2fc51 width=208
+现在使用{STR_VAR_1}吗？

@@ -1,0 +1,8 @@
+[RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse] ec8af25e0d
+那坚定的神情……\n那轻捷的身手……\l还有训练有素的宝可梦……\p你显然是个熟练的训练家！\p不，等等，你不必说。\n我一眼就看出来了。\p我相信你一定能把这台\n秘传机器用在正道上。\p不用客气，也不用害羞。\n来，拿去吧！$
+
+[RustboroCity_CuttersHouse_Text_ExplainCut] e7ba0d8cee
+那台秘传机器，简称HM，\n里面装着居合斩。\p秘传招式是能让宝可梦\n在战斗外使用的招式。\p只要训练家拿到了石头徽章，\n学会居合斩的宝可梦\l就能砍断细小的树木。\p而且，和招式学习器不同，\n秘传机器可以反复使用。$
+
+[RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees] 87450fdb03
+当初扩建卡那兹市的时候，\n我爸爸出过力。\p他让宝可梦使用居合斩，\n把地上的树都清理掉了。$

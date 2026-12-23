@@ -1,0 +1,50 @@
+[Route109_SeashoreHouse_Text_SeashoreHouseIntro] f09c0855fd
+我是海滨之家的老板。\n不过你可以叫我海先生！\p我最爱看火热的\n宝可梦对战。\p让我看看你心中燃烧的热情！\p如果你能打败这里所有的训练家，\n我就奖励你。$
+
+[Route109_SeashoreHouse_Text_ShowMeSomeHotMatches] 7efde5f7bb
+给我看点火热的比赛！\p我开这家海滨之家，\n就只为了这个！$
+
+[Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles] a7783ad500
+你真是火热！\n那些对战都燃起来了！\l我太满足了！\p为了感谢你让我看到这么热的表现，\n请你收下这些。\p是半打汽水！$
+
+[Route109_SeashoreHouse_Text_BagFull] 7261e659e3
+哦，可是你的背包塞满了。\n我先替你保管这些。$
+
+[Route109_SeashoreHouse_Text_WantToBuySodaPop] 8adbad7391
+要买汽水吗？\n宝可梦都很喜欢！\p一瓶只要300元！\n来买吧！$
+
+[Route109_SeashoreHouse_Text_HereYouGo] 68d044bdb3
+给您！$
+
+[Route109_SeashoreHouse_Text_NotEnoughMoney] 9284b6eb64
+你的钱不够。$
+
+[Route109_SeashoreHouse_Text_ThatsTooBad] 15bb718574
+不要吗？\n那真可惜。$
+
+[Route109_SeashoreHouse_Text_DwayneIntro] ab98b27f80
+要在海滨之家对战的话，\n这里没有比我更火热的训练家了，伙计！$
+
+[Route109_SeashoreHouse_Text_DwayneDefeated] f9e7dc3d3b
+那真是场火热的对战！\n这样的失败我接受，伙计！$
+
+[Route109_SeashoreHouse_Text_DwaynePostBattle] dcc705ba6f
+每次到凯那市，我都喜欢\n火热的对战和冰凉的汽水！$
+
+[Route109_SeashoreHouse_Text_JohannaIntro] d140aab0f6
+无聊的对战不值得费力气。\p只有火热的对战才能\n让训练家和宝可梦变强！$
+
+[Route109_SeashoreHouse_Text_JohannaDefeated] 9bc4884eec
+太火热了！$
+
+[Route109_SeashoreHouse_Text_JohannaPostBattle] 876084c034
+呼，我渴了。\n来瓶汽水吧。$
+
+[Route109_SeashoreHouse_Text_SimonIntro] d6cbdf582f
+我要让你看看我的宝可梦\n有多厉害，你可别哭！$
+
+[Route109_SeashoreHouse_Text_SimonDefeated] 7ea16cb38d
+……我输了，但我不会哭……$
+
+[Route109_SeashoreHouse_Text_SimonPostBattle] f106560fee
+要是有只宝可梦会背着人\n在水上走的招式，\l我就不用带这个游泳圈了。$

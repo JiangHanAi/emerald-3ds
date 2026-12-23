@@ -1,0 +1,5 @@
+[OldaleTown_House2_Text_PokemonLevelUp] f0b8f2dd29
+宝可梦在对战中会慢慢\n升级、变强。$
+
+[OldaleTown_House2_Text_YoullGoFurtherWithStrongPokemon] 72b1c9ec6d
+身边的宝可梦变强了，\n你就能去\l更远的地方。$

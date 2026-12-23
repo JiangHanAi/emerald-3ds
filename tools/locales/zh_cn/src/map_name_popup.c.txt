@@ -1,0 +1,23 @@
+[sText_PyramidFloor1] f21f267f9f width=100
+金字塔第1层
+
+[sText_PyramidFloor2] 51bdb9da1c width=100
+金字塔第2层
+
+[sText_PyramidFloor3] 9ee20d9668 width=100
+金字塔第3层
+
+[sText_PyramidFloor4] 5667655936 width=100
+金字塔第4层
+
+[sText_PyramidFloor5] e3ab1afc0e width=100
+金字塔第5层
+
+[sText_PyramidFloor6] 3a22dc4862 width=100
+金字塔第6层
+
+[sText_PyramidFloor7] 6010eaa3de width=100
+金字塔第7层
+
+[sText_Pyramid] aed0972cc4 width=100
+金字塔

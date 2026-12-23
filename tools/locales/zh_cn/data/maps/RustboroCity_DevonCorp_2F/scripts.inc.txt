@@ -1,0 +1,50 @@
+[RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon] 3035ca7794
+我们正在开发\n能和宝可梦对话的装置。\p不过进展不太顺利……$
+
+[RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls] 608726446d
+我正在开发\n新种类的精灵球……\p但是没什么进展……$
+
+[RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls] 468a241792
+我们终于做出了\n新种类的精灵球！\p重复球更容易抓到\n以前抓过的宝可梦。\p计时球会让战斗拖得越久，\n越容易抓到宝可梦。\p这两个都是得文公司\n引以为傲的产品。\p请一定要试试！$
+
+[RustboroCity_DevonCorp_2F_Text_IMadePokenav] d733153d5d
+领航员是我做的！\p作为工程师，能做出\n这么了不起的东西，我很幸福！$
+
+[RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav] 0eb4351535
+哇！\n那是领航员！\p它的诞生源于社长\n想要了解宝可梦心情的愿望。\p要我把它的功能\n详细说明一下吗？\p不，不用了。\n你试试领航员就明白了。$
+
+[RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams] 2e5ace2ccf
+我正在开发一种装置，\n能把宝可梦的梦\l用影像重现出来……\p不过不太顺利。$
+
+[RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils] e7c139792c
+我一直在开发从化石中\n让宝可梦复活的装置……\p而且，成功了！$
+
+[RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife] f75799daf0
+等等！你手上的那个……\n是宝可梦的化石吗？\p要不要让那只宝可梦\n复活过来？\p我新开发的化石复活机\n可以做到。$
+
+[RustboroCity_DevonCorp_2F_Text_OhIsThatSo] 36352a1a09
+哦，是吗？\p得文的技术实力\n可是很厉害的。$
+
+[RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne] fbc9703155
+哦，真让人吃惊！\n你有两块化石？\p不巧的是，我的机器\n一次只能复活一只宝可梦。\p要选一块化石\n来复活吗？$
+
+[RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher] 6c4287532b
+太好了！\n我们马上就来做。\p{PLAYER}把{STR_VAR_1}交给了\n得文的研究员。$
+
+[RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime] 029f6e8b63
+我做的这台化石复活机\n非常了不起。\p但有一个缺点——\n它需要很长时间才能完成。\p所以……你要不要\n出去转一圈再回来？$
+
+[RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife] dea62b9ae6
+久等了！\p你的化石宝可梦\n已经复活了！\p这块化石是古代的宝可梦。\n是{STR_VAR_2}！$
+
+[RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher] b4d6b9e68c
+{PLAYER}从得文的研究员那里\n得到了{STR_VAR_2}。$
+
+[RustboroCity_DevonCorp_2F_Text_TooManyPokemon] e4ec51c246
+哎呀，你的宝可梦太多了，\n没地方放这一只。$
+
+[RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature] a4e7beb72c
+我正在为领航员开发\n新功能……\p不过不太顺利。$
+
+[RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext] 0678d59055
+那么，接下来我该\n开发点什么呢？\p我们公司允许我们把\n灵感变成现实。\p作为工程师，\n没有比这更好的环境了。$

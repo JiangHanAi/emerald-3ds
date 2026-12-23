@@ -1,0 +1,77 @@
+[SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts] 6ec8b551d6
+是的？如果你找库斯诺吉，\n那就是我。\p啊！这一定是我从得文公司\n兹伏奇先生那里订的零件。\p谢谢你！太好了！\n这样就能准备探险了。$
+
+[SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts] d4eccd2026
+嘿嘿嘿，站住！\n那些零件我们收下了！$
+
+[SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou] 211bdd8ca1
+库斯诺吉馆长：什、什么？\n你们是什么人？$
+
+[SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua] 7fe26240ce
+我们是水舰队！\p老大要那些零件！\n闭嘴，交出来！$
+
+[SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat] 68b9db38b5
+呜哇！\n我被一个小孩打败了！$
+
+[SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious] 1188aa4262
+哎呀，糟了……\n老大会大发雷霆的……$
+
+[SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis] d757a2d53f
+哼，没用的东西！\n让我来收拾他！$
+
+[SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat] 06a736fbed
+什么？！\n我也输了！$
+
+[SlateportCity_OceanicMuseum_2F_Text_MeddlingKid] 1abf2681b3
+这下怎么办？拿不到零件，\n我们就要遭殃了！\p可恶，没想到会被\n这么个多管闲事的小孩搅了！$
+
+[SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong] 46087518b6
+我来看看抢点零件怎么拖这么久，\n结果你们这些废物\l连个小孩都拦不住？$
+
+[SlateportCity_OceanicMuseum_2F_Text_ArchieWarning] 03e015637d
+我们是水舰队，\n我们热爱大海！\p而我是水舰队的首领，\n水梧桐！\p你为什么要妨碍我们？\p……不！不可能！\n你不是熔岩队的人吧？\p等等，那也不对。\n你的穿着不像。\p………………\n………………\p宝可梦、人类……一切生命\n都依赖大海。\p所以，水舰队致力于\n扩大海洋。\p你不觉得吗？我们做的\n是了不起的大事。\p唉，算了……\n你还太小，还不理解\l我们崇高的目标。\p但我警告你，别再想着\n妨碍我们的计划。\p否则你要付出\n惨重代价！\p别忘了！$
+
+[SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs] 7813d999cd
+库斯诺吉馆长：你是……\n啊，好，你是{PLAYER}{KUN}……\p总之，刚才真是紧张！\n谢谢你救了我们！\p哦，对了，我差点忘了\n你还从得文带来了零件！$
+
+[SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo] 5471c13519
+库斯诺吉馆长：哎呀！\n没时间浪费了！\p我们得马上出发\n进行海底探险。\p再次谢谢你，不过我\n得走了！\p你可以随意四处看看\n我们的设施。$
+
+[SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip] 8935d9fce1
+我在这里看到过一艘船的模型。\p让我想起武斗镇附近的\n那艘废弃船……$
+
+[SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum] 908e2d7343
+不准在博物馆里乱跑！$
+
+[SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine] ad663f9429
+哇，潜水艇好酷！\n我想坐一次！$
+
+[SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1] 074c2bae67
+标签上写着“水质样本1”。\p大海都是连在一起的，\n但不同海域的水似乎不一样。$
+
+[SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2] d70e5c124d
+标签上写着“水质样本2”。\p海水的咸度\n也因海域而异吗？$
+
+[SlateportCity_OceanicMuseum_2F_Text_PressureExperiment] 47515ac721
+一个橡胶球在胀大又缩小。\p“在海里，水本身的重量\n会产生压力。\p“在浅水里，压力不大。\p“但在极深的水里，\n压力在很小的面积上\l就能达到数万吨。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_HoennModel] bea49b0843
+“丰缘地区模型”\p这是丰缘地区的\n缩微模型。\p未白镇在这上面的\n哪里呢？$
+
+[SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay] 794a2f619d
+这是关于海水流动的展示。\p“在海底附近，水因为温度\n和盐度等差异而流动。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay] 84d714c49c
+这是关于海水流动的展示。\p“在靠近海面的地方，\n海水被风驱动成洋流。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica] db4a6f1184
+“渡轮潮汐号\p“库斯诺吉造船厂正在建造的\n船只的比例模型。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica] bab17d01a9
+“潜水探险者1号\p“高性能海底探险潜水艇\n的复制品。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica] 7344af7222
+“潜水舱\p“用于海底勘探的小型无人舱\n的复制品。”$
+
+[SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica] d3b81eb9fd
+“圣安奴号\p“环绕地球航行的豪华客轮\n的复制品。”$

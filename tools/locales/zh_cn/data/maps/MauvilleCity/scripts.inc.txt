@@ -1,0 +1,92 @@
+[MauvilleCity_Text_UncleHesTooPeppy] afae7fcbe1
+叔叔：大概是因为有了宝可梦，\n这孩子才有精神了吧……\l不过他有点太有精神了……$
+
+[MauvilleCity_Text_WallyWantToChallengeGym] 9d45a2343f
+小胜：哎呀，叔叔，求你了？\p我想挑战这个道馆，\n看看自己变强了多少。\p求你了？可以吗？$
+
+[MauvilleCity_Text_UncleYourePushingIt] 844babd5a0
+叔叔：等等，小胜。\p自从和宝可梦一起生活，\n你确实变强了不少。\p但突然就去挑战道馆，\n你不觉得太勉强了吗？$
+
+[MauvilleCity_Text_WallyWeCanBeatAnyone] 2c769a306f
+小胜：一点也不勉强。\p只要我和拉鲁拉丝联手，\n谁都能打败！$
+
+[MauvilleCity_Text_WallyWillYouBattleMe] 1fa3eb476d
+小胜：哦！你好，{PLAYER}！\p自从我们认识之后，\n我变强了很多。\p{PLAYER}，我希望你和叔叔\n都能明白这一点。\p{PLAYER}，求你了，\n能和我对战一场吗？$
+
+[MauvilleCity_Text_WallyMyUncleWontKnowImStrong] e94b121611
+小胜：哦……如果你不和我对战，\n{PLAYER}，叔叔就不会知道\l我已经变得很强了。$
+
+[MauvilleCity_Text_UncleCanYouBattleWally] a68f976c87
+叔叔：你是叫{PLAYER}{KUN}吧？\n我能替小胜拜托你\l和他对战一次吗？\p他现在这个样子，\n恐怕听不进任何道理。$
+
+[MauvilleCity_Text_WallyPleaseBattleMe] 358f7b2bdf
+小胜：{PLAYER}，求你了！\n和我对战吧。$
+
+[MauvilleCity_Text_WallyHereICome] e1a7440ee6
+小胜：{PLAYER}，谢谢你。\p好……我来了！$
+
+[MauvilleCity_Text_WallyDefeat] 8f3c2b7422
+小胜：………………\p………………\p我输了……$
+
+[MauvilleCity_Text_WallyIllGoBackToVerdanturf] dc6e937354
+小胜：叔叔……\n我回秋叶镇去了……$
+
+[MauvilleCity_Text_ThankYouNotEnoughToBattle] d1ff3540fe
+{PLAYER}，谢谢你。\n当训练家真不容易啊？\p光是有宝可梦、\n让它们去战斗是不够的。\l那并不是真正的训练家。$
+
+[MauvilleCity_Text_UncleNoNeedToBeDown] 6b8c29b9f9
+叔叔：小胜，不用这么沮丧。\p有什么能阻止你\n变得更强呢？\p来吧，我们回家。\n大家都在等着你。$
+
+[MauvilleCity_Text_UncleVisitUsSometime] 100ae876f8
+叔叔：{PLAYER}{KUN}，我刚想起来，\n你一定是那个在小胜抓到宝可梦时\l照顾他的训练家吧。\p有空来秋叶镇玩吧？\l小胜一定会很高兴的。$
+
+[MauvilleCity_Text_WallyPokenavCall] 7a7b2dffcb
+………………\n…………嘀！\p小胜：哦，你好，{PLAYER}！\p我只是想告诉你，\n我叔叔给我买了一个领航员！\p现在随时都能和你联系了，\n{PLAYER}！\p………………\n…………咔！$
+
+[MauvilleCity_Text_RegisteredWally] 12a8565ffe
+把小胜登录到了\n领航员里。$
+
+[MauvilleCity_Text_ScottYouDidntHoldBack] df0bfd0dd9
+斯科特：嘿嘿……\n我刚才看了那场对战！\p你和那个叫小胜的孩子\n是朋友吧？\p但你毫不留情，\n漂亮地打败了他。\p对！这才是真正的\n宝可梦对战！\p我就是崇拜这样的训练家！\p…………\n我会为你加油的！$
+
+[MauvilleCity_Text_WattsonNeedFavorTakeKey] 7cfa5261cf
+铁旋：哦，{PLAYER}{KUN}！\n你看起来干劲十足啊！\l这是好事，哇哈哈哈！\p好！我决定了！\n有件事要拜托你，{PLAYER}{KUN}！\p紫堇市有个地下区域，\n叫做新紫堇。\p{PLAYER}{KUN}，我希望你去那里\n把发电机停下来。\p那台发电机有点失控了，\n越来越不安全。\p来，这是进入新紫堇的钥匙。$
+
+[MauvilleCity_Text_WattsonWontBeChallenge] efdaafdc5c
+铁旋：你不用担心。\n对你来说不算什么难事。\p新紫堇的入口，\n从110号道路冲浪一小段就到。\p那就这样，我信得过你！\n哇哈哈哈！$
+
+[MauvilleCity_Text_WattsonThanksTakeTM] d11b0ced31
+铁旋：哇哈哈哈！\p我就知道，{PLAYER}{KUN}！\n我就知道没找错人！\p这是我的谢礼——\n装着十万伏特的招式学习器！\p拿去吧，这是你应得的！$
+
+[MauvilleCity_Text_WattsonYoungTakeCharge] d94ff05e9b
+铁旋：哇哈哈哈！\p看到年轻人挺身而出，\n我真是太高兴了！$
+
+[MauvilleCity_Text_NurseHurtMonBackToHealth] d4271e9406
+宝可梦对战什么的，\n确实很酷……\p但如果你的宝可梦受伤了，\n就得好好照顾它。$
+
+[MauvilleCity_Text_AllSortsOfPeopleComeThrough] dbac688f52
+这座城镇的道路南北东西\n四通八达。\p所以，各种各样的人\n都会经过这里。$
+
+[MauvilleCity_Text_RydelVeryGenerous] e4d1702ba0
+你去过力之自行车店了吗？\p店主力先生是个\n非常慷慨的人。$
+
+[MauvilleCity_Text_PokemonCanJumpYouOnBike] 51026aa4b3
+就算骑着自行车，\n野生宝可梦也可能扑上来。$
+
+[MauvilleCity_Text_CitySign] 2ce3d187a4
+紫堇市\n“明亮又欢乐的城市！”$
+
+[MauvilleCity_Text_GymSign] e47214343a
+紫堇市宝可梦道馆\n馆主：铁旋\l“快活又带电的男人！”$
+
+[MauvilleCity_Text_BikeShopSign] 7f2f5c6520
+“在砂石上飞驰，震撼你的灵魂！”\l力之自行车店$
+
+[MauvilleCity_Text_GameCornerSign] 8bda694ec3
+“大家的游乐场！”\l紫堇游戏城$
+
+[MauvilleCity_Text_ExplainTV] bd3c2f940a
+你好，你平时看电视吗？\p最近新增了好多有趣的节目。\p电视真有意思。\n我还突然在电视上看到过朋友。\p而且，有时候\n你也会神不知鬼不觉地上电视。\p我也希望什么时候能上电视。\p所以我觉得，\n有机会就该看看电视。$
+
+[MauvilleCity_Text_BeenCheckingOutTV] 17d857425f
+你好，你最近看电视了吗？$

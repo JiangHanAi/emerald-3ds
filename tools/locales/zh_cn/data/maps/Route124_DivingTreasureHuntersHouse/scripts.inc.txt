@@ -1,0 +1,32 @@
+[Route124_DivingTreasureHuntersHouse_Text_Greeting] 61e30a39b4
+我是潜水寻宝者！\p就是那个很酷的家伙，潜入深海\n收集沉睡在海底的宝藏。$
+
+[Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards] 5f23d0ee61
+说说看，你见过古代工具的\n碎片吗？$
+
+[Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards] e51399386b
+你身上没有我想要的宝贝……\p要是你看到碎片，\n比如红色碎片，一定要拿来跟我换！$
+
+[Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou] 270bf7d421
+哦，嘿！那个……\n那是碎片！我正找这个！\p哦，老兄，你一定要跟我换！\n我给你好东西！$
+
+[Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade] 5ec6fd2a6d
+你想换什么？$
+
+[Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone] 275e2627c6
+你要用你的{STR_VAR_1}换\n我的{STR_VAR_2}，是吗？$
+
+[Route124_DivingTreasureHuntersHouse_Text_ItsADeal] ec975f6a82
+成交！\n好好用它吧！$
+
+[Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse] db849c237b
+还要换别的吗？$
+
+[Route124_DivingTreasureHuntersHouse_Text_BagFull] 9b5893d284
+哎呀，你的背包满了。\n朋友，先扔掉点东西吧！$
+
+[Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind] e234045aa7
+不换？真让人失望。\n要是改变主意，再来吧。$
+
+[Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard] f56dd0a78e
+{CLEAR_TO 0x0a}需要道具{CLEAR_TO 0x7c}交换道具\n{CLEAR_TO 0x0f}红色碎片{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}火之石{CLEAR_TO 0xc8}\p{CLEAR_TO 0x0a}需要道具{CLEAR_TO 0x7c}交换道具\n{CLEAR_TO 0x06}黄色碎片{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}雷之石{CLEAR_TO 0xc8}\p{CLEAR_TO 0x0a}需要道具{CLEAR_TO 0x7c}交换道具\n{CLEAR_TO 0x0c}蓝色碎片{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x79}水之石{CLEAR_TO 0xc8}\p{CLEAR_TO 0x0a}需要道具{CLEAR_TO 0x7c}交换道具\n{CLEAR_TO 0x08}绿色碎片{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}叶之石$

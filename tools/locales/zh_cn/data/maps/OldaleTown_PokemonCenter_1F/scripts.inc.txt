@@ -1,0 +1,11 @@
+[OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC] d04da78f1a
+角落里那台电脑，\n任何宝可梦训练家都能使用。\p当然，也欢迎你\n随便使用。$
+
+[OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat] 8adf5ae2de
+宝可梦中心真是太好了！\p不管用多少次都免费，\n完全不用客气！$
+
+[OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable] 3ad801e36e
+二楼的宝可梦无线俱乐部\n是最近才建好的。\p不过听说还在\n调试当中。$
+
+[OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub] 2ce521374d
+二楼的宝可梦无线俱乐部\n是最近才建好的。\p我马上就和别人交换了宝可梦。$

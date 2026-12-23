@@ -1,0 +1,5 @@
+[Route110_SeasideCyclingRoadNorthEntrance_Text_GoAllOutOnCyclingRoad] aceafcf868
+在自行车道上，你可以尽情\n按你喜欢的速度骑车。\p骑那么快感觉很棒，\n不过别撞到别人！$
+
+[Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk] e0cb5427fa
+抱歉，你不能在自行车道上\n步行。那太危险了。\p请带着自行车再来。$

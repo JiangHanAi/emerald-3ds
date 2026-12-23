@@ -1,0 +1,8 @@
+[AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner] 104b1b91c4
+我代表库斯诺吉馆长\n调查这艘船。\p他还让我找一个探测器，\n可我一点成果都没有……$
+
+[AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner] ed1ad5838d
+哦！那是探测器！\p听着，能请你去把它\n交给库斯诺吉馆长吗？\p我想再调查这艘船\n一会儿。$
+
+[AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus] d652e29086
+这艘船叫仙人掌号。\n看起来来自更早的时代。$

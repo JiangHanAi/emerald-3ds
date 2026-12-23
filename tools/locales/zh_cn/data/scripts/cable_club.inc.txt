@@ -1,0 +1,8 @@
+[CableClub_Text_LocalLooking] 40b84bf2d4
+正在寻找附近的玩家……$
+
+[CableClub_Text_LocalOtherBuild] 136cc85bdf
+附近的玩家使用了\n不同版本的游戏。\p请在两台主机上使用\n同一版本后再联机游玩。$
+
+[CableClub_Text_LocalFailed] b78766118a
+无法开启无线连接。\n请问无线开关已打开吗？$

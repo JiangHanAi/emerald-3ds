@@ -1,0 +1,5 @@
+[SlateportCity_Mart_Text_SomeItemsOnlyAtMart] a8d92c2a6a
+市场确实有些有趣的\n商品。\p不过有些道具只能在\n宝可梦商店买到。$
+
+[SlateportCity_Mart_Text_GreatBallIsBetter] cdf0365b03
+超级球比精灵球\n更容易抓到宝可梦。\p有了这个，我应该能抓到那只\n难缠的宝可梦……$

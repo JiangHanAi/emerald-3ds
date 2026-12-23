@@ -1,0 +1,50 @@
+[BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier] 5a6d609b23
+斯科特：哎呀，你好，欢迎！\n嘿嘿……抱歉地方有点挤。\p总之，{PLAYER}{KUN}，让我正式\n欢迎你来到对战开拓区。\p这是我的梦想成真。\n我花了很多很多年，终于\l让梦想成形。$
+
+[BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal] af972dfa95
+回想起来，那真是一段\n极其漫长的旅程……\p我独自离家，踏上寻找\n强力训练家的旅程。\p没人能想象为了实现它\n付出了多少努力和时间。$
+
+[BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing] b2495e6e4d
+不过那些都已经过去了。\n没必要再纠结！\p我只希望你能在这里\n尽情享受对战。\p{PLAYER}{KUN}，我希望你收下这个，\n作为我们旅途\l交汇时光的纪念。$
+
+[BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints] cc286bc14d
+{PLAYER}获得了\n{STR_VAR_1}点对战点数。$
+
+[BattleFrontier_ScottsHouse_Text_ExplainBattlePoints] ab24887186
+斯科特：你可以在开拓区通行证上\n查看你的对战点数。\p你在对战开拓区越成功，\n收集到的对战点数\l就越多。\p你可以随意使用对战点数，\n比如拿去兑换道具。$
+
+[BattleFrontier_ScottsHouse_Text_ExpectingGreatThings] 0a0b32c7bf
+我期待你有出色的表现！$
+
+[BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers] 055656e20f
+斯科特：每个训练家都是独立的个体。\n他们各有自己的生活。\p但在对战时，\n他们是谁都无关紧要。\p他们全都一样！\p我喜欢对战的纯粹，\n在那里人人平等。\p这就是为什么我到处寻找\n认真对待对战的训练家，\l并邀请他们来。$
+
+[BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain] 172f95dba7
+斯科特：你见过\n开拓区首脑了吗？\p或者更确切地说，你从他们那里\n得到象征了吗？\p我亲手挑选了开拓区首脑，\n他们都是最顶尖的训练家。\p但我相信，看到你有多强，\n连他们也会吃惊！$
+
+[BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier] 039235575d
+斯科特：你不只是为对战\n而训练，对吧？\p我记得你也在做\n宝可梦图鉴。\p那么，你猜怎么着？\p你说不定会在对战开拓区的\n某处遇到野生宝可梦……\l呵呵呵！$
+
+[BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols] 5f41a57aa5
+斯科特：你在对战开拓区\n玩得开心吗？\p……等等……\n哦！\p你的开拓区通行证！\n你已经集齐了\l整套银色象征！\p这太了不起了！\n你果然很强大，正如我所料！\p平时我不会做这种事，\n但今天是特别的日子！\p我希望你收下这个。\n我相信你能好好利用它。$
+
+[BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols] ebbc46d507
+斯科特：希望你在对战开拓区\n过得愉快。\p……等等……\n哦，我的眼睛没看错吧！\p你的开拓区通行证！\n你已经集齐了\l整套金色象征！\p这简直太惊人了！\n你真是了不起，正如我所料！\p………………\p{PLAYER}，你一定要收下这个！\p我想你一定能\n体会到这份礼物的价值！$
+
+[BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere] ae8e6d2b60
+我必须说，我有一眼就看出\n好训练家的天赋。\p我很高兴当初有远见\n把你带到这里来！$
+
+[BattleFrontier_ScottsHouse_Text_BerryPocketStuffed] 42cfc1bc7f
+你的树果袋似乎\n塞满了。$
+
+[BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow] 74620a85d8
+斯科特：哦，我听说了你的事！\n你如何统治了对战塔！\l你连续击败了50多位训练家？\p太厉害了！\n我希望你收下这个！$
+
+[BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow] af157bd144
+斯科特：哦，天哪！我听说了你的事！\n你如何碾压了对战塔！\l你连续击败了100多位训练家？\p这简直惊人得离谱！\n你一定得收下这个！$
+
+[BattleFrontier_ScottsHouse_Text_ExpectingToHearEvenGreaterThings] e9346b93cc
+我现在会期待听到你更了不起的\n事情了！$
+
+[BattleFrontier_ScottsHouse_Text_ComeBackForThisLater] 34eb2dfc1f
+哎呀，好吧，如果你东西太多，\n以后再来拿这个吧。$

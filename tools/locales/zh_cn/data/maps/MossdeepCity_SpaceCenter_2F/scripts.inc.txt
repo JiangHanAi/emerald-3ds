@@ -1,0 +1,83 @@
+[MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets] d1be973005
+绿岭市以晴天为主，\n风力也稳定。\p是发射火箭的\n理想地点。$
+
+[MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel] eb361755a5
+熔岩队为什么要偷\n我们的火箭燃料？$
+
+[MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut] 35d4567b68
+要是我年轻一点，\n真想当宇航员……\p不……现在也不晚！\n我可以，也一定要试试！$
+
+[MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis] dba5094ac9
+要是熔岩队拿走火箭燃料，\n我就去不了宇宙了！\p不能让他们得逞！$
+
+[MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace] 839a8f4ae1
+希望有一天普通人\n也能去宇宙……$
+
+[MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace] 7cdae866d8
+熔岩队……\n他们也想去宇宙吗？$
+
+[MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn] d016952095
+你怎么回事？\p我们三个打你一个，\n你还想上？$
+
+[MossdeepCity_SpaceCenter_2F_Text_GoodAnswer] 01e0abe4d1
+回答得好！\n聪明人都会这么做！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro] e93d730db7
+你是个莽撞的愣头青？\n好，我先上！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat] c839de03d7
+我输了！\n但是！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro] 7a4548eb05
+别急着松口气！\n接下来是我！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat] e78bcbad4f
+我也输了！\n但是！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro] ffe7a9b1ef
+我猜你想歇一歇。\n但我不会让你歇的！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat] 447c95c968
+我们本该休息一下……\n本该休息一下的……$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle] 1fe0202d7b
+我们三个人在这儿，\n看我们混成什么样了。$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle] d544ebba66
+我们三个输成这样……\n比平时丢脸三倍！$
+
+[MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle] cd322e7edd
+我们到底有没有帮上\n老大的忙？$
+
+[MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou] c63603bca6
+嘿嘿嘿！\p我们跑这么远来取燃料，\n又被你搅了！\p要是你也来捣乱，\n我们就把你一起收拾掉！$
+
+[MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere] d93eba34d0
+赤焰松：让开！\n别来妨碍我们！$
+
+[MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel] 4b6e6743b4
+大吾：熔岩队……\p偷火箭燃料\n到底有什么意义？$
+
+[MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano] dfbee37297
+赤焰松：呵呵呵……既然你\n这么好奇，那我就解释一下。\p我们要把燃料全部\n丢进烟囱山！\p固拉多已经没了，\n那座废山对我们毫无用处！\p所以我们要用燃料的力量\n让火山喷发！\p那将是一场浩劫！$
+
+[MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle] e107803d25
+大吾：{PLAYER}{KUN}！\n你要帮我吗？\p我们一起上吧！\n准备好了吗？$
+
+[MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly] e95435a8d8
+大吾：那就快点！\n赶紧准备！$
+
+[MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand] 245cd8b2a1
+我想要的……\n我只是想扩大陆地……$
+
+[MossdeepCity_SpaceCenter_Text_TabithaDefeat] 12d7f674bf
+我站在老大这边……$
+
+[MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided] daa3e4c9b1
+赤焰松：我们没能让火山喷发……\p我们唤醒了固拉多\n却控制不住它……\p我们扩大陆地的目标\n难道是错的？\p………………\n………………\p如果……\n如果我们熔岩队错了……\l………………\p那么水舰队扩大海洋的目标\n是不是也同样错了？$
+
+[MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp] d22b689fe6
+赤焰松：好吧……\n我们放弃燃料……\p看来还有些更重要的\n事情需要我去弄清……$
+
+[MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome] 06d7faee00
+大吾：呼，太紧张了。\n{PLAYER}{KUN}，谢谢你。\p为了感谢你的帮助，\n我有样东西要给你。\p之后请到我家来找我。\p哦，对了，我不住卡那兹市。\n我就住在这座岛上。$

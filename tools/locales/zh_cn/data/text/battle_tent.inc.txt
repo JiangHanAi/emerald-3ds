@@ -1,0 +1,197 @@
+[FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent] 024358fdef
+欢迎来到对战帐篷\n秋叶会场！\p我是定点击倒锦标赛的向导！$
+
+[FallarborTown_BattleTentLobby_Text_TakeChallenge] 580bd87b8b
+那么，你想挑战\n定点击倒锦标赛吗？$
+
+[FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge] 2fc893949e
+我们期待你在\n其他时候的挑战！$
+
+[FallarborTown_BattleTentLobby_Text_ExplainFallarborTent] 07d1fe2953
+在秋叶对战帐篷，\n我们举办定点击倒锦标赛。\p所有参赛者都带一支\n三只宝可梦的队伍。\p这三只宝可梦必须按出场\n顺序排好。\p对战中，宝可梦会按预设顺序\n一只一只出场。\p一只宝可梦一旦出场，就必须\n留在场上直到分出胜负。\p如果三回合后仍未分出胜负，\n就交由判定。\p如果你想中断挑战，\n请保存游戏。\p如果没有保存，你就无法\n继续你的挑战。\p如果你能连续击败\n三位训练家达成壮举，\l我们将赠予你一份精美的奖品。$
+
+[FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge] 01916acfbf
+在带你去对战帐篷之前，\n我必须保存。可以吗？$
+
+[FallarborTown_BattleTentLobby_Text_WhichLevelMode] fb7470964d
+我们提供两种挑战级别，\n50级和自由级别。\l你选哪一个？$
+
+[FallarborTown_BattleTentLobby_Text_SelectThreeMons] 4944b81f5b
+很好，现在请选择你的\n三只宝可梦。$
+
+[FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50] ae0ebebe3f
+我亲爱的挑战者！\p你没有参赛所需的\n三只宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p当你做好准备后，\n请务必回来。$
+
+[FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen] a05a7eb110
+我亲爱的挑战者！\p你没有参赛所需的\n三只宝可梦。\p要符合资格，你必须带来三只\n不同种类的宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p当你做好准备后，\n请务必回来。$
+
+[FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent] 983bcb70e1
+我现在带你前往\n对战帐篷。$
+
+[FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting] 26dc4307a0
+我亲爱的挑战者！\p你关闭游戏前\n没有保存吧？\p很遗憾，这导致你\n被取消了挑战资格。\p当然，你可以重新开始\n一次新的挑战。$
+
+[FallarborTown_BattleTentLobby_Text_BeatThreeTrainers] 671c0d1579
+太精彩了！你连续击败了\n三位训练家！$
+
+[FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame] 5ceb27ea17
+请稍候，我正在保存游戏。$
+
+[FallarborTown_BattleTentLobby_Text_PresentYouWithPrize] 210425353f
+为纪念你的三连胜，\n我们赠予你这份奖品。$
+
+[FallarborTown_BattleTentLobby_Text_ReceivedPrize] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize] 9c713cca83
+哦？\n你的背包似乎满了。\p请腾出空间，\n再来领取你的奖品。$
+
+[FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving] 3d7057aeb6
+非常感谢你的参与！\p请稍候，我正在保存游戏。$
+
+[FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2] 2fc893949e
+我们期待你在\n其他时候的挑战！$
+
+[FallarborTown_BattleTentLobby_Text_LookingForwardToArrival] df70632336
+我们一直期待\n你的到来。\p在带你去对战帐篷之前，\n我必须保存游戏。请稍等。$
+
+[VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent] 47bab0abb4
+欢迎来到对战帐篷\n绿荫会场！\p在这里，将考验训练家\n对宝可梦的信任。$
+
+[VerdanturfTown_BattleTentLobby_Text_TakeChallenge] 0481bf398e
+你想挑战绿荫\n对战帐篷吗？$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent] 01f4953d92
+在绿荫对战帐篷，\n有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败\n三位训练家赢得这份荣誉，\l我们将赠予你一份奖品。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[VerdanturfTown_BattleTentLobby_Text_ReturnFortified] 9f6c41d309
+等你磨炼好内心和宝可梦，\n就必须回来。$
+
+[VerdanturfTown_BattleTentLobby_Text_WhichLevelMode] bcaa015ef7
+有两种难度级别，\n50级和自由级别。\l你想挑战哪一种？$
+
+[VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50] a157c2c033
+唉……\p你没有挑战所需的\n三只宝可梦。\p要进入这里，你必须提供三只\n不同种类的宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p做好充分准备后\n再来吧。$
+
+[VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen] a157c2c033
+唉……\p你没有挑战所需的\n三只宝可梦。\p要进入这里，你必须提供三只\n不同种类的宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p做好充分准备后\n再来吧。$
+
+[VerdanturfTown_BattleTentLobby_Text_SelectThreeMons] d5d457b163
+很好。那么，请选择你的\n三只宝可梦。$
+
+[VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge] 1b4403a239
+在带你去对战帐篷之前，\n我必须保存。可以吗？$
+
+[VerdanturfTown_BattleTentLobby_Text_NowFollowMe] 4fa392952d
+很好。\n那么，跟我来。$
+
+[VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded] 8c92c0463e
+能见识你宝可梦的英姿，\n是我的荣幸。\p结果会被记录下来。\n请你稍等片刻。$
+
+[VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak] 1e6485f590
+达成三连胜……\p你与宝可梦之间的羁绊，\n似乎坚固而真诚。$
+
+[VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded] 15c569d360
+你的壮举会被记录下来。\n请你稍等片刻。$
+
+[VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize] 79ebb0b966
+为表彰你三连胜的壮举，\n我们赠予你这份奖品。$
+
+[SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent] 79ba05beb0
+欢迎来到对战帐篷\n凯那会场！\p我是对战交换\n锦标赛的向导。$
+
+[SlateportCity_BattleTentLobby_Text_TakeChallenge] fb0be503d1
+你想挑战对战交换吗？$
+
+[SlateportCity_BattleTentLobby_Text_ExplainSlateportTent] 3640aa0b17
+在凯那对战帐篷，\n我们使用租借宝可梦\l举办对战交换活动。\p首先，你会被借给三只\n专为本次活动准备的宝可梦。\p使用提供的租借宝可梦，\n你必须进行单打对战。\p如果获胜，你可以交换\n一只你的租借宝可梦。\p重复这样对战和交换的循环——\n如果你连续获胜三次，\l就能获得一份精美的奖品。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit] 59da4764c7
+期待你下次光临。$
+
+[SlateportCity_BattleTentLobby_Text_WhichLevelMode] 6ac2f7204b
+你想挑战哪个级别？\n50级还是100级？$
+
+[SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge] cc1204a3fd
+在你开始挑战之前，\n我需要保存数据。可以吗？$
+
+[SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping] eb4e5fa61e
+好，在你比赛期间，\n我会替你保管你的宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_StepThisWay] fb68724fa9
+请这边走。$
+
+[SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults] 96f426292a
+感谢你的参与！\p我会用租借宝可梦换回\n你自己的宝可梦。\p我还必须保存你的活动结果。\n请稍等。$
+
+[SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals] 60e9cf9060
+我会用租借宝可梦换回\n你自己的宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons] 5b5e75e96f
+恭喜！\n你连续赢下了三场比赛！\p我会用租借宝可梦换回\n你自己的宝可梦。\p我还必须保存你的活动结果。\n请稍等。$
+
+[SlateportCity_BattleTentLobby_Text_AwardYouThisPrize] 5341484b40
+为表彰你三连胜的战绩，\n我们授予你这份奖品。$
+
+[SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom] 87f9cbdde0
+哦？\n你似乎没有空间放这个。\p请在背包里腾出空间，\n再告诉我。$
+
+[SlateportCity_BattleTentLobby_Text_BeenWaitingForYou] 4fa290411f
+我们一直在等你！\p在恢复你的挑战之前，\n我必须保存游戏。$
+
+[SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting] 3e902579e6
+很抱歉这么说，但你上次退出\n游玩前没有保存。\p因此，你的挑战已被\n取消资格。$
+
+[SlateportCity_BattleTentLobby_Text_ReturnPersonalMons] 42571e055a
+我们会归还你本人的宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_ReceivedPrize] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[SlateportCity_BattleTentLobby_Text_RulesAreListed] 8154fa9726
+这里列出了对战交换的规则。$
+
+[SlateportCity_BattleTentLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[SlateportCity_BattleTentLobby_Text_ExplainBasicRules] af36d64123
+在对战交换活动中，你只能\n使用三只宝可梦。\p无论是租借还是交换，\n你的队伍都不能有两只以上\l相同的宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules] 073fabce81
+你只能与你刚刚击败的\n训练家交换宝可梦。\p你只能交换那位被击败的训练家\n使用过的宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules] 2e8c252966
+每赢一场对战，你都可以\n与被你击败的对手交换\l一只宝可梦。\p但你无法与活动中第三位\n训练家交换宝可梦。$
+
+[SlateportCity_BattleTentLobby_Text_ExplainSwapNotes] 9d53790fc8
+交换宝可梦时有两点\n必须注意。\p第一，交换时你无法查看\n即将得到的宝可梦的\l能力数值。\p第二，你队伍中的宝可梦\n按你租借它们的顺序\l依次排列。\p即使进行了交换，\n这个顺序也不会改变。$
+
+[SlateportCity_BattleTentLobby_Text_ExplainMonRules] 35bffa400f
+凯那对战帐篷的宝可梦\n全部是租借的。\p所有租借宝可梦都\n保持在30级。$
+
+[VerdanturfTown_BattleTentLobby_Text_RulesAreListed2] b516a4ac2f
+这里列出了绿荫对战帐篷的规则。$
+
+[VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules] f4096c7288
+在绿荫对战帐篷，\n宝可梦必须自己思考和\l战斗。\p与野生的宝可梦不同，和人\n一起生活的宝可梦会\l因性格不同而有不同表现。$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules] a222d68ff9
+依性格不同，宝可梦可能\n无论何时都喜欢攻击。\p另一种宝可梦可能喜欢\n保护自己不受伤害。\p还有一种可能喜欢让对手\n烦恼或困惑。\p由于性格，宝可梦会有\n自己擅长使用的喜好招式。\p它也可能讨厌某些\n用起来不顺手的招式。$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules] 3ed68d89bb
+有对对手造成直接伤害的\n攻击招式。\p有用来防备敌方攻击、\n或回复HP等的\l防守招式。\p还有一些有点奇怪的招式，\n能用中毒、麻痹等\l状态问题削弱对手。\p宝可梦会考虑使用这三类\n招式。$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules] 863779014c
+当不受训练家指挥时，\n宝可梦可能无法有效\l使用某些招式。\p宝可梦不擅长使用任何\n它讨厌的招式。\p如果宝可梦只学会与自身性格\n不相配的招式，它往往\l无法发挥实力。$
+
+[VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules] 205d315dd2
+依性格不同，宝可梦在陷入\n困境时，可能会开始使用\l与性格不相配的招式。\p如果宝可梦在危急时行为古怪，\n请仔细观察它。$
+
+[BattleTentLobby_Text_ExplainLevelRules] 397a6df56e
+在这个对战帐篷，对手的等级\n会根据你宝可梦的\l等级进行调整。\p不过，你面对的任何训练家\n都不会有30级以下的宝可梦。$
+
+[VerdanturfTown_BattleTentLobby_Text_RulesAreListed] b516a4ac2f
+这里列出了绿荫对战帐篷的规则。$

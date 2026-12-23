@@ -1,0 +1,8 @@
+[VerdanturfTown_Mart_Text_XSpecialIsCrucial] 0542c0c2e5
+在任何宝可梦对战中，特攻强化\n都至关重要。\p它虽然只能用一场对战，\n却能大幅提升某些招式的威力。$
+
+[VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent] 7a42fae405
+他们似乎不卖对战帐篷的\n必胜攻略……\p看来终究还是得靠\n自己的智慧……$
+
+[VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon] d26dddb4ef
+巢穴球对变弱的宝可梦\n效果更好。\p绿荫镇是唯一能\n买到它的地方。$

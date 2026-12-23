@@ -1,0 +1,107 @@
+[LilycoveCity_ContestHall_Text_TodayWonSmartnessContest] e7262533e1
+这只宝可梦以前在这里\n赢过美丽大赛。\p你猜怎么着？今天我又让它\n赢了聪明大赛！\p连我自己都怕自己的本事……$
+
+[LilycoveCity_ContestHall_Text_EnteredBunchOfContests] 63611a942d
+我参加过很多次华丽大赛，\n所以多少明白其中的门道。\p比如在帅气大赛里，\n帅气的招式会很受欢迎。\p但聪明招式和可爱招式\n就不太受欢迎。$
+
+[LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks] cf46d4280b
+刚才获胜的那个年轻人，\n带了一大堆不同的{POKEBLOCK}。\p有那么多东西就能赢吗？$
+
+[LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous] d18bb0128f
+哇，这地方真大！\p这里紧张的气氛……\n跟乡下的大赛会场完全不同。$
+
+[LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal] f57a959fb7
+主持人：好，聪明的宝可梦和\n它们的主人，准备好了吗？！\p拿出最好的表现吧！\n来表演吧！$
+
+[LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest] 1b49129332
+评审：你享受这场比赛吗？\p带三个朋友一起来，\n你们就可以一起参加大赛了！$
+
+[LilycoveCity_ContestHall_Text_EnteredWrongContest] 98a6c287c6
+哎呀呀呀……\n我报错比赛了。\p我把这只强壮的宝可梦\n送进了聪明大赛……\p来吧，用看起来很有头脑的\n碎岩让观众惊叹。$
+
+[LilycoveCity_ContestHall_Text_RaisedMonToBeSmart] efd10e1d2b
+我花了多年时间，倾注了\n全部智慧，把这宝可梦\l培养得聪明。\p它可不会被哪个小毛头的\n宝可梦轻易比下去。\p我亲爱的妻子，你看到了吗？$
+
+[LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext] e9d951e4c2
+来了！\p如果我的宝可梦接着使出\n聪明招式，观众的热情就会达到顶点！$
+
+[LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife] fc1f69a2a6
+哎呀，不好了！\p我宝贝超音蝠的吸血太可爱了，\n我忍不住一直用它！\p可这些没眼光的人\n一点都不欣赏！$
+
+[LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa] 32793cb3fe
+呀啊！爷爷你太美了！$
+
+[LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves] 2be93ba85c
+就算是同一种宝可梦，\n不同的训练家\l用来表演的招式也不一样。\p就像每个人对战的\n风格各不相同。$
+
+[LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers] a8188733b4
+我觉得宝可梦比它们的主人\n更聪明。而且聪明很多。$
+
+[LilycoveCity_ContestHall_Text_StillLoveSmartnessContests] 7f10640992
+说到底，我还是最爱\n聪明大赛。\p那种知性的绿色……\n太……太帅了。$
+
+[LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest] 921d5ff194
+主持人：你也要参加美丽\n大赛吗？祝你好运！$
+
+[LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty] 4f713e2768
+评审：啊，这里的每只宝可梦\n都是美的典范！\p哎呀，我差点忘了打分！$
+
+[LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty] 28df84d2e7
+这么美的宝可梦……\n再也找不出第二只。\p所有人的目光都会\n被我的美所吸引。$
+
+[LilycoveCity_ContestHall_Text_OverdidGrooming] 7cd3e6ce78
+哇啊！\p为了这次大赛，我仔细给宝可梦\n梳毛打理……\p可我做过头了……\n它的毛变得乱糟糟的……\p我该怎么办？$
+
+[LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam] 466c4ecc62
+这招极光光束太耀眼了，\n评审根本看不清。\p呃，等一下……\n那就毫无意义了！$
+
+[LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe] c73beb8f03
+这只漂亮的宝可梦\n就像年轻时的我。\p我刚这么一说，我丈夫就把\n嘴里的咖啡喷了出来。\p我说了什么好笑的话吗？$
+
+[LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy] 6b801595b8
+你知道吗，要是我在美丽大赛\n赢了，当然会开心。\l总之比平时更开心一些。$
+
+[LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon] 1c0e76643d
+哇哈哈哈！\p你瞧瞧这些漂亮的宝可梦！\l我就爱这种华丽劲儿！$
+
+[LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone] ca5d792fc6
+光靠美丽可不一定能赢。\p你得把宝可梦打理得\n像我的一样又亮又滑。$
+
+[LilycoveCity_ContestHall_Text_InTheMiddleOfContest] 02a8d8b3ab
+主持人：哎呀！你好！\n我们正在比赛呢！\p请先去报名台登记，\n然后再出来，好吗？$
+
+[LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals] 30e59f5264
+评审：哦，多么迷人可爱的\n表演啊！\p天哪！这个水之游表演\n真是太可爱了！$
+
+[LilycoveCity_ContestHall_Text_MyAzurillWasDistracted] 7399dc74ae
+哦，不……我的小露力丽\n被别的宝可梦吸引走了。$
+
+[LilycoveCity_ContestHall_Text_NeverWonBattleButContest] 3cab8f70e4
+我的宝可梦在对战里从没赢过，\n可放进华丽大赛，你就等着看吧！$
+
+[LilycoveCity_ContestHall_Text_PetalDanceIsMarvel] fe71a67cfd
+我宝可梦的花瓣舞\n是优雅的杰作。\p我不会让任何人\n打扰它的表演。$
+
+[LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter] bc997a7a4a
+大家的宝可梦都很可爱。\p不过，如果我的宝可梦\n做一次可爱表演……\p我相信它一定比其他的\n可爱得多。$
+
+[LilycoveCity_ContestHall_Text_MyChildIsInContest] 1295b1d9be
+我的孩子正在参加这场比赛。$
+
+[LilycoveCity_ContestHall_Text_ComeOnDear] 0c891cb227
+来吧，亲爱的。加油！\n你的宝可梦最棒！$
+
+[LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest] 5584f40ed0
+我觉得那边那个女孩\n是这里最可爱的。\p什么？评审看的是\n宝可梦的外表？$
+
+[LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn] 8b6b0026ab
+哎呀，看到这么多可爱的宝可梦，\n我也想养一只了！\p我这就去抓！$
+
+[LilycoveCity_ContestHall_Text_BeautyContestStage] 5dd33627f9
+美丽大赛舞台\n为美丽的宝可梦着迷吧！$
+
+[LilycoveCity_ContestHall_Text_CuteContestStage] 96a8f41671
+可爱大赛舞台\n被可爱的宝可梦迷住吧！$
+
+[LilycoveCity_ContestHall_Text_SmartContestStage] afc75c56e1
+聪明大赛舞台\n为聪明的宝可梦惊叹吧！$

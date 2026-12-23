@@ -1,0 +1,149 @@
+[LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork] 7b1194251c
+咦？小田卷博士？\p博士出去实地考察了，\n所以不在这里。\p哦，让我解释一下什么是实地考察。\p就是到田野、山林这些\n自然环境里去研究，\l而不是待在研究所里。\p博士最讨厌坐在桌前了。\n他就是那种宁可\l亲自出去体验，\l也不愿在这里查资料的人。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork] 3dff6aa6e4
+博士最讨厌坐在桌前了。\n他就是那种宁可\l亲自出去体验，\l也不愿在这里查资料的人。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo] ef61d8f93e
+小田卷博士正在研究宝可梦的\n栖息地和分布。\p{RIVAL}也经常来帮忙。\n他们父女感情很好。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon] 9744c0d01c
+小田卷博士：那么，{PLAYER}{KUN}。\p我从你爸爸那里\n听过很多关于你的事。\p听说你还没有\n自己的宝可梦。\p可是刚才那场战斗，\n你打得真是漂亮！\p看来你身上\n果然流着你爸爸的血！\p对了。为了感谢你救了我，\n我想把刚才\l你用过的那只宝可梦送给你。\p{PLAYER}得到了{STR_VAR_1}！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon] af3d9f6f6e
+小田卷博士：顺便问一下，\n要不要给那只{STR_VAR_1}起个昵称？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival] 1edbe62134
+小田卷博士：只要和宝可梦一起努力、\n积累经验，你一定能成为\l非常出色的训练家。\p我的孩子{RIVAL}也在帮我\n研究宝可梦。\p{PLAYER}{KUN}，\n你去见见{RIVAL}怎么样？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou] b233d4a679
+小田卷博士：太好了！\n{RIVAL}也一定会很高兴的。\p让{RIVAL}教教你\n当训练家是怎么回事吧。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay] e0f78d5fee
+小田卷博士：哎呀，别这么说。\n去见见我的孩子吧。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome] eb0364c43e
+小田卷博士：{RIVAL}？\n大概是回家了吧。\p说不定又跑到哪片\n草丛里去了……\p如果你或宝可梦累了，\n就回家休息一下吧。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex] 4d176b8b00
+小田卷博士：哎呀，你好，{PLAYER}{KUN}！\p我听说你第一次\l就打赢了{RIVAL}。\l真是太厉害了！\p{RIVAL}帮我做研究\l已经很久了。\p{RIVAL}早就已经是\l经验丰富的训练家了。\p来，{PLAYER}{KUN}，这个本来\l是我为研究订购的，\l我觉得应该交给你。\p这就是宝可梦图鉴。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex] 18e1dd48ae
+{PLAYER}得到了宝可梦图鉴！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex] 6414c7df4c
+小田卷博士：图鉴是一种高科技工具，\l会自动记录你遇到\l或捕捉到的宝可梦。\p我的孩子{RIVAL}走到哪里\l都带着它。\p{RIVAL}一旦抓到稀有的宝可梦，\l把数据记录进图鉴，\l就会趁我在外面实地考察时\l跑来找我，给我看。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait] d8e30f1d8b
+小田卷博士：无数的宝可梦\n在等着你！\p啊，我又手痒想出去\n做实地考察了！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese] 069ba07bb9
+小遥：哇，{PLAYER}{KUN}！\n你也拿到宝可梦图鉴了！\p太好了！跟我一样！\n我也有东西要送给你！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls] c2a6fe1620
+小遥：宝可梦越多越有意思！\p我想到处去找\n各种各样的宝可梦。\p要是遇到可爱的宝可梦，\n我就用精灵球抓住它！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull] b4d8bf5a64
+咦？你的背包满了。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext] 4942a381d7
+小遥：接下来该去哪里\n找宝可梦呢？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese] 9c2505532c
+祐树：哦……\n你也拿到图鉴了啊。\p那么，这个给你。\n拿去吧。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls] b05a4b3f33
+祐树：宝可梦当然是\n越多越有意思。\p我要到处去探索，\n寻找各种不同的宝可梦。\p要是遇到帅气的宝可梦，\n我就用精灵球把它收服。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull] 408786b5e6
+喂，你的背包满了。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext] a1fd04ce9e
+祐树：接下来该去哪里\n找宝可梦呢……$
+
+[LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine] 640ab90ecc
+是一台看起来很精密的机器。\n博士一定是用它来做研究的。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch] 7e1c8ca490
+这是研究用的电脑。\n还是别乱动为好。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon] a4e8c70318
+架子上塞满了\n关于宝可梦的书。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead] 092bdf2320
+这本书太难懂了。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational] 00ba98367b
+小田卷博士：那么……\p{PLAYER}{KUN}和{RIVAL}，\n你们俩一直帮我研究宝可梦。\p多亏了你们，\l新的事实不断被发现。\p看来在丰缘地区，\l也有来自其他地区的宝可梦。\p这说明丰缘的自然环境\n是多么丰富多样。\p所以我觉得，有必要把你们的\n图鉴升级成\l全国模式。\p来，把你们的图鉴给我看看。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool] dad6a34572
+小遥：嘿嘿！\p连我的图鉴都能升级，\n真是太酷了！\p这都是因为你出去\n抓了那么多宝可梦，{PLAYER}{KUN}！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe] b769261b8a
+祐树：我跑遍了整个丰缘地区\n去调查宝可梦。\p你能拿到全国模式的图鉴，\n可得谢谢我。\p没错，你运气不错，{PLAYER}！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone] a0a9b41385
+小田卷博士：好，全都完成了！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational] 5a0a083cf8
+{PLAYER}的图鉴升级成了\n全国模式！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2] 905c05fab4
+小田卷博士：不过你听好了。\n你虽然成为了冠军，\l但你的宝可梦之旅\l还没有结束。\p宝可梦的道路\n是没有尽头的。\p在某个地方，\n一定有一片草丛在等着你！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork] 3e335e5406
+小遥：我想暂时\n从实地考察中休息一下。\p这段时间我打算\n在这里帮博士的忙。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork] 64f338dce6
+祐树：暂时\n我不做实地考察了。\p我会在这里\n帮博士一阵子。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon] 2a84ae34bf
+小田卷博士：哦，{PLAYER}{KUN}！\n让我看看你的图鉴。\p………………\n………………\p没错，毫无疑问。\p你真的完成了丰缘地区\n的图鉴。\p这已经不只是厉害了。\p我有件礼物要送给你。\p就当是我对你出色工作的\n一点谢意。\p我的礼物是一只只在其他地区\n才能见到的稀有宝可梦！\p这三只宝可梦，\n你可以任选一只！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon] c8d5b09d0d
+小田卷博士：这些都是只在其他地区\n才能见到的稀有宝可梦！\p这三只宝可梦，\n你可以任选一只！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil] a50758ceec
+小田卷博士：火属性的宝可梦\n火球鼠吸引了你的目光！\p你的眼光还是一样准！\p那就要火球鼠吗？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_YoullTakeTotodile] 0531196e90
+小田卷博士：水属性的宝可梦\n小锯鳄就是你的选择！\p你很懂得挑好的。\p那么，你要小锯鳄吗？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita] 8dfb92e269
+小田卷博士：草属性的宝可梦\n菊草叶就是你的选择！\p你做事真有一套。\p那么，你要菊草叶吗？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable] c62634139f
+小田卷博士：慢慢决定吧。\p它们都是无可替代的宝可梦。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon] 2b53d2ccba
+小田卷博士：我知道了！\n你选了一只很好的宝可梦！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter] 155597167f
+{PLAYER}从小田卷博士那里\n得到了{STR_VAR_1}！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter] 41ba541ab7
+要给得到的{STR_VAR_1}\n起个昵称吗？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting] d4f640260d
+小田卷博士：听好了，{PLAYER}{KUN}。\n你虽然完成了丰缘图鉴，\l但你的宝可梦之旅\l还没有结束。\p宝可梦的道路\n是没有尽头的。\p在某个地方，\n一定有一片草丛在等着你！$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone] 734576b17f
+你收到了约定好的宝可梦。\n其他的就先别动了吧。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon] ee2dbc82b9
+哎呀，你没有位置\n再放这只宝可梦了。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere] 4ddfff047a
+小遥：{PLAYER}{KUN}，接下来……\n你打算怎么做？\p是要继续对战，\n磨练自己的实力？\p还是试着去填满\n全国图鉴？\p我打算留在这里\n帮博士的忙。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly] 2767217ac4
+祐树：比起收集宝可梦，\n我更喜欢慢慢地、\l踏实地培养自己选的那一只。$
+
+[LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier] 53709b4a5b
+小遥：哦，你好，{PLAYER}{KUN}！\n你去过那个地方了吗，\l对战开拓区？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier] 9366c25ae6
+祐树：嘿，{PLAYER}！\n你去过那个地方了吗，\l对战开拓区？$
+
+[LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall] 526434d548
+………………\n…………滴！\p斯科特：嗨，嗨，{PLAYER}！\n是我，斯科特。\p我现在在潮汐号上。\n在海上真舒服！\p对了……\p有个地方，\n我想邀请你去看看。\p如果你有兴趣，\n就从凯那市或水静市\l坐渡轮过来吧。\p见面时我再详细跟你说。\n我等着你！\p………………\n…………咔嚓！$

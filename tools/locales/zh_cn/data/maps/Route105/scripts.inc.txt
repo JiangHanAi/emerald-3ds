@@ -1,0 +1,5 @@
+[Route104_Text_DadPokenavCall] d4ffaddece
+………………\n…………嘀！\p爸爸：哦，{PLAYER}？\p………………\n你现在在哪里？\l不管你在哪，听起来风都好大。\p我刚从得文的兹伏奇先生那里听说\n你的宝可梦导航器的事，\l所以就给你打了个电话。\p听起来你过得不错，\n那我就放心了。\p你自己多保重。\p………………\n…………咔哒！$
+
+[Route104_Text_RegisteredDadInPokenav] 57e81b18d3
+在宝可梦导航器中登录了\n爸爸千里。$

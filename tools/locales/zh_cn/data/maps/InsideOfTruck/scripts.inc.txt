@@ -1,0 +1,2 @@
+[InsideOfTruck_Text_BoxPrintedWithMonLogo] a72dc66a9c
+箱子上印着宝可梦的标志。\p这是宝可梦搬家公司的\n搬家服务。$

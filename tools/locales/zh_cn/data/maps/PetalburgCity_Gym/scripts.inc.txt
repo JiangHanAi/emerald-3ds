@@ -1,0 +1,215 @@
+[PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon] 640dc79163
+爸爸：嗯？\p哎呀，这不是{PLAYER}吗！\n东西都搬完了？\p你居然能自己走到这里，\n真让我吃惊。\p哦，原来如此，\n你有宝可梦陪着啊。\p嗯……看来你也要\n像我一样成为训练家了，{PLAYER}。\p这真是太好了！\n我很期待哦！$
+
+[PetalburgCity_Gym_Text_WallyIdLikeAPokemon] 106b69996e
+那个……我……\n我想得到一只宝可梦……$
+
+[PetalburgCity_Gym_Text_DadOhYoureWallyRight] cbf4cc61f4
+爸爸：嗯？你是……啊，对了。\n你就是小胜吧？$
+
+[PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon] 75e9934147
+小胜：我要搬到秋叶镇的\n亲戚家去住。\p一个人去太寂寞了，\n所以想带一只宝可梦一起去。\p可是我从来没抓过宝可梦，\n不知道该怎么做……$
+
+[PetalburgCity_Gym_Text_DadHmISee] be184e10ad
+爸爸：嗯。我知道了。$
+
+[PetalburgCity_Gym_Text_DadPlayerGoWithWally] beec0a8d9f
+爸爸：{PLAYER}，你听到了吧？\p陪小胜一起去，\n让他安全地抓到一只宝可梦。$
+
+[PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon] feba1e3e1d
+小胜，我把我的宝可梦\n借给你。\p小胜得到了蛇纹熊！$
+
+[PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall] 587b1b752a
+小胜：哇！\n是宝可梦！\p爸爸：嗯。我再给你一个精灵球。\n去吧！\p小胜得到了精灵球！$
+
+[PetalburgCity_Gym_Text_WallyOhWowThankYou] 795e7c6567
+小胜：哇！\n谢谢你！$
+
+[PetalburgCity_Gym_Text_WouldYouReallyComeWithMe] 6f90af50f1
+{PLAYER}……你真的\n愿意陪我去吗？$
+
+[PetalburgCity_Gym_Text_DadSoDidItWorkOut] 07265527d6
+爸爸：怎么样，顺利吗？$
+
+[PetalburgCity_Gym_Text_WallyThankYouBye] e72c3532df
+小胜：谢谢你，很顺利。\n你的宝可梦还给你。\p{PLAYER}，谢谢你陪我一起去。\p多亏了你们，我才能\n抓到自己的宝可梦。\p我保证会好好照顾它的。\p啊！妈妈在等我了，\n我得走了！\p再见，{PLAYER}！$
+
+[PetalburgCity_Gym_Text_DadGoCollectBadges] 06229e3a78
+爸爸：那么……\p{PLAYER}，如果你想成为\n强大的训练家，我给你个建议。\p穿过这座城镇，\n去卡那兹市吧。\p在那里，去挑战\n道馆馆主杜鹃。\p之后再去其他的宝可梦道馆，\n打败那里的馆主。\p从他们手里收集徽章，\n明白了吗？\p当然，我也是道馆馆主。\n总有一天我们会一决高下的，{PLAYER}。\p不过那要等你变得更强之后。$
+
+[PetalburgCity_Gym_Text_NormanGoToRustboro] 2a2c890792
+爸爸：嗯？你不是要去\n卡那兹市的宝可梦道馆吗？\p我可没兴趣\n和初出茅庐的训练家对战。\p{PLAYER}，等你变得更强之后\n再来挑战我吧。\p等你拿到4枚道馆徽章，\n我就和{PLAYER}对战，好吗？$
+
+[PetalburgCity_Gym_Text_NormanGoToDewford] 85bc35d503
+爸爸：原来如此……你已经打败了\n卡那兹市的道馆馆主啊。\p但比你强的训练家\n还有很多，{PLAYER}。\p海对面的武斗镇，\n有位叫藤树的道馆馆主。\p你去挑战他吧。$
+
+[PetalburgCity_Gym_Text_YouHaveGottenStronger] 5a50e8d3a7
+爸爸：嗯……{PLAYER}，你变强了。\p从你得到的徽章数量\n就能看出来。$
+
+[PetalburgCity_Gym_Text_NormanIntro] b52d9eba5d
+爸爸：嗯……\n你确实拿到了4枚道馆徽章。\p好，按照约定，\n我们来一场宝可梦对战吧。\p{PLAYER}……\p能和我自己的孩子\n认真对战，我很高兴。\p但是，对战就是对战！\p作为道馆馆主，\n我会使出全力取胜。\p{PLAYER}，你也\n全力以赴吧！$
+
+[PetalburgCity_Gym_Text_NormanDefeat] bbf8c7c4f6
+……\p我……我不敢相信，{PLAYER}……\p我输给了{PLAYER}？\p但是，规矩就是规矩！\n来，拿着这个。$
+
+[PetalburgCity_Gym_Text_ReceivedBalanceBadge] 298e73d87b
+{PLAYER}从爸爸那里\n得到了天平徽章！$
+
+[PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis] 06678dcd83
+爸爸：有了这枚徽章，\n你所有宝可梦的防御都会提高。\p学会秘传招式冲浪的宝可梦，\n就能在水面上前进了。\p这是给你的礼物。{PLAYER}，\n我相信你能好好用它。$
+
+[PetalburgCity_Gym_Text_ExplainFacade] 3e9205092f
+爸爸：TM42里装着硬撑。\p宝可梦中毒、麻痹或灼伤时，\n招式的威力会变成两倍。\p说不定能把不利的局面\n变成优势。$
+
+[PetalburgCity_Gym_Text_DadHappyAndSad] 761362b47c
+爸爸：作为道馆馆主，\n我说不出的不甘心……\p但作为父亲，我又高兴\n又有点失落。真奇怪……$
+
+[PetalburgCity_Gym_Text_PleaseComeWithMe] f736851d8e
+啊，你在这里啊，{PLAYER}{KUN}！\p请跟我来一下。\n我有东西要给你。$
+
+[PetalburgCity_Gym_Text_LetMeBorrowPlayer] 0687b5466b
+千里，你不介意吧？\p把{PLAYER}{KUN}借我\n一两分钟。$
+
+[PetalburgCity_Gym_Text_DadGoingToKeepTraining] 72d5283e9c
+爸爸：{PLAYER}，你要经常\n回去看看你妈妈。\p我要留在这里\n加倍训练。\p作为训练家，不向你报一箭之仇，\n我可咽不下这口气，{PLAYER}！$
+
+[PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough] fa1c231a1e
+爸爸：{PLAYER}，最近怎么样？\p宝可梦的世界很深奥。\p我真心觉得，训练\n永远都不嫌多。$
+
+[PetalburgCity_Gym_Text_GymGuideAdvice] 4ac3e887d7
+嘿，未来的冠军{PLAYER}，\n过得怎么样？\p这座道馆的门，\n打败把守的训练家后就会打开。\p哎呀！这个房间的门\n已经开了，别来打我！\p橙华道馆的训练家\n会使用各种道具。\p左边的门通向速度房间。\p右边的门通向命中房间。\p门上写着房间的名字，\n仔细选吧。\p选好了门就……\n那就，加油吧！$
+
+[PetalburgCity_Gym_Text_GymGuidePostVictory] da9210a7fe
+{PLAYER}！哇！你居然\n连自己的爸爸都打败了！\p哇！\n真是惊天大逆转！$
+
+[PetalburgCity_Gym_Text_RandallIntro] 6e544c0a9c
+能比对手先出手……\p光凭这一点，\n我就占了大便宜，你不觉得吗？$
+
+[PetalburgCity_Gym_Text_RandallDefeat] 2f8358564d
+真是一场精彩的对战！$
+
+[PetalburgCity_Gym_Text_RandallPostBattle] 661457b7a3
+去下一个房间吧，\n新的挑战在等着你。\p左边是混乱房间。\p右边的门通向防御房间。$
+
+[PetalburgCity_Gym_Text_RandallPostBadge] a40eb7e1bc
+无论打败谁，还是输给谁，\n都不忘磨练自己和宝可梦。\p我认为，这就是\n道馆馆主的意义。$
+
+[PetalburgCity_Gym_Text_ParkerIntro] bd069f4581
+这里是混乱房间。\p让我看看你和宝可梦的\n羁绊有多深！$
+
+[PetalburgCity_Gym_Text_ParkerDefeat] 7417e37ee9
+我没能让你的队伍混乱……\n你们的羁绊很牢固。$
+
+[PetalburgCity_Gym_Text_ParkerPostBattle] aabd3f75cb
+下一个房间是力量房间。\n你能承受蛮力吗？$
+
+[PetalburgCity_Gym_Text_ParkerPostBadge] 2124d27ad7
+自从你打败我们的馆主之后，\n训练变得严格多了。$
+
+[PetalburgCity_Gym_Text_GeorgeIntro] eac3a14bf9
+就在你以为要赢的时候，\n对手把HP恢复了……\p你能想象那有多难受吗？\p我就让你亲身体会一下\n那种难受！$
+
+[PetalburgCity_Gym_Text_GeorgeDefeat] e8aa0f7c1f
+HP恢复得不够……\n好强的攻击力……$
+
+[PetalburgCity_Gym_Text_GeorgePostBattle] f1d4e60fcd
+真不愧是馆主的孩子。\p不，等等！训练家的实力\n只能靠努力得来。\p我输了，是因为\n我的努力还不够。\p去吧！下一个是一击必杀房间。$
+
+[PetalburgCity_Gym_Text_GeorgePostBadge] dbd6bac0a5
+我会继续在道馆里训练。\n总有一天我要当上馆主。$
+
+[PetalburgCity_Gym_Text_BerkeIntro] 8a550f8bea
+就算你是馆主的孩子，\n我也不会手下留情。\p我要让你看看，宝可梦被击中要害\n有多可怕！$
+
+[PetalburgCity_Gym_Text_BerkeDefeat] ddf271f361
+你的实力……\n是货真价实的。$
+
+[PetalburgCity_Gym_Text_BerkePostBattle] 6aaf421dfc
+你爸爸真的很强。\n是个值得我尊敬的训练家。\p而且我在你身上\n也感觉到了同样的光芒。\p希望你能和你爸爸\n打一场精彩的对战！$
+
+[PetalburgCity_Gym_Text_BerkePostBadge] a50011430e
+自从你爸爸当上馆主，\n橙华市的训练家\l都变强了不少。$
+
+[PetalburgCity_Gym_Text_MaryIntro] 4be117ac2a
+嘻嘻……\n这里是命中房间。\p攻击百发百中的话，\n可是很难对付的哦。$
+
+[PetalburgCity_Gym_Text_MaryDefeat] 6a42f407c9
+你比我强多了……$
+
+[PetalburgCity_Gym_Text_MaryPostBattle] 193b6270ba
+还有更强的训练家\n在等着你。\p左边是防御房间，\n右边是恢复房间。\p不管走哪边，\n宝可梦的攻击力都会受到考验。$
+
+[PetalburgCity_Gym_Text_MaryPostBadge] 5830a45284
+你知道我们训练家\n追求的是什么吗？\p我们追求的是和宝可梦\n心灵相通。$
+
+[PetalburgCity_Gym_Text_AlexiaIntro] 66ae84b3b4
+防御越高，\n我就能越放手进攻。$
+
+[PetalburgCity_Gym_Text_AlexiaDefeat] 54d89597f1
+我们的防御还不够……$
+
+[PetalburgCity_Gym_Text_AlexiaPostBattle] 0d2ef699b4
+我想你教会了我\n宝贵的一课。\p那么，去吧！左边的门通向\n力量房间。\p右边的门通向\n一击必杀房间。\p两边的训练家\n都擅长进攻。$
+
+[PetalburgCity_Gym_Text_AlexiaPostBadge] ab1f665287
+你好！你试过用冲浪吗？$
+
+[PetalburgCity_Gym_Text_JodyIntro] a63ff9e642
+我们的馆主叫我们全力\n打败你。\p就算你是\n馆主的孩子也一样！$
+
+[PetalburgCity_Gym_Text_JodyDefeat] fb90d4e5f7
+但是……我已经尽全力了！$
+
+[PetalburgCity_Gym_Text_JodyPostBattle] 64cd0d6a91
+你用宝可梦的方式……\n和你爸爸的风格很像。\p过去吧！馆主，也就是你爸爸，\n在等着你！$
+
+[PetalburgCity_Gym_Text_JodyPostBadge] 27121d2db0
+让宝可梦变强当然好。\p但决定胜负的是什么呢？\p是训练家对宝可梦的\n那份心意。$
+
+[PetalburgCity_Gym_Text_DoorAppearsLocked] 937d26aa26
+这扇门现在\n好像锁着……$
+
+[PetalburgCity_Gym_Text_EnterSpeedRoom] 19fe528329
+牌子上写着“速度房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_DoorAppearsLocked2] 937d26aa26
+这扇门现在\n好像锁着……$
+
+[PetalburgCity_Gym_Text_EnterAccuracyRoom] 80d3bf1ed1
+牌子上写着“命中房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterConfusionRoom] 86d6d9971c
+牌子上写着“混乱房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterDefenseRoom] e4a13eba08
+牌子上写着“防御房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterRecoveryRoom] 14f3122b68
+牌子上写着“恢复房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterStrengthRoom] 56f973fdc3
+牌子上写着“力量房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterOHKORoom] 5f6521d6db
+牌子上写着“一击必杀房间”。\p要进去吗？$
+
+[PetalburgCity_Gym_Text_EnterGymLeadersRoom] 5e1f36346a
+牌子上写着“馆主房间\l“亲眼看看有什么样的宝可梦\n在等着你吧！”\p要进去吗？$
+
+[PetalburgCity_Gym_Text_GymStatue] 1fbb0c7acb
+橙华市宝可梦道馆$
+
+[PetalburgCity_Gym_Text_GymStatueCertified] 677ca03b0d
+橙华市宝可梦道馆\p千里的认可训练家：\n{PLAYER}$
+
+[PetalburgCity_Gym_Text_NormanPreRematch] edd00ec0c3
+爸爸：{PLAYER}……\n我就知道你会来。\p你的挑战，我绝不会拒绝。\p你明白的吧？\p在道馆里，\n父子关系并不重要。\p……不，正因为是父子，\n我们才更应该\l全力以赴。对吧，{PLAYER}？$
+
+[PetalburgCity_Gym_Text_NormanRematchDefeat] 96ca18f855
+呃……哈哈……\n是不是打得太狠了……$
+
+[PetalburgCity_Gym_Text_NormanPostRematch] 1035e4c764
+爸爸：{PLAYER}……\n你的梦想是什么？\p我的梦想……\n哈哈哈……\l其实已经实现了。$
+
+[PetalburgCity_Gym_Text_NormanRematchNeedTwoMons] 1846ea3f79
+爸爸：{PLAYER}……\n我就知道你会来。\p你的挑战，我绝不会拒绝。\p你明白的吧？\p在道馆里，\n父子关系并不重要。\p嗯？等一下，{PLAYER}。\p你能战斗的宝可梦\n只有一只吗？\p抱歉，请至少带上两只宝可梦\n再来吧。$

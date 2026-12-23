@@ -1,0 +1,86 @@
+[gEasyChatWord_Appeal] e1a476f66b width=72
+表现
+
+[gEasyChatWord_Events] c5f548a22c width=72
+事件
+
+[gEasyChatWord_StayAtHome] 367bcc5123 width=72
+宅在家
+
+[gEasyChatWord_Berry] 72a331bd69 width=72
+树果
+
+[gEasyChatWord_Contest] 22f1dfb18d width=72
+华丽大赛
+
+[gEasyChatWord_Mc] dc8d73b230 width=72
+主持人
+
+[gEasyChatWord_Judge] 30bd2e4161 width=72
+评审
+
+[gEasyChatWord_Super] 5004e32432 width=72
+超级
+
+[gEasyChatWord_Stage] c846023e98 width=72
+舞台
+
+[gEasyChatWord_HallOfFame] 32065dbe94 width=72
+名人堂
+
+[gEasyChatWord_Evolution] 18df2d0756 width=72
+进化
+
+[gEasyChatWord_Hyper] 98cfefccd4 width=72
+高级
+
+[gEasyChatWord_BattleTower] fbd1b89e76 width=72
+对战塔
+
+[gEasyChatWord_Leaders] f6613813bf width=72
+首领们
+
+[gEasyChatWord_BattleRoom] f6bb67e66c width=72
+对战房间
+
+[gEasyChatWord_Hidden] 1ba3456507 width=72
+隐藏
+
+[gEasyChatWord_SecretBase] ff13338a1b width=72
+秘密基地
+
+[gEasyChatWord_Blend] 3894252161 width=72
+混合
+
+[gEasyChatWord_POKEBLOCK] 8403feb786 width=72
+{POKEBLOCK}
+
+[gEasyChatWord_Master] 74ffc874ad width=72
+大师
+
+[gEasyChatWord_Rank] 9cc2229409 width=72
+级别
+
+[gEasyChatWord_Ribbon] 90ded0833b width=72
+奖章
+
+[gEasyChatWord_Crush] 63fcbf90e2 width=72
+粉碎
+
+[gEasyChatWord_Direct] 622a656538 width=72
+直接
+
+[gEasyChatWord_Tower] 12af5dbb57 width=72
+塔
+
+[gEasyChatWord_Union] 363cb5cb9b width=72
+联合
+
+[gEasyChatWord_Room] b163faddbb width=72
+房间
+
+[gEasyChatWord_Wireless] b611477f8e width=72
+无线
+
+[gEasyChatWord_Frontier] 00e1f3330e width=72
+开拓区

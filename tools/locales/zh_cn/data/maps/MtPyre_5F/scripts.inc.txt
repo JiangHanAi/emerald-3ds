@@ -1,0 +1,8 @@
+[MtPyre_4F_Text_TashaIntro] ee157c3f1d
+我爱一切可怕的东西……\n就像一种病……\p我在这里的时候……\n会害怕得发抖……$
+
+[MtPyre_4F_Text_TashaDefeat] 79d238bbb4
+输，我不喜欢……$
+
+[MtPyre_4F_Text_TashaPostBattle] 124790a978
+我想看到可怕的东西……\n我离不开……\p留下……\n你不愿意和我一起留下吗？$

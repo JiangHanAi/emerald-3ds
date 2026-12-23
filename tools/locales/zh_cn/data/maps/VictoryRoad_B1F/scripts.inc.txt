@@ -1,0 +1,44 @@
+[VictoryRoad_B1F_Text_SamuelIntro] d73b7a443c
+一想到离宝可梦联盟越来越近……\p我就开始怯场了……$
+
+[VictoryRoad_B1F_Text_SamuelDefeat] 02e578231f
+我什么也做不了……$
+
+[VictoryRoad_B1F_Text_SamuelPostBattle] 5f60d5c625
+宝可梦联盟又变得遥远了……\n真让人失望……$
+
+[VictoryRoad_B1F_Text_ShannonIntro] 8d9cab5cf0
+要一路赢到宝可梦联盟，\n你需要宝可梦的信任。$
+
+[VictoryRoad_B1F_Text_ShannonDefeat] 0497b41c14
+你们的关系建立在\n坚实的信任之上。$
+
+[VictoryRoad_B1F_Text_ShannonPostBattle] 6a85d1fcb6
+一直在一起，宝可梦和训练家\n之间就会产生信任。$
+
+[VictoryRoad_B1F_Text_MichelleIntro] 47f53fe43b
+这里不是终点。\n这只是通往宝可梦联盟路上的一站。$
+
+[VictoryRoad_B1F_Text_MichelleDefeat] 87ebf95c2a
+这就对了！$
+
+[VictoryRoad_B1F_Text_MichellePostBattle] 086de5edf2
+你一定没问题的！\n你的宝可梦都跃跃欲试！$
+
+[VictoryRoad_B1F_Text_MitchellIntro] ddc1bec156
+我的宝可梦简直\n惊天动地！$
+
+[VictoryRoad_B1F_Text_MitchellDefeat] 6e5f649e83
+我从没见过像你这样的人。$
+
+[VictoryRoad_B1F_Text_MitchellPostBattle] 8ffef094ea
+即使在战斗之外，我也能感觉到\n你和你的宝可梦\l散发出惊人的力量。$
+
+[VictoryRoad_B1F_Text_HalleIntro] cd5f0a2add
+好，别那么紧张！\n放松，我们慢慢来！$
+
+[VictoryRoad_B1F_Text_HalleDefeat] 092088d518
+哇！\n太精彩了！$
+
+[VictoryRoad_B1F_Text_HallePostBattle] 84df7d1160
+当然，这里是冠军之路。\p但它和你一路走来的路\n也没什么不同。\p剩下的路，\n就尽量享受吧！$

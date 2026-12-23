@@ -1,0 +1,125 @@
+[LandmarkName_FlowerShop] 994f97b2fd width=117
+花店
+
+[LandmarkName_PetalburgWoods] 637c1852dc width=117
+橙华森林
+
+[LandmarkName_MrBrineysCottage] 67206dfdbf width=117
+布里尼先生的小屋
+
+[LandmarkName_AbandonedShip] 3d6407afad width=117
+废弃船
+
+[LandmarkName_SeashoreHouse] 5880984bd5 width=117
+海边小屋
+
+[LandmarkName_SlateportBeach] 7a54463bab width=117
+凯那海滩
+
+[LandmarkName_CyclingRoad] 3adb199307 width=117
+自行车道
+
+[LandmarkName_NewMauville] 6ef562a2f4 width=117
+新紫堇
+
+[LandmarkName_TrickHouse] e13025b3bb width=117
+戏法屋
+
+[LandmarkName_OldLadysRestShop] bab7ed1dfe width=117
+老婆婆的休息处
+
+[LandmarkName_Desert] 8444e9ae2f width=117
+沙漠
+
+[LandmarkName_WinstrateFamily] 81183a4254 width=117
+温斯特一家
+
+[LandmarkName_CableCar] 33ab0bcdc8 width=117
+缆车
+
+[LandmarkName_GlassWorkshop] 1ad13f2d40 width=117
+玻璃工房
+
+[LandmarkName_WeatherInstitute] 71711cc1dd width=117
+天气研究所
+
+[LandmarkName_MeteorFalls] b2b9b65f79 width=117
+流星瀑布
+
+[LandmarkName_TunnelersRestHouse] 0088471d9d width=117
+挖洞人的休息处
+
+[LandmarkName_RusturfTunnel] f1f54b3082 width=117
+卡绿隧道
+
+[LandmarkName_PokemonDayCare] f7f5acccd2 width=117
+宝可梦寄养屋
+
+[LandmarkName_SafariZoneEntrance] 505e7bfa66 width=117
+狩猎区入口
+
+[LandmarkName_MtPyre] a7894f88c0 width=117
+送神山
+
+[LandmarkName_ShoalCave] 792dccf2fd width=117
+浅滩洞穴
+
+[LandmarkName_SeafloorCavern] 467c314328 width=117
+海底洞窟
+
+[LandmarkName_GraniteCave] e348becb34 width=117
+石之洞窟
+
+[LandmarkName_OceanCurrent] d206731031 width=117
+海流
+
+[LandmarkName_LanettesHouse] b20f1dc0b0 width=117
+兰奈特的家
+
+[LandmarkName_FieryPath] 39df5f55b7 width=117
+炎热小径
+
+[LandmarkName_JaggedPass] 99413136e3 width=117
+崎岖山道
+
+[LandmarkName_SkyPillar] 23b9e5dd45 width=117
+天空之柱
+
+[LandmarkName_BerryMastersHouse] 20c674eb5a width=117
+树果大师的家
+
+[LandmarkName_IslandCave] 5b97b40355 width=117
+岛屿洞窟
+
+[LandmarkName_DesertRuins] 7bff2fc873 width=117
+沙漠遗迹
+
+[LandmarkName_ScorchedSlab] def5b7f768 width=117
+焦岩
+
+[LandmarkName_AncientTomb] 82be77fc48 width=117
+古代坟墓
+
+[LandmarkName_SealedChamber] 18e2fd5a4f width=117
+封印之间
+
+[LandmarkName_FossilManiacsHouse] 58766342dc width=117
+化石狂的家
+
+[LandmarkName_HuntersHouse] bfdb2e3702 width=117
+猎人的家
+
+[LandmarkName_MagmaHideout] 27f813f86a width=117
+熔岩队藏身处
+
+[LandmarkName_MirageTower] 47c4f4c025 width=117
+幻影塔
+
+[LandmarkName_AlteringCave] a16da11bcf width=117
+变幻洞窟
+
+[LandmarkName_DesertUnderpass] 9b5f36fab6 width=117
+沙漠地道
+
+[LandmarkName_TrainerHill] 05b3f31a9b width=117
+训练家之丘

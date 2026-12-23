@@ -1,0 +1,53 @@
+[Route116_Text_ScoundrelMadeOffWithPeeko] f033ae8223
+呜呜，我该怎么办啊？\p我和小鸭嘴正在散步，\n突然被一个怪异的家伙袭击了……\p那个坏蛋把我的\n小鸭嘴抢走了！\p呜哇啊啊啊啊！小鸭嘴！$
+
+[Route116_Text_WantToDigTunnel] 06998eb329
+嗯……吼！\p我想挖那条隧道！$
+
+[Route116_Text_DiggingTunnelWhenGoonOrderedMeOut] 3ca2d88857
+嗯……吼！\n怎么回事？\p我正徒手挖隧道的时候，\n来了个混蛋把我赶走了！\p那条隧道里住着很多\n对巨响很敏感的宝可梦。\l它们会闹起来的。\p所以我们才不用重型机械\n来挖隧道……\p我担心那个混蛋会做出蠢事，\n惊得宝可梦们\l大闹一场。$
+
+[Route116_Text_GoonHightailedItOutOfTunnel] 1661f2e3a0
+嗯……吼！\p那个蠢货一溜烟跑出隧道了！\n我又可以回去挖洞了！$
+
+[Route116_Text_ThankYouTokenOfAppreciation] f013841e87
+哦！是你！\p你就是那位在橙华森林帮过我，\n又帮我拿回被抢的包裹，\l还亲自把它送到凯那市的\l大好人！\p库斯诺吉馆长通知我们，\n说包裹已经送到了！\p真是太、太感谢你了！\p如果我是雨云，一定会\n用感激的雨点把你淋成\l英雄！\p我要给最了不起的训练家\n你，带来一个好消息！\p最近，我们公司\n开发出了一种新的精灵球。\p为了表示感谢，\n这是我们送给了不起的训练家的礼物！$
+
+[Route116_Text_NewBallAvailableAtMart] 54c6cdb731
+我们的新精灵球会在卡那兹市的\n宝可梦超市出售。\p请一定要试试看！\n再见啦！$
+
+[Route116_Text_BagIsJamPacked] d8f9e4b7b6
+你的背包已经塞满了。\n这个重复球给不了你。$
+
+[Route116_Text_TokenOfAppreciation] 49a76d3091
+为了感谢你替我们送包裹，\n我准备了一份礼物——\l一种新的精灵球，\l送给最了不起的训练家你！$
+
+[Route116_Text_CanYouHelpMeFindGlasses] 5022d73beb
+我把眼镜掉了……\n能帮我找找吗？$
+
+[Route116_Text_MayISeeThoseGlasses] 6ec2551f1a
+那副眼镜！\n能让我看一眼吗？$
+
+[Route116_Text_NotWhatImLookingForMaybeTheyArentHere] 6935054e20
+嗯……\n这是黑色眼镜。\l不是我要找的……\p我的眼镜也许\n不在这附近……$
+
+[Route116_Text_CantFindGlassesNotHere] 9f98448a30
+嗯……\n到处都找不到我的眼镜……\l也许不在这附近……$
+
+[Route116_Text_NotWhatImLookingFor] 61ab352719
+嗯……\n这是黑色眼镜。\l不是我要找的……$
+
+[Route116_Text_RouteSignRustboro] 0f97479892
+116号道路\n{LEFT_ARROW}卡那兹市$
+
+[Route116_Text_RusturfTunnelSign] 16a397d8cb
+卡绿隧道\n“连接卡那兹市与绿荫镇\p“隧道工程已经\n中止。”$
+
+[Route116_Text_TunnelersRestHouse] 0f4f5ea06c
+隧道工人的休息屋$
+
+[Route116_Text_TrainerTipsBToStopEvolution] c646332757
+训练家提示\p想让宝可梦停止进化，\n就在它快要进化时\l按下B键。\l被吓到的宝可梦就会停下来。\p这叫取消进化。$
+
+[Route116_Text_TrainerTipsBagHasPockets] d8e8d906ce
+训练家提示\p你的背包有几个口袋。\p得到的道具会自动\n放进相应的口袋里。\p训练家没有背包\n可不行。$

@@ -1,0 +1,11 @@
+[SootopolisCity_House3_Text_JuanHasManyFansDoYou] 65c28ad8d7
+你是宝可梦训练家，对吧？\p琉璃市的亚当有很多粉丝。\n甚至比他的学生米可利还多！\p你有粉丝吗？$
+
+[SootopolisCity_House3_Text_YouMustBePrettyStrong] b0358578d4
+哦，那你一定相当强。$
+
+[SootopolisCity_House3_Text_LonesomeTryWorkingHarder] 3ccb35a9d9
+哦，天哪……\n那有点寂寞。\p再多努力一点，争取\n有一群粉丝吧。$
+
+[SootopolisCity_House3_Text_TrainerFanClubWasWild] 4c89e9c32d
+热心的粉丝甚至会从\n丰缘以外的地方赶来。\p我去水静市的训练家粉丝俱乐部时，\n场面真是热闹。$

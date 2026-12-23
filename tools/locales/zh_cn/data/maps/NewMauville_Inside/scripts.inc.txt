@@ -1,0 +1,8 @@
+[NewMauville_Inside_Text_GeneratorRadiatingHeat] 5df4c333e4
+发电机散发着即使隔着距离\n也能感受到的热量。\p看起来应该尽快\n把它关掉。$
+
+[NewMauville_Inside_Text_GeneratorQuietedDown] 42530e6189
+发电机安静了下来。$
+
+[NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped] 1048dcdd28
+{PLAYER}踩下了开关。\p咔哒……\p……………………\n……………………\p发电机似乎已经\n停止了……$

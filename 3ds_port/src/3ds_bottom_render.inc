@@ -139,9 +139,12 @@ static void DrawTitleCredit(void)
         const u8 *str;
         int ix0, ix1, top, bottom;
 
-        snprintf(text, sizeof(text), "%s %s",
-                 CTR_TEXT("Build", "Compilación", "Build", "Build", "Versão", "Build", "ビルド"),
-                 LocalLink_BuildName());
+        const char *buildWord = CTR_TEXT("Build", "Compilación", "Build", "Build", "Versão", "Build", "ビルド");
+
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+        buildWord = CtrZh_TranslateUi(buildWord);
+#endif
+        snprintf(text, sizeof(text), "%s %s", buildWord, LocalLink_BuildName());
         str = Ascii(text);
         InkColumns(&sSmall, str, &ix0, &ix1);
         CapRows(&sSmall, &top, &bottom);

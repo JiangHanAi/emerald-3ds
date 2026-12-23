@@ -1,0 +1,32 @@
+[LilycoveCity_Harbor_Text_FerryUnavailable] b59851f23b
+恕我冒昧？\n你在找船？\p很抱歉，渡船服务\n目前还没有开通……$
+
+[LilycoveCity_Harbor_Text_MayISeeYourTicket] c88f6aefb6
+你好，你是来坐渡船的吗？\n能让我看看你的船票吗？$
+
+[LilycoveCity_Harbor_Text_NoTicket] 90de1176e6
+{PLAYER}没有船票……\p非常抱歉。\p要乘坐渡船，\n你必须持有船票。$
+
+[LilycoveCity_Harbor_Text_FlashTicketWhereTo] 463fa0f54d
+{PLAYER}出示了船票。\p太好了！这就够了！\p那么，你想去哪里？$
+
+[LilycoveCity_Harbor_Text_SailAnotherTime] a605570b92
+请下次再乘我们的船！$
+
+[LilycoveCity_Harbor_Text_SlateportItIs] ea33741c4f
+那就去凯那市吧！$
+
+[LilycoveCity_Harbor_Text_BattleFrontierItIs] 137da3457a
+那就去对战开拓区！$
+
+[LilycoveCity_Harbor_Text_PleaseBoard] 5b33ea42e0
+请登上渡船，\n等待出发。$
+
+[LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo] 4198824131
+那么，你想去哪里？$
+
+[LilycoveCity_Harbor_Text_SailorFerryUnavailable] 7b5f67bce1
+在渡船造好之前，\n我们这些水手都没事可做……\p真希望凯那市造船厂的人\n动作能快点。$
+
+[LilycoveCity_Harbor_Text_SailorFerryAvailable] 7df6385dea
+渡船潮汐号终于\n投入运营了。\p凯那市造船厂的人一定\n付出了额外的努力。\p好，现在轮到我忙起来了！$

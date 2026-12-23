@@ -1,0 +1,35 @@
+[AquaHideout_B1F_Text_Grunt2Intro] 3aaa7d8df5
+想知道我们基地的秘密，\n就得先打赢我！$
+
+[AquaHideout_B1F_Text_Grunt2Defeat] ecb6bdc611
+我完全赢不了……$
+
+[AquaHideout_B1F_Text_Grunt2PostBattle] ee613f5f66
+我们基地的秘密？\p好吧，就告诉你……\n最里面有艘潜水艇！\p不过，现在的话……\n嘿嘿嘿……$
+
+[AquaHideout_B1F_Text_Grunt3Intro] d3ac4f9cdc
+燃料装载完毕！\n航行中的零食装载完毕！\p剩下的就是收拾掉\n那个烦人的多事鬼！$
+
+[AquaHideout_B1F_Text_Grunt3Defeat] 91648a02f2
+我被打得惨兮兮的！$
+
+[AquaHideout_B1F_Text_Grunt3PostBattle] edd43fb0f7
+哼！\n这本来就在计划之中！\p我的任务就是拖住你！$
+
+[AquaHideout_B1F_Text_Grunt5Intro] 00cedec6ce
+哈欠……守着基地真无聊。\n我来和你打一场。$
+
+[AquaHideout_B1F_Text_Grunt5Defeat] 491e6353ce
+哈欠……\n哦，我输了……$
+
+[AquaHideout_B1F_Text_Grunt5PostBattle] 2fd4cec9a0
+你要是乱跑，\n其他水舰队成员可能会抓住你。$
+
+[AquaHideout_B1F_Text_Grunt7Intro] f55a376421
+喂！\n就是你！\p你觉得哪个更酷？\n水舰队的制服还是熔岩队的？$
+
+[AquaHideout_B1F_Text_Grunt7Defeat] 41ffc9d690
+我输得很酷……$
+
+[AquaHideout_B1F_Text_Grunt7PostBattle] 4995bbb2ba
+穿着酷酷的制服，\n就算输了也好看，你不觉得吗？$

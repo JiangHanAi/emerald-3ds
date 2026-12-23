@@ -1,0 +1,95 @@
+[Route104_Text_BrineyLivesInSeasideCottage] cebd4e5b2b
+海边那栋小屋\n就是布里尼先生的家。\p他曾经是个了不起的水手，\n不管风浪多大都不怕海。$
+
+[Route104_Text_WhatsItLikeAtBottomOfSea] 95f3c05d5b
+大海啊……\p海底到底是什么样子呢？$
+
+[Route104_Text_ThrowBallAtWeakenedPokemon] b19d00a796
+要扔精灵球的话，\n得先把野生宝可梦削弱。\p让它中毒、灼伤或者睡着，\n就会更容易抓到。$
+
+[Route104_Text_OnlyThrowBallAtWildPokemon] 2ca25a9508
+想偷别人的宝可梦，\n那就是小偷了。\p精灵球只能扔向\n野生的宝可梦。$
+
+[Route104_Text_ImNotATrainer] 11305ee4b6
+不不，我不是训练家。\p不过没错，训练家只要对上眼神，\n就算是发出了对战邀请。\p不想对战的话，\n就别让他们看见你。$
+
+[Route104_Text_LikeFillingMouthWithSeedsTakeThis] 2b6e367f08
+我喜欢把种子塞满嘴，\n然后飞快地吐出来！\p这个给你，你也试试看！\p给宝可梦用的话，\n它就能学会快速吐种子的招式。$
+
+[Route104_Text_TMsAreOneTimeUse] e8990b586c
+给你个忠告！\p招式学习器只能用一次。\p用过就没了。\n用之前可要想清楚！$
+
+[Route104_Text_DontNeedThisTakeIt] 096f6be498
+这家花店最近开始\n卖树苗了。\p我高兴得买多了，\n一不小心就买过头了。\p这株白色香草我已经用不上了。\n你愿意收下吗？$
+
+[Route104_Text_FlowerShopSellingSaplings] 152b6829f2
+这家花店最近开始\n卖树苗了。\p我高兴得买多了，\n一不小心就买过头了。该放哪儿呢？$
+
+[Route104_Text_MrBrineysCottage] a14f552347
+布里尼先生的小屋$
+
+[Route104_Text_RouteSignPetalburg] c93e544ae4
+104号道路\n{RIGHT_ARROW}橙华市$
+
+[Route104_Text_RouteSignRustboro] 65521274bf
+104号道路\n{UP_ARROW}卡那兹市$
+
+[Route104_Text_PrettyPetalFlowShop] 5499207742
+美丽花瓣花店$
+
+[Route104_Text_TrainerTipsDoubleBattles] 4f4757d4f0
+训练家提示\p丰缘地区有结伴同行的\n训练家，他们会向别人发起\l2对2的宝可梦对战，\l也就是双打对战。\p双打对战中，训练家要派出两只\n宝可梦，队伍列表最左边的\l和最上面的一只。\l要留意宝可梦的排列顺序。$
+
+[Route104_Text_MayWeShouldRegister] 53181fcc2b
+小遥：哦，你好，{PLAYER}{KUN}！\p得文公司给你的领航员\n加上了联络系统吧？\p我们把彼此登录进去，\n以后随时都能联系。$
+
+[Route104_Text_RegisteredMay] 870c4fc26f
+{PLAYER}把小遥\n登录到了领航员里。$
+
+[Route104_Text_MayHowsYourPokedex] b5cd72a54e
+小遥：对了，{PLAYER}{KUN}，\n你的图鉴收集得怎么样了？$
+
+[Route104_Text_MayMinesDecentLetsBattle] 0f1b6746c2
+我的还算不错哦。\n那么……\l要不要来比一场？$
+
+[Route104_Text_MayHaventRaisedPokemon] bea2ab92a3
+小遥：咦，怎么了？\p你还没怎么抓过或者\n培养过宝可梦吧？\p这样可不像个训练家哦！$
+
+[Route104_Text_MayLetsBattle] f85bf52934
+小遥：怎么样？\n就在这里比一场吧？$
+
+[Route104_Text_MayIntro] c49df1aa04
+小遥：你才刚当上训练家，\n{PLAYER}{KUN}。我可不会输！$
+
+[Route104_Text_MayDefeat] 658b9a1c59
+哎呀！\n你比我想的厉害多了！$
+
+[Route104_Text_MayPostBattle] 94d676ced7
+小遥：看得出来，你指挥宝可梦\n已经很熟练了。\p不过别只顾着让它们战斗，\n要学学布里尼先生。\p和宝可梦成为朋友\n也很重要。$
+
+[Route104_Text_BrendanWeShouldRegister] b8ddef6d97
+祐树：哦，嘿，{PLAYER}！\p不错嘛，你让得文公司\n在领航员上装了联络系统！\p我们把彼此登录进领航员，\n以后好保持联系。$
+
+[Route104_Text_RegisteredBrendan] f8b2f9ac98
+{PLAYER}把祐树\n登录到了领航员里。$
+
+[Route104_Text_BrendanHowsYourPokedex] d67a98903b
+祐树：{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？$
+
+[Route104_Text_BrendanDoingGreatLetsBattle] f4571cb8ed
+我可是进展顺利！\p想不想试试我的对战实力？$
+
+[Route104_Text_BrendanNoConfidence] 0754344c67
+祐树：怎么了？\n对自己的宝可梦没信心吗？$
+
+[Route104_Text_BrendanLetsBattle] d76835d346
+祐树：怎么了？\n要不要和我打一场？$
+
+[Route104_Text_BrendanIntro] 5a8fe1842d
+祐树：我知道你才刚当上训练家，\n但我可不会手下留情！$
+
+[Route104_Text_BrendanDefeat] 25c927ce95
+嗯……\n你还挺厉害的。$
+
+[Route104_Text_BrendanPostBattle] 2c3971bfbb
+祐树：你指挥宝可梦\n已经很有一手了。\p不过，别只顾着\n让宝可梦战斗。\p要像布里尼先生那样，\n和宝可梦成为朋友才重要。$

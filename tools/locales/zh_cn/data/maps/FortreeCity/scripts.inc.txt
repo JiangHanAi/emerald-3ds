@@ -1,0 +1,35 @@
+[FortreeCity_Text_SawGiganticPokemonInSky] 4e7487bf6a
+没人相信我，但我看到天上有一只\n巨大的宝可梦。\p它一边扭动身体，\n一边朝131号道路飞去。\p对了……唔……\n嗯……你身上，那个，有烧焦味。\p你去了火山之类的地方吗？$
+
+[FortreeCity_Text_SomethingBlockingGym] b934042f26
+我想去宝可梦道馆，\n可有东西挡着路。\p我在120号道路上\n辛辛苦苦训练了那么久……$
+
+[FortreeCity_Text_ThisTimeIllBeatWinona] ca59583541
+我带着我最自豪的宝可梦。\n这次我一定要打赢娜琪。$
+
+[FortreeCity_Text_TreesGrowByDrinkingRainwater] 4034115904
+大地吸收雨水，\n树木喝下这些水才能生长……\p我们茵郁市之所以存在，\n是因为既有水，也有土壤。$
+
+[FortreeCity_Text_EveryoneHealthyAndLively] ccdd004d92
+这座城市是由建在树上的\n房屋组成的。\p也许是因为这种生活方式，\n大家都很健康有活力。\p就说我吧——感觉\n年轻了三十岁。$
+
+[FortreeCity_Text_BugPokemonComeThroughWindow] f5be5622fb
+住在树上是不错。\p但有时候虫宝可梦会从窗户\n爬进来。\l真会被吓一跳。$
+
+[FortreeCity_Text_PokemonThatEvolveWhenTraded] d859118217
+听说有些宝可梦\n在交换时会进化！我就是这么听说的。$
+
+[FortreeCity_Text_SomethingUnseeable] 7d8966153b
+有看不见的东西挡着路。$
+
+[FortreeCity_Text_UnseeableUseDevonScope] ceb2773fa9
+有看不见的东西挡着路。\p要使用得文观测镜吗？$
+
+[FortreeCity_Text_UsedDevonScopePokemonFled] 1395ff5155
+{PLAYER}使用了得文观测镜。\p一只看不见的宝可梦\n完全显形了！\p那只受惊的宝可梦逃走了！$
+
+[FortreeCity_Text_CitySign] 4ad949026d
+茵郁市\n“与自然嬉戏的树冠之城。”$
+
+[FortreeCity_Text_GymSign] e3bd4b0b3a
+茵郁市宝可梦道馆\n馆主：娜琪\p“展翅飞向世界的鸟使者。”$

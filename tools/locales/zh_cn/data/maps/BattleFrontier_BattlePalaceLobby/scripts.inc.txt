@@ -1,0 +1,107 @@
+[BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle] fdefafc2c5
+训练家们展现内心之处。\p欢迎来到对战宫殿。\p我接受单打对战大厅的\n挑战。$
+
+[BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge] fd554b5be6
+你想挑战\n单打对战大厅吗？$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge] 9f9be784c6
+在对战宫殿里，有几个用于\n单打对战的场馆，\l叫做单打对战大厅。\p单打对战按常规方式进行，\n但有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败七位训练家\n赢得这份荣誉，\l我们就会赠予你对战点数。\p如果你想中断挑战，\n必须保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified] 9f6c41d309
+等你磨炼好内心和宝可梦，\n就必须回来。$
+
+[BattleFrontier_BattlePalaceLobby_Text_WhichChallenge] ca1fa22933
+对战大厅有两种，\n50级和自由级别。\l你想挑战哪一种？$
+
+[BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50] eae95f9b6f
+唉……\p你没有挑战所需的\n三只宝可梦。\p要进入这里，你必须提供三只\n不同种类的宝可梦。\p这些宝可梦都必须\n在50级以下。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p做好充分准备后\n再来吧。$
+
+[BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen] a157c2c033
+唉……\p你没有挑战所需的\n三只宝可梦。\p要进入这里，你必须提供三只\n不同种类的宝可梦。\p它们还不能携带同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p做好充分准备后\n再来吧。$
+
+[BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons] d5d457b163
+很好。那么，请选择你的\n三只宝可梦。$
+
+[BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2] e909c8681a
+在带你去对战大厅之前，\n我必须保存。可以吗？$
+
+[BattleFrontier_BattlePalaceLobby_Text_FollowMe] 4fa392952d
+很好。\n那么，跟我来。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded] 8c92c0463e
+能见识你宝可梦的英姿，\n是我的荣幸。\p结果会被记录下来。\n请你稍等片刻。$
+
+[BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak] 39b9909c06
+达成七连胜……\p你与宝可梦之间的羁绊，\n似乎坚固而真诚。$
+
+[BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded] 15c569d360
+你的壮举会被记录下来。\n请你稍等片刻。$
+
+[BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak] 23a0217117
+为表彰你七连胜的壮举，\n我们赠予你对战点数。$
+
+[BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize] 4cc8bc9b43
+你似乎没有空间\n容纳我们的奖品。\p请整理好背包之后\n再来。$
+
+[BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting] 530deffdc5
+我们一直在等你……$
+
+[BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge] e909c8681a
+在带你去对战大厅之前，\n我必须保存。可以吗？$
+
+[BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge] 17ed136683
+唉……\p你上次结束挑战前\n没有保存。\p因此，你的挑战已被\n取消资格。真遗憾。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink] b6ef4126ad
+对我这样硬朗的人来说，\n硬朗的宝可梦最好。\p进攻就是最好的防守！\n不停攻击才是最强的！\p不过我想聊的不是这个。\p偶尔会有一位非常可爱的姑娘\n晃到这里来。\p她说她能看出宝可梦\n在想什么。\p那部分我不太懂，\n但她真的很可爱。\p嗯？\n你为什么那样看我？$
+
+[BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere] 4303e0727c
+嗯……\p看来宝可梦的性格\n和它们学会的招式\l是这里对战的关键。\p更准确地说，是招式与宝可梦\n性格的契合程度。\p如果你的宝可梦陷入困境、\n无法发挥实力，\l也许你该检查一下它的招式\l与其性格是否相配。$
+
+[BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms] 5fac262c05
+我的宝可梦平时非常温顺。\p可一进对战大厅，\n它有时好像会\l变成某种凶狠的东西！\p它会变得完全令人生畏。\n连我都震惊。$
+
+[BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway] ed02af1af4
+我在想，如果一只宝可梦喜欢\n削弱对手、慢慢磨，\l它会是什么性格。\p如果它是乐天性格，我会很吃惊。\p不过，唉，那不可能。$
+
+[BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle] 70dca0d138
+训练家们展现内心之处。\p欢迎来到对战宫殿。\p我接受双打对战大厅的\n挑战。$
+
+[BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge] 605aa38505
+你想挑战\n双打对战大厅吗？$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge] 72bbf8b122
+在对战宫殿里，有几个用于\n双打对战的场馆，\l叫做双打对战大厅。\p双打对战按常规方式进行，\n但有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败七位训练家\n赢得这份荣誉，\l我们就会赠予你对战点数。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers] 9a8088a6e7
+击败宫殿达人\n并连续击败七位训练家……$
+
+[BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints] d761f18744
+为纪念你与宝可梦之间的羁绊，\n我们赠予你\l这些对战点数。$
+
+[BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch] 09d3db680d
+要把你最近一场对战宫殿的比赛\n记录到\l开拓区通行证上吗？$
+
+[BattleFrontier_BattlePalaceLobby_Text_RulesAreListed] 10fe43a648
+这里列出了对战大厅的规则。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics] c89239c030
+在这里，宝可梦必须自己\n思考和战斗。\p与野生的宝可梦不同，和人\n一起生活的宝可梦会\l因性格不同而有不同表现。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature] 1217511a90
+依性格不同，宝可梦可能\n无论何时都喜欢攻击。\p另一种宝可梦可能喜欢\n保护自己不受伤害。\p还有一种可能喜欢让对手\n烦恼或困惑。\p由于性格，宝可梦会有\n自己擅长使用的喜好招式。\p它也可能讨厌某些\n用起来不顺手的招式。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves] 3ed68d89bb
+有对对手造成直接伤害的\n攻击招式。\p有用来防备敌方攻击、\n或回复HP等的\l防守招式。\p还有一些有点奇怪的招式，\n能用中毒、麻痹等\l状态问题削弱对手。\p宝可梦会考虑使用这三类\n招式。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered] 863779014c
+当不受训练家指挥时，\n宝可梦可能无法有效\l使用某些招式。\p宝可梦不擅长使用任何\n它讨厌的招式。\p如果宝可梦只学会与自身性格\n不相配的招式，它往往\l无法发挥实力。$
+
+[BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger] 205d315dd2
+依性格不同，宝可梦在陷入\n困境时，可能会开始使用\l与性格不相配的招式。\p如果宝可梦在危急时行为古怪，\n请仔细观察它。$

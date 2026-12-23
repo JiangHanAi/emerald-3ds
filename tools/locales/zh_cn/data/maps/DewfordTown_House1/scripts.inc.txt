@@ -1,0 +1,8 @@
+[DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland] 0a96bb1ebe
+在这样的小岛上，和宝可梦、\n和家人一起生活，\l其实很有滋味。$
+
+[DewfordTown_House1_Text_LifeGoesSlowlyOnIsland] 3e96fba506
+我离开凯那市那个大港口，\n嫁到这里来。\p这座小岛的生活很慢，\n但被美丽的大海环绕——\l那也是一种幸福。$
+
+[DewfordTown_House1_Text_Zigzagoon] d95e0c9edf
+蛇纹熊：咕咕！$

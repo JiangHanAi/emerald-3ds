@@ -1,0 +1,50 @@
+[MagmaHideout_4F_Text_Grunt11Intro] b8a4466d02
+我也想看看固拉多，\n可他们连它的尾巴都不让我看……\p真让我憋屈。\p哎呀！\n我说漏了固拉多的事！$
+
+[MagmaHideout_4F_Text_Grunt11Defeat] fb6675822f
+看来心不静的话，\n是赢不了的……$
+
+[MagmaHideout_4F_Text_Grunt11PostBattle] fbb4802d12
+不知道固拉多\n到底有没有尾巴？$
+
+[MagmaHideout_4F_Text_Grunt12Intro] 98f2d858c7
+哈哈哈！\n快了！就快了！\l我们宏大的目标就要实现了！$
+
+[MagmaHideout_4F_Text_Grunt12Defeat] 959c1dba8d
+唔……\n我都走到这里了，结果却是这样？$
+
+[MagmaHideout_4F_Text_Grunt12PostBattle] 43abd17bf3
+赤焰松大人！\n有入侵者朝你那边去了！$
+
+[MagmaHideout_4F_Text_Grunt13Intro] e02f847612
+你还没完呢！\n可不会让你轻易过去！$
+
+[MagmaHideout_4F_Text_Grunt13Defeat] 88d0bcd9c2
+我就那么容易被击倒吗？$
+
+[MagmaHideout_4F_Text_Grunt13PostBattle] 40630e2105
+来、来吧，再打一场……$
+
+[MagmaHideout_4F_Text_TabithaIntro] e1cc745938
+嘿嘿嘿！\n你能走到这里，我就告诉你吧！\p没错！\n前面睡着固拉多！\p赤焰松几秒前刚\n去固拉多那里！\p它马上就要醒了！\n嘿嘿！嘿嘿嘿！$
+
+[MagmaHideout_4F_Text_TabithaDefeat] 34b3aeebfa
+又被击倒了……\n嘿嘿……$
+
+[MagmaHideout_4F_Text_TabithaPostBattle] 802b474869
+……就在你和我纠缠的时候，\n赤焰松应该已经把固拉多唤醒了……$
+
+[MagmaHideout_4F_Text_MaxieAwakenGroudon] 1442ef84ad
+赤焰松：固拉多……\p沐浴在岩浆中的你，\n任何东西都无法唤醒……\p这颗靛蓝宝珠才是你想要的，\n不是吗？\p我把靛蓝宝珠带来了。\n让它的光芒唤醒你！\p然后让我看看……\n让我看看你全部的力量！$
+
+[MagmaHideout_4F_Text_MaxieGroudonWhatsWrong] f98ceb9f91
+赤焰松：固拉多！\n怎么回事？\p靛蓝宝珠不是关键吗？\p固拉多！\n你去哪里了……$
+
+[MagmaHideout_4F_Text_MaxieOhItWasYou] 877b3d7b51
+赤焰松：哦，原来是你？\p我见过你不请自来地\n到处乱窜……\p我明白了！\n你一定耍了什么花招！$
+
+[MagmaHideout_4F_Text_MaxieDefeat] 290d81e99f
+你为什么这么擅长\n指挥宝可梦？$
+
+[MagmaHideout_4F_Text_MaxieImGoingAfterGroudon] 00e0081f9e
+赤焰松：固拉多逃走，\n一定有原因……\p你是想说这个，\n对吧？\p………………\n………………\p哼……\n你以为我不知道吗？\p固拉多已经没了，\n这座废火山也不再需要了。\p我要去追固拉多，\n我们就在这里分手吧！$

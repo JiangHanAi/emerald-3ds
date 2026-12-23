@@ -1,0 +1,26 @@
+[SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails] ebe4f4d895
+唔……如果这个放这里，\n那个放那边……\p那这个东西放哪儿？\n那个小玩意儿呢？\p啊啊啊！我完全搞不懂！$
+
+[SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern] 5ae229e817
+嗯？\n嗨，我是多克。\p库斯诺吉馆长委托我\n设计一艘渡船。\p哦！那个……\n那是得文零件吗？\p不过，嗯……\n这可不行……\p库斯诺吉馆长去别处了。\n他说有事要办。\p能请你去找到库斯诺吉\n馆长，把这个交给他吗？$
+
+[SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern] 63602148f6
+多克：库斯诺吉馆长\n会去哪儿呢？\p能请你去找到库斯诺吉馆长，\n把那个包裹交给他吗？$
+
+[SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran] 80c207409c
+多克：造船是一门艺术。\p有很多东西不是光靠\n计算就能弄明白的。\p我真希望能得到一位熟悉大海的\n老手给点建议……$
+
+[SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs] a9ed557c9e
+多克：嗨！布里尼先生来帮\n我们了。\p多亏这位老水手，\n渡船正在稳步成形。$
+
+[SlateportCity_SternsShipyard_1F_Text_FerryIsReady] 181e10efbe
+多克：渡船终于完成了！\p新的潮汐号真是技术的\n奇迹！\p不过，我总觉得我们还能\n造出更好的东西。\p你知道，技术的脚步\n从不停歇。$
+
+[SlateportCity_SternsShipyard_1F_Text_DecidedToHelpDock] c5874d306f
+布里尼先生：啊，{PLAYER}{KUN}！\n好久不见！\p自从遇见你，我这老水手\n又觉得自己年轻了！\p所以我决定帮多克\n造渡船。\p毕竟，渡船能载\n很多人嘛。\p不过，你知道吗，多克那家伙\n真是了不得。\p有他的技术天赋和我的经验，\n我相信我们能\l造出一艘好船，没错！$
+
+[SlateportCity_SternsShipyard_1F_Text_SeaIsLikeLivingThing] 0a3ea454c1
+季节、天气、月亮\n在天空中的位置……\p这些以及其他条件让\n大海变化表情。\p没错！\n大海就像一个活物！$
+
+[SlateportCity_SternsShipyard_1F_Text_GetSeasickEasily] 93ad826720
+我很容易晕船。\n所以我在这里帮忙。$

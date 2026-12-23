@@ -1,0 +1,1031 @@
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner] 02188a8b6f
+请从这里聚集的\n训练家中找一位搭档。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner] 54afa4dfda
+{PLAYER}，你还没有找到\n双打搭档。\p要停止寻找，\n回到接待台吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2] b28cf91430
+那么，请从这里聚集的\n训练家中找一位搭档。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner] dd88e437ac
+感谢你选择了搭档。\p我现在带你去\n双人对战房间。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro] 637912b7ac
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n你可以叫我{STR_VAR_3}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1] 5502e5e729
+听从{STR_VAR_1}的建议，我带来了\n一只会用{STR_VAR_2}的{STR_VAR_3}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask] a31ec81d82
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p请让我加入你的双打队伍。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept] b133c539d9
+谢谢你！\n我这就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject] 93625e2f4e
+我真的很想和你组成\n双打队伍，{PLAYER}……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro] 4ee846cd98
+我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n我叫{STR_VAR_3}。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1] 7572182367
+我听了{STR_VAR_1}的建议，选了一只\n会用{STR_VAR_2}的{STR_VAR_3}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask] 4087810611
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p请和我组成双打队伍吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept] b0077078c9
+非常感谢！\n我马上就去登记好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject] f413b9c15a
+{PLAYER}，我一直希望\n能和你搭伙……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro] 668ec2f335
+嗯，我叫{STR_VAR_3}，是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。\p呜……\p对不起！\n这紧张感让我忍不住哭了……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon1] c8fcc959c2
+{STR_VAR_3}给了我建议，所以我带了\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon2Ask] 22a238291b
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p呜……\n求你，求你和我们组队吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept] a7d1d02c3a
+哦，真的吗？你愿意？\n太棒了！太好了！呜呼！\p哦……对不起……\n我太高兴，哭了……\p我马上去登记。\n请不要走开！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject] 5e83cc2dd1
+哦，可、可是……\n呜……哇啊啊！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Intro] 3ff2113e5a
+嗨，你好！我叫{STR_VAR_3}！\n是{STR_VAR_1}的第{STR_VAR_2}号学徒！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon1] 9e1910250d
+{STR_VAR_3}推荐了我的队伍。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon2Ask] e2b5864cf7
+一只会用{STR_VAR_1}的{STR_VAR_2}\l，\n这就是我带的！很酷吧？\p那就来吧！\n我们组成双打队伍！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Accept] b03be3b71d
+耶！太好了！\n好，我去登记，行吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Reject] c52646bef8
+哎，为什么？\n{PLAYER}，我本想和你组队的！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Intro] 48ce81595e
+我是大名鼎鼎的{STR_VAR_1}的\n第{STR_VAR_2}号学徒，{STR_VAR_3}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon1] b708efff8b
+我向{STR_VAR_3}请教了。\n一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon2Ask] ddbc4aca35
+和一只会用{STR_VAR_1}的{STR_VAR_2}\l，\n这就是我的一对。\p请和我一起\n组成双打队伍，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Accept] 950c286454
+谢谢你！\n我马上去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Reject] 372373ddc3
+{PLAYER}，我一直希望能和你\n组成双打队伍……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Intro] ed4bbe6b13
+嗯……你愿意花时间和我说话，\n我真的很高兴。\p我叫{STR_VAR_3}。\n是{STR_VAR_1}的第{STR_VAR_2}号学徒……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon1] 9de3424b42
+{STR_VAR_3}给了我建议。\n我非常感谢。\p我有一支队伍，一只会用{STR_VAR_1}\l的{STR_VAR_2}和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask] 4e4c36d05b
+一只会用{STR_VAR_1}的{STR_VAR_2}。\n我知道这要求太过分了……\p我想你不会愿意，\n但能让我当你的搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept] 92a2a59104
+真的？我不敢相信！\n我不敢相信你愿意让我加入！\l我……我不会让你失望的！\p嗯……如果真可以，我马上就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject] 0e4cbde5f9
+哦……\n我还以为自己不够格……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro] 6d21628601
+嗨，我叫{STR_VAR_3}。\n是{STR_VAR_1}的第{STR_VAR_2}号学徒！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon1] 92d4e970e0
+{STR_VAR_3}告诉我这样组队好：\l一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon2Ask] f13e4a438f
+和一只会用{STR_VAR_1}的\l{STR_VAR_2}。\p不错吧？\n想和我组队吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Accept] 8cefa51d16
+好，很高兴加入！\n希望你别给我添乱！\l我现在就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject] 46aedbdfec
+咦？你为什么拒绝我？\n你真是看人没眼光！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro] e35132b837
+我是{STR_VAR_3}，是个三项全能选手。\n我每天跑步、训练、说唱，忙得很。\p我正好也是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1] 7cd30538c9
+这是{STR_VAR_3}推荐的。\n一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon2Ask] 65c67c8136
+和一只会用{STR_VAR_1}的\n{STR_VAR_2}。\p我再忙也花了很多心血\n培养它们。\p我们组成双打队伍\n去试试吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Accept] c56081e6b8
+谢谢，这才对嘛！\n稍等，我去登记，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Reject] bd4bcf6588
+我可是从百忙之中抽出时间来的！\n饶了我吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro] 2f3b65b02c
+嗨！\n最近怎么样？\p我叫{STR_VAR_3}，是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。很高兴认识你！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1] fe770f74d9
+听我说，听我说！你得听听\n{STR_VAR_3}推荐的宝可梦。\l一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask] c9bc1a33c9
+一只会用{STR_VAR_1}的{STR_VAR_2}。\n当然，我培养得非常出色！\p那么，想组队吗？\n一定会是绝佳的组合！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Accept] 217f0b879e
+耶，我觉得会很有趣！\n我去登记了！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Reject] b3894f53f5
+哦，你真刻薄！\n我可是有人推荐的。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Intro] 8459ee2177
+请让我自我介绍一下。\n我是{STR_VAR_3}。\p我是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon1] c918ff14e7
+我请教了{STR_VAR_3}的高见，\n培养了一支队伍，\l一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon2Ask] c2131b99c6
+和一只会用{STR_VAR_1}的{STR_VAR_2}\l。\p请答应和我组成双打队伍！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Accept] 967bdbd31b
+哦……我太高兴了！\n我保证会尽全力！\p我当然会去登记！\n请稍等！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Reject] 97825182e7
+{PLAYER}，我一直希望\n能和你搭伙……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Intro] 9040d3e728
+呀！你跟我说话了！\n我……我太高兴了！\p我叫{STR_VAR_3}！是{STR_VAR_1}的\n第{STR_VAR_2}号学徒！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon1] eab45d5a7e
+听从{STR_VAR_3}的建议，我培养了\n一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon2Ask] 18e9e10dc5
+和一只会用{STR_VAR_1}的\n{STR_VAR_2}。\p请你实现我的愿望，好吗？\n我想当你的双打搭档！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept] 27fb4b5013
+呀！我……我晕乎乎的！\n太感谢你了！\l我马上去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject] 482213fba5
+呜啊啊！你就没有一点同情心吗？\n不过这样反而更帅……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro] 26e4f69b27
+耶哈！我是{STR_VAR_1}的\n第{STR_VAR_2}号学徒！\p我叫{STR_VAR_3}，你好，你好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon1] 0cacaeb1f5
+我的师父{STR_VAR_3}推荐了\n一只精通{STR_VAR_1}的{STR_VAR_2}\l，$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask] 340842217d
+和一只精通{STR_VAR_1}的\n{STR_VAR_2}。\p很不错吧？\n你会和我搭档的，对吧？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept] 85618284ef
+好，太棒了！\n我很快就把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Reject] 708ac9573d
+呜哇！\n{PLAYER}，你可真会算计！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Intro] c543341edb
+嘿！出大事了！今天是\n对战塔的最后一天！\p………………\n我只是开玩笑！\p大家都叫我{STR_VAR_3}，我自己也这么\l叫！\n我是{STR_VAR_1}的第1000号学徒！\l其实我是第{STR_VAR_2}号！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon1] 8a28d6a87e
+{STR_VAR_3}给了我一些建议。\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask] f7ab20d306
+会用{STR_VAR_1}的{STR_VAR_2}。\n我每种都有十只！\l其实每种只有一只！\p怎么样？\n想和我打双打吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept] d45046c7e8
+耶！\n我会送你一只宝可梦当谢礼！\p开玩笑的！不过我真的会去\n登记，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject] ef29da0443
+哦，真冷淡！那我就要把\n对战塔拆了！\p当然不会啦！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro] 37c6880e85
+嘿，我来了，摇滚起来！\n宝可梦，我来掌控！\p我是说唱的水手{STR_VAR_3}。\n可别把我当成只会哭哭啼啼的人！\p我是{STR_VAR_1}的第{STR_VAR_2}号学徒。\n你可别急着拒绝我！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon1] 591bb805f5
+我听从了{STR_VAR_3}的建议，\n组出了我引以为傲的队伍！\l一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon2Ask] 23009610ab
+和一只会用{STR_VAR_1}的\n{STR_VAR_2}！\p为纪念我们的相遇，\n就用一场双打胜利来庆祝吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Accept] 9b52b8d067
+嘿，嘿，我喜欢你的风格！\n登记的事，我去办！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject] 96ec2655f9
+哦，嘿，{PLAYER}，这也太冷淡了！\n恕我冒昧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro] 90a02ccf4f
+耶呼！\n哦，别跑！我只是开个玩笑！\p你好！我叫{STR_VAR_3}！\n我是{STR_VAR_1}的第{STR_VAR_2}号学徒！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon1] a09836c1fd
+{STR_VAR_3}告诉我该怎么做。\n所以我选了一只会用{STR_VAR_1}的\l{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon2Ask] 5b74a54cb0
+和一只会用{STR_VAR_1}的\n{STR_VAR_2}。\p那么，你说呢？\n来吧，让我高兴高兴！\p求你，我求你了！\n让我加入你，别让我失望！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Accept] c5df3c95a9
+耶哈！运气在我这边！\n真让我高兴！\p在我们加入战斗之前，\n我马上去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject] 05bfaafa4d
+你要拒绝我？\n{PLAYER}，你让我皱眉了！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro] 93b6ac8f9b
+咳！\p哦，抱歉，我感冒了。\n不过我的宝可梦都很好。\p我叫{STR_VAR_3}，是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。咳！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon1] 4a70ef59d8
+我把{STR_VAR_3}的建议记在心里，\n组了一支队伍，\l一只会用{STR_VAR_1}的{STR_VAR_2}\l和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon2Ask] 6515d0de48
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p我每天都训练它们，\n风雨无阻。\p我想我的感冒就是这么来的。\p我就是这样的人。\n想当我的双打搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept] 433d0add0d
+谢谢，我很感激！\n咳咳！\l稍等，我去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject] 80d6b373f9
+哦，你不愿意？\n{PLAYER}，我觉得我们会很合拍。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro] c3c870f5d8
+哦，你好！\n这真让人紧张。\p我叫{STR_VAR_3}。\n我是{STR_VAR_1}的第{STR_VAR_2}号学徒。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon1] 4692d01693
+{STR_VAR_3}说这支队伍会很好——\n一只会用{STR_VAR_1}的{STR_VAR_2}和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon2Ask] d6cbef9a6b
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p我为此很不好意思，\n但能让我加入你吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept] 9b9908243e
+哦，天哪，谢谢你！\n我很害羞，但我会尽力的！\p我去把登记办好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject] 3905383bf9
+哦，请别说不行！\n我已经够不好意思了……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro] a9fd887244
+我是{STR_VAR_3}，这可不是骗人的。\n我是{STR_VAR_1}的第{STR_VAR_2}号学徒。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon1] 3f3ca1f2b6
+{STR_VAR_3}推荐了我的队伍。\p因为那建议听起来很真诚，\n我决定带上\l一只会用{STR_VAR_1}的{STR_VAR_2}和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask] 171260e0fc
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p如果可以，我希望你能\n接受我当你的双打搭档。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept] 8087e0c19f
+你真的愿意接受我？\n不然就太糟了。\p不过既然你答应了，那就好。\n我去把我们两个登记好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject] 82014f61c0
+嗯？你为什么要拒绝？\n你这是在开玩笑吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro] 15cd54d5e2
+我是{STR_VAR_1}，是个少女！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1] 82d8ca4823
+我带的是，一只会用{STR_VAR_1}的\n{STR_VAR_2}，还有$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon2Ask] 08bcb5e391
+一只会用{STR_VAR_1}的{STR_VAR_2}。\n这就是我带着的宝可梦。\p你愿意当我的搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassAccept] 5d4c8ae006
+谢谢你！\n我去把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassReject] eee7b239e3
+你不想当我的搭档？\n你以后会后悔的！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterIntro] 7bbb2ee4b4
+你好！\p我是短裤小子{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon1] 3bbfd8df78
+想知道我带的是什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon2Ask] 8242d428f0
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你会当我的双打搭档，\n对吧？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterAccept] a77d78aac1
+耶！\n我去登记，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterReject] a8a0b5affd
+哎！如果你和我的宝可梦组成\n双打队伍，我们就无敌了！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerIntro] 1d08275951
+呀呼！\n我是登山男{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon1] 5ba958e81a
+知道我带着什么吗？\n我那只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon2Ask] bbb0caf347
+另一只会用{STR_VAR_1}的\l{STR_VAR_2}！\p听起来不错吧？\n想组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerAccept] bdd93da784
+呀呼！\n那我去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerReject] 14ce2df0ff
+我本来很想和你\n并肩作战的。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyIntro] 674e5a0c68
+你好！\n我是{STR_VAR_1}，是个大姐姐！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon1] 2be84aa4f2
+知道我一直在培养什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon2Ask] 4cb19d0559
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你觉得怎么样？\n想和我组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyAccept] 16023993a4
+太好了！\n我现在就去把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyReject] b4235f031e
+真让人失望！\p我们两个联手——一定会\n是最强的组合！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro] 014b4fa7e9
+哟！\p你知道我是谁吗？\n我是渔夫{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1] c1d848b68a
+我带着一支队伍，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon2Ask] 906c5df891
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p那么，怎么样？\n愿意和我并肩作战吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanAccept] 93676435dd
+好，好！\n交给我吧！\p我现在就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanReject] ed0559ff79
+我们本来还很般配的……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro] 4418104c8f
+很高兴认识你。\n我是{STR_VAR_1}，一位贵妇。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1] b43b80ee0d
+我身边带着一支队伍，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon2Ask] c6ca2e0343
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p希望你能认可。\n因为我想请你当我的搭档。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyAccept] c55bf6f770
+衷心感谢你。\n登记的事由我来办。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject] 9c813301d7
+我敢说你一定会后悔\n没让我当你的搭档。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro] fe8a1f8b72
+我是三项全能选手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1] c6482d3e8e
+我带的是……\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon2Ask] 18b7389bf7
+一只会用{STR_VAR_1}的{STR_VAR_2}！\n这就是我的一对！\p拜托了？\n能和我组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFAccept] 3fbab825fa
+哎呀，谢谢！\n我去柜台登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFReject] a6f48c880d
+我们两个联手，一定会\n非常强硬！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherIntro] ba96da5b51
+嗨呀！\n我是捕虫少年{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon1] 663cd36443
+看看我带的是什么！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon2Ask] 3388c69f08
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p那么，听好！\n想组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept] 3e70033a0e
+明白！\p我去柜台\n办登记手续。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject] 0adf2f8891
+哎，我的宝可梦很厉害的。\n希望你别后悔！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro] e0bb2d859e
+你好！\n我是学生{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1] 83b3d38911
+我一直在培养的是，一只\n会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon2Ask] f7949d7a19
+和一只会用\n{STR_VAR_1}的{STR_VAR_2}。\p还不错吧，你觉得呢？\n愿意组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMAccept] bbf807e569
+非常感谢！\n我去把登记办完。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMReject] 103a2acfe9
+太可惜了……\p我本来希望当你的搭档，\n从你身上学到东西……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyIntro] 61602a8be7
+哟！让我告诉你我是谁！\n我是富家少爷{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon1] 7f150773b5
+猜猜我有什么！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon2Ask] f094fa5014
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p我愿意给你一个\n和我组双打队伍的机会。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyAccept] 595c73aa61
+明智之举！\p我很快就把\n登记手续办完！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyReject] a56bdfa313
+你竟然连我都要拒绝？\n你一定会为这个决定后悔！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltIntro] e2316389b7
+嗨呀！\n我是空手道王{STR_VAR_1}。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon1] 2e2352f855
+作为我的同伴，我有一只\n会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon2Ask] 8ea044e04a
+和一只会用\n{STR_VAR_1}的{STR_VAR_2}。\p求你实现我的愿望！\n让我当你的双打搭档！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltAccept] 48e61139a9
+嗨呀！\n我这就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltReject] b0d6c51c4e
+我明白了……希望下次见面时\n能有机会……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFIntro] 5dadc31232
+嗨，你好！\n我是{STR_VAR_1}，是个泳圈女孩！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon1] 2441d82586
+我来告诉你我带的是什么。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon2Ask] 704ff06e11
+一只会用{STR_VAR_1}的{STR_VAR_2}！\n能让我加入你的双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFAccept] 5501979f9a
+谢谢你！\n我现在就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFReject] ec36d76563
+如果我们成为搭档，一定会\n变得非常强！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacIntro] b9e28df5ee
+你好……\n我是灵异迷{STR_VAR_1}……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon1] 855726c787
+我带着一只会用{STR_VAR_1}的\n{STR_VAR_2}，还有一只$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon2Ask] 9e643ef917
+会用{STR_VAR_1}的{STR_VAR_2}……\p我恳求你……\n和我组成双打队伍……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacAccept] e79ecded6b
+谢谢你……\n我去登记……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject] b13fe37528
+我一直很想加入你……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro] 32f7775c34
+你好？我是{STR_VAR_1}，\n是个宝可梦培育家！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1] 290f2bbb9c
+我培养了两只很棒的宝可梦！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon2Ask] 9d723cd92f
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p怎么样？\n想和我组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMAccept] e064b72c04
+多谢你！\p我去把登记的事办好，\n你就在这里等着！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMReject] 5c727d6707
+我本来很期待\n当你的搭档……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro] 18fa67e24b
+哦，你好！\n我是三项全能选手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1] bc2f65652a
+想知道我跑步时带着什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon2Ask] 238c931a5a
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p怎么样？\n想和我组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFAccept] 24aa9f2df1
+好啊！\p我很快就把登记\n全部办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFReject] b14d0e0e27
+你和我本来会是最强的组合。\n太可惜了……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro] 61c9ce7125
+嘿，你好！我叫{STR_VAR_1}！\n我是三项全能选手！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1] 6dad8502f2
+我和我耐用的队伍一起跑步——\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon2Ask] 28d05feb92
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p还不错吧？\n我们应该组个双打队伍！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMAccept] 2638d5e679
+好！\n我立刻就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMReject] 1c2f575b8b
+我真的很想作为你的\n双打搭档和你一起对战……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlIntro] a9d1798a84
+我是对战少女{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon1] 75f5d3a27d
+我一直在锻炼一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon2Ask] 3fc621b4b6
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你喜欢这个组合吗？\n你和我搭档怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlAccept] 5a84ab1f69
+哎呀，谢谢！\p我现在就去\n把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlReject] 6752f96bbd
+我还以为和你一起能组成\n最强的双打队伍……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro] fe8a1f8b72
+我是三项全能选手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1] 1b41185d33
+我一直带着一只会用{STR_VAR_1}的\n{STR_VAR_2}一起跑步$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon2Ask] 25e62bbabe
+还有一只会用{STR_VAR_1}的\l{STR_VAR_2}！\p我们可以组成双打队伍。\n那不是很好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMAccept] cf7b1d0906
+谢谢你！\p我这就去登记，\n马上就去！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMReject] 16cc776c03
+哎，太可惜了。我们本来会是\n最强的双打队伍！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro] 0bf4b10fba
+我？\n我是泳圈女孩{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1] 338d614249
+我带着什么？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon2Ask] ed0c241c3e
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p嘿？\n你会和我组队的，对吧？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept] 52d65b98f0
+好！\p我去登记！\n让我们一起变得出色！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject] bbf6528921
+我的宝可梦确实很强……\n你不想组队真是太可惜了。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro] a8e1964331
+耶嘿！\n叫我吉他手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon1] 72053e8109
+看看我的随从们！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon2Ask] 515ba288a7
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p耶嘿！很狂野吧？\n我们得在双打队伍里来段二重奏！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristAccept] abe578ad0f
+耶嘿！太棒了！\n我现在就去办登记的事！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristReject] 672273e77a
+我的宝可梦超带劲！\n你会后悔的，我告诉你！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanIntro] 61cc85a993
+很高兴认识你。\n我是{STR_VAR_1}，一位绅士。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon1] 64971d59d3
+我身边带着我信赖的\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon2Ask] 30d612b6fc
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p能请你和我结成\n双打搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanAccept] 64a8028b1b
+啊，感谢你的信任。\n我去把登记办好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanReject] 559624419d
+真是太不幸了……\p我期待下一次\n机会……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro] 8cbf5c03de
+你好，我是{STR_VAR_1}，\n是个宝可梦发烧友。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1] 20c5d4a9a6
+我现在带着一只会用\n{STR_VAR_1}这个招式的{STR_VAR_2}\l，还有$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon2Ask] 05820f3fd8
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p你喜欢看到的这些吗？\n何不当我的双打搭档？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept] a3b5e2174f
+谢谢！\n登记的事交给我！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject] 395ec8dfd8
+我的宝可梦是一流的……\n你不能欣赏，真是太可惜了。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro] 0decf8e2ea
+嗯！\n我是{STR_VAR_1}，是个达人！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1] 553d7736c4
+我锻炼出来的宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon2Ask] f7f9ba8768
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p和我组双打队伍，你觉得怎样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMAccept] 24efb118ea
+嗯！\n我这就去登记！\l让我们都尽力而为！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMReject] 27ffb2e774
+我希望你的选择\n确实是正确的……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro] a5399be2c1
+你好，你好。\n我是{STR_VAR_1}，是个达人。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1] bdd9fecf66
+我彻底培养了我的宝可梦。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon2Ask] 060107f7e7
+一只会用{STR_VAR_1}的{STR_VAR_2}\l——\n这就是我有的。\p你不想和我组队吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFAccept] 587faa65d5
+好，好。\n我这就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFReject] b02e24b9b6
+也许下次见面时\n我们可以组个队。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerIntro] ad5c1d6af8
+我是驯龙师{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon1] c73ec10c1e
+我一直在锻炼的队伍是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon2Ask] d90ae353a0
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p怎么样？\n想当我的搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerAccept] 0b852b5fa1
+好，我会尽全力！\n我现在就去登记，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerReject] ffda351ce1
+你找不到比我更强硬的\n搭档了！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperIntro] dda611666b
+我是养鸟人{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon1] 36d77c20bc
+我有什么宝可梦？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon2Ask] fc810afaf6
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p你不觉得我们会是\n不错的双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperAccept] f85e97fc49
+太好了，谢谢！\n登记的事交给我！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperReject] 7e786770cd
+我和我的宝可梦都很强。\n真让人失望。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro] 57ac268117
+我是忍者少年{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1] 7210b2f492
+我的宝可梦队伍是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon2Ask] 8d2ff009ee
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p我们组成双打队伍吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept] 5ffa063994
+耶！\n让我去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject] 71db4a6d73
+你会后悔没让我强硬的\n宝可梦站在你这边！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro] c5ebe281d1
+你好！\n我是阳伞姐姐{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon1] cc3790612c
+现在护送我的是，我那只会用\n{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon2Ask] 796fab5c9a
+一只会用\n{STR_VAR_1}的{STR_VAR_2}。\p它们不错吧？\n愿意和我们组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyAccept] dc89188ffe
+多谢你！\p我去柜台登记。\n我们可别让彼此失望！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyReject] c689fe4520
+我的宝可梦强得不得了。\n真让人失望……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacIntro] da98a45b9a
+你好。\n我是{STR_VAR_1}，是个昆虫狂！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon1] e045d4ecbd
+我确实找到了我的宝可梦。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon2Ask] 14007e2d3f
+一只会用{STR_VAR_1}的{STR_VAR_2}\l——\n这就是我找到的。\p能请你和我组成\n双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept] 1d37a19bdc
+好！\n明白！\p我登记不会花太久！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject] 95e72847ba
+用我找到的宝可梦，我们本来\n不会输的……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro] 9305d52519
+嘿，你好！\n我是水手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1] 21e4ac4c7b
+让我给你看看我的骄傲！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask] 353ac89490
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你当然不会拒绝我。\n我们会组队的，对吧？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept] 4c9ae04c88
+我就知道！\n我现在就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorReject] 05c40e2fe0
+我们本来能一路冲垮\n对手的！太可惜了！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro] 00e8f8971f
+嗨，我是{STR_VAR_1}。\n我是个收藏家。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1] b8758d91f0
+我收藏中的珍宝是\n我那只会用{STR_VAR_1}的\l{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon2Ask] f6c6037616
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p很棒吧？\n我们应该组个队。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept] e920b8dc94
+哦，好！\p那么，别浪费时间了。\n我去把我们两个登记好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject] 1a2847c1ac
+唉，真让人不痛快。\n你不懂得欣赏我的宝可梦。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro] ceb4fd30d2
+你好，我是{STR_VAR_1}。\n我是个宝可梦护林员。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1] 925ffa9e73
+陪伴我的是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon2Ask] 60a371c306
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你不觉得我们会是\n很厉害的双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMAccept] 528c07ff0c
+太棒了！\n我现在就去办登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMReject] 751078505a
+下次，选我的宝可梦，\n好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro] 99a04d237d
+我叫{STR_VAR_1}。\n我是个宝可梦护林员！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1] 3e36637b14
+让我说说我的队伍。我有\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon2Ask] e5f2c4a6e0
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p你想和我这一小队\n组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFAccept] b254727049
+我们会发挥到最好！\n我很快就把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFReject] 6bbe9c11bd
+希望你下次会选\n我的宝可梦。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyIntro] 33e3508cab
+很高兴认识你。我是{STR_VAR_1}。\n我自认是位香氛姐姐。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon1] 1e98dbf8d5
+我旅行时带着一只会用\n{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon2Ask] e210cdfe90
+一只会用\n{STR_VAR_1}的{STR_VAR_2}。\p希望它们能讨你喜欢。\n愿意当我的搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyAccept] ea6a96bff6
+我很荣幸你能接受我。\n我这就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyReject] 1d9f8c2e52
+如果下次见面时我们能组成\n双打队伍，那就太好了。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacIntro] 6bafe49767
+想知道我是谁吗？\n我是{STR_VAR_1}，遗迹狂！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon1] 3501003b59
+我带着的宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon2Ask] b523efe969
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p有意思吧？\n你和我搭伙怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacAccept] 362eb0dd8d
+这是个明智的决定！\n我去办登记手续。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacReject] 2bfcb8642a
+嗯……\n我觉得我的宝可梦很强……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMIntro] b1ef36e745
+我是精英训练家{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon1] bd021a7b1a
+我现在有的宝可梦是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon2Ask] f40a26c7d7
+一只会用{STR_VAR_1}的{STR_VAR_2}。\n很酷吧？\p我们组成双打队伍，\n你不觉得很酷吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMAccept] 4b0d3778bf
+酷！\n我立刻就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMReject] 14e3988666
+我还以为我们会成为\n史上最强的队伍。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFIntro] b1ef36e745
+我是精英训练家{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon1] 9ddc75660a
+我一直在培养的队伍有，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon2Ask] b58d2e153d
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p听起来还行吗？\n我们当双打搭档怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFAccept] 82e467849b
+听起来太好了！\n我最好去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFReject] 30944a6088
+我本以为我们会是\n一支强硬的队伍……$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro] 2b56ff67f8
+嘿哟！\n我是{STR_VAR_1}，宝可梦狂！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1] 54929855fe
+像我这样的人有什么？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon2Ask] 52b24dc62a
+一只会用{STR_VAR_1}的{STR_VAR_2}\l，\n就是这样！\p来吧！\n我们组成双打队伍大干一场！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept] 7eef7b9ac6
+好主意！\n我去把我们两个登记好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject] fbbd836300
+我的宝可梦很凶悍！\n你要是后悔可不怪我！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro] c147074163
+哟，你好！\n我是火花男{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1] d71d2598bd
+知道我训练出了什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon2Ask] 4454cd33ca
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p那么，你说呢？\n想组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerAccept] 8897d0587d
+好！\n我去把登记办好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerReject] 05c25bcac4
+答应我，下次碰上时\n和我组队。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperIntro] a10a7e0897
+我是{STR_VAR_1}，是个露营少年！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon1] cf831ebe12
+我培养了，一只会用{STR_VAR_1}\n的{STR_VAR_2}，和一只$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon2Ask] 7158940c4c
+会用{STR_VAR_1}的{STR_VAR_2}。\p你觉得组队会好玩吗？\n我敢说会的！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperAccept] 36941e81ac
+好！\n我这就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperReject] 6d642c18d0
+下次，好吗？\n我想加入你的队伍。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro] eb00638f08
+你好！\n我是{STR_VAR_1}，是个野餐少女！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1] 46c1340c23
+我一直带着的宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon2Ask] 6612047a4e
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p你有兴趣和我\n组成双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerAccept] 895240bc44
+哎呀，谢谢你！\n我现在就去登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject] 7a405a40ff
+如果下次能加入你就好了。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro] 06cf3b382b
+我是超能力者{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1] 8c9cd42324
+我培养的这一对是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask] a6ae004b35
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p你愿意和我组成\n双打队伍吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMAccept] af3d8022a2
+当然！\n登记的事我来办！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject] feb2e76b54
+如果再见，那时我希望\n能和你组队。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro] b454fa11bf
+我是{STR_VAR_1}。\n我是个超能力者。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1] 37b014d369
+一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon2Ask] 245d7418e6
+一只会用{STR_VAR_1}的{STR_VAR_2}\l——\n它们是我的弟子。\p组成双打搭档的提议\n不让你心动吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFAccept] dd77e97162
+谢谢你。\n我去办登记。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject] 0706564bb3
+希望还能有机会\n结为同盟。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro] 16748205dc
+我是学生{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1] b74a2d5c31
+一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon2Ask] 7e5e40170d
+和一只会用\n{STR_VAR_1}的{STR_VAR_2}，就是我\l的宝可梦一对。\p能让我当你的\n双打搭档吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFAccept] b6a5c4b53b
+哦，谢谢你！\n我马上去柜台登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject] 2d422c13b2
+拜托了？\n下次能让我加入你吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro] 57d4ab3c86
+嗨呀！我叫{STR_VAR_1}！\n我是个宝可梦培育家！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1] b1f18f8c3a
+我培养的宝可梦是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon2Ask] e47ac7048f
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p听起来有意思吗？\n那我们组成双打队伍怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFAccept] a11c5d2514
+好嘞！\n登记交给我吧！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFReject] 135a912fa8
+下次你一定要和我组队，\n好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro] 4c17006d68
+我是{STR_VAR_1}，我很自豪地说\n我是个宝可梦发烧友。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1] 12182213a0
+我养的可爱宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon2Ask] ea0f174667
+一只会用{STR_VAR_1}的{STR_VAR_2}。\p它们是不是最可爱的？\n我们应该组个队！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFAccept] 0c79832316
+谢谢你，亲爱的！\n我这就去登记！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFReject] 4975b32d00
+我可爱的宝可梦是最棒的，\n你听好了。真烦人！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro] 0246b809fc
+嗨，我是游泳选手{STR_VAR_1}。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1] b74a2d5c31
+一只会用{STR_VAR_1}的{STR_VAR_2}$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon2Ask] 118e11ed38
+和一只会用\n{STR_VAR_1}的{STR_VAR_2}，就是我\l训练出来的。\p你和我，组成双打队伍吧。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFAccept] a8b123ef70
+很酷！\n我去把我们两个登记好。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFReject] 2462635fc1
+如果再见面，你可欠我\n一场双打！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro] d171f214a5
+最近怎么样？\n我是{STR_VAR_1}，是个三项全能选手。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1] 987e029031
+我弄到了两只不错的宝可梦。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon2Ask] 026eac9eda
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p我们一起组个双打队伍会很棒，\n怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMAccept] 049dabf750
+太棒了！\n你等我登记，好吗？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMReject] bd0aff0c53
+我希望下次你会让我加入，\n怎么样？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro] 7e45c6902c
+我是三项全能选手{STR_VAR_1}！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1] 37b014d369
+一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon2Ask] f1d74c633f
+另一只会用{STR_VAR_1}的\n{STR_VAR_2}。这就是我的一对。\p你觉得呢？\n我觉得我们会是好队伍。$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFAccept] 3c41911445
+我喜欢这个回答！\n我很快就把登记办好！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFReject] 7ecb85cecb
+你会再给我一次组队的\n机会吧？$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro] ff6b680a39
+嗨，你好！\n我是{STR_VAR_1}，是个游泳选手！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1] 5b11fa0210
+看看我一直在培养的！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon2Ask] 2cf3b975eb
+一只会用{STR_VAR_1}的{STR_VAR_2}！\p很棒吧？\n组个队也很棒！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMAccept] cd462f494f
+多谢！\n我把登记的事办完！$
+
+[BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMReject] 01e5a03a43
+如果再见面，你一定要和我组队。\n你会这么做的，对吧？$

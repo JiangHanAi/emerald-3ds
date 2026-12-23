@@ -1,0 +1,5 @@
+[SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon] 90dfc92371
+想听点对战的心得吗？\p我觉得是平衡地培养\n各种不同的宝可梦。\p只让一只宝可梦变强\n是不行的。\p如果它有属性上的弱点，\n可能一点机会都没有。$
+
+[SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend] 657506921f
+我和朋友们交换宝可梦。\p如果交换来的宝可梦\n携带了道具，我会加倍高兴！$
