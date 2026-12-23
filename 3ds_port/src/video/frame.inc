@@ -145,6 +145,7 @@ static void StereoWhy(unsigned why)
 static float BattleSpriteShift(int centre);
 static void SceneOn(C3D_RenderTarget *target);
 static float BattleSceneryShift(void);
+static void TexCacheClear(void);
 static bool sObjMaskOn;
 /* The OBJ window's own composition (ObjWindowCompose): its sprites as a
  * mask, then the layers it shows over that mask. */
