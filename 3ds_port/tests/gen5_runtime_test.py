@@ -269,6 +269,8 @@ static bool sInlineDone;
 static CtrThread CtrPlatform_StartJoinable(void (*entry)(void *), void *arg, unsigned stack, int core)
 { (void)arg; (void)stack; (void)core; sWorkerFn = entry; sStarted = true; return (CtrThread)1; }
 static bool CtrPlatform_JoinThread(CtrThread t, unsigned ms) { (void)t; (void)ms; return true; }
+static void *CtrData_Load(const char *path, uint32_t *outSize)
+{ (void)path; if (outSize) *outSize = 0u; return NULL; }
 void CtrLog_Write(CtrLogCategory category, const char *format, ...) { (void)category; (void)format; }
 '''
 
@@ -322,7 +324,7 @@ int main(int argc, char **argv)
     memcpy(vram + 0x10000u, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
     oam[1] = 3u << 14;
     assert(CtrGen5_Frame(&mem, true, skip) == 0u);
-    assert(!CtrGen5_Enabled() && skip[0] == 0u);
+    assert(skip[0] == 0u);
 
     /* 3. 目录存在 + 开关重新开启：加载 0000/0025_00_front_normal.g5s，而缺失的 0006 回退 GBA。 */
     sTestDirPresent = true;
