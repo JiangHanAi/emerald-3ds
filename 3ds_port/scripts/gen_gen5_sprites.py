@@ -1,0 +1,608 @@
+#!/usr/bin/env python3
+"""将五代（黑/白）动态战斗精灵转换为 3DS 外部二进制包 (.g5s)。
+
+输入支持：
+  - 动态 GIF / APNG / WebP（自动读取每帧延时的 duration，毫秒）；
+  - 水平或网格拼合的 Sprite Sheet PNG（通过 --frame-size WxH 切分）；
+  - 包含单帧 PNG 序列的目录；
+  - 批量目录转换（自动识别常见命名或标准命名）。
+
+输出格式（Magic "G5S1"，小端序）：
+  - 24 字节文件头（固定 128x128 画布，8bpp 索引色，含 baseline_y 与总时长）
+  - palette_colors * 2 字节预转换 PICA200 RGBA5551 调色板（索引 0 恒为 0x0000 透明）
+  - frame_count * 12 字节帧目录表（offset, packed_size, frame_delays_ms, codec）
+  - 逐帧像素流（0=RAW, 1=RLE, 2=LZ4 raw block，自动选择最小体积）
+
+输出文件名强制遵循：
+  {species_id:03d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s
+
+使用示例：
+  python 3ds_port/scripts/gen_gen5_sprites.py \\
+      --input pikachu.gif --species 25 --form 0 --side front --variant normal \\
+      --out-dir sdmc_gen5_sprites
+
+  python 3ds_port/scripts/gen_gen5_sprites.py \\
+      --input-dir raw_bw_sprites --out-dir sdmc_gen5_sprites --codec auto
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import struct
+import sys
+from pathlib import Path
+from PIL import Image, ImageSequence
+
+MAGIC = b"G5S1"
+VERSION = 1
+CANVAS_W = 128
+CANVAS_H = 128
+MAX_FRAMES = 256
+MAX_COLORS = 256
+DEFAULT_BASELINE_Y = 120
+DEFAULT_DELAY_MS = 50
+ALPHA_THRESHOLD = 128
+
+FLAG_BACK = 1 << 0
+FLAG_SHINY = 1 << 1
+
+CODEC_RAW = 0
+CODEC_RLE = 1
+CODEC_LZ4 = 2
+CODEC_NAMES = {"raw": CODEC_RAW, "rle": CODEC_RLE, "lz4": CODEC_LZ4}
+
+# 常见野生五代精灵图包命名规则：
+#   1) 标准格式: 025_00_front_normal.gif / 386_02_back_shiny.png
+#   2) 数字+后缀: 025.gif / 25-f.gif / 201_03.gif / 386-attack.gif
+STANDARD_STEM_RE = re.compile(
+    r"^(\d{1,3})_(\d{1,2})_(front|back)_(normal|shiny)$", re.IGNORECASE
+)
+NUMERIC_STEM_RE = re.compile(r"^(\d{1,3})(?:[-_]([a-z0-9]+))?$", re.IGNORECASE)
+
+KNOWN_FORM_NAMES = {
+    "normal": 0, "base": 0, "ordinary": 0, "plant": 0, "land": 0,
+    "altered": 0, "incarnate": 0, "red": 0, "spring": 0,
+    # 未知图腾（01..27）
+    **{chr(ord("a") + i): i for i in range(26)},
+    "exclamation": 26, "em": 26, "question": 27, "qm": 27,
+    # 飘浮泡泡（Castform: 0=普通, 1=太阳, 2=雨天, 3=雪天）
+    "sunny": 1, "sun": 1, "rainy": 2, "rain": 2, "snowy": 3, "snow": 3, "hail": 3,
+    # 代欧奇希斯（Deoxys: 0=普通, 1=攻击, 2=防御, 3=速度）
+    "attack": 1, "defense": 2, "defence": 2, "speed": 3,
+}
+
+
+def rgba_to_pica_rgba5551(r: int, g: int, b: int) -> int:
+    """将 8-bit RGB 转为 PICA200 原生 RGBA5551（A=1），与 CtrVideo_RGBA5551 一致。"""
+    return ((r >> 3) << 11) | ((g >> 3) << 6) | ((b >> 3) << 1) | 1
+
+
+def compress_rle(data: bytes) -> bytes:
+    """PackBits 风格字节游程编码：hdr < 0x80 表示字面量，hdr >= 0x80 表示重复。"""
+    n = len(data)
+    out = bytearray()
+    i = 0
+    lit_start = 0
+
+    def flush_literals(end: int) -> None:
+        pos = lit_start
+        while pos < end:
+            chunk = min(128, end - pos)
+            out.append(chunk - 1)
+            out.extend(data[pos:pos + chunk])
+            pos += chunk
+
+    while i < n:
+        val = data[i]
+        run = 1
+        while i + run < n and run < 129 and data[i + run] == val:
+            run += 1
+        if run >= 3:
+            if i > lit_start:
+                flush_literals(i)
+            out.append(0x80 + (run - 2))
+            out.append(val)
+            i += run
+            lit_start = i
+        else:
+            i += 1
+            if i - lit_start >= 128:
+                flush_literals(i)
+                lit_start = i
+    if lit_start < n:
+        flush_literals(n)
+    return bytes(out)
+
+
+def _write_lz4_length(out: bytearray, length: int) -> None:
+    while length >= 255:
+        out.append(255)
+        length -= 255
+    out.append(length)
+
+
+def compress_lz4_block(data: bytes) -> bytes:
+    """标准纯 Python LZ4 raw block 编码器（与 3ds_gen5_sprite_decode.c 严格匹配）。"""
+    n = len(data)
+    out = bytearray()
+
+    def emit_literals(start: int, end: int) -> None:
+        lit_len = end - start
+        token_lit = 15 if lit_len >= 15 else lit_len
+        out.append(token_lit << 4)
+        if lit_len >= 15:
+            _write_lz4_length(out, lit_len - 15)
+        out.extend(data[start:end])
+
+    if n < 13:
+        emit_literals(0, n)
+        return bytes(out)
+
+    hash_bits = 12
+    table_size = 1 << hash_bits
+    head = [-1] * table_size
+    anchor = 0
+    pos = 0
+    mf_limit = n - 12
+    match_limit = n - 5
+
+    while pos <= mf_limit:
+        seq = struct.unpack_from("<I", data, pos)[0]
+        h = ((seq * 2654435761) & 0xFFFFFFFF) >> (32 - hash_bits)
+        ref = head[h]
+        head[h] = pos
+        offset = pos - ref
+        if ref < 0 or offset <= 0 or offset > 65535 or data[ref:ref + 4] != data[pos:pos + 4]:
+            pos += 1
+            continue
+
+        match_len = 4
+        while pos + match_len < match_limit and data[ref + match_len] == data[pos + match_len]:
+            match_len += 1
+
+        lit_len = pos - anchor
+        token_lit = 15 if lit_len >= 15 else lit_len
+        adj_match = match_len - 4
+        token_match = 15 if adj_match >= 15 else adj_match
+        out.append((token_lit << 4) | token_match)
+        if lit_len >= 15:
+            _write_lz4_length(out, lit_len - 15)
+        if lit_len:
+            out.extend(data[anchor:pos])
+        out.extend(struct.pack("<H", offset))
+        if adj_match >= 15:
+            _write_lz4_length(out, adj_match - 15)
+
+        pos += match_len
+        anchor = pos
+        if pos <= mf_limit:
+            prev = pos - 2
+            if prev > 0:
+                pseq = struct.unpack_from("<I", data, prev)[0]
+                ph = ((pseq * 2654435761) & 0xFFFFFFFF) >> (32 - hash_bits)
+                head[ph] = prev
+
+    if anchor <= n:
+        emit_literals(anchor, n)
+    return bytes(out)
+
+
+def encode_frame_payload(indices: bytes, codec_mode: str) -> tuple[int, bytes]:
+    if codec_mode == "raw":
+        return CODEC_RAW, indices
+    if codec_mode == "rle":
+        return CODEC_RLE, compress_rle(indices)
+    if codec_mode == "lz4":
+        return CODEC_LZ4, compress_lz4_block(indices)
+
+    candidates = [
+        (CODEC_RLE, compress_rle(indices)),
+        (CODEC_LZ4, compress_lz4_block(indices)),
+        (CODEC_RAW, indices),
+    ]
+    best_codec, best_blob = min(candidates, key=lambda item: len(item[1]))
+    return best_codec, best_blob
+
+
+def load_source_frames(
+    source: Path,
+    default_delay_ms: int,
+    frame_size: tuple[int, int] | None = None,
+) -> list[tuple[Image.Image, int]]:
+    """读取 GIF/APNG/WebP 动图、Sprite Sheet 或图片目录为 [(RGBA Image, delay_ms), ...]。"""
+    frames: list[tuple[Image.Image, int]] = []
+    if source.is_dir():
+        files = sorted(
+            p for p in source.iterdir()
+            if p.is_file() and p.suffix.lower() in {".png", ".gif", ".webp", ".bmp"}
+        )
+        if not files:
+            raise ValueError(f"目录中没有可用帧图片: {source}")
+        for p in files:
+            with Image.open(p) as im:
+                delay = int(im.info.get("duration") or default_delay_ms)
+                frames.append((im.convert("RGBA"), max(1, delay)))
+        return frames
+
+    with Image.open(source) as im:
+        n_frames = getattr(im, "n_frames", 1)
+        if n_frames > 1:
+            for fr in ImageSequence.Iterator(im):
+                delay = int(fr.info.get("duration") or im.info.get("duration") or default_delay_ms)
+                frames.append((fr.convert("RGBA"), max(1, delay)))
+        elif frame_size is not None:
+            fw, fh = frame_size
+            rgba = im.convert("RGBA")
+            w, h = rgba.size
+            if fw <= 0 or fh <= 0 or w < fw or h < fh or w % fw != 0 or h % fh != 0:
+                raise ValueError(f"Sprite sheet 尺寸 {w}x{h} 无法按 {fw}x{fh} 整除切分: {source}")
+            for row in range(0, h, fh):
+                for col in range(0, w, fw):
+                    tile = rgba.crop((col, row, col + fw, row + fh))
+                    frames.append((tile, max(1, default_delay_ms)))
+        else:
+            delay = int(im.info.get("duration") or default_delay_ms)
+            frames.append((im.convert("RGBA"), max(1, delay)))
+    return frames
+
+
+def _opaque_bbox(im: Image.Image) -> tuple[int, int, int, int] | None:
+    alpha = im.getchannel("A")
+    # 仅把 alpha >= ALPHA_THRESHOLD 的像素视为不透明实体，保持和量化阶段一致
+    mask = alpha.point(lambda a: 255 if a >= ALPHA_THRESHOLD else 0)
+    return mask.getbbox()
+
+
+def align_frames_to_canvas(
+    raw_frames: list[tuple[Image.Image, int]],
+    baseline_y: int = DEFAULT_BASELINE_Y,
+    fit: bool = True,
+) -> list[tuple[Image.Image, int]]:
+    """计算全帧联合包围盒并将脚底对齐到 128x128 画布的 baseline_y。"""
+    if not (1 <= baseline_y <= CANVAS_H):
+        raise ValueError(f"baseline_y 必须在 1..{CANVAS_H} 之间，当前为 {baseline_y}")
+    if len(raw_frames) > MAX_FRAMES:
+        raise ValueError(f"帧数 {len(raw_frames)} 超出上限 {MAX_FRAMES}")
+
+    bboxes = [_opaque_bbox(im) for im, _ in raw_frames]
+    non_empty = [b for b in bboxes if b is not None]
+    if not non_empty:
+        return [(Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0)), d) for _, d in raw_frames]
+
+    u_min_x = min(b[0] for b in non_empty)
+    u_min_y = min(b[1] for b in non_empty)
+    u_max_x = max(b[2] for b in non_empty)
+    u_max_y = max(b[3] for b in non_empty)
+    union_w = u_max_x - u_min_x
+    union_h = u_max_y - u_min_y
+
+    scaled_frames = raw_frames
+    if fit and (union_w > CANVAS_W or union_h > CANVAS_H):
+        scale = min(CANVAS_W / union_w, CANVAS_H / union_h)
+        new_w = max(1, int(raw_frames[0][0].width * scale))
+        new_h = max(1, int(raw_frames[0][0].height * scale))
+        scaled_frames = [
+            (im.resize((new_w, new_h), Image.Resampling.NEAREST), delay)
+            for im, delay in raw_frames
+        ]
+        bboxes = [_opaque_bbox(im) for im, _ in scaled_frames]
+        non_empty = [b for b in bboxes if b is not None]
+        u_min_x = min(b[0] for b in non_empty)
+        u_min_y = min(b[1] for b in non_empty)
+        u_max_x = max(b[2] for b in non_empty)
+        u_max_y = max(b[3] for b in non_empty)
+
+    anchor_bbox = bboxes[0] if bboxes[0] is not None else non_empty[0]
+    anchor_bottom = anchor_bbox[3]
+
+    # 水平居中放在 64 处，脚底（第 0 帧下缘）落在 baseline_y；再微调防止任一帧越出 [0, 128)
+    dx = (CANVAS_W // 2) - ((u_min_x + u_max_x) // 2)
+    dy = baseline_y - anchor_bottom
+
+    if u_min_x + dx < 0:
+        dx = -u_min_x
+    if u_max_x + dx > CANVAS_W:
+        dx = CANVAS_W - u_max_x
+    if u_min_y + dy < 0:
+        dy = -u_min_y
+    if u_max_y + dy > CANVAS_H:
+        dy = CANVAS_H - u_max_y
+
+    aligned: list[tuple[Image.Image, int]] = []
+    for im, delay in scaled_frames:
+        canvas = Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0))
+        canvas.paste(im, (dx, dy))
+        aligned.append((canvas, delay))
+    return aligned
+
+
+def _image_pixels(im: Image.Image) -> list:
+    getter = getattr(im, "get_flattened_data", None)
+    if callable(getter):
+        return list(getter())
+    return list(im.getdata())
+
+
+def quantize_aligned_frames(
+    aligned_frames: list[tuple[Image.Image, int]],
+) -> tuple[list[int], list[bytes]]:
+    """将全部 128x128 帧量化为统一 8bpp 索引流与 PICA200 RGBA5551 调色板（索引 0 透明）。"""
+    unique_rgb555: dict[tuple[int, int, int], int] = {}
+    all_rgba = [_image_pixels(im) for im, _ in aligned_frames]
+
+    exceeds = False
+    for px_list in all_rgba:
+        for r, g, b, a in px_list:
+            if a < ALPHA_THRESHOLD:
+                continue
+            key = (r >> 3, g >> 3, b >> 3)
+            if key not in unique_rgb555:
+                if len(unique_rgb555) >= 255:
+                    exceeds = True
+                    break
+                unique_rgb555[key] = len(unique_rgb555) + 1
+        if exceeds:
+            break
+
+    if not exceeds:
+        palette_rgba5551 = [0] * (len(unique_rgb555) + 1)
+        for (r5, g5, b5), idx in unique_rgb555.items():
+            palette_rgba5551[idx] = (r5 << 11) | (g5 << 6) | (b5 << 1) | 1
+        indexed_frames = []
+        for px_list in all_rgba:
+            buf = bytearray(CANVAS_W * CANVAS_H)
+            for i, (r, g, b, a) in enumerate(px_list):
+                if a >= ALPHA_THRESHOLD:
+                    buf[i] = unique_rgb555[(r >> 3, g >> 3, b >> 3)]
+            indexed_frames.append(bytes(buf))
+        return palette_rgba5551, indexed_frames
+
+    # 超过 255 色时将不透明像素堆叠后用 Pillow 中位切分统一量化到 255 色
+    opaque_pixels: list[tuple[int, int, int]] = []
+    for px_list in all_rgba:
+        for r, g, b, a in px_list:
+            if a >= ALPHA_THRESHOLD:
+                opaque_pixels.append((r & 0xF8, g & 0xF8, b & 0xF8))
+    strip = Image.new("RGB", (len(opaque_pixels), 1))
+    strip.putdata(opaque_pixels)
+    q_strip = strip.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    raw_pal = q_strip.getpalette() or []
+    q_indices = _image_pixels(q_strip)
+
+    used_count = (max(q_indices) + 1) if q_indices else 0
+    palette_rgba5551 = [0] * (used_count + 1)
+    for ci in range(used_count):
+        r, g, b = raw_pal[ci * 3], raw_pal[ci * 3 + 1], raw_pal[ci * 3 + 2]
+        palette_rgba5551[ci + 1] = rgba_to_pica_rgba5551(r, g, b)
+
+    indexed_frames = []
+    cursor = 0
+    for px_list in all_rgba:
+        buf = bytearray(CANVAS_W * CANVAS_H)
+        for i, (_, _, _, a) in enumerate(px_list):
+            if a >= ALPHA_THRESHOLD:
+                buf[i] = q_indices[cursor] + 1
+                cursor += 1
+        indexed_frames.append(bytes(buf))
+    return palette_rgba5551, indexed_frames
+
+
+def build_g5s_bytes(
+    raw_frames: list[tuple[Image.Image, int]],
+    species_id: int,
+    form_id: int,
+    side: str,
+    variant: str,
+    baseline_y: int = DEFAULT_BASELINE_Y,
+    codec_mode: str = "auto",
+    fit: bool = True,
+) -> bytes:
+    """将帧列表打包为完整 .g5s 二进制字节流。"""
+    if not (1 <= species_id <= 999):
+        raise ValueError(f"species_id 必须在 1..999 之间，当前为 {species_id}")
+    if not (0 <= form_id <= 99):
+        raise ValueError(f"form_id 必须在 0..99 之间，当前为 {form_id}")
+    if side not in ("front", "back"):
+        raise ValueError(f"无效 side: {side}")
+    if variant not in ("normal", "shiny"):
+        raise ValueError(f"无效 variant: {variant}")
+
+    aligned = align_frames_to_canvas(raw_frames, baseline_y=baseline_y, fit=fit)
+    palette, indexed_frames = quantize_aligned_frames(aligned)
+    frame_count = len(aligned)
+    palette_colors = len(palette)
+    if palette_colors == 0 or palette_colors > MAX_COLORS:
+        raise ValueError(f"调色板颜色数越界: {palette_colors}")
+
+    flags = (FLAG_BACK if side == "back" else 0) | (FLAG_SHINY if variant == "shiny" else 0)
+    delays = [delay for _, delay in aligned]
+    total_duration_ms = sum(delays)
+
+    encoded: list[tuple[int, bytes, int]] = []
+    for idx_bytes, delay in zip(indexed_frames, delays):
+        codec, blob = encode_frame_payload(idx_bytes, codec_mode)
+        encoded.append((codec, blob, min(0xFFFF, max(1, delay))))
+
+    header_bytes = 24
+    palette_bytes = palette_colors * 2
+    table_bytes = frame_count * 12
+    data_offset = header_bytes + palette_bytes + table_bytes
+
+    out = bytearray()
+    out.extend(
+        struct.pack(
+            "<4sHHHHBBHHBBI",
+            MAGIC,
+            VERSION,
+            CANVAS_W,
+            CANVAS_H,
+            frame_count,
+            8,
+            flags,
+            palette_colors,
+            species_id,
+            form_id,
+            baseline_y,
+            total_duration_ms,
+        )
+    )
+    for color in palette:
+        out.extend(struct.pack("<H", color))
+
+    cur_off = data_offset
+    for codec, blob, delay in encoded:
+        out.extend(struct.pack("<IIHBB", cur_off, len(blob), delay, codec, 0))
+        cur_off += len(blob)
+
+    for _, blob, _ in encoded:
+        out.extend(blob)
+    return bytes(out)
+
+
+def output_filename(species_id: int, form_id: int, side: str, variant: str) -> str:
+    return f"{species_id:03d}_{form_id:02d}_{side}_{variant}.g5s"
+
+
+def infer_metadata_from_path(path: Path, root: Path) -> tuple[int, int, str, str] | None:
+    """从输入文件路径推断 (species_id, form_id, side, variant)。"""
+    stem = path.stem
+    m = STANDARD_STEM_RE.match(stem)
+    if m:
+        return int(m.group(1)), int(m.group(2)), m.group(3).lower(), m.group(4).lower()
+
+    m = NUMERIC_STEM_RE.match(stem)
+    if not m:
+        return None
+    species_id = int(m.group(1))
+    if species_id <= 0 or species_id > 999:
+        return None
+
+    rel_parts = [p.lower() for p in path.relative_to(root).parts[:-1]]
+    side = "back" if "back" in rel_parts else "front"
+    variant = "shiny" if "shiny" in rel_parts else "normal"
+    form_id = 0
+    suffix = m.group(2)
+    if suffix:
+        low = suffix.lower()
+        if low.isdigit():
+            form_id = int(low)
+        elif low == "f":
+            form_id = 0
+        elif low in KNOWN_FORM_NAMES:
+            form_id = KNOWN_FORM_NAMES[low]
+        else:
+            return None
+    if form_id > 99:
+        return None
+    return species_id, form_id, side, variant
+
+
+def inspect_g5s(path: Path) -> int:
+    data = path.read_bytes()
+    if len(data) < 24:
+        print(f"错误: {path} 小于 24 字节文件头", file=sys.stderr)
+        return 1
+    (
+        magic, version, width, height, frame_count, bpp, flags,
+        palette_colors, species_id, form_id, baseline_y, total_ms,
+    ) = struct.unpack_from("<4sHHHHBBHHBBI", data, 0)
+    print(
+        f"{path.name}: magic={magic!r} v{version} {width}x{height} {bpp}bpp "
+        f"frames={frame_count} colors={palette_colors} species={species_id:03d} "
+        f"form={form_id:02d} side={'back' if flags & FLAG_BACK else 'front'} "
+        f"variant={'shiny' if flags & FLAG_SHINY else 'normal'} "
+        f"baseline_y={baseline_y} total={total_ms}ms size={len(data)}B"
+    )
+    table_off = 24 + palette_colors * 2
+    for i in range(min(frame_count, 10)):
+        off, packed, delay, codec, _ = struct.unpack_from("<IIHBB", data, table_off + i * 12)
+        print(f"  frame[{i}]: offset={off} packed={packed} delay={delay}ms codec={codec}")
+    if frame_count > 10:
+        print(f"  ... ({frame_count - 10} more frames)")
+    return 0
+
+
+def parse_frame_size(text: str | None) -> tuple[int, int] | None:
+    if not text:
+        return None
+    m = re.match(r"^(\d+)x(\d+)$", text.strip(), re.IGNORECASE)
+    if not m:
+        raise argparse.ArgumentTypeError(f"--frame-size 格式应为 WxH，例如 96x96，当前为 {text!r}")
+    return int(m.group(1)), int(m.group(2))
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Convert Gen 5 animated battle sprites into .g5s files.")
+    ap.add_argument("--input", type=Path, help="单个输入文件（GIF/APNG/WebP/PNG）或帧图片目录")
+    ap.add_argument("--input-dir", type=Path, help="批量转换源目录")
+    ap.add_argument("--out-dir", type=Path, help="输出目录（如 sdmc:/3ds/emerald3ds/gen5_sprites 对应拷贝目录）")
+    ap.add_argument("--output", type=Path, help="单文件模式下的显式输出路径")
+    ap.add_argument("--species", type=int, help="全国图鉴编号 1..999（单文件模式必填）")
+    ap.add_argument("--form", type=int, default=0, help="形态编号 0..99（默认 0）")
+    ap.add_argument("--side", choices=["front", "back"], default="front", help="正面或背面")
+    ap.add_argument("--variant", choices=["normal", "shiny"], default="normal", help="普通或闪光")
+    ap.add_argument("--baseline-y", type=int, default=DEFAULT_BASELINE_Y, help="128x128 画布脚底基线 Y（默认 120）")
+    ap.add_argument("--delay-ms", type=int, default=DEFAULT_DELAY_MS, help="静态帧回退延时毫秒（默认 50）")
+    ap.add_argument("--frame-size", type=parse_frame_size, help="Sprite sheet 单帧宽高 WxH")
+    ap.add_argument("--codec", choices=["auto", "raw", "rle", "lz4"], default="auto", help="帧压缩方式（默认 auto）")
+    ap.add_argument("--no-fit", action="store_true", help="禁止对超过 128x128 的大图执行 NEAREST 缩放适配")
+    ap.add_argument("--inspect", type=Path, help="打印现有 .g5s 文件头与帧摘要并退出")
+    args = ap.parse_args(argv)
+
+    if args.inspect:
+        return inspect_g5s(args.inspect)
+
+    if args.input and args.input_dir:
+        ap.error("--input 与 --input-dir 不能同时指定")
+    if not args.input and not args.input_dir:
+        ap.error("请指定 --input、--input-dir 或 --inspect")
+
+    fit = not args.no_fit
+
+    if args.input:
+        if args.species is None:
+            ap.error("--input 单文件模式必须同时指定 --species（全国图鉴编号）")
+        frames = load_source_frames(args.input, args.delay_ms, args.frame_size)
+        blob = build_g5s_bytes(
+            frames, args.species, args.form, args.side, args.variant,
+            baseline_y=args.baseline_y, codec_mode=args.codec, fit=fit,
+        )
+        if args.output:
+            dest = args.output
+        elif args.out_dir:
+            dest = args.out_dir / output_filename(args.species, args.form, args.side, args.variant)
+        else:
+            ap.error("单文件模式请指定 --output 或 --out-dir")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(blob)
+        print(f"gen_gen5_sprites: wrote {dest} ({len(blob)} bytes, {len(frames)} frames)")
+        return 0
+
+    if not args.out_dir:
+        ap.error("--input-dir 批量模式必须指定 --out-dir")
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    converted = 0
+    skipped = 0
+    for src in sorted(args.input_dir.rglob("*")):
+        if not src.is_file() or src.suffix.lower() not in {".gif", ".png", ".webp"}:
+            continue
+        meta = infer_metadata_from_path(src, args.input_dir)
+        if meta is None:
+            skipped += 1
+            continue
+        species_id, form_id, side, variant = meta
+        frames = load_source_frames(src, args.delay_ms, args.frame_size)
+        blob = build_g5s_bytes(
+            frames, species_id, form_id, side, variant,
+            baseline_y=args.baseline_y, codec_mode=args.codec, fit=fit,
+        )
+        dest = args.out_dir / output_filename(species_id, form_id, side, variant)
+        dest.write_bytes(blob)
+        converted += 1
+    print(f"gen_gen5_sprites: converted {converted} files, skipped {skipped} unrecognized files")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

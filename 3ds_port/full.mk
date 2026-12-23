@@ -85,6 +85,7 @@ BACKEND_SRCS += src/3ds_extras.c
 ifeq ($(STEREO_BATTLE),1)
 BACKEND_SRCS += src/3ds_stereo_mon_game.c
 endif
+BACKEND_SRCS += src/3ds_gen5_sprite_game.c
 # The optional Nuzlocke tracker's game side: save hooks and its OPTIONS cells
 # (include/3ds_nuzlocke.h, include/3ds_nuzlocke_ui.h).
 BACKEND_SRCS += src/3ds_nuzlocke_game.c

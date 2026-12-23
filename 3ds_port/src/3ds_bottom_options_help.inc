@@ -180,6 +180,14 @@ static const OptHelp sOptHelp[] = {
         "O desfoque de zoom e as linhas de velocidade ao começar uma batalha 3D. O resto da entrada continua igual.",
         "Zoom-Unschärfe und Tempolinien beim Start eines 3D-Kampfs. Der Rest des Auftakts bleibt gleich.",
         "3D バトルの はじまりの ズームの ぼかしと スピードせんです.")},
+    {"battle_gen5", 0, CTR_TEXT(
+        "Replaces battle sprites with animated Gen 5 packs from the SD card when present. Missing files fall back to the original sprites.",
+        "Reemplaza los sprites de combate con paquetes animados de 5a gen en la tarjeta SD. Si faltan archivos usa los sprites originales.",
+        "Remplace les sprites de combat par des packs animes 5G sur la carte SD. Les sprites dorigine restent en secours.",
+        "Sostituisce gli sprite di lotta con pacchetti animati 5G sulla scheda SD. In mancanza usa gli sprite originali.",
+        "Substitui os sprites de batalha por pacotes animados 5G no cartao SD. Se faltarem arquivos usa os originais.",
+        "Ersetzt Kampfsprites durch animierte Gen 5 Pakete von der SD Karte. Fehlende Dateien nutzen die Originalsprites.",
+        "SD カードの 5せだい アニメ グラで たたかいます. ファイルが ないと もとの えに なります.")},
     {"fly_enhanced", 0, CTR_TEXT(
         "Fly in the 3D world. CLOUDS: the camera climbs into the clouds and comes down over the new place. FULL: you also see the flight across the sky, with flying Pokémon.",
         "VUELO en el mundo 3D. NUBES: la cámara sube a las nubes y baja sobre el nuevo lugar. COMPLETO: además ves el viaje por el cielo, con Pokémon voladores.",

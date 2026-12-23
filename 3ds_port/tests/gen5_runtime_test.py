@@ -1,0 +1,405 @@
+#!/usr/bin/env python3
+"""五代动态战斗精灵运行时逻辑、SD 回退、异步流式加载与设置入口宿主测试。
+
+直接提取 3ds_gen5_sprite_battle.c 的生产逻辑并用轻量宿主桩编译，验证：
+1. 底部菜单 (3ds_extras.c / 3ds_bottom_options.inc / 3ds_bottom_options_help.inc) 注册正确且遵守字库与 6 行上限约束；
+2. CtrGen5_Reserve 在线性堆预分配 256x256 (128 KiB) 纹理，零 VRAM 分配；
+3. 目录缺失与单文件缺失时静默回退 GBA 精灵；
+4. 替身玩偶 / 训练家等轮廓不一致时不错误替换；
+5. 濒死裁剪、时间轴切帧、纹理缓存脏标记、设置关闭清理及退场释放全部正确。
+"""
+
+from pathlib import Path
+import os
+import re
+import struct
+import subprocess
+import tempfile
+
+PORT = Path(__file__).resolve().parents[1]
+
+
+def build_synthetic_g5s(species_id: int, form_id: int = 0, is_back: bool = False, is_shiny: bool = False) -> bytes:
+    """构造带 2 帧不同颜色像素的合法 RAW .g5s 测试文件。"""
+    flags = (1 if is_back else 0) | (2 if is_shiny else 0)
+    palette = [0x0000, 0xF801, 0x07C1] + [0] * 253
+    palette = palette[:3]
+    meta_bytes = 24 + len(palette) * 2 + 2 * 12
+    off0 = meta_bytes
+    off1 = off0 + 128 * 128
+    frame0 = bytearray(128 * 128)
+    frame1 = bytearray(128 * 128)
+    frame0[0] = 1
+    frame0[128 * 60 + 64] = 1
+    frame1[0] = 2
+    frame1[128 * 60 + 64] = 2
+
+    hdr = struct.pack(
+        "<4sHHHHBBHHBBI",
+        b"G5S1",
+        1,
+        128,
+        128,
+        2,
+        8,
+        flags,
+        len(palette),
+        species_id,
+        form_id,
+        120,
+        100,
+    )
+    pal_bytes = struct.pack(f"<{len(palette)}H", *palette)
+    tbl = struct.pack("<IIHBB", off0, len(frame0), 50, 0, 0) + struct.pack("<IIHBB", off1, len(frame1), 50, 0, 0)
+    return hdr + pal_bytes + tbl + bytes(frame0) + bytes(frame1)
+
+
+def check_ui_and_video_hooks() -> None:
+    extras = (PORT / "src/3ds_extras.c").read_text(encoding="utf-8")
+    options = (PORT / "src/3ds_bottom_options.inc").read_text(encoding="utf-8")
+    helps = (PORT / "src/3ds_bottom_options_help.inc").read_text(encoding="utf-8")
+    video_c = (PORT / "src/3ds_video.c").read_text(encoding="utf-8")
+    obj_inc = (PORT / "src/video/obj.inc").read_text(encoding="utf-8")
+    present_inc = (PORT / "src/video/present.inc").read_text(encoding="utf-8")
+    stereo_inc = (PORT / "src/video/stereo.inc").read_text(encoding="utf-8")
+    game_full = (PORT / "src/3ds_game_full.c").read_text(encoding="utf-8")
+
+    assert re.search(r'\{CTR_EXTRAS_ENHANCEMENTS,\s*CTR_TEXT\([^)]+\),\s*CTR_GEN5_SETTINGS_KEY,\s*2,\s*1,\s*gCtrExtrasOffOn,\s*Gen5EnabledChanged', extras)
+
+    m = re.search(r"static const OptRowDef sRowsEffects\[\]\s*=\s*\{(.*?)\};", options, re.S)
+    assert m, "sRowsEffects not found"
+    row_count = len(re.findall(r"(?:GAME|EXTRA|CONFIRM)_ROW\(", m.group(1)))
+    assert row_count <= 6, f"sRowsEffects exceeds 6 rows: {row_count}"
+    assert 'EXTRA_ROW("battle_gen5")' in m.group(1)
+
+    hm = re.search(r'\{"battle_gen5",\s*0,\s*CTR_TEXT\((.*?)\)\}', helps, re.S)
+    assert hm, "battle_gen5 help missing"
+    for str_lit in re.findall(r'"([^"]*)"', hm.group(1)):
+        for ch in '();"+=\n\r':
+            assert ch not in str_lit, f"forbidden font char {ch!r} in battle_gen5 help"
+
+    assert "CtrGen5_Reserve();" in video_c
+    assert "CtrGen5_Shutdown();" in video_c
+    assert "CtrGen5_Frame(&sMemory, sBattle && !sTransition, sGen5MonSkip)" in present_inc
+    assert "CtrGen5_DrawEligible(" in obj_inc and "TexCacheClear();" in obj_inc
+    assert "sGen5MonCount" in stereo_inc
+    assert "CtrGen5Game_Frame();" in game_full
+
+
+def check_c_runtime() -> None:
+    battle_src = (PORT / "src/3ds_gen5_sprite_battle.c").read_text(encoding="utf-8")
+    # 剔除 3DS SDK 头文件与静态资源目录宏，保留完整生产状态机与渲染调用。
+    for inc in (
+        "#include <3ds.h>",
+        "#include <citro2d.h>",
+        "#include <errno.h>",
+        "#include <sys/stat.h>",
+        '#include "3ds_gen5_sprite.h"',
+        '#include "3ds_log.h"',
+        '#include "3ds_platform.h"',
+        '#include "3ds_video.h"',
+    ):
+        battle_src = battle_src.replace(inc, "")
+    battle_src = battle_src.replace('#define GEN5_DIR_STAT_PATH "sdmc:/3ds/emerald3ds/gen5_sprites"', "")
+
+    harness = r'''
+#include <assert.h>
+#include <math.h>
+#include <stdarg.h>
+#include <stdbool.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#include "3ds_gen5_sprite.h"
+#include "3ds_log.h"
+#include "3ds_video.h"
+
+typedef uint8_t u8;
+typedef uint16_t u16;
+typedef int32_t CtrLock;
+typedef int32_t CtrCond;
+typedef struct CtrThreadTag *CtrThread;
+
+#define GPU_RGBA5551 0
+#define GPU_NEAREST 0
+#define GPU_CLAMP_TO_EDGE 0
+#define S_ISDIR(m) (((m) & 0x4000u) != 0u)
+#define S_ISREG(m) (((m) & 0x8000u) != 0u)
+
+typedef struct {
+    void *data;
+    int width, height;
+} C3D_Tex;
+
+typedef struct {
+    u16 width, height;
+    float left, top, right, bottom;
+} Tex3DS_SubTexture;
+
+typedef struct {
+    C3D_Tex *tex;
+    const Tex3DS_SubTexture *subtex;
+} C2D_Image;
+
+typedef struct {
+    struct { uint32_t color; float blend; } corners[4];
+} C2D_ImageTint;
+
+typedef struct {
+    float x, y, z, w;
+} FVec4;
+
+typedef struct {
+    FVec4 r[4];
+} C3D_Mtx;
+
+struct test_stat {
+    unsigned st_mode;
+    long long st_size;
+};
+#define stat test_stat
+
+static const char *sTestRoot = "";
+static bool sTestDirPresent = true;
+static int sSettingGen5 = 1;
+static uint64_t sNowMs = 1000;
+static uint16_t sTexBuf[CTR_GEN5_ATLAS_DIM * CTR_GEN5_ATLAS_DIM];
+static unsigned sTexInitCalls, sTexFlushCalls, sTexDeleteCalls, sDrawCalls;
+static float sLastDrawW, sLastDrawH, sLastScaleX, sLastScaleY;
+static unsigned sLastTexH;
+static bool sLastAffine;
+
+static char GEN5_DIR_STAT_PATH[512];
+static bool TestFormatPath(char *out, size_t outSize, uint16_t speciesId, uint8_t formId,
+                           bool isBack, bool isShiny)
+{
+    char name[48];
+    if (!CtrGen5_FormatFilename(name, sizeof(name), speciesId, formId, isBack, isShiny))
+        return false;
+    return snprintf(out, outSize, "%s/%s", sTestRoot, name) < (int)outSize;
+}
+#define CtrGen5_FormatPath TestFormatPath
+
+static int test_stat(const char *path, struct test_stat *st)
+{
+    if (strcmp(path, GEN5_DIR_STAT_PATH) == 0)
+    {
+        if (!sTestDirPresent)
+            return -1;
+        st->st_mode = 0x4000u;
+        st->st_size = 0;
+        return 0;
+    }
+    FILE *fp = fopen(path, "rb");
+    if (fp == NULL)
+        return -1;
+    fseek(fp, 0, SEEK_END);
+    st->st_size = ftell(fp);
+    fclose(fp);
+    st->st_mode = 0x8000u;
+    return 0;
+}
+
+static unsigned long linearSpaceFree(void) { return 8u * 1024u * 1024u; }
+static bool C3D_TexInit(C3D_Tex *t, int w, int h, int fmt)
+{ (void)fmt; ++sTexInitCalls; t->width = w; t->height = h; t->data = sTexBuf; return true; }
+static void C3D_TexSetFilter(C3D_Tex *t, int a, int b) { (void)t; (void)a; (void)b; }
+static void C3D_TexSetWrap(C3D_Tex *t, int a, int b) { (void)t; (void)a; (void)b; }
+static void C3D_TexFlush(C3D_Tex *t) { (void)t; ++sTexFlushCalls; }
+static void C3D_TexDelete(C3D_Tex *t) { ++sTexDeleteCalls; t->data = NULL; }
+static void C2D_Flush(void) {}
+static uint32_t C2D_Color32(uint8_t r, uint8_t g, uint8_t b, uint8_t a)
+{ return ((uint32_t)a << 24) | ((uint32_t)b << 16) | ((uint32_t)g << 8) | r; }
+static void C2D_PlainImageTint(C2D_ImageTint *t, uint32_t color, float blend)
+{ for (int i = 0; i < 4; ++i) { t->corners[i].color = color; t->corners[i].blend = blend; } }
+static void C2D_ViewSave(C3D_Mtx *m) { memset(m, 0, sizeof(*m)); }
+static void C2D_ViewRestore(const C3D_Mtx *m) { (void)m; }
+static void Mtx_Identity(C3D_Mtx *m) { memset(m, 0, sizeof(*m)); }
+static void Mtx_Multiply(C3D_Mtx *out, const C3D_Mtx *a, const C3D_Mtx *b) { (void)a; (void)b; memset(out, 0, sizeof(*out)); }
+static FVec4 FVec4_New(float x, float y, float z, float w) { return (FVec4){x, y, z, w}; }
+static bool C2D_DrawImageAt(C2D_Image img, float x, float y, float d, const C2D_ImageTint *tint, float sx, float sy)
+{
+    (void)x; (void)y; (void)d; (void)tint;
+    ++sDrawCalls;
+    sLastTexH = img.subtex->height;
+    sLastDrawW = img.subtex->width * fabsf(sx);
+    sLastDrawH = img.subtex->height * fabsf(sy);
+    sLastScaleX = sx;
+    sLastScaleY = sy;
+    sLastAffine = (sx == 1.0f && sy == 1.0f);
+    assert(img.subtex->top >= img.subtex->bottom); /* 禁止 top < bottom 误触发 Tex3DS 旋转 */
+    return true;
+}
+
+static int CtrSettings_GetInt(const char *key, int fallback)
+{ return strcmp(key, CTR_GEN5_SETTINGS_KEY) == 0 ? sSettingGen5 : fallback; }
+static uint64_t CtrPlatform_Milliseconds(void) { return sNowMs; }
+static void CtrPlatform_SleepUs(unsigned us) { (void)us; }
+static void CtrPlatform_AtShutdown(void (*fn)(void)) { (void)fn; }
+static void CtrLock_Init(CtrLock *l) { *l = 0; }
+static void CtrLock_Lock(CtrLock *l) { (void)l; }
+static void CtrLock_Unlock(CtrLock *l) { (void)l; }
+static void CtrCond_Init(CtrCond *c) { *c = 0; }
+static void CtrCond_Wait(CtrCond *c, CtrLock *l) { (void)c; (void)l; }
+static void CtrCond_Broadcast(CtrCond *c) { (void)c; }
+
+/* 同步执行入队任务，模拟后台线程及时完成读写与状态发布，确定性验证全部状态转换。 */
+static void (*sWorkerFn)(void *);
+static bool sStarted;
+static bool sInlineDone;
+static CtrThread CtrPlatform_StartJoinable(void (*entry)(void *), void *arg, unsigned stack, int core)
+{ (void)arg; (void)stack; (void)core; sWorkerFn = entry; sStarted = true; return (CtrThread)1; }
+static bool CtrPlatform_JoinThread(CtrThread t, unsigned ms) { (void)t; (void)ms; return true; }
+void CtrLog_Write(CtrLogCategory category, const char *format, ...) { (void)category; (void)format; }
+'''
+
+    # 替换 WorkerThread / QueueLoad 使其在单测内可按需手动泵入，避免死等 CondVar。
+    driver = r'''
+static void PumpWorkerOnce(void)
+{
+    while (sReqHead != sReqTail)
+    {
+        Gen5Req req = sReqQueue[sReqHead++ % GEN5_QUEUE_CAP];
+        Gen5Result res;
+        memset(&res, 0, sizeof(res));
+        res.slot = req.slot;
+        res.gen = req.gen;
+        res.key = req.key;
+        res.ok = LoadAssetFromSd(req.key, &res.asset);
+        PushResult(&res);
+    }
+    (void)sWorkerFn;
+    (void)sInlineDone;
+    (void)sStarted;
+}
+
+int main(int argc, char **argv)
+{
+    uint16_t regs[1] = {0x1040u}, oam[512] = {0}, pal[512] = {0};
+    uint8_t vram[0x18000] = {0};
+    CtrVideoMemory mem = {vram, pal, oam, regs};
+    uint8_t monBuf[2 * CTR_GEN5_GBA_FRAME_BYTES];
+    uint8_t subBuf[2 * CTR_GEN5_GBA_FRAME_BYTES];
+    uint32_t skip[4] = {0};
+    C2D_ImageTint tint;
+    memset(&tint, 0, sizeof(tint));
+
+    assert(argc == 2);
+    sTestRoot = argv[1];
+    snprintf(GEN5_DIR_STAT_PATH, sizeof(GEN5_DIR_STAT_PATH), "%s", sTestRoot);
+
+    memset(monBuf, 0x11, sizeof(monBuf));
+    memset(subBuf, 0x00, sizeof(subBuf));
+    subBuf[10] = 0x22; /* 替身玩偶不同轮廓 */
+
+    /* 1. 启动阶段预分配一次 128 KiB 线性纹理（绝不每帧分配）。 */
+    CtrGen5_Reserve();
+    assert(sTexAllocated && sTexInitCalls == 1u && sTexFlushCalls == 1u);
+
+    /* 2. 目录缺失时：后台探测一次后静默回退原版 GBA，不得修改 skip 或崩坏。 */
+    sTestDirPresent = false;
+    CtrGen5_SetSlot(0u, 0u, monBuf, 2u, 0u, 25u, 0u, false, false, monBuf);
+    PumpWorkerOnce();
+    memcpy(vram + 0x10000u, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
+    oam[1] = 3u << 14;
+    assert(CtrGen5_Frame(&mem, true, skip) == 0u);
+    assert(!CtrGen5_Enabled() && skip[0] == 0u);
+
+    /* 3. 目录存在 + 开关重新开启：加载 025_00_front_normal.g5s，而缺失的 006 回退 GBA。 */
+    sTestDirPresent = true;
+    CtrGen5_OnSettingChanged();
+    assert(CtrGen5_Enabled());
+    CtrGen5_SetSlot(0u, 0u, monBuf, 2u, 0u, 25u, 0u, false, false, monBuf);
+    CtrGen5_SetSlot(1u, 64u, monBuf, 2u, 0u, 6u, 0u, true, false, monBuf);
+    PumpWorkerOnce();
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    assert(skip[0] == 1u && (skip[1] | skip[2] | skip[3]) == 0u);
+    assert(sTexFlushCalls == 2u);
+    assert(CtrGen5_ConsumeTexDirty() && !CtrGen5_ConsumeTexDirty());
+
+    /* 同帧保持同一动画索引不重复解压或刷新缓存。 */
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    assert(sTexFlushCalls == 2u && !CtrGen5_ConsumeTexDirty());
+
+    /* 4. 推进时间轴至第 1 帧（50ms），触发重解码与脏标记。 */
+    sNowMs += 55u;
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    assert(sTexFlushCalls == 3u && CtrGen5_ConsumeTexDirty());
+
+    /* 5. 绘制检查：正常缩放为 64x64 逻辑尺寸，翻转使用负缩放而非 UV 倒置。 */
+    CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.0f, 0u);
+    assert(sDrawCalls == 1u && sLastTexH == 128u && sLastScaleX == 0.5f && sLastScaleY == 0.5f);
+    CtrGen5_Draw(0u, 100.0f, 40.0f, true, false, &tint, 0.0f, 0u);
+    assert(sDrawCalls == 2u && sLastScaleX == -0.5f && sLastScaleY == 0.5f);
+
+    /* 6. 濒死裁剪：隐藏底部 2 个 tile 行（512 字节），保持匹配且高度缩为 96。 */
+    memset(vram + 0x10000u + 1536u, 0, 512u);
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.0f, 0u);
+    assert(sLastTexH == 96u && sLastDrawH == 48.0f);
+    memcpy(vram + 0x10000u, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
+
+    /* 7. 替身玩偶切换：buffer 轮廓与 monPicture 不匹配时立即退回 GBA。 */
+    CtrGen5_SetSlot(0u, 0u, subBuf, 2u, 0u, 25u, 0u, false, false, monBuf);
+    assert(CtrGen5_Frame(&mem, true, skip) == 0u && skip[0] == 0u);
+    CtrGen5_SetSlot(0u, 0u, monBuf, 2u, 0u, 25u, 0u, false, false, monBuf);
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+
+    /* 8. 仿射矩阵缩放与非战斗态关闭。 */
+    oam[0] |= 0x100u; /* affine */
+    oam[3] = 256; oam[7] = 0; oam[11] = 0; oam[15] = 256;
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    oam[3] = 128; oam[15] = 512;
+    assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+    CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.5f, 0x7FFFu);
+    assert(sLastAffine);
+    assert(CtrGen5_Frame(&mem, false, skip) == 0u && skip[0] == 0u);
+
+    /* 9. 关闭开关时释放在用缓冲，最终退出释放纹理。 */
+    sSettingGen5 = 0;
+    CtrGen5_OnSettingChanged();
+    assert(!CtrGen5_Enabled());
+    CtrGen5_Shutdown();
+    assert(sTexDeleteCalls == 1u && sTexInitCalls == 1u);
+    puts("PASS gen5_runtime_test");
+    return 0;
+}
+'''
+
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        (root / "025_00_front_normal.g5s").write_bytes(build_synthetic_g5s(25, 0, False, False))
+        cfile = root / "gen5_runtime.c"
+        binfile = root / "gen5_runtime.exe"
+        # 移除 gen5_sprite_battle.c 中已自包含头文件之后的重复标准库包含不会冲突，直接使用整合代码编译。
+        cfile.write_text(harness + "\n" + battle_src + "\n" + driver, encoding="utf-8")
+        subprocess.run(
+            [
+                os.environ.get("HOSTCC", "cc"),
+                "-std=gnu99",
+                "-O2",
+                "-Wall",
+                "-Wextra",
+                "-Werror",
+                "-I" + str(PORT / "include"),
+                str(cfile),
+                str(PORT / "src/3ds_gen5_sprite_decode.c"),
+                str(PORT / "src/3ds_video_decode.c"),
+                "-lm",
+                "-o",
+                str(binfile),
+            ],
+            check=True,
+        )
+        subprocess.run([str(binfile), str(root)], check=True)
+
+
+def main() -> None:
+    check_ui_and_video_hooks()
+    check_c_runtime()
+
+
+if __name__ == "__main__":
+    main()

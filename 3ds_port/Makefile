@@ -73,6 +73,7 @@ SOURCES += src/3ds_nuzlocke_core.c src/3ds_nuzlocke_store.c
 SOURCES += src/3ds_encounters.c
 # The part of the overworld on screen, for the map objects.
 SOURCES += src/3ds_field_view.c
+SOURCES += src/3ds_gen5_sprite_decode.c src/3ds_gen5_sprite_battle.c
 # The credited #68 battle compositor (OPTIONS > 3D > POKéMON, off until the
 # player turns it on), with the author's depth packs in assets/stereo.
 # STEREO_BATTLE=0 leaves out its modules, hooks and packs entirely.
@@ -560,6 +561,19 @@ build/pak_test.exe: tests/pak_test.c src/3ds_pak.c include/3ds_pak.h
 # Checks that ran only in CI or by hand, so a change could break one unseen
 # (the stereo runtime fixture did): synthetic data and extracted functions,
 # none needs the ROM or the build's assets.
+VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime
+.PHONY: verify-gen5-sprite verify-gen5-runtime
+verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
+	./build/gen5_sprite_test$(EXESUFFIX)
+	"$(PYTHON)" -B tests/gen5_sprites_test.py --c-bin ./build/gen5_sprite_test$(EXESUFFIX)
+
+verify-gen5-runtime:
+	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/gen5_runtime_test.py
+
+build/gen5_sprite_test$(EXESUFFIX): tests/gen5_sprite_test.c src/3ds_gen5_sprite_decode.c src/3ds_video_decode.c include/3ds_gen5_sprite.h include/3ds_video.h
+	@mkdir -p build
+	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/gen5_sprite_test.c src/3ds_gen5_sprite_decode.c src/3ds_video_decode.c -o $@
+
 VERIFY_HOST_CHECKS += verify-pak-bounds verify-bottom-live verify-stereo-tools verify-voxel-tools
 .PHONY: verify-pak-bounds verify-bottom-live verify-stereo-tools verify-voxel-tools
 verify-pak-bounds: build/pak_test.exe

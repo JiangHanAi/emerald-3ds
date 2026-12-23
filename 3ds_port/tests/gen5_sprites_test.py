@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""五代动态战斗精灵 (.g5s) Python 转换器与纯 C 解码器交叉单元测试。"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+SCRIPTS = HERE.parent / "scripts"
+sys.path.insert(0, str(SCRIPTS))
+import gen_gen5_sprites as g5  # noqa: E402
+
+
+def py_decompress_rle(src: bytes, expected: int) -> bytes:
+    out = bytearray()
+    i = 0
+    while i < len(src):
+        ctrl = src[i]
+        i += 1
+        if ctrl < 0x80:
+            count = ctrl + 1
+            out.extend(src[i:i + count])
+            i += count
+        else:
+            count = (ctrl - 0x80) + 2
+            out.extend([src[i]] * count)
+            i += 1
+    assert len(out) == expected, (len(out), expected)
+    return bytes(out)
+
+
+def py_decompress_lz4(src: bytes, expected: int) -> bytes:
+    out = bytearray()
+    i = 0
+    n = len(src)
+    while i < n:
+        token = src[i]
+        i += 1
+        lit_len = token >> 4
+        if lit_len == 15:
+            while True:
+                b = src[i]
+                i += 1
+                lit_len += b
+                if b != 255:
+                    break
+        out.extend(src[i:i + lit_len])
+        i += lit_len
+        if i == n:
+            break
+        offset = struct.unpack_from("<H", src, i)[0]
+        i += 2
+        assert offset > 0
+        match_len = (token & 0x0F) + 4
+        if (token & 0x0F) == 15:
+            while True:
+                b = src[i]
+                i += 1
+                match_len += b
+                if b != 255:
+                    break
+        for _ in range(match_len):
+            out.append(out[-offset])
+    assert len(out) == expected, (len(out), expected)
+    return bytes(out)
+
+
+def decode_g5s_python(blob: bytes) -> tuple[dict, list[int], list[tuple[bytes, int, int]]]:
+    (
+        magic, version, width, height, frame_count, bpp, flags,
+        palette_colors, species_id, form_id, baseline_y, total_ms,
+    ) = struct.unpack_from("<4sHHHHBBHHBBI", blob, 0)
+    assert magic == b"G5S1" and version == 1
+    assert width == 128 and height == 128 and bpp == 8
+    palette = list(struct.unpack_from(f"<{palette_colors}H", blob, 24))
+    assert palette[0] == 0
+    table_off = 24 + palette_colors * 2
+    frames = []
+    for i in range(frame_count):
+        off, packed, delay, codec, res = struct.unpack_from("<IIHBB", blob, table_off + i * 12)
+        assert res == 0
+        payload = blob[off:off + packed]
+        if codec == g5.CODEC_RAW:
+            raw = payload
+        elif codec == g5.CODEC_RLE:
+            raw = py_decompress_rle(payload, width * height)
+        elif codec == g5.CODEC_LZ4:
+            raw = py_decompress_lz4(payload, width * height)
+        else:
+            raise AssertionError(f"unknown codec {codec}")
+        frames.append((raw, delay, codec))
+    meta = {
+        "species_id": species_id,
+        "form_id": form_id,
+        "flags": flags,
+        "baseline_y": baseline_y,
+        "total_ms": total_ms,
+    }
+    return meta, palette, frames
+
+
+def make_synthetic_gif(path: Path) -> None:
+    """生成 64x48 两帧动态 GIF（第 0 帧脚底在 y=40，第 1 帧上跳 6 像素）。"""
+    f0 = Image.new("RGBA", (64, 48), (0, 0, 0, 0))
+    f1 = Image.new("RGBA", (64, 48), (0, 0, 0, 0))
+    for y in range(16, 40):
+        for x in range(20, 44):
+            f0.putpixel((x, y), (248, 208, 48, 255))
+            f1.putpixel((x, y - 6), (248, 32, 32, 255))
+    f0.save(
+        path,
+        save_all=True,
+        append_images=[f1],
+        duration=[60, 90],
+        loop=0,
+        disposal=2,
+    )
+
+
+def test_alignment_and_codecs(c_bin: Path | None) -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+        gif_path = tmp_dir / "025.gif"
+        make_synthetic_gif(gif_path)
+
+        frames = g5.load_source_frames(gif_path, default_delay_ms=50)
+        assert len(frames) == 2
+
+        generated_files: list[Path] = []
+        for codec in ("raw", "rle", "lz4", "auto"):
+            blob = g5.build_g5s_bytes(
+                frames, species_id=25, form_id=0, side="front", variant="normal",
+                baseline_y=120, codec_mode=codec,
+            )
+            meta, pal, dec_frames = decode_g5s_python(blob)
+            assert meta["species_id"] == 25 and meta["baseline_y"] == 120
+            assert len(dec_frames) == 2
+            assert dec_frames[0][1] == 60 and dec_frames[1][1] == 90
+            assert meta["total_ms"] == 150
+
+            # 检查脚底基线对齐：第 0 帧最底一行非透明像素应正好落在 y = 119（即 bottom=120）
+            idx0 = dec_frames[0][0]
+            non_zero_rows = [y for y in range(128) if any(idx0[y * 128 + x] != 0 for x in range(128))]
+            assert non_zero_rows[-1] == 119, non_zero_rows
+            # 检查 RGBA5551 调色板转换精度：248>>3 = 31 -> 0xF800 | (208>>3)<<6 | (48>>3)<<1 | 1
+            expected_yellow = ((248 >> 3) << 11) | ((208 >> 3) << 6) | ((48 >> 3) << 1) | 1
+            assert expected_yellow in pal
+
+            out_file = tmp_dir / f"test_{codec}.g5s"
+            out_file.write_bytes(blob)
+            generated_files.append(out_file)
+
+        # 验证 >255 色平滑图像触发中位切分量化后仍保留索引 0 透明
+        hi_img = Image.new("RGBA", (80, 80), (0, 0, 0, 0))
+        for y in range(20, 60):
+            for x in range(20, 60):
+                hi_img.putpixel((x, y), ((x * 6) & 255, (y * 6) & 255, ((x + y) * 3) & 255, 255))
+        hi_blob = g5.build_g5s_bytes(
+            [(hi_img, 40)], species_id=351, form_id=1, side="back", variant="shiny",
+            codec_mode="lz4",
+        )
+        hi_meta, hi_pal, hi_dec = decode_g5s_python(hi_blob)
+        assert hi_meta["flags"] == (g5.FLAG_BACK | g5.FLAG_SHINY)
+        assert len(hi_pal) <= 256 and hi_pal[0] == 0
+        assert hi_dec[0][0][0] == 0  # 左上角保持透明
+        hi_file = tmp_dir / "351_01_back_shiny.g5s"
+        hi_file.write_bytes(hi_blob)
+        generated_files.append(hi_file)
+
+        # 验证 Sprite Sheet 切片与批量转换目录命名
+        sheet = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+        for x in range(8, 24):
+            sheet.putpixel((x, 20), (200, 100, 50, 255))
+        for x in range(40, 56):
+            sheet.putpixel((x, 18), (50, 200, 100, 255))
+        sheet_path = tmp_dir / "sheet.png"
+        sheet.save(sheet_path)
+        sliced = g5.load_source_frames(sheet_path, default_delay_ms=45, frame_size=(32, 32))
+        assert len(sliced) == 2 and sliced[0][1] == 45
+
+        batch_in = tmp_dir / "batch_in"
+        batch_out = tmp_dir / "batch_out"
+        (batch_in / "back" / "shiny").mkdir(parents=True)
+        (batch_in / "front").mkdir(parents=True)
+        f_unown = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        f_unown.putpixel((16, 20), (16, 16, 16, 255))
+        f_unown.save(batch_in / "front" / "201-d.png")
+        f_unown.save(batch_in / "back" / "shiny" / "386-speed.png")
+        rc = g5.main(["--input-dir", str(batch_in), "--out-dir", str(batch_out), "--codec", "auto"])
+        assert rc == 0
+        assert (batch_out / "201_03_front_normal.g5s").is_file()
+        assert (batch_out / "386_03_back_shiny.g5s").is_file()
+        generated_files.extend([
+            batch_out / "201_03_front_normal.g5s",
+            batch_out / "386_03_back_shiny.g5s",
+        ])
+
+        if c_bin and c_bin.is_file():
+            subprocess.run([str(c_bin), *[str(p) for p in generated_files]], check=True)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--c-bin", type=Path, help="已编译的 gen5_sprite_test 可执行文件，用于交叉验证")
+    args = ap.parse_args()
+    test_alignment_and_codecs(args.c_bin)
+    print("PASS gen5_sprites_test.py")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

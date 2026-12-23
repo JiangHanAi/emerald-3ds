@@ -677,11 +677,6 @@ VIDEO_PIECE void BattleEyeRows(float top)
 /* Whole per eye, as RenderEye composes it, at the same depths. */
 VIDEO_PIECE void StereoWholeEyes(float slider, C3D_Tex *world, uint32_t clear)
 {
-#ifndef CTR_STEREO_BATTLE
-    /* Clear color is only needed by the optional non-voxel battle path.
-     * Preserve the original whole-eye renderer in feature-disabled builds. */
-    (void)clear;
-#endif
     PORT_PROF_BEGIN(bsWhole);
 #ifdef CTR_STEREO_PROFILE
     bool profileDepth = sStereoMonCount != 0;
@@ -703,10 +698,9 @@ VIDEO_PIECE void StereoWholeEyes(float slider, C3D_Tex *world, uint32_t clear)
         HudDrawCrisp(HUD_SPRITE_DEPTH);
         BattleBoxCompose();
         C3D_FrameSplit(0);
-#ifdef CTR_STEREO_BATTLE
         if (!world)
         {
-            /* Normally whole-per-eye means a voxel battle. For the optional
+            /* Normally whole-per-eye means a voxel battle. For an optional
              * flat battle, paint a clean eye before copying the composed
              * logical scene, rather than dereferencing a missing world. */
             SceneOn(target);
@@ -714,7 +708,6 @@ VIDEO_PIECE void StereoWholeEyes(float slider, C3D_Tex *world, uint32_t clear)
             C2D_TargetClear(target, clear);
         }
         else
-#endif
             BattleWorldEye(target, world);
         Blend(5, false, false);
         BattleEyeRows(0);
@@ -928,15 +921,23 @@ static void RenderBattleStereo(uint32_t clear, float slider, C3D_Tex *world)
     PORT_PROF_END(bsPrep, PORT_PROF_BS_PREP);
 
 #ifdef CTR_STEREO_BATTLE
-    /* No sprite-slot double draw: when an actual depth battler exists,
+    /* No sprite-slot double draw: when an actual depth or Gen 5 battler exists,
      * compose the scene per eye. All feature-off frames keep this engine's
      * exact previous split/whole decisions and slot behavior. */
-    if (sStereoMonCount)
+    if (sStereoMonCount || sGen5MonCount)
     {
         StereoWholeEyes(slider, world, clear);
         /* The original slot/edge pipeline normally resets these after
          * presenting both eyes. This early path must leave the same state
          * for the next frame, including OBJ-window and text-edge cases. */
+        sEdgeStore.on = false;
+        sObjWinSlotted = false;
+        return;
+    }
+#else
+    if (sGen5MonCount)
+    {
+        StereoWholeEyes(slider, world, clear);
         sEdgeStore.on = false;
         sObjWinSlotted = false;
         return;

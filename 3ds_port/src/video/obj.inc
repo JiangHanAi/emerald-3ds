@@ -452,6 +452,27 @@ static void DrawObjectEntry(int i, unsigned priority, bool effects, bool *fogDra
         else *latticeDrawn = true;
         return;
     }
+    if (CtrGen5_DrawEligible((unsigned)i, sGen5MonCount, sGen5MonSkip, fog, lattice, particle))
+    {
+        if (x < sClipX1 && x + (int)boxW > sClipX0
+         && y < sClipY1 && y + (int)boxH > sClipY0)
+        {
+            ++sStats.sprites;
+            SpriteBatchFlush();
+            Blend(4, effects, mode == 1);
+            ViewBase();
+            if (CtrGen5_ConsumeTexDirty())
+                TexCacheClear();
+            CtrGen5_Draw((unsigned)i,
+                         x + CTR_VIEW_X + sLayerShift + ((int)boxW - (int)width) / 2.0f,
+                         y + CTR_VIEW_Y + ((int)boxH - (int)height) / 2.0f,
+                         !affine && (attr1 & 0x1000) != 0,
+                         !affine && (attr1 & 0x2000) != 0,
+                         &sTint, sPaletteFade, sPaletteFadeColor);
+            C2D_Flush();
+        }
+        return;
+    }
 #ifdef CTR_STEREO_BATTLE
     /* The only alternate drawing path: a validated battle sprite, while
      * composing a real stereo eye. Weather and all other OAM entries retain
