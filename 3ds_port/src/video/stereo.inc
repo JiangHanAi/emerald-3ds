@@ -131,7 +131,8 @@ static bool BattleSceneryStraight(bool textOnce)
         ++sStraightWhy[STRAIGHT_KEPT];
         return false;
     }
-    if ((display & 7) || sObjWin.ready || sRegLine || (LineBackgrounds() & shown) || sPaletteFade > 0.0f || !textOnce)
+    if ((display & 7) || sObjWin.ready || sRegLine || (LineBackgrounds() & shown)
+        || (sGen5BgMask & shown) || sPaletteFade > 0.0f || !textOnce)
     {
         ++sStraightWhy[STRAIGHT_PATH];
         return false;
@@ -926,20 +927,19 @@ static void RenderBattleStereo(uint32_t clear, float slider, C3D_Tex *world)
      * exact previous split/whole decisions and slot behavior. */
     if (sStereoMonCount || sGen5MonCount)
     {
-        StereoWholeEyes(slider, world, clear);
-        /* The original slot/edge pipeline normally resets these after
-         * presenting both eyes. This early path must leave the same state
-         * for the next frame, including OBJ-window and text-edge cases. */
-        sEdgeStore.on = false;
+        /* Clear sObjWinSlotted before StereoWholeEyes so ObjWindowDraw does not
+         * skip stat-change / Curse / Metal Shine overlays inside whole-eye compose. */
         sObjWinSlotted = false;
+        StereoWholeEyes(slider, world, clear);
+        sEdgeStore.on = false;
         return;
     }
 #else
     if (sGen5MonCount)
     {
+        sObjWinSlotted = false;
         StereoWholeEyes(slider, world, clear);
         sEdgeStore.on = false;
-        sObjWinSlotted = false;
         return;
     }
 #endif

@@ -35,7 +35,7 @@ static int SceneBlendLayerOf(unsigned layers)
         return -1;
     for (unsigned bg = 1; bg < 4; ++bg)
         if (blend == (1u << bg)) layer = (int)bg;
-    if (layer < 0 || !(drawn & (1u << layer))) return -1;
+    if (layer < 0 || !(drawn & (1u << layer)) || (sGen5BgMask & (1u << layer))) return -1;
     /* Over everything else there: the second target is all of it. */
     if ((((control >> 8) & 63) | (1u << layer) | 16) != 63) return -1;
     for (unsigned bg = 1; bg < 4; ++bg)

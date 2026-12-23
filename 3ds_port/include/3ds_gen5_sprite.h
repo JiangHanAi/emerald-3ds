@@ -175,6 +175,26 @@ bool CtrGen5_SilhouetteMatches(const uint8_t *tiles, const uint8_t *picture);
 /* 计算濒死下滑阶段尾部按 8x8 tile 行（256B 对齐）裁剪清零的字节数；非裁剪返回 0。 */
 unsigned CtrGen5_CutOf(const uint8_t *vram, const uint8_t *tiles);
 
+/* 扫描 64x64 GBA 4bpp 参考图非透明像素包围盒，返回脚底锚点 (centerX, bottomY)。 */
+void CtrGen5_GbaBounds(const uint8_t *tiles, float *centerXOut, float *bottomYOut);
+
+/* 扫描 128x128 8bpp 解码帧的非透明像素紧致包围盒；空帧返回默认范围。 */
+void CtrGen5_SpriteBounds(const uint8_t *indices, uint8_t *minXOut, uint8_t *maxXOut,
+                          uint8_t *minYOut, uint8_t *maxYOut);
+
+/* 扫描 128x128 8bpp 解码帧的非透明像素实际高度；空帧返回 64。 */
+unsigned CtrGen5_SpriteHeight(const uint8_t *indices);
+
+/* 按前后视图与实体高度计算绘制缩放系数（自动对超大精灵做上限钳制）。 */
+float CtrGen5_ComputeScale(unsigned spriteHeight, bool isBack);
+
+/* 按己方背面缩放后视觉高度计算自适应下沉量（GBA 像素），使全身脚底自然落入己方草坪。 */
+float CtrGen5_BackDropY(unsigned spriteHeight, float scale);
+
+/* 对比单槽未混色与实时 16 色调色板（跳过索引 0），提取受击闪白/异常状态混合色与权重。 */
+bool CtrGen5_DetectPaletteTint(const uint16_t unfaded[16], const uint16_t faded[16],
+                               uint16_t *colorOut, float *blendOut);
+
 /* ── 原生端纹理管理与异步流式加载（3ds_gen5_sprite_battle.c）───────────── */
 
 void CtrGen5_Reserve(void);
@@ -185,10 +205,20 @@ void CtrGen5_ClearBattlers(void);
 void CtrGen5_SetSlot(unsigned position, unsigned tileNum, const uint8_t *buffer,
                      unsigned bufferFrames, unsigned refFrame, uint16_t national,
                      uint8_t formId, bool isBack, bool isShiny, const uint8_t *monPicture);
+void CtrGen5_SetBattlerVisual(unsigned position, const uint16_t unfadedPal[16], uint8_t animSpeedPct);
 unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4]);
 bool CtrGen5_ConsumeTexDirty(void);
 void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
                   const void *tintPtr, float paletteFade, uint16_t paletteFadeColor);
+bool CtrGen5_IsObjWinOam(unsigned oam);
+void CtrGen5_ExpandObjWinBounds(int *x0, int *y0, int *x1, int *y1);
+void CtrGen5_DrawObjWin(unsigned oam, float x, float y, bool flipX, bool flipY,
+                        const void *tintPtr);
+unsigned CtrGen5_BgMask(void);
+bool CtrGen5_BgShouldDraw(unsigned bg);
+uint32_t CtrGen5_BgAnimVersion(void);
+void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
+                    const void *tintPtr, float paletteFade, uint16_t paletteFadeColor);
 
 /* ── 游戏端每帧同步（3ds_gen5_sprite_game.c）───────────────────────────── */
 

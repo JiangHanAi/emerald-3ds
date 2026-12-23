@@ -368,6 +368,95 @@ static void TestBattleHelpers(void)
     CHECK(CtrGen5_CutOf(vram, buf) == 512u);
     vram[1700] = 0x01u; /* 尾部未清零不应误判为裁剪 */
     CHECK(CtrGen5_CutOf(vram, buf) == 0u);
+
+    /* GBA 64x64 4bpp 脚底锚点扫描 + 前后视图缩放与大体型上限钳制。 */
+    {
+        static uint8_t gbaBox[CTR_GEN5_GBA_FRAME_BYTES];
+        static uint8_t g5Indices[CTR_GEN5_PIXELS];
+        float cx = 0.0f, by = 0.0f;
+
+        memset(gbaBox, 0, sizeof(gbaBox));
+        /* 空图元回退默认锚点 (32, 56) */
+        CtrGen5_GbaBounds(gbaBox, &cx, &by);
+        CHECK(cx == 32.0f && by == 56.0f);
+
+        /* 在 (x=16, y=14) 与 (x=47, y=49) 放像素：centerX=(16+47+1)/2=32, bottomY=50 */
+        /* tile(2,1) row 6 col 0 -> x=16, y=14 */
+        gbaBox[(1u * 8u + 2u) * 32u + 6u * 4u + 0u] = 0x01u;
+        /* tile(5,6) row 1 col 7 -> x=47, y=49 */
+        gbaBox[(6u * 8u + 5u) * 32u + 1u * 4u + 3u] = 0x20u;
+        CtrGen5_GbaBounds(gbaBox, &cx, &by);
+        CHECK(cx == 32.0f && by == 50.0f);
+
+        memset(g5Indices, 0, sizeof(g5Indices));
+        CHECK(CtrGen5_SpriteHeight(g5Indices) == 64u);
+        g5Indices[20u * CTR_GEN5_DIM + 64u] = 1u;
+        g5Indices[65u * CTR_GEN5_DIM + 64u] = 2u;
+        CHECK(CtrGen5_SpriteHeight(g5Indices) == 46u);
+
+        CHECK(CtrGen5_ComputeScale(46u, false) > 0.84f && CtrGen5_ComputeScale(46u, false) < 0.86f);
+        CHECK(CtrGen5_ComputeScale(46u, true) > 1.14f && CtrGen5_ComputeScale(46u, true) < 1.16f);
+        /* 巨型精灵触发上限钳制（正面 <= 76px，背面 <= 84px）且不低于下限 */
+        CHECK(CtrGen5_ComputeScale(110u, false) * 110.0f <= 76.1f);
+        CHECK(CtrGen5_ComputeScale(110u, true) * 110.0f <= 84.1f);
+        CHECK(CtrGen5_ComputeScale(200u, false) >= 0.55f);
+        CHECK(CtrGen5_ComputeScale(200u, true) >= 0.65f);
+
+        /* 己方背面全身体型自适应沉降（2.5..9.0 px）。 */
+        {
+            uint8_t minX = 0u, maxX = 0u, minY = 0u, maxY = 0u;
+            CtrGen5_SpriteBounds(g5Indices, &minX, &maxX, &minY, &maxY);
+            CHECK(minX == 64u && maxX == 64u && minY == 20u && maxY == 65u);
+
+            float dropSmall = CtrGen5_BackDropY(23u, 1.15f);
+            float dropTorchic = CtrGen5_BackDropY(42u, 1.15f);
+            float dropHuge = CtrGen5_BackDropY(93u, CtrGen5_ComputeScale(93u, true));
+            CHECK(dropSmall >= 2.5f && dropSmall < dropTorchic);
+            CHECK(dropTorchic > 4.5f && dropTorchic < 5.5f);
+            CHECK(dropHuge > dropTorchic && dropHuge <= 9.0f);
+            CHECK(CtrGen5_BackDropY(1u, 1.0f) == 2.5f);
+            CHECK(CtrGen5_BackDropY(200u, 1.0f) == 9.0f);
+        }
+    }
+
+    /* 单槽调色板混色检测：原色无混色、受击闪白、异常状态紫/红着色与全白闪动。 */
+    {
+        uint16_t unfaded[16];
+        uint16_t faded[16];
+        uint16_t color = 0u;
+        float blend = 0.0f;
+
+        for (unsigned i = 0u; i < 16u; ++i)
+            unfaded[i] = (uint16_t)(((i * 2u) & 31u) | (((i * 3u) & 31u) << 5) | (((31u - i * 2u) & 31u) << 10));
+        memcpy(faded, unfaded, sizeof(faded));
+        CHECK(!CtrGen5_DetectPaletteTint(unfaded, faded, &color, &blend));
+        CHECK(blend == 0.0f);
+
+        /* 模拟 GBA BlendPalette(to = 0x7FFF 白, y = 8) */
+        for (unsigned i = 1u; i < 16u; ++i)
+        {
+            int r = unfaded[i] & 31, g = (unfaded[i] >> 5) & 31, b = (unfaded[i] >> 10) & 31;
+            r += ((31 - r) * 8) >> 4;
+            g += ((31 - g) * 8) >> 4;
+            b += ((31 - b) * 8) >> 4;
+            faded[i] = (uint16_t)(r | (g << 5) | (b << 10));
+        }
+        CHECK(CtrGen5_DetectPaletteTint(unfaded, faded, &color, &blend));
+        CHECK(color == 0x7FFFu && blend > 0.49f && blend < 0.51f);
+
+        /* 模拟中毒紫色混色 (R=24, G=4, B=26, y=10) */
+        for (unsigned i = 1u; i < 16u; ++i)
+        {
+            int r = unfaded[i] & 31, g = (unfaded[i] >> 5) & 31, b = (unfaded[i] >> 10) & 31;
+            r += ((24 - r) * 10) >> 4;
+            g += ((4 - g) * 10) >> 4;
+            b += ((26 - b) * 10) >> 4;
+            faded[i] = (uint16_t)(r | (g << 5) | (b << 10));
+        }
+        CHECK(CtrGen5_DetectPaletteTint(unfaded, faded, &color, &blend));
+        CHECK(color == (uint16_t)(24u | (4u << 5) | (26u << 10)));
+        CHECK(blend > 0.62f && blend < 0.63f);
+    }
 }
 
 int main(int argc, char **argv)

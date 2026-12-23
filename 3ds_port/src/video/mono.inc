@@ -43,7 +43,8 @@ static unsigned MonoSceneBlank(unsigned exclude)
      * (DrawLineBg), and the boxes' cover reads that (HudCoverUpdate): left in. */
     lines = LineBackgrounds();
     for (unsigned bg = 1; bg < 4; ++bg)
-        if ((display & (0x100u << bg)) && !(exclude & (1u << bg)) && !(lines & (1u << bg)) && SceneLayerBlank(bg))
+        if ((display & (0x100u << bg)) && !(exclude & (1u << bg)) && !(lines & (1u << bg))
+            && !(sGen5BgMask & (1u << bg)) && SceneLayerBlank(bg))
             blank |= 1u << bg;
     return blank;
 }
@@ -214,7 +215,8 @@ static bool BattleSceneComposeMono(void)
      */
     furthest = MonoObjFurthest();
     for (unsigned bg = 1; bg < 4; ++bg)
-        if ((scenery & (1u << bg)) && (int)(Reg(8 + bg * 2) & 3) < furthest) front |= 1u << bg;
+        if ((scenery & (1u << bg)) && ((int)(Reg(8 + bg * 2) & 3) < furthest || (sGen5BgMask & (1u << bg))))
+            front |= 1u << bg;
     keep = scenery & ~front;
     /* The 2D battle asks for the slot surface for it, out of free VRAM or
      * the building pages' arena, given back to anything that needs the room

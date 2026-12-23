@@ -383,3 +383,260 @@ unsigned CtrGen5_CutOf(const uint8_t *vram, const uint8_t *tiles)
         return 0u;
     return CTR_GEN5_GBA_FRAME_BYTES - same;
 }
+
+void CtrGen5_GbaBounds(const uint8_t *tiles, float *centerXOut, float *bottomYOut)
+{
+    unsigned minX = CTR_GEN5_GBA_DIM, maxX = 0u, maxY = 0u;
+    bool found = false;
+
+    if (tiles != NULL)
+    {
+        for (unsigned y = 0u; y < CTR_GEN5_GBA_DIM; ++y)
+        {
+            unsigned tileRow = (y / 8u) * 8u;
+            unsigned inRow = (y & 7u) * 4u;
+
+            for (unsigned x = 0u; x < CTR_GEN5_GBA_DIM; ++x)
+            {
+                unsigned tile = tileRow + (x / 8u);
+                uint8_t byte = tiles[tile * 32u + inRow + ((x & 7u) >> 1)];
+                uint8_t px = (x & 1u) ? (byte >> 4) : (byte & 15u);
+
+                if (px != 0u)
+                {
+                    if (x < minX) minX = x;
+                    if (x > maxX) maxX = x;
+                    if (y > maxY) maxY = y;
+                    found = true;
+                }
+            }
+        }
+    }
+    if (centerXOut != NULL)
+        *centerXOut = found ? 0.5f * ((float)minX + (float)maxX + 1.0f) : 32.0f;
+    if (bottomYOut != NULL)
+        *bottomYOut = found ? (float)(maxY + 1u) : 56.0f;
+}
+
+void CtrGen5_SpriteBounds(const uint8_t *indices, uint8_t *minXOut, uint8_t *maxXOut,
+                          uint8_t *minYOut, uint8_t *maxYOut)
+{
+    unsigned minX = CTR_GEN5_DIM, maxX = 0u;
+    unsigned minY = CTR_GEN5_DIM, maxY = 0u;
+    bool found = false;
+
+    if (indices != NULL)
+    {
+        for (unsigned y = 0u; y < CTR_GEN5_DIM; ++y)
+        {
+            const uint8_t *row = indices + y * CTR_GEN5_DIM;
+
+            for (unsigned x = 0u; x < CTR_GEN5_DIM; ++x)
+            {
+                if (row[x] != 0u)
+                {
+                    if (x < minX) minX = x;
+                    if (x > maxX) maxX = x;
+                    if (y < minY) minY = y;
+                    if (y > maxY) maxY = y;
+                    found = true;
+                }
+            }
+        }
+    }
+    if (!found)
+    {
+        minX = 32u;
+        maxX = 95u;
+        minY = 56u;
+        maxY = 119u;
+    }
+    if (minXOut != NULL) *minXOut = (uint8_t)minX;
+    if (maxXOut != NULL) *maxXOut = (uint8_t)maxX;
+    if (minYOut != NULL) *minYOut = (uint8_t)minY;
+    if (maxYOut != NULL) *maxYOut = (uint8_t)maxY;
+}
+
+unsigned CtrGen5_SpriteHeight(const uint8_t *indices)
+{
+    uint8_t minY, maxY;
+
+    CtrGen5_SpriteBounds(indices, NULL, NULL, &minY, &maxY);
+    return (unsigned)maxY - (unsigned)minY + 1u;
+}
+
+float CtrGen5_ComputeScale(unsigned spriteHeight, bool isBack)
+{
+    float base = isBack ? 1.15f : 0.85f;
+    float maxPx = isBack ? 84.0f : 76.0f;
+    float minScale = isBack ? 0.65f : 0.55f;
+    float scale = base;
+
+    if (spriteHeight > 0u && (float)spriteHeight * scale > maxPx)
+        scale = maxPx / (float)spriteHeight;
+    if (scale < minScale)
+        scale = minScale;
+    return scale;
+}
+
+float CtrGen5_BackDropY(unsigned spriteHeight, float scale)
+{
+    float visH = (float)spriteHeight * scale;
+    float drop = 1.0f + visH * 0.08f;
+
+    if (drop < 2.5f)
+        drop = 2.5f;
+    if (drop > 9.0f)
+        drop = 9.0f;
+    return drop;
+}
+
+static int BlendChannel5(int u, int to, int y)
+{
+    return u + (((to - u) * y) >> 4);
+}
+
+static int DetectChannelTarget(const uint16_t unfaded[16], const uint16_t faded[16],
+                               unsigned shift, int y, int maxTol, int *errOut)
+{
+    int bestTo = -1;
+    int bestErr = 100000;
+
+    for (int to = 0; to < 32; ++to)
+    {
+        int totalErr = 0;
+        bool ok = true;
+
+        for (unsigned i = 1u; i < 16u; ++i)
+        {
+            int u = (int)((unfaded[i] >> shift) & 31u);
+            int f = (int)((faded[i] >> shift) & 31u);
+            int pred = BlendChannel5(u, to, y);
+            int diff = pred > f ? (pred - f) : (f - pred);
+
+            if (diff > maxTol)
+            {
+                ok = false;
+                break;
+            }
+            totalErr += diff;
+        }
+        if (ok && totalErr < bestErr)
+        {
+            bestErr = totalErr;
+            bestTo = to;
+            if (bestErr == 0)
+                break;
+        }
+    }
+    if (errOut != NULL)
+        *errOut = bestErr;
+    return bestTo;
+}
+
+bool CtrGen5_DetectPaletteTint(const uint16_t unfaded[16], const uint16_t faded[16],
+                               uint16_t *colorOut, float *blendOut)
+{
+    bool same = true;
+    int bestY = 0;
+    uint16_t bestColor = 0u;
+    int bestErr = 100000;
+
+    if (colorOut != NULL)
+        *colorOut = 0u;
+    if (blendOut != NULL)
+        *blendOut = 0.0f;
+    if (unfaded == NULL || faded == NULL)
+        return false;
+
+    for (unsigned i = 1u; i < 16u; ++i)
+    {
+        if ((unfaded[i] & 0x7FFFu) != (faded[i] & 0x7FFFu))
+        {
+            same = false;
+            break;
+        }
+    }
+    if (same)
+        return false;
+
+    /* 快速精确路径：匹配 GBA BlendPalette 整数公式（先检查最常见的闪白与压暗）。 */
+    for (int y = 1; y <= 16; ++y)
+    {
+        for (unsigned w = 0u; w < 2u; ++w)
+        {
+            int to = w ? 31 : 0;
+            unsigned i = 1u;
+
+            for (; i < 16u; ++i)
+            {
+                int ur = (int)(unfaded[i] & 31u), ug = (int)((unfaded[i] >> 5) & 31u), ub = (int)((unfaded[i] >> 10) & 31u);
+                int fr = (int)(faded[i] & 31u), fg = (int)((faded[i] >> 5) & 31u), fb = (int)((faded[i] >> 10) & 31u);
+
+                if (BlendChannel5(ur, to, y) != fr || BlendChannel5(ug, to, y) != fg || BlendChannel5(ub, to, y) != fb)
+                    break;
+            }
+            if (i == 16u)
+            {
+                if (colorOut != NULL)
+                    *colorOut = w ? 0x7FFFu : 0x0000u;
+                if (blendOut != NULL)
+                    *blendOut = (float)y / 16.0f;
+                return true;
+            }
+        }
+    }
+
+    for (int y = 1; y <= 16; ++y)
+    {
+        int r = DetectChannelTarget(unfaded, faded, 0u, y, 0, NULL);
+        int g, b;
+
+        if (r < 0)
+            continue;
+        g = DetectChannelTarget(unfaded, faded, 5u, y, 0, NULL);
+        if (g < 0)
+            continue;
+        b = DetectChannelTarget(unfaded, faded, 10u, y, 0, NULL);
+        if (b < 0)
+            continue;
+        if (colorOut != NULL)
+            *colorOut = (uint16_t)(r | (g << 5) | (b << 10));
+        if (blendOut != NULL)
+            *blendOut = (float)y / 16.0f;
+        return true;
+    }
+
+    /* 容差回退路径：兼容多次叠加混色（±1 量化误差）。 */
+    for (int y = 1; y <= 16; ++y)
+    {
+        int er = 0, eg = 0, eb = 0;
+        int r = DetectChannelTarget(unfaded, faded, 0u, y, 1, &er);
+        int g, b, tot;
+
+        if (r < 0)
+            continue;
+        g = DetectChannelTarget(unfaded, faded, 5u, y, 1, &eg);
+        if (g < 0)
+            continue;
+        b = DetectChannelTarget(unfaded, faded, 10u, y, 1, &eb);
+        if (b < 0)
+            continue;
+        tot = er + eg + eb;
+        if (tot < bestErr)
+        {
+            bestErr = tot;
+            bestY = y;
+            bestColor = (uint16_t)(r | (g << 5) | (b << 10));
+        }
+    }
+    if (bestY > 0)
+    {
+        if (colorOut != NULL)
+            *colorOut = bestColor;
+        if (blendOut != NULL)
+            *blendOut = (float)bestY / 16.0f;
+        return true;
+    }
+    return false;
+}

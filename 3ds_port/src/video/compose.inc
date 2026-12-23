@@ -297,7 +297,23 @@ static void Layers(unsigned mask)
             float shift = sLayerShift;
             uint32_t tilesBefore = sStats.tiles;
             if (sFieldUi && bg == 0 && !sFieldBanner) sLayerShift += CTR_FIELD_UI_SHIFT / sShiftZoom;
-            if ((mode == 1 && bg == 2) || mode == 2) DrawAffineBg(bg);
+            if (sBattle && (sGen5BgMask & (1u << bg)) && !((mode == 1 && bg == 2) || mode == 2)
+                && !((sLineMask >> (bg * 2)) & 3u))
+            {
+                if (CtrGen5_BgShouldDraw((unsigned)bg))
+                {
+                    ++sStats.sprites;
+                    SpriteBatchFlush();
+                    ViewBase();
+                    if (CtrGen5_ConsumeTexDirty())
+                        TexCacheClear();
+                    CtrGen5_DrawBg((unsigned)bg, CTR_VIEW_X + sLayerShift, CTR_VIEW_Y,
+                                   &sTint, sPaletteFade, sPaletteFadeColor);
+                    C2D_Flush();
+                    sBgDrawn[bg] += 1u;
+                }
+            }
+            else if ((mode == 1 && bg == 2) || mode == 2) DrawAffineBg(bg);
             else if (sBattle && (bg == 0 || (BattleBoxLayers() & (1u << bg)))) DrawBattleTextLayer(bg);
             else if (!DrawLineBg(bg) && !DrawFieldBgTex(bg) && !DrawStageBgTex(bg) && !DrawBandBgTex(bg)
                      && !DrawBattleBgTex(bg))
@@ -1021,6 +1037,8 @@ static void ObjWindowCompose(void)
         return;
     }
     if (!ObjWindowBounds(&x0, &y0, &x1, &y1)) return;
+    if (sBattle && sGen5MonCount)
+        CtrGen5_ExpandObjWinBounds(&x0, &y0, &x1, &y1);
     /* Only what can be on screen: the VS letters end sliding off it as they
      * grow, a box far wider than any surface. */
     if (x0 < VIEW_LEFT) x0 = VIEW_LEFT;

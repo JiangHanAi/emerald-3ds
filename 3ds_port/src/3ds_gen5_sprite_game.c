@@ -18,6 +18,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "graphics.h"
+#include "palette.h"
 #include "constants/battle.h"
 #include "constants/species.h"
 
@@ -34,6 +35,21 @@ typedef struct
 } Gen5GameArena;
 
 static Gen5GameArena *sGame;
+
+static void EnsureGameArena(void)
+{
+    static bool8 sFailed;
+
+    if (sGame != NULL || sFailed)
+        return;
+    sGame = calloc(1u, sizeof(*sGame));
+    if (sGame == NULL)
+    {
+        sFailed = TRUE;
+        CtrLog_Write(CTR_LOG_ERROR, "gen5 sprites: no game memory for %u bytes",
+                     (unsigned)sizeof(*sGame));
+    }
+}
 
 static const u8 *LoadMonReference(unsigned position, u16 species, u8 formId,
                                     bool8 player, bool8 deoxysSpeedForm)
@@ -95,24 +111,28 @@ static void BattleFrame(void)
         if (battler >= gBattlersCount || (right && !(gBattleTypeFlags & BATTLE_TYPE_DOUBLE)))
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
         spriteId = gBattlerSpriteIds[battler];
         if (spriteId >= MAX_SPRITES || !gSprites[spriteId].inUse)
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
         partyIdx = gBattlerPartyIndexes[battler];
         if (partyIdx >= PARTY_SIZE)
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
         mon = player ? &gPlayerParty[partyIdx] : &gEnemyParty[partyIdx];
         if (GetMonData(mon, MON_DATA_IS_EGG))
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
 
@@ -122,6 +142,7 @@ static void BattleFrame(void)
         if (species == SPECIES_NONE || species >= NUM_SPECIES)
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
 
@@ -134,6 +155,7 @@ static void BattleFrame(void)
         if (national == 0u)
         {
             CtrGen5_SetSlot(position, 0u, NULL, 0u, 0u, 0u, 0u, false, false, NULL);
+            CtrGen5_SetBattlerVisual(position, NULL, 100u);
             continue;
         }
 
@@ -146,25 +168,26 @@ static void BattleFrame(void)
         CtrGen5_SetSlot(position, gSprites[spriteId].oam.tileNum,
                         gMonSpritesGfxPtr->sprites.ptr[position], bufFrames, refBufIdx,
                         national, formId, player, isShiny, monPicture);
+        {
+            u32 st1 = gBattleMons[battler].status1;
+            u8 speedPct = 100u;
+            u8 palBank = (u8)(gSprites[spriteId].oam.paletteNum & 15u);
+
+            if (gBattleMons[battler].hp == 0 || (st1 & STATUS1_FREEZE))
+                speedPct = 0u;
+            else if (st1 & STATUS1_SLEEP)
+                speedPct = 50u;
+            else if (st1 & STATUS1_PARALYSIS)
+                speedPct = 60u;
+            CtrGen5_SetBattlerVisual(position, &gPlttBufferUnfaded[OBJ_PLTT_ID(palBank)], speedPct);
+        }
     }
 }
 
 void CtrGen5Game_Frame(void)
 {
-    static bool8 sFailed;
-
+    EnsureGameArena();
     if (sGame == NULL)
-    {
-        if (sFailed)
-            return;
-        sGame = calloc(1u, sizeof(*sGame));
-        if (sGame == NULL)
-        {
-            sFailed = TRUE;
-            CtrLog_Write(CTR_LOG_ERROR, "gen5 sprites: no game memory for %u bytes",
-                         (unsigned)sizeof(*sGame));
-            return;
-        }
-    }
+        return;
     BattleFrame();
 }

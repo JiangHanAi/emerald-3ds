@@ -60,6 +60,7 @@ def check_ui_and_video_hooks() -> None:
     helps = (PORT / "src/3ds_bottom_options_help.inc").read_text(encoding="utf-8")
     video_c = (PORT / "src/3ds_video.c").read_text(encoding="utf-8")
     obj_inc = (PORT / "src/video/obj.inc").read_text(encoding="utf-8")
+    compose_inc = (PORT / "src/video/compose.inc").read_text(encoding="utf-8")
     present_inc = (PORT / "src/video/present.inc").read_text(encoding="utf-8")
     stereo_inc = (PORT / "src/video/stereo.inc").read_text(encoding="utf-8")
     game_full = (PORT / "src/3ds_game_full.c").read_text(encoding="utf-8")
@@ -81,8 +82,16 @@ def check_ui_and_video_hooks() -> None:
     assert "CtrGen5_Reserve();" in video_c
     assert "CtrGen5_Shutdown();" in video_c
     assert "CtrGen5_Frame(&sMemory, sBattle && !sTransition, sGen5MonSkip)" in present_inc
+    assert "sGen5BgMask = CtrGen5_BgMask();" in present_inc
     assert "CtrGen5_DrawEligible(" in obj_inc and "TexCacheClear();" in obj_inc
+    assert "CtrGen5_DrawObjWin(" in obj_inc
+    assert "CtrGen5_DrawBg(" in compose_inc
+    assert "CtrGen5_ExpandObjWinBounds(" in compose_inc
     assert "sGen5MonCount" in stereo_inc
+    # 确保 StereoWholeEyes 之前先清 sObjWinSlotted，否则增益/减益 OBJ 窗口特效会被跳过。
+    sw_idx = stereo_inc.find("StereoWholeEyes(slider, world, clear);")
+    clr_idx = stereo_inc.rfind("sObjWinSlotted = false;", 0, sw_idx)
+    assert sw_idx > 0 and clr_idx > 0 and sw_idx - clr_idx < 120
     assert "CtrGen5Game_Frame();" in game_full
 
 
@@ -167,7 +176,9 @@ static int sSettingGen5 = 1;
 static uint64_t sNowMs = 1000;
 static uint16_t sTexBuf[CTR_GEN5_ATLAS_DIM * CTR_GEN5_ATLAS_DIM];
 static unsigned sTexInitCalls, sTexFlushCalls, sTexDeleteCalls, sDrawCalls;
-static float sLastDrawW, sLastDrawH, sLastScaleX, sLastScaleY;
+static float sLastDrawX, sLastDrawY, sLastDrawW, sLastDrawH, sLastScaleX, sLastScaleY;
+static float sLastTintBlend;
+static uint32_t sLastTintColor;
 static unsigned sLastTexH;
 static bool sLastAffine;
 
@@ -223,13 +234,17 @@ static void Mtx_Multiply(C3D_Mtx *out, const C3D_Mtx *a, const C3D_Mtx *b) { (vo
 static FVec4 FVec4_New(float x, float y, float z, float w) { return (FVec4){x, y, z, w}; }
 static bool C2D_DrawImageAt(C2D_Image img, float x, float y, float d, const C2D_ImageTint *tint, float sx, float sy)
 {
-    (void)x; (void)y; (void)d; (void)tint;
+    (void)d; (void)tint;
     ++sDrawCalls;
+    sLastDrawX = x;
+    sLastDrawY = y;
     sLastTexH = img.subtex->height;
     sLastDrawW = img.subtex->width * fabsf(sx);
     sLastDrawH = img.subtex->height * fabsf(sy);
     sLastScaleX = sx;
     sLastScaleY = sy;
+    sLastTintBlend = tint != NULL ? tint->corners[0].blend : 0.0f;
+    sLastTintColor = tint != NULL ? tint->corners[0].color : 0u;
     sLastAffine = (sx == 1.0f && sy == 1.0f);
     assert(img.subtex->top >= img.subtex->bottom); /* 禁止 top < bottom 误触发 Tex3DS 旋转 */
     return true;
@@ -279,7 +294,7 @@ static void PumpWorkerOnce(void)
 
 int main(int argc, char **argv)
 {
-    uint16_t regs[1] = {0x1040u}, oam[512] = {0}, pal[512] = {0};
+    uint16_t regs[64] = {0x1040u}, oam[512] = {0}, pal[512] = {0};
     uint8_t vram[0x18000] = {0};
     CtrVideoMemory mem = {vram, pal, oam, regs};
     uint8_t monBuf[2 * CTR_GEN5_GBA_FRAME_BYTES];
@@ -330,18 +345,112 @@ int main(int argc, char **argv)
     assert(CtrGen5_Frame(&mem, true, skip) == 1u);
     assert(sTexFlushCalls == 3u && CtrGen5_ConsumeTexDirty());
 
-    /* 5. 绘制检查：正常缩放为 64x64 逻辑尺寸，翻转使用负缩放而非 UV 倒置。 */
+    /* 5. 绘制检查：正面按 0.85x 缩放并以 GBA 脚底锚点对齐，翻转使用负缩放而非 UV 倒置。 */
     CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.0f, 0u);
-    assert(sDrawCalls == 1u && sLastTexH == 128u && sLastScaleX == 0.5f && sLastScaleY == 0.5f);
+    assert(sDrawCalls == 1u && sLastTexH == 128u
+           && fabsf(sLastScaleX - 0.85f) < 0.001f && fabsf(sLastScaleY - 0.85f) < 0.001f
+           && fabsf(sLastDrawX - 77.5f) < 0.01f && fabsf(sLastDrawY - 2.0f) < 0.01f);
     CtrGen5_Draw(0u, 100.0f, 40.0f, true, false, &tint, 0.0f, 0u);
-    assert(sDrawCalls == 2u && sLastScaleX == -0.5f && sLastScaleY == 0.5f);
+    assert(sDrawCalls == 2u
+           && fabsf(sLastScaleX + 0.85f) < 0.001f && fabsf(sLastScaleY - 0.85f) < 0.001f);
 
-    /* 6. 濒死裁剪：隐藏底部 2 个 tile 行（512 字节），保持匹配且高度缩为 96。 */
+    /* 6. 濒死裁剪：隐藏底部 2 个 tile 行（512 字节），按脚底锚点与缩放动态裁切高度。 */
     memset(vram + 0x10000u + 1536u, 0, 512u);
     assert(CtrGen5_Frame(&mem, true, skip) == 1u);
     CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.0f, 0u);
-    assert(sLastTexH == 96u && sLastDrawH == 48.0f);
+    assert(sLastTexH == 102u && sLastTexH < 128u);
     memcpy(vram + 0x10000u, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
+
+    /* 6b. monbg (MoveBattlerSpriteToBG) 拦截与 1 帧过渡期消重影验证。 */
+    {
+        unsigned mapOff = 30u * 0x800u;
+        unsigned charOff = 0x4000u;
+        uint32_t verBefore = CtrGen5_BgAnimVersion();
+
+        regs[0] |= 0x0400u; /* enable BG2 */
+        regs[6] = (1u << 14) | (30u << 8) | (1u << 2) | 2u; /* 512x256, map 30, char 1, prio 2 */
+        regs[12] = (uint16_t)((-24) & 511); /* BG2HOFS -> screen X = 24 */
+        regs[13] = (uint16_t)((-52) & 511); /* BG2VOFS -> screen Y = 52 */
+        memcpy(vram + charOff, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
+        for (unsigned r = 0u; r < 8u; ++r)
+            for (unsigned c = 0u; c < 8u; ++c)
+            {
+                uint16_t entry = (uint16_t)((9u << 12) | (r * 8u + c));
+                vram[mapOff + (r * 32u + c) * 2u] = (uint8_t)(entry & 0xFFu);
+                vram[mapOff + (r * 32u + c) * 2u + 1u] = (uint8_t)(entry >> 8);
+            }
+
+        /* 过渡帧：OAM 0 与 BG2 共存，BG2 被屏蔽但不重复绘制。 */
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        assert(skip[0] == 1u && CtrGen5_BgMask() == (1u << 2) && !CtrGen5_BgShouldDraw(2u));
+        assert(CtrGen5_BgAnimVersion() != verBefore);
+
+        /* 受击/吐丝主阶段：OAM 0 隐藏，BG2 接管绘制五代动态精灵。 */
+        oam[0] = 0x200u;
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        assert(skip[0] == 0u && CtrGen5_BgMask() == (1u << 2) && CtrGen5_BgShouldDraw(2u));
+        CtrGen5_DrawBg(2u, 80.0f, 80.0f, &tint, 0.0f, 0u);
+        assert(sDrawCalls == 4u && fabsf(sLastDrawX - (80.0f + 24.0f + 32.0f - 64.0f * 0.85f)) <= 0.5f);
+
+        /* 清理 monbg 状态恢复常规 OAM。 */
+        oam[0] = 0u;
+        regs[0] &= (uint16_t)~0x0400u;
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u && CtrGen5_BgMask() == 0u);
+    }
+
+    /* 6c. 单槽调色板状态着色（受击闪白）+ 异常状态动画帧率（冰冻 0%、睡眠 50%）。 */
+    {
+        uint16_t unfaded[16];
+        for (unsigned c = 0u; c < 16u; ++c)
+            unfaded[c] = (uint16_t)(((c * 2u) & 31u) | (((c * 2u) & 31u) << 5) | (((31u - c) & 31u) << 10));
+        /* 初始与实时 OBJ 调色板一致：无着色。 */
+        memcpy(pal + 256u, unfaded, sizeof(unfaded));
+        CtrGen5_SetBattlerVisual(0u, unfaded, 0u); /* 冰冻：0% 速率定格 */
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        unsigned flushFrozen = sTexFlushCalls;
+        sNowMs += 80u;
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        assert(sTexFlushCalls == flushFrozen); /* 冰冻期间不推进帧 */
+
+        /* 模拟单槽受击闪白（y = 8 朝向 0x7FFF），全局 sPaletteFade 仍为 0。 */
+        for (unsigned c = 1u; c < 16u; ++c)
+        {
+            int r = unfaded[c] & 31, g = (unfaded[c] >> 5) & 31, b = (unfaded[c] >> 10) & 31;
+            r += ((31 - r) * 8) >> 4;
+            g += ((31 - g) * 8) >> 4;
+            b += ((31 - b) * 8) >> 4;
+            pal[256u + c] = (uint16_t)(r | (g << 5) | (b << 10));
+        }
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        CtrGen5_Draw(0u, 100.0f, 40.0f, false, false, &tint, 0.0f, 0u);
+        assert(fabsf(sLastTintBlend - 0.5f) < 0.01f);
+
+        /* 恢复睡眠 50% 速率与无混色调色板。 */
+        memcpy(pal + 256u, unfaded, sizeof(unfaded));
+        CtrGen5_SetBattlerVisual(0u, unfaded, 50u);
+        sNowMs += 110u; /* 110ms * 50% = 55ms -> 跨过 50ms 触发切帧 */
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        assert(sTexFlushCalls == flushFrozen + 1u);
+        CtrGen5_SetBattlerVisual(0u, unfaded, 100u);
+    }
+
+    /* 6d. 增益/减益 OBJ Window (mode 2) 轮廓蒙版匹配、包围盒扩展与纯蒙版绘制验证。 */
+    {
+        int x0 = 40, y0 = 50, x1 = 104, y1 = 114;
+
+        /* OAM 5 作为 slot 0 的 OBJ Window 副本（同 tileNum=0, mode=2, x=40, y=50） */
+        oam[5 * 4 + 0] = (2u << 10) | 50u;
+        oam[5 * 4 + 1] = (3u << 14) | 40u;
+        oam[5 * 4 + 2] = 0u;
+        assert(CtrGen5_Frame(&mem, true, skip) == 1u);
+        assert((skip[0] & 1u) == 1u && (skip[0] & (1u << 5)) == 0u);
+        assert(CtrGen5_IsObjWinOam(5u) && !CtrGen5_IsObjWinOam(0u));
+        CtrGen5_ExpandObjWinBounds(&x0, &y0, &x1, &y1);
+        assert(x0 <= 40 && y0 <= 50 && x1 >= 104 && y1 >= 114);
+        CtrGen5_DrawObjWin(5u, 40.0f, 50.0f, false, false, &tint);
+        assert(sLastTintBlend == 0.0f);
+        oam[5 * 4 + 0] = 0x200u; /* 清理 OAM 5 */
+    }
 
     /* 7. 替身玩偶切换：buffer 轮廓与 monPicture 不匹配时立即退回 GBA。 */
     CtrGen5_SetSlot(0u, 0u, subBuf, 2u, 0u, 25u, 0u, false, false, monBuf);

@@ -43,6 +43,11 @@ typedef struct
     CtrGen5Header hdr;
     uint16_t palette[CTR_GEN5_MAX_COLORS];
     CtrGen5FrameInfo frames[CTR_GEN5_MAX_FRAMES];
+    unsigned spriteH;
+    uint8_t minX;
+    uint8_t maxX;
+    uint8_t minY;
+    uint8_t maxY;
 } Gen5Asset;
 
 typedef struct
@@ -55,6 +60,8 @@ typedef struct
     uint8_t monPicture[CTR_GEN5_GBA_FRAME_BYTES];
     bool hasMonPicture;
     bool silhouetteOk;
+    float gbaCenterX;
+    float gbaBottomY;
 
     uint32_t reqGen;
     Gen5Key wantedKey;
@@ -62,8 +69,28 @@ typedef struct
     bool assetMissing;
     Gen5Asset *asset;
     uint64_t animStartMs;
+    uint64_t animLastMs;
+    uint32_t animAccumMs;
+    uint32_t animSubMs;
+    uint8_t animSpeedPct;
+
+    uint16_t unfadedPal[16];
+    bool hasUnfadedPal;
+    uint16_t slotTintColor;
+    float slotTintBlend;
 
     int oam;
+    int objWinOam;
+    int objWinX;
+    int objWinY;
+    bool objWinFlipX;
+    bool objWinFlipY;
+    float owMa, owMb, owMc, owMd;
+    int monBg;
+    bool bgDraw;
+    int bgX;
+    int bgY;
+    unsigned bgPalBank;
     unsigned cut;
     bool flipX;
     bool flipY;
@@ -101,6 +128,8 @@ static Tex3DS_SubTexture sSlotRects[CTR_GEN5_SLOTS];
 static bool sTexAllocated;
 static bool sTexFailed;
 static bool sTexDirty;
+static unsigned sBgMask;
+static uint32_t sBgAnimVersion;
 
 static Gen5Arena *sArena;
 static bool sDirMissing;
@@ -158,6 +187,9 @@ static void ClearSlotAsset(Gen5Slot *s)
     s->composedAsset = NULL;
     s->composedFrame = 0u;
     s->oam = -1;
+    s->objWinOam = -1;
+    s->monBg = 0;
+    s->bgDraw = false;
 }
 
 static void DrainReadyQueue(void)
@@ -188,6 +220,9 @@ static void DrainReadyQueue(void)
                 s->asset = res.ok ? res.asset : NULL;
                 s->assetMissing = !res.ok;
                 s->animStartMs = CtrPlatform_Milliseconds();
+                s->animLastMs = s->animStartMs;
+                s->animAccumMs = 0u;
+                s->animSubMs = 0u;
                 s->composed = false;
                 s->composedAsset = NULL;
                 continue;
@@ -286,6 +321,28 @@ static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
     }
     asset->fileData = buf;
     asset->fileSize = fileSize;
+    asset->spriteH = 64u;
+    asset->minX = 32u;
+    asset->maxX = 95u;
+    asset->minY = 56u;
+    asset->maxY = 119u;
+    {
+        uint8_t *frame0 = malloc(CTR_GEN5_PIXELS);
+
+        if (frame0 != NULL)
+        {
+            const CtrGen5FrameInfo *f0 = &asset->frames[0];
+
+            if (f0->offset <= fileSize && f0->packedSize <= fileSize - f0->offset
+                && CtrGen5_DecompressFrame(buf + f0->offset, f0->packedSize, f0->codec,
+                                           frame0, CTR_GEN5_PIXELS))
+            {
+                CtrGen5_SpriteBounds(frame0, &asset->minX, &asset->maxX, &asset->minY, &asset->maxY);
+                asset->spriteH = (unsigned)asset->maxY - (unsigned)asset->minY + 1u;
+            }
+            free(frame0);
+        }
+    }
     *outAsset = asset;
     return true;
 }
@@ -388,7 +445,13 @@ static bool EnsureArena(void)
         return false;
     }
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+    {
         sArena->slots[i].oam = -1;
+        sArena->slots[i].objWinOam = -1;
+        sArena->slots[i].gbaCenterX = 32.0f;
+        sArena->slots[i].gbaBottomY = 56.0f;
+        sArena->slots[i].animSpeedPct = 100u;
+    }
     return true;
 }
 
@@ -502,6 +565,8 @@ void CtrGen5_OnSettingChanged(void)
 void CtrGen5_ClearBattlers(void)
 {
     sLoggedCount = false;
+    sBgMask = 0u;
+    ++sBgAnimVersion;
     DrainReadyQueue();
     if (sArena == NULL)
         return;
@@ -512,9 +577,38 @@ void CtrGen5_ClearBattlers(void)
         s->set = false;
         s->hasMonPicture = false;
         s->silhouetteOk = false;
+        s->gbaCenterX = 32.0f;
+        s->gbaBottomY = 56.0f;
+        s->hasUnfadedPal = false;
+        s->slotTintColor = 0u;
+        s->slotTintBlend = 0.0f;
+        s->animSpeedPct = 100u;
+        s->animAccumMs = 0u;
+        s->animSubMs = 0u;
         s->requestSent = false;
         ++s->reqGen;
         ClearSlotAsset(s);
+    }
+}
+
+void CtrGen5_SetBattlerVisual(unsigned position, const uint16_t unfadedPal[16], uint8_t animSpeedPct)
+{
+    Gen5Slot *s;
+
+    if (position >= CTR_GEN5_SLOTS || !CtrGen5_Enabled() || !EnsureArena())
+        return;
+    s = &sArena->slots[position];
+    s->animSpeedPct = animSpeedPct > 200u ? 200u : animSpeedPct;
+    if (unfadedPal != NULL)
+    {
+        memcpy(s->unfadedPal, unfadedPal, sizeof(s->unfadedPal));
+        s->hasUnfadedPal = true;
+    }
+    else
+    {
+        s->hasUnfadedPal = false;
+        s->slotTintColor = 0u;
+        s->slotTintBlend = 0.0f;
     }
 }
 
@@ -589,6 +683,16 @@ void CtrGen5_SetSlot(unsigned position, unsigned tileNum, const uint8_t *buffer,
     if (bufferChanged || picChanged || keyChanged || !s->set)
         s->silhouetteOk = s->hasMonPicture
             && CtrGen5_SilhouetteMatches(s->buffer[s->refFrame], s->monPicture);
+    if (picChanged || !s->set)
+    {
+        if (s->hasMonPicture)
+            CtrGen5_GbaBounds(s->monPicture, &s->gbaCenterX, &s->gbaBottomY);
+        else
+        {
+            s->gbaCenterX = 32.0f;
+            s->gbaBottomY = 56.0f;
+        }
+    }
 
     s->set = true;
     s->tileNum = tileNum;
@@ -616,23 +720,108 @@ static int FindBufferFrame(Gen5Slot *s, const uint8_t *vramTiles)
     return -1;
 }
 
+static bool MatchMonBg(const CtrVideoMemory *mem, Gen5Slot *s, unsigned bg,
+                       int *outX, int *outY, unsigned *outCut, unsigned *outPalBank)
+{
+    unsigned dispcnt = mem->regs[0];
+    unsigned mode = dispcnt & 7u;
+    unsigned cnt, chars, map, size, entry0, baseTile, palBits, tileBytesOff;
+    unsigned savedCut = s->cut;
+    int bgW, bgH, x, y;
+
+    if (bg != 1u && bg != 2u)
+        return false;
+    if (mode > 1u || (mode == 1u && bg == 2u))
+        return false;
+    if (!(dispcnt & (0x100u << bg)))
+        return false;
+
+    cnt = mem->regs[4u + bg];
+    /* 仅拦截标准 4bpp 非马赛克 text BG（与 MoveBattlerSpriteToBG 一致）。 */
+    if ((cnt & 0xC0u) != 0u)
+        return false;
+    chars = ((cnt >> 2) & 3u) * 0x4000u;
+    map = ((cnt >> 8) & 31u) * 0x800u;
+    size = cnt >> 14;
+    if (map + 0x800u > 0x10000u)
+        return false;
+
+    entry0 = (unsigned)mem->vram[map] | ((unsigned)mem->vram[map + 1u] << 8);
+    if ((entry0 & 0x0C00u) != 0u)
+        return false;
+    baseTile = entry0 & 0x3FFu;
+    palBits = entry0 & 0xF000u;
+
+    /* DrawBattlerOnBg 恒将 64x64 图元顺序平铺在 tilemap (0..7, 0..7)。 */
+    for (unsigned r = 0u; r < 8u; ++r)
+    {
+        for (unsigned c = 0u; c < 8u; ++c)
+        {
+            unsigned off = map + (r * 32u + c) * 2u;
+            unsigned entry = (unsigned)mem->vram[off] | ((unsigned)mem->vram[off + 1u] << 8);
+            unsigned expected = palBits | ((baseTile + r * 8u + c) & 0x3FFu);
+
+            if (entry != expected)
+                return false;
+        }
+    }
+
+    tileBytesOff = chars + baseTile * 32u;
+    if (tileBytesOff + CTR_GEN5_GBA_FRAME_BYTES > 0x10000u)
+        return false;
+
+    if (FindBufferFrame(s, mem->vram + tileBytesOff) < 0)
+    {
+        s->cut = savedCut;
+        return false;
+    }
+    *outCut = s->cut;
+    s->cut = savedCut;
+
+    bgW = (size & 1u) ? 512 : 256;
+    bgH = (size & 2u) ? 512 : 256;
+    x = -((int)(mem->regs[8u + bg * 2u] & (unsigned)(bgW - 1)));
+    y = -((int)(mem->regs[9u + bg * 2u] & (unsigned)(bgH - 1)));
+    if (x <= -(bgW / 4))
+        x += bgW;
+    if (y <= -(bgH * 3 / 8))
+        y += bgH;
+    *outX = x;
+    *outY = y;
+    *outPalBank = (palBits >> 12) & 15u;
+    return true;
+}
+
 unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
 {
     const CtrVideoMemory *mem = memory;
     unsigned found = 0u;
+    unsigned prevBgMask = sBgMask;
     bool texWritten = false;
+    bool bgAnimChanged = false;
     uint64_t nowMs;
     int matched[CTR_GEN5_SLOTS];
+    int matchedObjWin[CTR_GEN5_SLOTS];
 
     memset(skip, 0, 4u * sizeof(uint32_t));
+    sBgMask = 0u;
     DrainReadyQueue();
     if (sArena != NULL)
         for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        {
             sArena->slots[i].oam = -1;
+            sArena->slots[i].objWinOam = -1;
+            sArena->slots[i].monBg = 0;
+            sArena->slots[i].bgDraw = false;
+        }
 
     if (!battle || mem == NULL || !CtrGen5_Enabled() || !sTexAllocated || sArena == NULL
         || !(mem->regs[0] & 0x1000u) || !(mem->regs[0] & 0x40u))
+    {
+        if (sBgMask != prevBgMask)
+            ++sBgAnimVersion;
         return 0u;
+    }
 
     nowMs = CtrPlatform_Milliseconds();
 
@@ -641,10 +830,11 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         Gen5Slot *s = &sArena->slots[i];
 
         matched[i] = -1;
+        matchedObjWin[i] = -1;
         if (!s->set || !s->silhouetteOk || s->asset == NULL)
             continue;
 
-        for (unsigned o = 0u; o < 128u && s->oam < 0; ++o)
+        for (unsigned o = 0u; o < 128u && (s->oam < 0 || s->objWinOam < 0); ++o)
         {
             unsigned attr0 = mem->oam[o * 4u];
             unsigned attr1 = mem->oam[o * 4u + 1u];
@@ -652,12 +842,17 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             bool affine = (attr0 & 0x100u) != 0u;
             unsigned mode = (attr0 >> 10) & 3u;
             float ma = 1.0f, mb = 0.0f, mc = 0.0f, md = 1.0f;
+            unsigned savedCut;
 
-            /* 仅匹配 64x64、16 色非窗口/非马赛克精灵，支持常规和半透明（mode 1）。 */
+            /* 匹配 64x64、16 色非马赛克精灵：常规/半透明 (mode 0/1) 及 OBJ 窗口蒙版副本 (mode 2)。 */
             if ((!affine && (attr0 & 0x200u)) || (attr0 & 0x3000u) != 0u
-                || mode >= 2u || (attr0 >> 14) != 0u)
+                || mode >= 3u || (attr0 >> 14) != 0u)
                 continue;
             if ((attr1 >> 14) != 3u || (attr2 & 1023u) != s->tileNum)
+                continue;
+            if (mode < 2u && s->oam >= 0)
+                continue;
+            if (mode == 2u && s->objWinOam >= 0)
                 continue;
             if (affine)
             {
@@ -670,17 +865,47 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
                 if (fabsf(ma * md - mb * mc) < 0.00001f)
                     continue;
             }
+            savedCut = s->cut;
             if (FindBufferFrame(s, mem->vram + 0x10000u + s->tileNum * 32u) < 0)
+            {
+                s->cut = savedCut;
                 continue;
+            }
 
-            s->oam = (int)o;
-            s->flipX = !affine && (attr1 & 0x1000u) != 0u;
-            s->flipY = !affine && (attr1 & 0x2000u) != 0u;
-            s->ma = ma;
-            s->mb = mb;
-            s->mc = mc;
-            s->md = md;
-            matched[i] = (int)o;
+            if (mode < 2u)
+            {
+                s->oam = (int)o;
+                s->flipX = !affine && (attr1 & 0x1000u) != 0u;
+                s->flipY = !affine && (attr1 & 0x2000u) != 0u;
+                s->ma = ma;
+                s->mb = mb;
+                s->mc = mc;
+                s->md = md;
+                matched[i] = (int)o;
+            }
+            else
+            {
+                bool twice = affine && (attr0 & 0x200u) != 0u;
+                int box = twice ? 128 : 64;
+                int ox = (int)(attr1 & 511u);
+                int oy = (int)(attr0 & 255u);
+
+                if (s->oam >= 0)
+                    s->cut = savedCut;
+                if (ox + box > 512) ox -= 512;
+                if (oy + box > 256) oy -= 256;
+                if (twice) { ox += 32; oy += 32; }
+                s->objWinOam = (int)o;
+                s->objWinX = ox;
+                s->objWinY = oy;
+                s->objWinFlipX = !affine && (attr1 & 0x1000u) != 0u;
+                s->objWinFlipY = !affine && (attr1 & 0x2000u) != 0u;
+                s->owMa = ma;
+                s->owMb = mb;
+                s->owMc = mc;
+                s->owMd = md;
+                matchedObjWin[i] = (int)o;
+            }
         }
     }
 
@@ -690,17 +915,111 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             if (matched[i] < 0)
                 sArena->slots[i].oam = -1;
     }
+    if (CtrGen5_DropAmbiguousOam(matchedObjWin, CTR_GEN5_SLOTS) != 0u)
+    {
+        for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+            if (matchedObjWin[i] < 0)
+                sArena->slots[i].objWinOam = -1;
+    }
+
+    /* 检测被 monbg (MoveBattlerSpriteToBG) 暂存到 BG1/BG2 的战位（仅战斗场景生效）：
+     * - OAM 隐藏期间由 BG 路径继续绘制五代动态精灵；
+     * - 进出 monbg 的 1 帧过渡期（OAM 与 BG 共存）屏蔽原版 BG 拷贝避免双影。 */
+    for (unsigned bg = 1u; bg <= 2u; ++bg)
+    {
+        int bestSlot = -1;
+        int bestX = 0, bestY = 0;
+        unsigned bestCut = 0u;
+        unsigned bestPalBank = 0u;
+        int bestRank = -1;
+
+        for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        {
+            Gen5Slot *s = &sArena->slots[i];
+            int bx = 0, by = 0;
+            unsigned bcut = 0u;
+            unsigned bpal = 0u;
+            unsigned expectedBg;
+            int rank;
+
+            if (!s->set || !s->silhouetteOk || s->asset == NULL || s->monBg != 0)
+                continue;
+            if (!MatchMonBg(mem, s, bg, &bx, &by, &bcut, &bpal))
+                continue;
+            expectedBg = (i == 1u || i == 2u) ? 1u : 2u;
+            rank = (s->oam < 0 ? 2 : 0) + (bg == expectedBg ? 1 : 0);
+            if (rank > bestRank)
+            {
+                bestRank = rank;
+                bestSlot = (int)i;
+                bestX = bx;
+                bestY = by;
+                bestCut = bcut;
+                bestPalBank = bpal;
+            }
+        }
+        if (bestSlot >= 0)
+        {
+            Gen5Slot *s = &sArena->slots[bestSlot];
+
+            s->monBg = (int)bg;
+            s->bgX = bestX;
+            s->bgY = bestY;
+            s->bgPalBank = bestPalBank;
+            s->bgDraw = (s->oam < 0);
+            if (s->bgDraw)
+                s->cut = bestCut;
+            sBgMask |= 1u << bg;
+        }
+    }
 
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
     {
         Gen5Slot *s = &sArena->slots[i];
         unsigned animFrame;
+        uint16_t prevTintColor = s->slotTintColor;
+        float prevTintBlend = s->slotTintBlend;
 
-        if (s->oam < 0 || s->asset == NULL)
+        if ((s->oam < 0 && !s->bgDraw && s->objWinOam < 0) || s->asset == NULL)
             continue;
 
+        /* 按异常状态速率（冰冻 0%、睡眠 50%、麻痹 60%、正常 100%）平滑推进动画时钟。 */
+        if (nowMs >= s->animLastMs)
+        {
+            uint64_t delta = nowMs - s->animLastMs;
+
+            if (delta > 250u)
+                delta = 250u;
+            s->animSubMs += (uint32_t)delta * (uint32_t)s->animSpeedPct;
+            s->animAccumMs += s->animSubMs / 100u;
+            s->animSubMs %= 100u;
+        }
+        s->animLastMs = nowMs;
+
+        /* 检测当前槽位对应的实时调色板混色（受击闪白、中毒/烧伤/冰冻/收服着色）。 */
+        s->slotTintColor = 0u;
+        s->slotTintBlend = 0.0f;
+        if (s->hasUnfadedPal && mem->palette != NULL)
+        {
+            const uint16_t *fadedPal = NULL;
+
+            if (s->oam >= 0)
+            {
+                unsigned palBank = (mem->oam[(unsigned)s->oam * 4u + 2u] >> 12) & 15u;
+                fadedPal = mem->palette + (16u + palBank) * 16u;
+            }
+            else if (s->bgDraw && s->bgPalBank < 16u)
+            {
+                fadedPal = mem->palette + s->bgPalBank * 16u;
+            }
+            if (fadedPal != NULL)
+                CtrGen5_DetectPaletteTint(s->unfadedPal, fadedPal, &s->slotTintColor, &s->slotTintBlend);
+        }
+        if (s->bgDraw && (s->slotTintColor != prevTintColor || fabsf(s->slotTintBlend - prevTintBlend) > 0.001f))
+            bgAnimChanged = true;
+
         animFrame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
-                                        (uint32_t)(nowMs - s->animStartMs),
+                                        s->animAccumMs,
                                         s->asset->hdr.totalDurationMs);
         if (!s->composed || s->composedAsset != s->asset || s->composedFrame != animFrame)
         {
@@ -713,6 +1032,8 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
                                              sArena->scratchIndices, sTex.data,
                                              CTR_GEN5_ATLAS_DIM, tileX, tileY))
             {
+                if (s->monBg != 0)
+                    sBgMask &= ~(1u << (unsigned)s->monBg);
                 ClearSlotAsset(s);
                 s->assetMissing = true;
                 continue;
@@ -721,9 +1042,12 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             s->composedAsset = s->asset;
             s->composedFrame = animFrame;
             texWritten = true;
+            if (s->bgDraw)
+                bgAnimChanged = true;
         }
 
-        skip[s->oam >> 5] |= 1u << (s->oam & 31);
+        if (s->oam >= 0)
+            skip[s->oam >> 5] |= 1u << (s->oam & 31);
         ++found;
         if (!sLoggedCount)
         {
@@ -738,7 +1062,29 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         C3D_TexFlush(&sTex);
         sTexDirty = true;
     }
+    if (sBgMask != prevBgMask || bgAnimChanged)
+        ++sBgAnimVersion;
     return found;
+}
+
+unsigned CtrGen5_BgMask(void)
+{
+    return sBgMask;
+}
+
+bool CtrGen5_BgShouldDraw(unsigned bg)
+{
+    if (sArena == NULL || bg < 1u || bg > 2u || !(sBgMask & (1u << bg)))
+        return false;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        if (sArena->slots[i].monBg == (int)bg && sArena->slots[i].bgDraw && sArena->slots[i].composed)
+            return true;
+    return false;
+}
+
+uint32_t CtrGen5_BgAnimVersion(void)
+{
+    return sBgAnimVersion;
 }
 
 bool CtrGen5_ConsumeTexDirty(void)
@@ -749,33 +1095,46 @@ bool CtrGen5_ConsumeTexDirty(void)
     return dirty;
 }
 
-void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
-                  const void *tintPtr, float paletteFade, uint16_t paletteFadeColor)
+static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float y,
+                             bool flipX, bool flipY, bool useAffine, bool maskOnly,
+                             float ma, float mb, float mc, float md,
+                             const void *tintPtr, float paletteFade, uint16_t paletteFadeColor)
 {
-    const Gen5Slot *s = NULL;
-    unsigned slotIdx = 0u;
     Tex3DS_SubTexture sub;
     C2D_ImageTint tint;
     const C2D_ImageTint *useTint = NULL;
     unsigned cutRowsGba, texH;
+    float scale, backDrop, footX, footY, drawX, drawY;
     bool plain, effFlipX, effFlipY;
 
-    if (!sTexAllocated || sArena == NULL || oam >= 128u)
+    if (s == NULL || s->asset == NULL)
         return;
-    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
-        if (sArena->slots[i].oam == (int)oam && sArena->slots[i].composed)
-        {
-            s = &sArena->slots[i];
-            slotIdx = i;
-            break;
-        }
-    if (s == NULL)
-        return;
+
+    scale = CtrGen5_ComputeScale(s->asset->spriteH, s->wantedKey.isBack);
+    backDrop = s->wantedKey.isBack ? CtrGen5_BackDropY(s->asset->spriteH, scale) : 0.0f;
+    footX = x + s->gbaCenterX;
+    footY = y + s->gbaBottomY + backDrop;
+    drawX = footX - 64.0f * scale;
+    drawY = footY - (float)s->asset->hdr.baselineY * scale;
 
     cutRowsGba = (s->cut / 256u) * 8u;
     if (cutRowsGba >= CTR_GEN5_GBA_DIM)
         return;
-    texH = CTR_GEN5_DIM - cutRowsGba * 2u;
+    if (cutRowsGba == 0u)
+    {
+        texH = CTR_GEN5_DIM;
+    }
+    else
+    {
+        float clipBottomY = y + (float)(CTR_GEN5_GBA_DIM - cutRowsGba);
+        float visTexH = (clipBottomY - drawY) / scale;
+
+        if (visTexH <= 0.0f)
+            return;
+        texH = (unsigned)ceilf(visTexH);
+        if (texH > CTR_GEN5_DIM)
+            texH = CTR_GEN5_DIM;
+    }
 
     sub = sSlotRects[slotIdx];
     sub.height = (u16)texH;
@@ -786,52 +1145,182 @@ void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
         sub.top = 1.0f - slotY / w;
         sub.bottom = 1.0f - (slotY + (float)texH) / w;
     }
-    effFlipX = s->flipX || flipX;
-    effFlipY = s->flipY || flipY;
+    effFlipX = flipX;
+    effFlipY = flipY;
 
     if (tintPtr != NULL)
     {
         tint = *(const C2D_ImageTint *)tintPtr;
         useTint = &tint;
     }
-    if (paletteFade > 0.0f && (useTint == NULL || tint.corners[0].blend == 0.0f))
+    if (!maskOnly)
     {
-        uint32_t fadeTo = CtrVideo_RGBA8(paletteFadeColor, true);
+        if (paletteFade > 0.0f && (useTint == NULL || tint.corners[0].blend == 0.0f))
+        {
+            uint32_t fadeTo = CtrVideo_RGBA8(paletteFadeColor, true);
 
-        C2D_PlainImageTint(&tint, C2D_Color32(fadeTo >> 24, fadeTo >> 16, (fadeTo >> 8) & 0xFFu, 255),
-                           paletteFade);
-        useTint = &tint;
+            C2D_PlainImageTint(&tint, C2D_Color32(fadeTo >> 24, fadeTo >> 16, (fadeTo >> 8) & 0xFFu, 255),
+                               paletteFade);
+            useTint = &tint;
+        }
+        if (s->slotTintBlend > 0.0f)
+        {
+            uint32_t slotRgba = CtrVideo_RGBA8(s->slotTintColor, true);
+            float sr = (float)((slotRgba >> 24) & 0xFFu);
+            float sg = (float)((slotRgba >> 16) & 0xFFu);
+            float sb = (float)((slotRgba >> 8) & 0xFFu);
+            float sBlend = s->slotTintBlend;
+            float gBlend = (useTint != NULL) ? tint.corners[0].blend : 0.0f;
+
+            if (gBlend <= 0.001f)
+            {
+                C2D_PlainImageTint(&tint, C2D_Color32((uint8_t)sr, (uint8_t)sg, (uint8_t)sb, 255), sBlend);
+                useTint = &tint;
+            }
+            else
+            {
+                uint32_t gCol = tint.corners[0].color;
+                float gr = (float)(gCol & 0xFFu);
+                float gg = (float)((gCol >> 8) & 0xFFu);
+                float gb = (float)((gCol >> 16) & 0xFFu);
+                float outBlend = 1.0f - (1.0f - sBlend) * (1.0f - gBlend);
+                float ws = sBlend * (1.0f - gBlend);
+                float or_ = (sr * ws + gr * gBlend) / outBlend;
+                float og_ = (sg * ws + gg * gBlend) / outBlend;
+                float ob_ = (sb * ws + gb * gBlend) / outBlend;
+
+                C2D_PlainImageTint(&tint,
+                                   C2D_Color32((uint8_t)(or_ + 0.5f), (uint8_t)(og_ + 0.5f), (uint8_t)(ob_ + 0.5f), 255),
+                                   outBlend);
+                useTint = &tint;
+            }
+        }
     }
 
-    plain = (s->ma == 1.0f && s->mb == 0.0f && s->mc == 0.0f && s->md == 1.0f);
+    plain = !useAffine || (ma == 1.0f && mb == 0.0f && mc == 0.0f && md == 1.0f);
     if (plain)
     {
-        float dx = roundf(x * 2.0f) * 0.5f;
-        float dy = roundf(y * 2.0f) * 0.5f;
+        float dx = roundf(drawX * 2.0f) * 0.5f;
+        float dy = roundf(drawY * 2.0f) * 0.5f;
 
         C2D_DrawImageAt((C2D_Image){&sTex, &sub}, dx, dy, 0.0f, useTint,
-                        effFlipX ? -0.5f : 0.5f, effFlipY ? -0.5f : 0.5f);
+                        effFlipX ? -scale : scale, effFlipY ? -scale : scale);
         return;
     }
 
     {
-        float det = s->ma * s->md - s->mb * s->mc;
-        float ia = (s->md / det) * 0.5f;
-        float ib = (-s->mb / det) * 0.5f;
-        float ic = (-s->mc / det) * 0.5f;
-        float id = (s->ma / det) * 0.5f;
+        float det = ma * md - mb * mc;
+        float m00 = md / det;
+        float m01 = -mb / det;
+        float m10 = -mc / det;
+        float m11 = ma / det;
         float cx = x + 32.0f;
         float cy = y + 32.0f;
+        float ox0 = drawX - cx;
+        float oy0 = drawY - cy;
         C3D_Mtx saved, m, view;
 
         C2D_ViewSave(&saved);
         Mtx_Identity(&m);
-        m.r[0] = FVec4_New(ia, ib, 0.0f, cx - (ia + ib) * 64.0f);
-        m.r[1] = FVec4_New(ic, id, 0.0f, cy - (ic + id) * 64.0f);
+        m.r[0] = FVec4_New(m00 * scale, m01 * scale, 0.0f, cx + m00 * ox0 + m01 * oy0);
+        m.r[1] = FVec4_New(m10 * scale, m11 * scale, 0.0f, cy + m10 * ox0 + m11 * oy0);
         Mtx_Multiply(&view, &saved, &m);
         C2D_ViewRestore(&view);
         C2D_DrawImageAt((C2D_Image){&sTex, &sub}, 0.0f, 0.0f, 0.0f, useTint, 1.0f, 1.0f);
         C2D_Flush();
         C2D_ViewRestore(&saved);
     }
+}
+
+void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
+                  const void *tintPtr, float paletteFade, uint16_t paletteFadeColor)
+{
+    if (!sTexAllocated || sArena == NULL || oam >= 128u)
+        return;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        if (sArena->slots[i].oam == (int)oam && sArena->slots[i].composed)
+        {
+            const Gen5Slot *s = &sArena->slots[i];
+
+            DrawSlotInternal(i, s, x, y, s->flipX || flipX, s->flipY || flipY, true, false,
+                             s->ma, s->mb, s->mc, s->md, tintPtr, paletteFade, paletteFadeColor);
+            return;
+        }
+}
+
+bool CtrGen5_IsObjWinOam(unsigned oam)
+{
+    if (!sTexAllocated || sArena == NULL || oam >= 128u)
+        return false;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        if (sArena->slots[i].objWinOam == (int)oam && sArena->slots[i].composed)
+            return true;
+    return false;
+}
+
+void CtrGen5_ExpandObjWinBounds(int *x0, int *y0, int *x1, int *y1)
+{
+    if (!sTexAllocated || sArena == NULL || x0 == NULL || y0 == NULL || x1 == NULL || y1 == NULL)
+        return;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+    {
+        const Gen5Slot *s = &sArena->slots[i];
+        float scale, backDrop, drawX, drawY, tx0, tx1, ty0, ty1;
+        int bx0, bx1, by0, by1;
+
+        if (s->objWinOam < 0 || !s->composed || s->asset == NULL)
+            continue;
+        scale = CtrGen5_ComputeScale(s->asset->spriteH, s->wantedKey.isBack);
+        backDrop = s->wantedKey.isBack ? CtrGen5_BackDropY(s->asset->spriteH, scale) : 0.0f;
+        drawX = (float)s->objWinX + s->gbaCenterX - 64.0f * scale;
+        drawY = (float)s->objWinY + s->gbaBottomY + backDrop - (float)s->asset->hdr.baselineY * scale;
+
+        /* 给动画帧间摆动留出 6 像素安全余量，同时保持紧致以契合 128x128 OBJ 窗口表面。 */
+        tx0 = s->asset->minX > 6u ? (float)(s->asset->minX - 6u) : 0.0f;
+        tx1 = (unsigned)s->asset->maxX + 7u < CTR_GEN5_DIM ? (float)((unsigned)s->asset->maxX + 7u) : (float)CTR_GEN5_DIM;
+        ty0 = s->asset->minY > 6u ? (float)(s->asset->minY - 6u) : 0.0f;
+        ty1 = (unsigned)s->asset->maxY + 7u < CTR_GEN5_DIM ? (float)((unsigned)s->asset->maxY + 7u) : (float)CTR_GEN5_DIM;
+
+        bx0 = (int)floorf(drawX + tx0 * scale);
+        bx1 = (int)ceilf(drawX + tx1 * scale);
+        by0 = (int)floorf(drawY + ty0 * scale);
+        by1 = (int)ceilf(drawY + ty1 * scale);
+        if (bx0 < *x0) *x0 = bx0;
+        if (by0 < *y0) *y0 = by0;
+        if (bx1 > *x1) *x1 = bx1;
+        if (by1 > *y1) *y1 = by1;
+    }
+}
+
+void CtrGen5_DrawObjWin(unsigned oam, float x, float y, bool flipX, bool flipY,
+                        const void *tintPtr)
+{
+    if (!sTexAllocated || sArena == NULL || oam >= 128u)
+        return;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        if (sArena->slots[i].objWinOam == (int)oam && sArena->slots[i].composed)
+        {
+            const Gen5Slot *s = &sArena->slots[i];
+
+            DrawSlotInternal(i, s, x, y, s->objWinFlipX || flipX, s->objWinFlipY || flipY, true, true,
+                             s->owMa, s->owMb, s->owMc, s->owMd, tintPtr, 0.0f, 0u);
+            return;
+        }
+}
+
+void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
+                    const void *tintPtr, float paletteFade, uint16_t paletteFadeColor)
+{
+    if (!sTexAllocated || sArena == NULL || bg < 1u || bg > 2u || !(sBgMask & (1u << bg)))
+        return;
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        if (sArena->slots[i].monBg == (int)bg && sArena->slots[i].bgDraw && sArena->slots[i].composed)
+        {
+            const Gen5Slot *s = &sArena->slots[i];
+
+            DrawSlotInternal(i, s, viewX + (float)s->bgX, viewY + (float)s->bgY,
+                             false, false, false, false, 1.0f, 0.0f, 0.0f, 1.0f,
+                             tintPtr, paletteFade, paletteFadeColor);
+            return;
+        }
 }
