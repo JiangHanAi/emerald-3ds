@@ -206,11 +206,127 @@ def test_alignment_and_codecs(c_bin: Path | None) -> None:
             subprocess.run([str(c_bin), *[str(p) for p in generated_files]], check=True)
 
 
+def test_pokeapi_filtering_and_gif_synthesis(c_bin: Path | None) -> None:
+    """验证 female 排除、--max-species、PokeAPI 形态映射、GIF disposal、<=10ms 兜底与 >256 抽帧。"""
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+
+        # 1. 验证差分压缩 GIF（disposal=1 与 disposal=2）与异常 <=10ms 延时兜底
+        gif_disposal = tmp_dir / "delta.gif"
+        d0 = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        d0.putpixel((8, 20), (200, 40, 40, 255))
+        d1 = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        d1.putpixel((20, 20), (40, 200, 40, 255))
+        d0.save(gif_disposal, save_all=True, append_images=[d1], duration=[0, 10], disposal=2, loop=0)
+        loaded_d2 = g5.load_source_frames(gif_disposal, default_delay_ms=50)
+        assert len(loaded_d2) == 2
+        assert loaded_d2[0][1] == 50 and loaded_d2[1][1] == 50  # <=10ms 兜底
+        assert loaded_d2[1][0].getpixel((8, 20))[3] == 0        # disposal=2 不留残影
+        assert loaded_d2[1][0].getpixel((20, 20))[1] == 200
+
+        gif_overlay = tmp_dir / "overlay.gif"
+        d0.save(gif_overlay, save_all=True, append_images=[d1], duration=[5, 60], disposal=1, loop=0)
+        loaded_d1 = g5.load_source_frames(gif_overlay, default_delay_ms=50)
+        assert loaded_d1[0][1] == 50 and loaded_d1[1][1] == 60
+        assert loaded_d1[1][0].getpixel((8, 20))[0] == 200      # disposal=1 保留底帧
+        assert loaded_d1[1][0].getpixel((20, 20))[1] == 200
+
+        # 2. 验证超过 256 帧的 GIF 均匀抽帧合并，且总时长严格守恒
+        many_frames = [(d0 if i % 2 == 0 else d1, 30) for i in range(338)]
+        long_blob = g5.build_g5s_bytes(
+            many_frames, species_id=273, form_id=0, side="back", variant="normal", codec_mode="auto",
+        )
+        long_meta, _, long_dec = decode_g5s_python(long_blob)
+        assert len(long_dec) == 256
+        assert long_meta["total_ms"] == 338 * 30
+        assert sum(d for _, d, _ in long_dec) == 338 * 30
+
+        # 3. 验证批量过滤：跳过 female/* 与 >386 图鉴，保留 PokeAPI 特殊形态映射与未知图腾 0..27
+        raw_dir = tmp_dir / "raw"
+        out_dir = tmp_dir / "out"
+        for sub in (
+            raw_dir,
+            raw_dir / "back",
+            raw_dir / "shiny",
+            raw_dir / "back" / "shiny",
+            raw_dir / "female",
+            raw_dir / "back" / "female",
+            raw_dir / "shiny" / "female",
+            raw_dir / "back" / "shiny" / "female",
+        ):
+            sub.mkdir(parents=True, exist_ok=True)
+
+        base_img = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        base_img.putpixel((16, 24), (240, 200, 32, 255))
+        alt_img = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        alt_img.putpixel((16, 24), (32, 200, 240, 255))
+
+        # 正常保留的精灵
+        base_img.save(raw_dir / "252.png")
+        base_img.save(raw_dir / "back" / "252.png")
+        base_img.save(raw_dir / "201.png")
+        base_img.save(raw_dir / "201-a.png")
+        base_img.save(raw_dir / "shiny" / "201-exclamation.png")
+        base_img.save(raw_dir / "back" / "shiny" / "201-question.png")
+        base_img.save(raw_dir / "10013.png")
+        base_img.save(raw_dir / "10014.png")
+        base_img.save(raw_dir / "10015.png")
+        base_img.save(raw_dir / "back" / "10001.png")
+        base_img.save(raw_dir / "back" / "10002.png")
+        base_img.save(raw_dir / "back" / "10003.png")
+
+        # 必须被过滤的精灵（雌性差异、超 386、事件形态、未知 PokeAPI 扩展编号）
+        alt_img.save(raw_dir / "female" / "252.png")
+        alt_img.save(raw_dir / "back" / "female" / "252.png")
+        alt_img.save(raw_dir / "shiny" / "female" / "252.png")
+        alt_img.save(raw_dir / "back" / "shiny" / "female" / "252.png")
+        alt_img.save(raw_dir / "387.png")
+        alt_img.save(raw_dir / "649.png")
+        alt_img.save(raw_dir / "172-spiky-eared.png")
+        alt_img.save(raw_dir / "10201.png")
+        alt_img.save(raw_dir / "10008.png")
+
+        rc = g5.main([
+            "--input-dir", str(raw_dir),
+            "--out-dir", str(out_dir),
+            "--max-species", "386",
+            "--codec", "auto",
+        ])
+        assert rc == 0
+
+        expected = {
+            "252_00_front_normal.g5s",
+            "252_00_back_normal.g5s",
+            "201_00_front_normal.g5s",
+            "201_26_front_shiny.g5s",
+            "201_27_back_shiny.g5s",
+            "351_01_front_normal.g5s",
+            "351_02_front_normal.g5s",
+            "351_03_front_normal.g5s",
+            "386_01_back_normal.g5s",
+            "386_02_back_normal.g5s",
+            "386_03_back_normal.g5s",
+        }
+        actual = {p.name for p in out_dir.iterdir()}
+        assert actual == expected, (actual, expected)
+
+        # 确认 female/252.png 没有覆盖掉默认 252.png（颜色必须是黄色 base_img 而非蓝青 alt_img）
+        _, pal252, _ = decode_g5s_python((out_dir / "252_00_front_normal.g5s").read_bytes())
+        assert g5.rgba_to_pica_rgba5551(240, 200, 32) in pal252
+        assert g5.rgba_to_pica_rgba5551(32, 200, 240) not in pal252
+
+        if c_bin and c_bin.is_file():
+            long_file = out_dir / "273_00_back_normal.g5s"
+            long_file.write_bytes(long_blob)
+            subprocess.run([str(c_bin), *[str(p) for p in sorted(out_dir.iterdir())]], check=True)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--c-bin", type=Path, help="已编译的 gen5_sprite_test 可执行文件，用于交叉验证")
     args = ap.parse_args()
     test_alignment_and_codecs(args.c_bin)
+    test_pokeapi_filtering_and_gif_synthesis(args.c_bin)
     print("PASS gen5_sprites_test.py")
     return 0
 

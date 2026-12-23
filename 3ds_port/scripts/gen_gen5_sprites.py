@@ -28,6 +28,8 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
+import os
 import re
 import struct
 import sys
@@ -54,22 +56,46 @@ CODEC_NAMES = {"raw": CODEC_RAW, "rle": CODEC_RLE, "lz4": CODEC_LZ4}
 
 # 常见野生五代精灵图包命名规则：
 #   1) 标准格式: 025_00_front_normal.gif / 386_02_back_shiny.png
-#   2) 数字+后缀: 025.gif / 25-f.gif / 201_03.gif / 386-attack.gif
+#   2) 数字+后缀: 025.gif / 25-f.gif / 201-a.gif / 201-exclamation.gif / 386-attack.gif
+#   3) PokeAPI 扩展形态 ID: 10001..10003 (代欧奇希斯 1..3), 10013..10015 (飘浮泡泡 1..3)
 STANDARD_STEM_RE = re.compile(
     r"^(\d{1,3})_(\d{1,2})_(front|back)_(normal|shiny)$", re.IGNORECASE
 )
-NUMERIC_STEM_RE = re.compile(r"^(\d{1,3})(?:[-_]([a-z0-9]+))?$", re.IGNORECASE)
+NUMERIC_STEM_RE = re.compile(r"^(\d{1,5})(?:[-_]([a-z0-9-]+))?$", re.IGNORECASE)
 
-KNOWN_FORM_NAMES = {
-    "normal": 0, "base": 0, "ordinary": 0, "plant": 0, "land": 0,
-    "altered": 0, "incarnate": 0, "red": 0, "spring": 0,
-    # 未知图腾（01..27）
+POKEAPI_EXTENDED_FORMS: dict[int, tuple[int, int]] = {
+    10001: (386, 1),  # 代欧奇希斯 - 攻击形态
+    10002: (386, 2),  # 代欧奇希斯 - 防御形态
+    10003: (386, 3),  # 代欧奇希斯 - 速度形态
+    10013: (351, 1),  # 飘浮泡泡 - 太阳形态
+    10014: (351, 2),  # 飘浮泡泡 - 雨水形态
+    10015: (351, 3),  # 飘浮泡泡 - 雪云形态
+}
+
+UNOWN_FORM_NAMES: dict[str, int] = {
     **{chr(ord("a") + i): i for i in range(26)},
-    "exclamation": 26, "em": 26, "question": 27, "qm": 27,
-    # 飘浮泡泡（Castform: 0=普通, 1=太阳, 2=雨天, 3=雪天）
-    "sunny": 1, "sun": 1, "rainy": 2, "rain": 2, "snowy": 3, "snow": 3, "hail": 3,
-    # 代欧奇希斯（Deoxys: 0=普通, 1=攻击, 2=防御, 3=速度）
-    "attack": 1, "defense": 2, "defence": 2, "speed": 3,
+    "exclamation": 26,
+    "em": 26,
+    "question": 27,
+    "qm": 27,
+}
+
+CASTFORM_FORM_NAMES: dict[str, int] = {
+    "normal": 0, "base": 0,
+    "sunny": 1, "sun": 1,
+    "rainy": 2, "rain": 2,
+    "snowy": 3, "snow": 3, "hail": 3,
+}
+
+DEOXYS_FORM_NAMES: dict[str, int] = {
+    "normal": 0, "base": 0,
+    "attack": 1,
+    "defense": 2, "defence": 2,
+    "speed": 3,
+}
+
+GENERIC_BASE_FORM_NAMES: dict[str, int] = {
+    "normal": 0, "base": 0, "ordinary": 0, "f": 0,
 }
 
 
@@ -95,6 +121,14 @@ def compress_rle(data: bytes) -> bytes:
 
     while i < n:
         val = data[i]
+        if val == 0 and i + 129 <= n and data[i:i + 129] == _ZERO_129:
+            if i > lit_start:
+                flush_literals(i)
+            out.append(0x80 + (129 - 2))
+            out.append(0)
+            i += 129
+            lit_start = i
+            continue
         run = 1
         while i + run < n and run < 129 and data[i + run] == val:
             run += 1
@@ -158,6 +192,8 @@ def compress_lz4_block(data: bytes) -> bytes:
             continue
 
         match_len = 4
+        while pos + match_len + 64 <= match_limit and data[ref + match_len:ref + match_len + 64] == data[pos + match_len:pos + match_len + 64]:
+            match_len += 64
         while pos + match_len < match_limit and data[ref + match_len] == data[pos + match_len]:
             match_len += 1
 
@@ -205,6 +241,15 @@ def encode_frame_payload(indices: bytes, codec_mode: str) -> tuple[int, bytes]:
     return best_codec, best_blob
 
 
+def _normalize_delay_ms(raw_delay: object, default_delay_ms: int) -> int:
+    """对缺失或异常过短（<=10ms）的 GIF 帧延时提供兜底，避免实机高速鬼畜闪烁。"""
+    fallback = default_delay_ms if default_delay_ms > 10 else DEFAULT_DELAY_MS
+    if raw_delay is None:
+        return fallback
+    delay = int(raw_delay)
+    return fallback if delay <= 10 else delay
+
+
 def load_source_frames(
     source: Path,
     default_delay_ms: int,
@@ -221,16 +266,19 @@ def load_source_frames(
             raise ValueError(f"目录中没有可用帧图片: {source}")
         for p in files:
             with Image.open(p) as im:
-                delay = int(im.info.get("duration") or default_delay_ms)
-                frames.append((im.convert("RGBA"), max(1, delay)))
+                delay = _normalize_delay_ms(im.info.get("duration"), default_delay_ms)
+                frames.append((im.convert("RGBA"), delay))
         return frames
 
     with Image.open(source) as im:
         n_frames = getattr(im, "n_frames", 1)
         if n_frames > 1:
             for fr in ImageSequence.Iterator(im):
-                delay = int(fr.info.get("duration") or im.info.get("duration") or default_delay_ms)
-                frames.append((fr.convert("RGBA"), max(1, delay)))
+                raw_dur = fr.info.get("duration")
+                if raw_dur is None:
+                    raw_dur = im.info.get("duration")
+                delay = _normalize_delay_ms(raw_dur, default_delay_ms)
+                frames.append((fr.convert("RGBA"), delay))
         elif frame_size is not None:
             fw, fh = frame_size
             rgba = im.convert("RGBA")
@@ -240,11 +288,38 @@ def load_source_frames(
             for row in range(0, h, fh):
                 for col in range(0, w, fw):
                     tile = rgba.crop((col, row, col + fw, row + fh))
-                    frames.append((tile, max(1, default_delay_ms)))
+                    frames.append((tile, _normalize_delay_ms(None, default_delay_ms)))
         else:
-            delay = int(im.info.get("duration") or default_delay_ms)
-            frames.append((im.convert("RGBA"), max(1, delay)))
+            delay = _normalize_delay_ms(im.info.get("duration"), default_delay_ms)
+            frames.append((im.convert("RGBA"), delay))
     return frames
+
+
+def compact_frames_to_max(
+    raw_frames: list[tuple[Image.Image, int]],
+    max_frames: int = MAX_FRAMES,
+) -> list[tuple[Image.Image, int]]:
+    """当源动画超过 MAX_FRAMES（256 帧）时均匀抽帧，并将被合并帧的延时累加至保留帧，保证总时长不变。"""
+    n = len(raw_frames)
+    if n <= max_frames:
+        return raw_frames
+    compacted: list[tuple[Image.Image, int]] = []
+    cur_bucket = -1
+    cur_img: Image.Image | None = None
+    cur_delay = 0
+    for i, (im, delay) in enumerate(raw_frames):
+        bucket = (i * max_frames) // n
+        if bucket != cur_bucket:
+            if cur_img is not None:
+                compacted.append((cur_img, cur_delay))
+            cur_bucket = bucket
+            cur_img = im
+            cur_delay = delay
+        else:
+            cur_delay += delay
+    if cur_img is not None:
+        compacted.append((cur_img, cur_delay))
+    return compacted
 
 
 def _opaque_bbox(im: Image.Image) -> tuple[int, int, int, int] | None:
@@ -262,8 +337,7 @@ def align_frames_to_canvas(
     """计算全帧联合包围盒并将脚底对齐到 128x128 画布的 baseline_y。"""
     if not (1 <= baseline_y <= CANVAS_H):
         raise ValueError(f"baseline_y 必须在 1..{CANVAS_H} 之间，当前为 {baseline_y}")
-    if len(raw_frames) > MAX_FRAMES:
-        raise ValueError(f"帧数 {len(raw_frames)} 超出上限 {MAX_FRAMES}")
+    raw_frames = compact_frames_to_max(raw_frames, MAX_FRAMES)
 
     bboxes = [_opaque_bbox(im) for im, _ in raw_frames]
     non_empty = [b for b in bboxes if b is not None]
@@ -317,6 +391,9 @@ def align_frames_to_canvas(
     return aligned
 
 
+_ZERO_129 = b"\x00" * 129
+
+
 def _image_pixels(im: Image.Image) -> list:
     getter = getattr(im, "get_flattened_data", None)
     if callable(getter):
@@ -328,15 +405,17 @@ def quantize_aligned_frames(
     aligned_frames: list[tuple[Image.Image, int]],
 ) -> tuple[list[int], list[bytes]]:
     """将全部 128x128 帧量化为统一 8bpp 索引流与 PICA200 RGBA5551 调色板（索引 0 透明）。"""
-    unique_rgb555: dict[tuple[int, int, int], int] = {}
-    all_rgba = [_image_pixels(im) for im, _ in aligned_frames]
+    unique_rgb555: dict[int, int] = {}
+    all_raw = [im.tobytes("raw", "RGBA") for im, _ in aligned_frames]
 
     exceeds = False
-    for px_list in all_rgba:
-        for r, g, b, a in px_list:
+    for raw in all_raw:
+        alphas = raw[3::4]
+        for off, a in enumerate(alphas):
             if a < ALPHA_THRESHOLD:
                 continue
-            key = (r >> 3, g >> 3, b >> 3)
+            p = off * 4
+            key = ((raw[p] >> 3) << 10) | ((raw[p + 1] >> 3) << 5) | (raw[p + 2] >> 3)
             if key not in unique_rgb555:
                 if len(unique_rgb555) >= 255:
                     exceeds = True
@@ -347,23 +426,30 @@ def quantize_aligned_frames(
 
     if not exceeds:
         palette_rgba5551 = [0] * (len(unique_rgb555) + 1)
-        for (r5, g5, b5), idx in unique_rgb555.items():
+        for key, idx in unique_rgb555.items():
+            r5 = (key >> 10) & 31
+            g5 = (key >> 5) & 31
+            b5 = key & 31
             palette_rgba5551[idx] = (r5 << 11) | (g5 << 6) | (b5 << 1) | 1
         indexed_frames = []
-        for px_list in all_rgba:
+        for raw in all_raw:
             buf = bytearray(CANVAS_W * CANVAS_H)
-            for i, (r, g, b, a) in enumerate(px_list):
+            alphas = raw[3::4]
+            for off, a in enumerate(alphas):
                 if a >= ALPHA_THRESHOLD:
-                    buf[i] = unique_rgb555[(r >> 3, g >> 3, b >> 3)]
+                    p = off * 4
+                    key = ((raw[p] >> 3) << 10) | ((raw[p + 1] >> 3) << 5) | (raw[p + 2] >> 3)
+                    buf[off] = unique_rgb555[key]
             indexed_frames.append(bytes(buf))
         return palette_rgba5551, indexed_frames
 
     # 超过 255 色时将不透明像素堆叠后用 Pillow 中位切分统一量化到 255 色
     opaque_pixels: list[tuple[int, int, int]] = []
-    for px_list in all_rgba:
-        for r, g, b, a in px_list:
+    for raw in all_raw:
+        for off, a in enumerate(raw[3::4]):
             if a >= ALPHA_THRESHOLD:
-                opaque_pixels.append((r & 0xF8, g & 0xF8, b & 0xF8))
+                p = off * 4
+                opaque_pixels.append((raw[p] & 0xF8, raw[p + 1] & 0xF8, raw[p + 2] & 0xF8))
     strip = Image.new("RGB", (len(opaque_pixels), 1))
     strip.putdata(opaque_pixels)
     q_strip = strip.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
@@ -378,11 +464,11 @@ def quantize_aligned_frames(
 
     indexed_frames = []
     cursor = 0
-    for px_list in all_rgba:
+    for raw in all_raw:
         buf = bytearray(CANVAS_W * CANVAS_H)
-        for i, (_, _, _, a) in enumerate(px_list):
+        for off, a in enumerate(raw[3::4]):
             if a >= ALPHA_THRESHOLD:
-                buf[i] = q_indices[cursor] + 1
+                buf[off] = q_indices[cursor] + 1
                 cursor += 1
         indexed_frames.append(bytes(buf))
     return palette_rgba5551, indexed_frames
@@ -464,35 +550,63 @@ def output_filename(species_id: int, form_id: int, side: str, variant: str) -> s
     return f"{species_id:03d}_{form_id:02d}_{side}_{variant}.g5s"
 
 
-def infer_metadata_from_path(path: Path, root: Path) -> tuple[int, int, str, str] | None:
-    """从输入文件路径推断 (species_id, form_id, side, variant)。"""
+def infer_metadata_from_path(
+    path: Path,
+    root: Path,
+    max_species: int | None = None,
+) -> tuple[int, int, str, str] | None:
+    """从输入文件路径推断 (species_id, form_id, side, variant)，自动过滤雌性与超上限图鉴。"""
+    rel_parts = [p.lower() for p in path.relative_to(root).parts[:-1]]
+    if "female" in rel_parts:
+        return None
+
     stem = path.stem
     m = STANDARD_STEM_RE.match(stem)
     if m:
-        return int(m.group(1)), int(m.group(2)), m.group(3).lower(), m.group(4).lower()
+        species_id = int(m.group(1))
+        form_id = int(m.group(2))
+        if species_id <= 0 or (max_species is not None and species_id > max_species):
+            return None
+        return species_id, form_id, m.group(3).lower(), m.group(4).lower()
 
     m = NUMERIC_STEM_RE.match(stem)
     if not m:
         return None
-    species_id = int(m.group(1))
-    if species_id <= 0 or species_id > 999:
-        return None
-
-    rel_parts = [p.lower() for p in path.relative_to(root).parts[:-1]]
+    raw_num = int(m.group(1))
+    suffix = m.group(2)
     side = "back" if "back" in rel_parts else "front"
     variant = "shiny" if "shiny" in rel_parts else "normal"
+
+    if raw_num in POKEAPI_EXTENDED_FORMS:
+        if suffix is not None:
+            return None
+        species_id, form_id = POKEAPI_EXTENDED_FORMS[raw_num]
+        if max_species is not None and species_id > max_species:
+            return None
+        return species_id, form_id, side, variant
+
+    if raw_num <= 0 or raw_num > 999:
+        return None
+    species_id = raw_num
+    if max_species is not None and species_id > max_species:
+        return None
+
     form_id = 0
-    suffix = m.group(2)
-    if suffix:
+    if suffix is not None:
         low = suffix.lower()
         if low.isdigit():
             form_id = int(low)
-        elif low == "f":
-            form_id = 0
-        elif low in KNOWN_FORM_NAMES:
-            form_id = KNOWN_FORM_NAMES[low]
+        elif species_id == 201 and low in UNOWN_FORM_NAMES:
+            form_id = UNOWN_FORM_NAMES[low]
+        elif species_id == 351 and low in CASTFORM_FORM_NAMES:
+            form_id = CASTFORM_FORM_NAMES[low]
+        elif species_id == 386 and low in DEOXYS_FORM_NAMES:
+            form_id = DEOXYS_FORM_NAMES[low]
+        elif low in GENERIC_BASE_FORM_NAMES:
+            form_id = GENERIC_BASE_FORM_NAMES[low]
         else:
             return None
+
     if form_id > 99:
         return None
     return species_id, form_id, side, variant
@@ -547,6 +661,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--frame-size", type=parse_frame_size, help="Sprite sheet 单帧宽高 WxH")
     ap.add_argument("--codec", choices=["auto", "raw", "rle", "lz4"], default="auto", help="帧压缩方式（默认 auto）")
     ap.add_argument("--no-fit", action="store_true", help="禁止对超过 128x128 的大图执行 NEAREST 缩放适配")
+    ap.add_argument("--max-species", type=int, help="批量模式下限制最大全国图鉴编号（例如绿宝石设 386）")
+    ap.add_argument("--jobs", type=int, default=min(16, os.cpu_count() or 1), help="批量模式并发进程数")
     ap.add_argument("--inspect", type=Path, help="打印现有 .g5s 文件头与帧摘要并退出")
     args = ap.parse_args(argv)
 
@@ -582,26 +698,48 @@ def main(argv: list[str] | None = None) -> int:
     if not args.out_dir:
         ap.error("--input-dir 批量模式必须指定 --out-dir")
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    converted = 0
+    tasks: list[tuple[Path, Path, int, int, str, str, int, int, tuple[int, int] | None, str, bool]] = []
+    seen_dests: set[Path] = set()
     skipped = 0
     for src in sorted(args.input_dir.rglob("*")):
         if not src.is_file() or src.suffix.lower() not in {".gif", ".png", ".webp"}:
             continue
-        meta = infer_metadata_from_path(src, args.input_dir)
+        meta = infer_metadata_from_path(src, args.input_dir, max_species=args.max_species)
         if meta is None:
             skipped += 1
             continue
         species_id, form_id, side, variant = meta
-        frames = load_source_frames(src, args.delay_ms, args.frame_size)
-        blob = build_g5s_bytes(
-            frames, species_id, form_id, side, variant,
-            baseline_y=args.baseline_y, codec_mode=args.codec, fit=fit,
-        )
         dest = args.out_dir / output_filename(species_id, form_id, side, variant)
-        dest.write_bytes(blob)
-        converted += 1
+        if dest in seen_dests:
+            continue
+        seen_dests.add(dest)
+        tasks.append((
+            src, dest, species_id, form_id, side, variant,
+            args.delay_ms, args.baseline_y, args.frame_size, args.codec, fit,
+        ))
+
+    if args.jobs > 1 and len(tasks) >= 16:
+        with ProcessPoolExecutor(max_workers=args.jobs) as pool:
+            for _ in pool.map(_convert_task, tasks, chunksize=8):
+                pass
+    else:
+        for task in tasks:
+            _convert_task(task)
+    converted = len(tasks)
     print(f"gen_gen5_sprites: converted {converted} files, skipped {skipped} unrecognized files")
     return 0
+
+
+def _convert_task(
+    task: tuple[Path, Path, int, int, str, str, int, int, tuple[int, int] | None, str, bool],
+) -> None:
+    src, dest, species_id, form_id, side, variant, delay_ms, baseline_y, frame_size, codec, fit = task
+    frames = load_source_frames(src, delay_ms, frame_size)
+    blob = build_g5s_bytes(
+        frames, species_id, form_id, side, variant,
+        baseline_y=baseline_y, codec_mode=codec, fit=fit,
+    )
+    dest.write_bytes(blob)
 
 
 if __name__ == "__main__":
