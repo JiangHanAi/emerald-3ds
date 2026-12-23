@@ -21,9 +21,9 @@
 - 不复用 `followers/mon/*.bin`（`FMN1`），采用独立外部二进制包 **`.g5s`**（Magic `"G5S1"`，小端序）：
   - **统一画布**：`128×128`，转换阶段按脚底基线对齐（默认基线行 `baseline_y = 120`）。
   - **像素与调色板**：`8bpp` 索引色（索引 `0` 严格为透明 `0x0000`）+ 预转换为 PICA200 原生 `RGBA5551` 调色板（`((r5)<<11) | ((g5)<<6) | ((b5)<<1) | 1`）。
-  - **动画与压缩**：每帧记录 `frame_delays_ms` 与帧级压缩编码（`0 = RAW`、`1 = RLE`、`2 = LZ4` raw block）。
+  - **动画与压缩**：每帧记录 `frame_delays_ms` 与帧级压缩编码（`0 = RAW`、`1 = RLE`、`2 = LZ4` raw block），`flags` 预留 `CTR_GEN5_FLAG_FEMALE = 1 << 2`。
 - **文件命名与 ID 映射**：
-  - 命名格式：`{species_id:03d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s`。
+  - 命名格式：`{bucket:04d}/{species_id:04d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s`，其中百位分桶目录 `bucket = (species_id // 100) * 100`（如 `0000/`、`0100/`…`1000/`），支持 `1..9999` 号图鉴。
   - **`species_id` 必须为全国图鉴编号**（运行时通过 `SpeciesToNationalPokedexNum(species)` 转换；绿宝石内部 `SPECIES_*` 枚举在 251 号之后含有 `SPECIES_OLD_UNOWN_*` 占位）。
   - `form_id` 用于区分形态（如未知图腾 00..27、飘浮泡泡天气形态、代欧奇希斯形态等）。
 

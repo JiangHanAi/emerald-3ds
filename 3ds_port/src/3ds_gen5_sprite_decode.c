@@ -47,7 +47,7 @@ bool CtrGen5_ParseHeader(const uint8_t *buf, uint32_t size, CtrGen5Header *out)
         || h.frameCount == 0u || h.frameCount > CTR_GEN5_MAX_FRAMES
         || h.paletteColors == 0u || h.paletteColors > CTR_GEN5_MAX_COLORS
         || h.baselineY == 0u || h.baselineY > CTR_GEN5_DIM
-        || (h.flags & ~(CTR_GEN5_FLAG_BACK | CTR_GEN5_FLAG_SHINY)) != 0u)
+        || (h.flags & ~(CTR_GEN5_FLAG_BACK | CTR_GEN5_FLAG_SHINY | CTR_GEN5_FLAG_FEMALE)) != 0u)
         return false;
 
     if (out != NULL)
@@ -325,9 +325,10 @@ bool CtrGen5_FormatFilename(char *out, size_t outSize, uint16_t speciesId, uint8
 {
     int written;
 
-    if (out == NULL || outSize == 0u || speciesId == 0u || speciesId > 999u || formId > 99u)
+    if (out == NULL || outSize == 0u || speciesId == 0u
+        || speciesId > CTR_GEN5_MAX_SPECIES || formId > 99u)
         return false;
-    written = snprintf(out, outSize, "%03u_%02u_%s_%s.g5s",
+    written = snprintf(out, outSize, "%04u_%02u_%s_%s.g5s",
                        (unsigned)speciesId, (unsigned)formId,
                        isBack ? "back" : "front",
                        isShiny ? "shiny" : "normal");
@@ -338,11 +339,13 @@ bool CtrGen5_FormatPath(char *out, size_t outSize, uint16_t speciesId, uint8_t f
                         bool isBack, bool isShiny)
 {
     char name[40];
+    unsigned bucket;
     int written;
 
     if (!CtrGen5_FormatFilename(name, sizeof(name), speciesId, formId, isBack, isShiny))
         return false;
-    written = snprintf(out, outSize, "%s%s", CTR_GEN5_SD_DIR, name);
+    bucket = ((unsigned)speciesId / 100u) * 100u;
+    written = snprintf(out, outSize, "%s%04u/%s", CTR_GEN5_SD_DIR, bucket, name);
     return written > 0 && (size_t)written < outSize;
 }
 

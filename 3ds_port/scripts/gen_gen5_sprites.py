@@ -13,8 +13,9 @@
   - frame_count * 12 字节帧目录表（offset, packed_size, frame_delays_ms, codec）
   - 逐帧像素流（0=RAW, 1=RLE, 2=LZ4 raw block，自动选择最小体积）
 
-输出文件名强制遵循：
-  {species_id:03d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s
+输出路径强制遵循百位分桶与 4 位补零（与 3ds_gen5_sprite.h 严格一致）：
+  {bucket:04d}/{species_id:04d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s
+  其中 bucket = (species_id // 100) * 100（例如 0000/、0100/、0200/…1000/），支持 1..9999 号图鉴。
 
 使用示例：
   python 3ds_port/scripts/gen_gen5_sprites.py \\
@@ -22,7 +23,7 @@
       --out-dir sdmc_gen5_sprites
 
   python 3ds_port/scripts/gen_gen5_sprites.py \\
-      --input-dir raw_bw_sprites --out-dir sdmc_gen5_sprites --codec auto
+      --input-dir raw_bw_sprites --out-dir sdmc_gen5_sprites --max-species 386 --codec auto
 """
 
 from __future__ import annotations
@@ -42,34 +43,39 @@ CANVAS_W = 128
 CANVAS_H = 128
 MAX_FRAMES = 256
 MAX_COLORS = 256
+MAX_SPECIES = 9999
 DEFAULT_BASELINE_Y = 120
 DEFAULT_DELAY_MS = 50
 ALPHA_THRESHOLD = 128
 
 FLAG_BACK = 1 << 0
 FLAG_SHINY = 1 << 1
+FLAG_FEMALE = 1 << 2
 
 CODEC_RAW = 0
 CODEC_RLE = 1
 CODEC_LZ4 = 2
 CODEC_NAMES = {"raw": CODEC_RAW, "rle": CODEC_RLE, "lz4": CODEC_LZ4}
 
-# 常见野生五代精灵图包命名规则：
-#   1) 标准格式: 025_00_front_normal.gif / 386_02_back_shiny.png
-#   2) 数字+后缀: 025.gif / 25-f.gif / 201-a.gif / 201-exclamation.gif / 386-attack.gif
+# 常见野生五代/全世代精灵图包命名规则：
+#   1) 标准格式: 0025_00_front_normal.gif / 1025_00_back_shiny.png（兼容旧 3 位名）
+#   2) 数字+后缀: 025.gif / 201-a.gif / 201-exclamation.gif / 386-attack.gif / 716-active.gif
 #   3) PokeAPI 扩展形态 ID: 10001..10003 (代欧奇希斯 1..3), 10013..10015 (飘浮泡泡 1..3)
 STANDARD_STEM_RE = re.compile(
-    r"^(\d{1,3})_(\d{1,2})_(front|back)_(normal|shiny)$", re.IGNORECASE
+    r"^(\d{1,4})_(\d{1,2})_(front|back)_(normal|shiny)$", re.IGNORECASE
 )
 NUMERIC_STEM_RE = re.compile(r"^(\d{1,5})(?:[-_]([a-z0-9-]+))?$", re.IGNORECASE)
 
+# PokeAPI 10001+ 扩展数字 ID 到 (species_id, form_id) 的配置表（便于后续扩展 4~9 代 Mega/地区形态）
 POKEAPI_EXTENDED_FORMS: dict[int, tuple[int, int]] = {
-    10001: (386, 1),  # 代欧奇希斯 - 攻击形态
-    10002: (386, 2),  # 代欧奇希斯 - 防御形态
-    10003: (386, 3),  # 代欧奇希斯 - 速度形态
-    10013: (351, 1),  # 飘浮泡泡 - 太阳形态
-    10014: (351, 2),  # 飘浮泡泡 - 雨水形态
-    10015: (351, 3),  # 飘浮泡泡 - 雪云形态
+    # 代欧奇希斯（386）
+    10001: (386, 1),  # 攻击形态
+    10002: (386, 2),  # 防御形态
+    10003: (386, 3),  # 速度形态
+    # 飘浮泡泡（351）
+    10013: (351, 1),  # 太阳形态
+    10014: (351, 2),  # 雨水形态
+    10015: (351, 3),  # 雪云形态
 }
 
 UNOWN_FORM_NAMES: dict[str, int] = {
@@ -92,6 +98,18 @@ DEOXYS_FORM_NAMES: dict[str, int] = {
     "attack": 1,
     "defense": 2, "defence": 2,
     "speed": 3,
+}
+
+XERNEAS_FORM_NAMES: dict[str, int] = {
+    "active": 0, "neutral": 0,
+}
+
+# 按全国图鉴编号配置命名后缀到 form_id 的映射表（统一查表，避免硬编码分支）
+SPECIES_SUFFIX_FORMS: dict[int, dict[str, int]] = {
+    201: UNOWN_FORM_NAMES,
+    351: CASTFORM_FORM_NAMES,
+    386: DEOXYS_FORM_NAMES,
+    716: XERNEAS_FORM_NAMES,
 }
 
 GENERIC_BASE_FORM_NAMES: dict[str, int] = {
@@ -485,8 +503,8 @@ def build_g5s_bytes(
     fit: bool = True,
 ) -> bytes:
     """将帧列表打包为完整 .g5s 二进制字节流。"""
-    if not (1 <= species_id <= 999):
-        raise ValueError(f"species_id 必须在 1..999 之间，当前为 {species_id}")
+    if not (1 <= species_id <= MAX_SPECIES):
+        raise ValueError(f"species_id 必须在 1..{MAX_SPECIES} 之间，当前为 {species_id}")
     if not (0 <= form_id <= 99):
         raise ValueError(f"form_id 必须在 0..99 之间，当前为 {form_id}")
     if side not in ("front", "back"):
@@ -546,8 +564,25 @@ def build_g5s_bytes(
     return bytes(out)
 
 
+def bucket_dir_name(species_id: int) -> str:
+    return f"{(species_id // 100) * 100:04d}"
+
+
 def output_filename(species_id: int, form_id: int, side: str, variant: str) -> str:
-    return f"{species_id:03d}_{form_id:02d}_{side}_{variant}.g5s"
+    return f"{species_id:04d}_{form_id:02d}_{side}_{variant}.g5s"
+
+
+def output_relpath(species_id: int, form_id: int, side: str, variant: str) -> Path:
+    return Path(bucket_dir_name(species_id)) / output_filename(species_id, form_id, side, variant)
+
+
+def _canonical_priority(path: Path) -> int:
+    """区分标准名/纯数字名（0）与后缀别名（1，如 201-a、386-normal、716-active）。"""
+    stem = path.stem
+    if STANDARD_STEM_RE.match(stem):
+        return 0
+    m = NUMERIC_STEM_RE.match(stem)
+    return 0 if (m and m.group(2) is None) else 1
 
 
 def infer_metadata_from_path(
@@ -560,12 +595,13 @@ def infer_metadata_from_path(
     if "female" in rel_parts:
         return None
 
+    limit = MAX_SPECIES if max_species is None else min(MAX_SPECIES, max_species)
     stem = path.stem
     m = STANDARD_STEM_RE.match(stem)
     if m:
         species_id = int(m.group(1))
         form_id = int(m.group(2))
-        if species_id <= 0 or (max_species is not None and species_id > max_species):
+        if species_id <= 0 or species_id > limit or form_id > 99:
             return None
         return species_id, form_id, m.group(3).lower(), m.group(4).lower()
 
@@ -581,27 +617,22 @@ def infer_metadata_from_path(
         if suffix is not None:
             return None
         species_id, form_id = POKEAPI_EXTENDED_FORMS[raw_num]
-        if max_species is not None and species_id > max_species:
+        if species_id <= 0 or species_id > limit or form_id > 99:
             return None
         return species_id, form_id, side, variant
 
-    if raw_num <= 0 or raw_num > 999:
+    if raw_num <= 0 or raw_num > limit:
         return None
     species_id = raw_num
-    if max_species is not None and species_id > max_species:
-        return None
 
     form_id = 0
     if suffix is not None:
         low = suffix.lower()
+        species_forms = SPECIES_SUFFIX_FORMS.get(species_id)
         if low.isdigit():
             form_id = int(low)
-        elif species_id == 201 and low in UNOWN_FORM_NAMES:
-            form_id = UNOWN_FORM_NAMES[low]
-        elif species_id == 351 and low in CASTFORM_FORM_NAMES:
-            form_id = CASTFORM_FORM_NAMES[low]
-        elif species_id == 386 and low in DEOXYS_FORM_NAMES:
-            form_id = DEOXYS_FORM_NAMES[low]
+        elif species_forms is not None and low in species_forms:
+            form_id = species_forms[low]
         elif low in GENERIC_BASE_FORM_NAMES:
             form_id = GENERIC_BASE_FORM_NAMES[low]
         else:
@@ -621,11 +652,12 @@ def inspect_g5s(path: Path) -> int:
         magic, version, width, height, frame_count, bpp, flags,
         palette_colors, species_id, form_id, baseline_y, total_ms,
     ) = struct.unpack_from("<4sHHHHBBHHBBI", data, 0)
+    female_tag = " female" if (flags & FLAG_FEMALE) else ""
     print(
         f"{path.name}: magic={magic!r} v{version} {width}x{height} {bpp}bpp "
-        f"frames={frame_count} colors={palette_colors} species={species_id:03d} "
+        f"frames={frame_count} colors={palette_colors} species={species_id:04d} "
         f"form={form_id:02d} side={'back' if flags & FLAG_BACK else 'front'} "
-        f"variant={'shiny' if flags & FLAG_SHINY else 'normal'} "
+        f"variant={'shiny' if flags & FLAG_SHINY else 'normal'}{female_tag} "
         f"baseline_y={baseline_y} total={total_ms}ms size={len(data)}B"
     )
     table_off = 24 + palette_colors * 2
@@ -652,7 +684,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--input-dir", type=Path, help="批量转换源目录")
     ap.add_argument("--out-dir", type=Path, help="输出目录（如 sdmc:/3ds/emerald3ds/gen5_sprites 对应拷贝目录）")
     ap.add_argument("--output", type=Path, help="单文件模式下的显式输出路径")
-    ap.add_argument("--species", type=int, help="全国图鉴编号 1..999（单文件模式必填）")
+    ap.add_argument("--species", type=int, help="全国图鉴编号 1..9999（单文件模式必填）")
     ap.add_argument("--form", type=int, default=0, help="形态编号 0..99（默认 0）")
     ap.add_argument("--side", choices=["front", "back"], default="front", help="正面或背面")
     ap.add_argument("--variant", choices=["normal", "shiny"], default="normal", help="普通或闪光")
@@ -661,13 +693,16 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--frame-size", type=parse_frame_size, help="Sprite sheet 单帧宽高 WxH")
     ap.add_argument("--codec", choices=["auto", "raw", "rle", "lz4"], default="auto", help="帧压缩方式（默认 auto）")
     ap.add_argument("--no-fit", action="store_true", help="禁止对超过 128x128 的大图执行 NEAREST 缩放适配")
-    ap.add_argument("--max-species", type=int, help="批量模式下限制最大全国图鉴编号（例如绿宝石设 386）")
+    ap.add_argument("--max-species", type=int, help="批量模式下限制最大全国图鉴编号（例如绿宝石设 386，全图鉴设 1025）")
     ap.add_argument("--jobs", type=int, default=min(16, os.cpu_count() or 1), help="批量模式并发进程数")
     ap.add_argument("--inspect", type=Path, help="打印现有 .g5s 文件头与帧摘要并退出")
     args = ap.parse_args(argv)
 
     if args.inspect:
         return inspect_g5s(args.inspect)
+
+    if args.max_species is not None and not (1 <= args.max_species <= MAX_SPECIES):
+        ap.error(f"--max-species 必须在 1..{MAX_SPECIES} 之间")
 
     if args.input and args.input_dir:
         ap.error("--input 与 --input-dir 不能同时指定")
@@ -687,7 +722,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.output:
             dest = args.output
         elif args.out_dir:
-            dest = args.out_dir / output_filename(args.species, args.form, args.side, args.variant)
+            dest = args.out_dir / output_relpath(args.species, args.form, args.side, args.variant)
         else:
             ap.error("单文件模式请指定 --output 或 --out-dir")
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -698,8 +733,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.out_dir:
         ap.error("--input-dir 批量模式必须指定 --out-dir")
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    tasks: list[tuple[Path, Path, int, int, str, str, int, int, tuple[int, int] | None, str, bool]] = []
-    seen_dests: set[Path] = set()
+    selected: dict[Path, tuple[int, Path, tuple[int, int, str, str]]] = {}
     skipped = 0
     for src in sorted(args.input_dir.rglob("*")):
         if not src.is_file() or src.suffix.lower() not in {".gif", ".png", ".webp"}:
@@ -709,14 +743,23 @@ def main(argv: list[str] | None = None) -> int:
             skipped += 1
             continue
         species_id, form_id, side, variant = meta
-        dest = args.out_dir / output_filename(species_id, form_id, side, variant)
-        if dest in seen_dests:
-            continue
-        seen_dests.add(dest)
+        dest = args.out_dir / output_relpath(species_id, form_id, side, variant)
+        prio = _canonical_priority(src)
+        prev = selected.get(dest)
+        if prev is None or prio < prev[0]:
+            selected[dest] = (prio, src, meta)
+
+    tasks: list[tuple[Path, Path, int, int, str, str, int, int, tuple[int, int] | None, str, bool]] = []
+    bucket_dirs: set[Path] = set()
+    for dest in sorted(selected):
+        _, src, (species_id, form_id, side, variant) = selected[dest]
+        bucket_dirs.add(dest.parent)
         tasks.append((
             src, dest, species_id, form_id, side, variant,
             args.delay_ms, args.baseline_y, args.frame_size, args.codec, fit,
         ))
+    for d in sorted(bucket_dirs):
+        d.mkdir(parents=True, exist_ok=True)
 
     if args.jobs > 1 and len(tasks) >= 16:
         with ProcessPoolExecutor(max_workers=args.jobs) as pool:
@@ -739,6 +782,7 @@ def _convert_task(
         frames, species_id, form_id, side, variant,
         baseline_y=baseline_y, codec_mode=codec, fit=fit,
     )
+    dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(blob)
 
 

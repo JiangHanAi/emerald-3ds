@@ -87,20 +87,40 @@ static uint32_t BuildSyntheticG5S(uint8_t *out, uint32_t outCap,
 static void TestFormatting(void)
 {
     char buf[96];
-    char smallBuf[12];
+    char smallBuf[24];
+    char smallPath[60];
 
     CHECK(CtrGen5_FormatFilename(buf, sizeof(buf), 25u, 0u, false, false));
-    CHECK(strcmp(buf, "025_00_front_normal.g5s") == 0);
+    CHECK(strcmp(buf, "0025_00_front_normal.g5s") == 0);
 
     CHECK(CtrGen5_FormatFilename(buf, sizeof(buf), 201u, 27u, true, true));
-    CHECK(strcmp(buf, "201_27_back_shiny.g5s") == 0);
+    CHECK(strcmp(buf, "0201_27_back_shiny.g5s") == 0);
+
+    CHECK(CtrGen5_FormatFilename(buf, sizeof(buf), 1000u, 0u, false, false));
+    CHECK(strcmp(buf, "1000_00_front_normal.g5s") == 0);
+
+    CHECK(CtrGen5_FormatFilename(buf, sizeof(buf), 1025u, 0u, true, false));
+    CHECK(strcmp(buf, "1025_00_back_normal.g5s") == 0);
+
+    CHECK(CtrGen5_FormatFilename(buf, sizeof(buf), 9999u, 99u, true, true));
+    CHECK(strcmp(buf, "9999_99_back_shiny.g5s") == 0);
+
+    CHECK(CtrGen5_FormatPath(buf, sizeof(buf), 25u, 0u, false, false));
+    CHECK(strcmp(buf, "sdmc:/3ds/emerald3ds/gen5_sprites/0000/0025_00_front_normal.g5s") == 0);
 
     CHECK(CtrGen5_FormatPath(buf, sizeof(buf), 386u, 3u, true, false));
-    CHECK(strcmp(buf, "sdmc:/3ds/emerald3ds/gen5_sprites/386_03_back_normal.g5s") == 0);
+    CHECK(strcmp(buf, "sdmc:/3ds/emerald3ds/gen5_sprites/0300/0386_03_back_normal.g5s") == 0);
+
+    CHECK(CtrGen5_FormatPath(buf, sizeof(buf), 1000u, 0u, false, false));
+    CHECK(strcmp(buf, "sdmc:/3ds/emerald3ds/gen5_sprites/1000/1000_00_front_normal.g5s") == 0);
+
+    CHECK(CtrGen5_FormatPath(buf, sizeof(buf), 1025u, 0u, false, true));
+    CHECK(strcmp(buf, "sdmc:/3ds/emerald3ds/gen5_sprites/1000/1025_00_front_shiny.g5s") == 0);
 
     CHECK(!CtrGen5_FormatFilename(smallBuf, sizeof(smallBuf), 25u, 0u, false, false));
+    CHECK(!CtrGen5_FormatPath(smallPath, sizeof(smallPath), 1025u, 0u, false, false));
     CHECK(!CtrGen5_FormatFilename(buf, sizeof(buf), 0u, 0u, false, false));
-    CHECK(!CtrGen5_FormatFilename(buf, sizeof(buf), 1000u, 0u, false, false));
+    CHECK(!CtrGen5_FormatFilename(buf, sizeof(buf), 10000u, 0u, false, false));
     CHECK(!CtrGen5_FormatFilename(buf, sizeof(buf), 1u, 100u, false, false));
 }
 
@@ -221,6 +241,13 @@ static void TestSyntheticCodecsAndMorton(void)
     fileBuf[0] = 'X';
     CHECK(!CtrGen5_ParseHeader(fileBuf, fileSize, &hdr));
     fileBuf[0] = 'G';
+    /* 预留性别位合法，未定义位（bit 3+）必须拒绝。 */
+    fileBuf[13] = CTR_GEN5_FLAG_BACK | CTR_GEN5_FLAG_SHINY | CTR_GEN5_FLAG_FEMALE;
+    CHECK(CtrGen5_ParseHeader(fileBuf, fileSize, &hdr));
+    CHECK((hdr.flags & CTR_GEN5_FLAG_FEMALE) != 0u);
+    fileBuf[13] = (uint8_t)(1u << 3);
+    CHECK(!CtrGen5_ParseHeader(fileBuf, fileSize, &hdr));
+    fileBuf[13] = CTR_GEN5_FLAG_BACK | CTR_GEN5_FLAG_SHINY;
     Put16(fileBuf + CTR_GEN5_HEADER_BYTES, 0x8001u); /* 非透明索引 0 */
     CHECK(!CtrGen5_ParseMetadata(fileBuf, fileSize, fileSize, &hdr, pal, frames, 8u));
     Put16(fileBuf + CTR_GEN5_HEADER_BYTES, 0x0000u);

@@ -727,7 +727,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         ++found;
         if (!sLoggedCount)
         {
-            CtrLog_Write(CTR_LOG_VIDEO, "gen5 sprites: active slot %u species=%03u form=%u (%u frames)",
+            CtrLog_Write(CTR_LOG_VIDEO, "gen5 sprites: active slot %u species=%04u form=%u (%u frames)",
                          i, s->wantedKey.species, s->wantedKey.form, s->asset->hdr.frameCount);
             sLoggedCount = true;
         }

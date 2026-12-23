@@ -176,9 +176,11 @@ static bool TestFormatPath(char *out, size_t outSize, uint16_t speciesId, uint8_
                            bool isBack, bool isShiny)
 {
     char name[48];
+    unsigned bucket;
     if (!CtrGen5_FormatFilename(name, sizeof(name), speciesId, formId, isBack, isShiny))
         return false;
-    return snprintf(out, outSize, "%s/%s", sTestRoot, name) < (int)outSize;
+    bucket = ((unsigned)speciesId / 100u) * 100u;
+    return snprintf(out, outSize, "%s/%04u/%s", sTestRoot, bucket, name) < (int)outSize;
 }
 #define CtrGen5_FormatPath TestFormatPath
 
@@ -307,7 +309,7 @@ int main(int argc, char **argv)
     assert(CtrGen5_Frame(&mem, true, skip) == 0u);
     assert(!CtrGen5_Enabled() && skip[0] == 0u);
 
-    /* 3. 目录存在 + 开关重新开启：加载 025_00_front_normal.g5s，而缺失的 006 回退 GBA。 */
+    /* 3. 目录存在 + 开关重新开启：加载 0000/0025_00_front_normal.g5s，而缺失的 0006 回退 GBA。 */
     sTestDirPresent = true;
     CtrGen5_OnSettingChanged();
     assert(CtrGen5_Enabled());
@@ -357,6 +359,19 @@ int main(int argc, char **argv)
     assert(sLastAffine);
     assert(CtrGen5_Frame(&mem, false, skip) == 0u && skip[0] == 0u);
 
+    /* 8b. 验证 4 位图鉴与百位分桶子目录（1000/1000_00_*、1000/1025_00_*）加载。 */
+    oam[0] = 0u;
+    oam[1] = 3u << 14;
+    oam[2] = 0u;
+    oam[4] = 0u;
+    oam[5] = 3u << 14;
+    oam[6] = 64u;
+    memcpy(vram + 0x10000u + 64u * 32u, monBuf, CTR_GEN5_GBA_FRAME_BYTES);
+    CtrGen5_SetSlot(0u, 0u, monBuf, 2u, 0u, 1000u, 0u, false, false, monBuf);
+    CtrGen5_SetSlot(1u, 64u, monBuf, 2u, 0u, 1025u, 0u, true, true, monBuf);
+    PumpWorkerOnce();
+    assert(CtrGen5_Frame(&mem, true, skip) == 2u && (skip[0] & 3u) == 3u);
+
     /* 9. 关闭开关时释放在用缓冲，最终退出释放纹理。 */
     sSettingGen5 = 0;
     CtrGen5_OnSettingChanged();
@@ -370,7 +385,11 @@ int main(int argc, char **argv)
 
     with tempfile.TemporaryDirectory() as td:
         root = Path(td)
-        (root / "025_00_front_normal.g5s").write_bytes(build_synthetic_g5s(25, 0, False, False))
+        (root / "0000").mkdir()
+        (root / "1000").mkdir()
+        (root / "0000" / "0025_00_front_normal.g5s").write_bytes(build_synthetic_g5s(25, 0, False, False))
+        (root / "1000" / "1000_00_front_normal.g5s").write_bytes(build_synthetic_g5s(1000, 0, False, False))
+        (root / "1000" / "1025_00_back_shiny.g5s").write_bytes(build_synthetic_g5s(1025, 0, True, True))
         cfile = root / "gen5_runtime.c"
         binfile = root / "gen5_runtime.exe"
         # 移除 gen5_sprite_battle.c 中已自包含头文件之后的重复标准库包含不会冲突，直接使用整合代码编译。

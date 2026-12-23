@@ -195,11 +195,11 @@ def test_alignment_and_codecs(c_bin: Path | None) -> None:
         f_unown.save(batch_in / "back" / "shiny" / "386-speed.png")
         rc = g5.main(["--input-dir", str(batch_in), "--out-dir", str(batch_out), "--codec", "auto"])
         assert rc == 0
-        assert (batch_out / "201_03_front_normal.g5s").is_file()
-        assert (batch_out / "386_03_back_shiny.g5s").is_file()
+        assert (batch_out / "0200" / "0201_03_front_normal.g5s").is_file()
+        assert (batch_out / "0300" / "0386_03_back_shiny.g5s").is_file()
         generated_files.extend([
-            batch_out / "201_03_front_normal.g5s",
-            batch_out / "386_03_back_shiny.g5s",
+            batch_out / "0200" / "0201_03_front_normal.g5s",
+            batch_out / "0300" / "0386_03_back_shiny.g5s",
         ])
 
         if c_bin and c_bin.is_file():
@@ -231,6 +231,16 @@ def test_pokeapi_filtering_and_gif_synthesis(c_bin: Path | None) -> None:
         assert loaded_d1[1][0].getpixel((8, 20))[0] == 200      # disposal=1 保留底帧
         assert loaded_d1[1][0].getpixel((20, 20))[1] == 200
 
+        gif_restore = tmp_dir / "restore.gif"
+        d2 = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        d2.putpixel((24, 20), (40, 40, 200, 255))
+        d0.save(gif_restore, save_all=True, append_images=[d1, d2], duration=[40, 50, 60], disposal=3, loop=0)
+        loaded_d3 = g5.load_source_frames(gif_restore, default_delay_ms=50)
+        assert len(loaded_d3) == 3
+        assert loaded_d3[1][0].getpixel((20, 20))[1] == 200
+        assert loaded_d3[2][0].getpixel((20, 20))[3] == 0        # disposal=3 恢复前一帧，消除 d1 残影
+        assert loaded_d3[2][0].getpixel((24, 20))[2] == 200
+
         # 2. 验证超过 256 帧的 GIF 均匀抽帧合并，且总时长严格守恒
         many_frames = [(d0 if i % 2 == 0 else d1, 30) for i in range(338)]
         long_blob = g5.build_g5s_bytes(
@@ -261,11 +271,11 @@ def test_pokeapi_filtering_and_gif_synthesis(c_bin: Path | None) -> None:
         alt_img = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
         alt_img.putpixel((16, 24), (32, 200, 240, 255))
 
-        # 正常保留的精灵
+        # 正常保留的精灵（201-a 与 201 同时存在时优先保留标准文件 base_img 并去重）
         base_img.save(raw_dir / "252.png")
         base_img.save(raw_dir / "back" / "252.png")
         base_img.save(raw_dir / "201.png")
-        base_img.save(raw_dir / "201-a.png")
+        alt_img.save(raw_dir / "201-a.png")
         base_img.save(raw_dir / "shiny" / "201-exclamation.png")
         base_img.save(raw_dir / "back" / "shiny" / "201-question.png")
         base_img.save(raw_dir / "10013.png")
@@ -282,6 +292,9 @@ def test_pokeapi_filtering_and_gif_synthesis(c_bin: Path | None) -> None:
         alt_img.save(raw_dir / "back" / "shiny" / "female" / "252.png")
         alt_img.save(raw_dir / "387.png")
         alt_img.save(raw_dir / "649.png")
+        alt_img.save(raw_dir / "716-active.png")
+        alt_img.save(raw_dir / "1000.png")
+        alt_img.save(raw_dir / "1025.png")
         alt_img.save(raw_dir / "172-spiky-eared.png")
         alt_img.save(raw_dir / "10201.png")
         alt_img.save(raw_dir / "10008.png")
@@ -295,30 +308,52 @@ def test_pokeapi_filtering_and_gif_synthesis(c_bin: Path | None) -> None:
         assert rc == 0
 
         expected = {
-            "252_00_front_normal.g5s",
-            "252_00_back_normal.g5s",
-            "201_00_front_normal.g5s",
-            "201_26_front_shiny.g5s",
-            "201_27_back_shiny.g5s",
-            "351_01_front_normal.g5s",
-            "351_02_front_normal.g5s",
-            "351_03_front_normal.g5s",
-            "386_01_back_normal.g5s",
-            "386_02_back_normal.g5s",
-            "386_03_back_normal.g5s",
+            "0200/0252_00_front_normal.g5s",
+            "0200/0252_00_back_normal.g5s",
+            "0200/0201_00_front_normal.g5s",
+            "0200/0201_26_front_shiny.g5s",
+            "0200/0201_27_back_shiny.g5s",
+            "0300/0351_01_front_normal.g5s",
+            "0300/0351_02_front_normal.g5s",
+            "0300/0351_03_front_normal.g5s",
+            "0300/0386_01_back_normal.g5s",
+            "0300/0386_02_back_normal.g5s",
+            "0300/0386_03_back_normal.g5s",
         }
-        actual = {p.name for p in out_dir.iterdir()}
+        actual = {p.relative_to(out_dir).as_posix() for p in out_dir.rglob("*.g5s")}
         assert actual == expected, (actual, expected)
 
-        # 确认 female/252.png 没有覆盖掉默认 252.png（颜色必须是黄色 base_img 而非蓝青 alt_img）
-        _, pal252, _ = decode_g5s_python((out_dir / "252_00_front_normal.g5s").read_bytes())
+        # 确认 female/252.png 与别名 201-a.png 没有覆盖掉默认贴图
+        _, pal252, _ = decode_g5s_python((out_dir / "0200" / "0252_00_front_normal.g5s").read_bytes())
         assert g5.rgba_to_pica_rgba5551(240, 200, 32) in pal252
         assert g5.rgba_to_pica_rgba5551(32, 200, 240) not in pal252
+        _, pal201, _ = decode_g5s_python((out_dir / "0200" / "0201_00_front_normal.g5s").read_bytes())
+        assert g5.rgba_to_pica_rgba5551(240, 200, 32) in pal201
+        assert g5.rgba_to_pica_rgba5551(32, 200, 240) not in pal201
+
+        # 4. 验证 --max-species 1025 导出 4~9 代：716-active / 1000 / 1025 与百位分桶子目录
+        full_out = tmp_dir / "out_full"
+        (raw_dir / "back" / "shiny" / "1025_02_back_shiny.png").parent.mkdir(parents=True, exist_ok=True)
+        alt_img.save(raw_dir / "back" / "shiny" / "1025_02_back_shiny.png")
+        rc_full = g5.main([
+            "--input-dir", str(raw_dir),
+            "--out-dir", str(full_out),
+            "--max-species", "1025",
+            "--codec", "auto",
+        ])
+        assert rc_full == 0
+        full_actual = {p.relative_to(full_out).as_posix() for p in full_out.rglob("*.g5s")}
+        assert "0600/0649_00_front_normal.g5s" in full_actual
+        assert "0700/0716_00_front_normal.g5s" in full_actual
+        assert "1000/1000_00_front_normal.g5s" in full_actual
+        assert "1000/1025_00_front_normal.g5s" in full_actual
+        assert "1000/1025_02_back_shiny.g5s" in full_actual
 
         if c_bin and c_bin.is_file():
-            long_file = out_dir / "273_00_back_normal.g5s"
+            long_file = full_out / "0200" / "0273_00_back_normal.g5s"
+            long_file.parent.mkdir(parents=True, exist_ok=True)
             long_file.write_bytes(long_blob)
-            subprocess.run([str(c_bin), *[str(p) for p in sorted(out_dir.iterdir())]], check=True)
+            subprocess.run([str(c_bin), *[str(p) for p in sorted(full_out.rglob("*.g5s"))]], check=True)
 
 
 def main() -> int:

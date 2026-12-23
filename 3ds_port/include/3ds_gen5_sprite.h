@@ -22,6 +22,7 @@
 #define CTR_GEN5_PIXELS (CTR_GEN5_DIM * CTR_GEN5_DIM)
 #define CTR_GEN5_MAX_FRAMES 256u
 #define CTR_GEN5_MAX_COLORS 256u
+#define CTR_GEN5_MAX_SPECIES 9999u
 #define CTR_GEN5_HEADER_BYTES 24u
 #define CTR_GEN5_FRAME_ENTRY_BYTES 12u
 
@@ -41,6 +42,7 @@ enum
 {
     CTR_GEN5_FLAG_BACK = 1u << 0,
     CTR_GEN5_FLAG_SHINY = 1u << 1,
+    CTR_GEN5_FLAG_FEMALE = 1u << 2,
 };
 
 enum
@@ -106,11 +108,11 @@ bool CtrGen5_DecodeFrameFromFile(const uint8_t *file, uint32_t fileSize,
 unsigned CtrGen5_FrameAtTime(const CtrGen5FrameInfo *frames, unsigned frameCount,
                              uint32_t elapsedMs, uint32_t totalDurationMs);
 
-/* 生成标准文件名：{species_id:03d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s */
+/* 生成标准文件名：{species_id:04d}_{form_id:02d}_{front|back}_{normal|shiny}.g5s */
 bool CtrGen5_FormatFilename(char *out, size_t outSize, uint16_t speciesId, uint8_t formId,
                             bool isBack, bool isShiny);
 
-/* 生成完整的 SD 卡绝对路径：sdmc:/3ds/emerald3ds/gen5_sprites/... */
+/* 生成完整的 SD 卡绝对路径：sdmc:/3ds/emerald3ds/gen5_sprites/%04u/%04u_%02u_%s_%s.g5s */
 bool CtrGen5_FormatPath(char *out, size_t outSize, uint16_t speciesId, uint8_t formId,
                         bool isBack, bool isShiny);
 
