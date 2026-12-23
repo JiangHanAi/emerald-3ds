@@ -14,7 +14,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from . import __version__, followers, pak
+from . import __version__, followers, gen5, pak
 from .build import Payload, build_pack, default_payload, select_payload
 from .errors import BuilderError
 from .install import APP_DIR, find_sd_cards, install
@@ -52,8 +52,14 @@ def cmd_build(args) -> int:
     if need_executables:
         variant.check(need_executables=True)
     out_dir.mkdir(parents=True, exist_ok=True)
+    gen5_mode = getattr(args, "gen5_sprites", "off")
+    extra_kw = {}
+    if gen5_mode != "off":
+        extra_kw["gen5_fetcher"] = True
+        extra_kw["gen5_variants"] = gen5.VARIANTS if gen5_mode == "all" else ("normal",)
     info = build_pack(Path(args.rom), payload, out_dir / "emerald3ds.pak", _progress, args.keep_workdir,
-                      rom=rom, need_executables=need_executables, language=getattr(args, "language", None))
+                      rom=rom, need_executables=need_executables, language=getattr(args, "language", None),
+                      **extra_kw)
     print("Times (%s): %s" % (info["rom"], ", ".join("%s %.1f s" % t for t in info["timings"])))
     for exe in info["payload"].executables():
         if exe.exists():
@@ -64,6 +70,10 @@ def cmd_build(args) -> int:
         f = info["followers"]
         print("Followers: %d sprites, %d texts (%d downloaded)%s" % (f["sprites"], f.get("texts", 0), f["downloaded"],
               ", %d not available" % len(f["missing"]) if f["missing"] else ""))
+    if info.get("gen5"):
+        g = info["gen5"]
+        print("Gen 5 sprites: %d sprites (%d cached, %d downloaded)%s" % (g["sprites"], g["cached"], g["downloaded"],
+              ", %d not available" % len(g["missing"]) if g["missing"] else ""))
     print("Copy the folder %s to the root of your SD card." % (Path(args.output) / "3ds"))
     return 0
 
@@ -72,10 +82,15 @@ def cmd_install(args) -> int:
     payload = Payload(args.payload)
     payload.check()
     sd = Path(args.sd)
+    gen5_mode = getattr(args, "gen5_sprites", "off")
+    extra_kw = {}
+    if gen5_mode != "off":
+        extra_kw["gen5_fetcher"] = True
+        extra_kw["gen5_variants"] = gen5.VARIANTS if gen5_mode == "all" else ("normal",)
     with tempfile.TemporaryDirectory(prefix="emerald3ds-") as tmp:
         pak_path = Path(tmp) / "emerald3ds.pak"
         info = build_pack(Path(args.rom), payload, pak_path, _progress, need_executables=True,
-                          language=getattr(args, "language", None))
+                          language=getattr(args, "language", None), **extra_kw)
         files = {exe.name: exe for exe in info["payload"].executables()}
         files["emerald3ds.pak"] = pak_path
         dest = install(sd, files, lambda f: _progress(f, "Copying to the SD card"), warn=_warn)
@@ -95,8 +110,9 @@ def cmd_verify(args) -> int:
         recipe = Recipe.load(payload.for_pak(reader.rom_sha1.hex(), reader.abi).recipe)
         count = reader.verify()
         expected = {pak.path_id(e["path"]): e for e in recipe.entries + recipe.generated}
-        # The optional follower sprites (followers.py) are not the recipe's.
-        optional = {pak.path_id(p) for p in followers.pack_paths()}
+        # The optional follower and Gen 5 sprites are not the recipe's.
+        optional = ({pak.path_id(p) for p in followers.pack_paths()}
+                    | {pak.path_id(p) for p in gen5.pack_paths()})
         for pid, entry in reader.entries.items():
             if pid in optional:
                 continue
@@ -129,11 +145,15 @@ def main(argv=None) -> int:
     b.add_argument("--rom", required=True)
     b.add_argument("--output", required=True)
     b.add_argument("--language", help=LANGUAGE_HELP)
+    b.add_argument("--gen5-sprites", choices=["off", "normal", "all"], default="off",
+                   help="include Gen 5 animated battle sprites in the optional pack section")
     b.add_argument("--keep-workdir", action="store_true", help=argparse.SUPPRESS)
     i = sub.add_parser("install", help="install straight onto an SD card")
     i.add_argument("--rom", required=True)
     i.add_argument("--sd", required=True)
     i.add_argument("--language", help=LANGUAGE_HELP)
+    i.add_argument("--gen5-sprites", choices=["off", "normal", "all"], default="off",
+                   help="include Gen 5 animated battle sprites in the optional pack section")
     v = sub.add_parser("verify", help="check a data pack against this release")
     v.add_argument("--pak", required=True)
     sub.add_parser("detect", help="list SD cards that look like a 3DS card")

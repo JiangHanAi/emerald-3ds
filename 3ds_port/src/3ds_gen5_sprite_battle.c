@@ -19,6 +19,7 @@
 #include <string.h>
 #include <sys/stat.h>
 
+#include "3ds_data.h"
 #include "3ds_gen5_sprite.h"
 #include "3ds_log.h"
 #include "3ds_platform.h"
@@ -134,7 +135,6 @@ static uint32_t sBgAnimVersion;
 static Gen5Arena *sArena;
 static bool sDirMissing;
 static bool sLoggedCount;
-static unsigned sLogEvents;
 
 static CtrLock sQueueLock;
 static CtrCond sQueueCond;
@@ -254,28 +254,22 @@ static void PushResult(const Gen5Result *res)
     }
 }
 
-static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
+static bool LoadAssetBytesFromSd(Gen5Key key, uint8_t **outBuf, uint32_t *outSize)
 {
     char path[128];
     struct stat st;
     FILE *fp;
     uint32_t fileSize;
     uint8_t *buf;
-    Gen5Asset *asset;
 
-    *outAsset = NULL;
+    *outBuf = NULL;
+    *outSize = 0u;
     if (FlagAcquire(&sDirMissing))
         return false;
 
     if (stat(GEN5_DIR_STAT_PATH, &st) != 0 || !S_ISDIR(st.st_mode))
     {
         FlagRelease(&sDirMissing, true);
-        if (sLogEvents < 4u)
-        {
-            ++sLogEvents;
-            CtrLog_Write(CTR_LOG_VIDEO, "gen5 sprites: directory absent (%s), using GBA sprites",
-                         GEN5_DIR_STAT_PATH);
-        }
         return false;
     }
 
@@ -305,6 +299,50 @@ static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
         return false;
     }
     fclose(fp);
+    *outBuf = buf;
+    *outSize = fileSize;
+    return true;
+}
+
+static bool LoadAssetBytesFromPak(Gen5Key key, uint8_t **outBuf, uint32_t *outSize)
+{
+    char name[40];
+    char rel[96];
+    unsigned bucket;
+    int written;
+    uint32_t size = 0u;
+    uint8_t *buf;
+
+    *outBuf = NULL;
+    *outSize = 0u;
+    if (!CtrGen5_FormatFilename(name, sizeof(name), key.species, key.form, key.isBack, key.isShiny))
+        return false;
+    bucket = (key.species / 100u) * 100u;
+    written = snprintf(rel, sizeof(rel), "gen5_sprites/%04u/%s", bucket, name);
+    if (written <= 0 || (size_t)written >= sizeof(rel))
+        return false;
+    buf = CtrData_Load(rel, &size);
+    if (buf == NULL || size < CTR_GEN5_HEADER_BYTES || size > GEN5_MAX_FILE_BYTES)
+    {
+        free(buf);
+        return false;
+    }
+    *outBuf = buf;
+    *outSize = size;
+    return true;
+}
+
+static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
+{
+    uint32_t fileSize = 0u;
+    uint8_t *buf = NULL;
+    Gen5Asset *asset;
+
+    *outAsset = NULL;
+    /* SD 卡散文件优先（便于玩家自定义覆盖），缺失时回退到 emerald3ds.pak 可选段。 */
+    if (!LoadAssetBytesFromSd(key, &buf, &fileSize)
+        && !LoadAssetBytesFromPak(key, &buf, &fileSize))
+        return false;
 
     asset = calloc(1u, sizeof(*asset));
     if (asset == NULL)
@@ -459,7 +497,7 @@ static void QueueLoad(unsigned slotIdx, Gen5Slot *s)
 {
     bool queued;
 
-    if (s->wantedKey.species == 0u || FlagAcquire(&sDirMissing))
+    if (s->wantedKey.species == 0u)
         return;
     if (!EnsureWorker())
         return;
@@ -538,7 +576,7 @@ void CtrGen5_Shutdown(void)
 
 bool CtrGen5_Enabled(void)
 {
-    return !sTexFailed && !FlagAcquire(&sDirMissing)
+    return !sTexFailed
         && CtrSettings_GetInt(CTR_GEN5_SETTINGS_KEY, 1) == 1;
 }
 

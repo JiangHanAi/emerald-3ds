@@ -41,6 +41,7 @@ STAGES = {
     # Under "scenery": pages before followers map an unknown stage to their
     # first phase, which would step their indicator back.
     "Fetching the follower sprites": "scenery",
+    "Fetching the Gen 5 sprites": "scenery",
     "Writing the data pack": "verify",
     "Verifying the data pack": "verify",
     "Done": "verify",
