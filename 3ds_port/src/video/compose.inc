@@ -1023,11 +1023,16 @@ static void ObjWindowCompose(void)
     unsigned display = Reg(0), out = Reg(0x4a) & 63, in = (Reg(0x4a) >> 8) & 63;
     /* Not the battle's text box: it is composed apart (DrawBattleTextLayer). */
     unsigned layers = in & ~out & (display >> 8) & (sBattle ? 14u : 15u);
+    unsigned bldcnt = Reg(0x50), bldEff = (bldcnt >> 6) & 3;
     int x0 = 0, y0 = 0, x1 = 0, y1 = 0, size;
 
     sObjWin.ready = false;
     if (!sBattle && !sStage) return;
     if ((display & 0x9000) != 0x9000 || (display & 7) > 2) return;
+    /* OBJ window that turns BLDY brighten/darken on inside the window (e.g.
+     * the title screen's diagonal shine across BG2). */
+    if (!layers && (in & 32u) && !(out & 32u) && bldEff >= 2 && (Reg(0x54) & 31u))
+        layers = in & out & (display >> 8) & (bldcnt & 15u) & (sBattle ? 14u : 15u);
     /* A window that adds no layer but changes the effects, the sprites or
      * hides one (Encore's and Flatter's spotlight: BLDY off inside it) is
      * not drawn: counted, for the frames that lose it. */

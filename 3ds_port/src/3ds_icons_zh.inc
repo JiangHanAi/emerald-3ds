@@ -11,6 +11,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 #include "3ds_zh_text.h"
+#include "3ds_title_zh.inc"
 
 const unsigned char *Port_ChineseGlyph(bool small, uint16_t index);
 
@@ -661,74 +662,6 @@ static const struct ZhGameLabel sZhHoennMapHeaders[] = {
     {1, 5, 54, 14, 0x1, 0x2, 1, 0, "放大"},
 };
 
-/* 开始界面版本横幅（graphics/title_screen/emerald_version.8bpp，两个 64x32 sprite = 128x32 像素）：
- * 将内置 12px 中文字库 2 倍放大绘制「绿宝石版」，配 2px 深黑描边（0x4）与金属银白渐变。 */
-static void ZhDrawTitleLogo(unsigned char *data)
-{
-    static const unsigned char sGrad[22] = {
-        0xF, 0xF, 0xF, 0xF, 0x6, 0x6, 0x6, 0x3, 0x3, 0x3, 0xC,
-        0xC, 0xA, 0xA, 0x8, 0x8, 0x1, 0x1, 0xB, 0xB, 0x9, 0x9
-    };
-    unsigned char mask[32][128];
-    unsigned char canvas[32][128];
-    const char *p = "绿宝石版";
-    int x = 15, y, cx;
-
-    memset(mask, 0, sizeof(mask));
-    memset(canvas, 0, sizeof(canvas));
-
-    while (*p)
-    {
-        int adv = 0, inkTop = 0, inkBot = 0, gx, gy;
-        uint32_t cp = ZhNextUtf8(&p);
-        const unsigned char *g = ZhLookupGlyph(cp, false, &adv, &inkTop, &inkBot);
-        if (g == NULL)
-            continue;
-        for (gy = inkTop; gy < inkTop + 11 && gy < 16; gy++)
-            for (gx = 0; gx < 11 && gx < 16; gx++)
-            {
-                if (ZhGlyphPixel(g, gx, gy) != 1)
-                    continue;
-                int bx = x + gx * 2;
-                int by = 5 + (gy - inkTop) * 2;
-                int dx, dy;
-                for (dy = 0; dy < 2; dy++)
-                    for (dx = 0; dx < 2; dx++)
-                        if (bx + dx >= 2 && bx + dx < 126 && by + dy >= 2 && by + dy < 30)
-                            mask[by + dy][bx + dx] = 1;
-            }
-        x += 25;
-    }
-
-    for (y = 0; y < 32; y++)
-        for (cx = 0; cx < 128; cx++)
-        {
-            int dx, dy;
-            if (!mask[y][cx])
-                continue;
-            for (dy = -2; dy <= 2; dy++)
-                for (dx = -2; dx <= 2; dx++)
-                {
-                    int nx = cx + dx, ny = y + dy;
-                    if (dx * dx + dy * dy <= 5 && nx >= 0 && nx < 128 && ny >= 0 && ny < 32 && !mask[ny][nx])
-                        canvas[ny][nx] = 0x4;
-                }
-        }
-    for (y = 0; y < 32; y++)
-        for (cx = 0; cx < 128; cx++)
-            if (mask[y][cx])
-            {
-                int row = y - 5;
-                if (row < 0) row = 0;
-                if (row > 21) row = 21;
-                canvas[y][cx] = sGrad[row];
-            }
-
-    for (y = 0; y < 32; y++)
-        for (cx = 0; cx < 128; cx++)
-            data[((cx / 64) * 32 + (y / 8) * 8 + (cx % 64) / 8) * 64 + (y % 8) * 8 + cx % 8] = canvas[y][cx];
-}
-
 /* 开始界面 PRESS START 横条（graphics/title_screen/press_start.4bpp，tile 1..20 共 160x8 像素）：
  * 复用原图 START 像素（x=83..124），前后配 6px 高精调像素汉字绘制「按 START 开始」。 */
 static int ZhStartLinear(int l, int y, int *sx, int *sy)
@@ -783,18 +716,19 @@ static void ZhDrawPressStart(unsigned char *tiles)
             source[y][x] = (unsigned char)ZhSheetPixel(tiles, x, y);
     memset(line, 0, sizeof(line));
 
-    /* 居中排布：按(8) + 4 + START(42) + 4 + 开(7) + 2 + 始(8) = 75px，起点 l = 42。 */
-    ZhDrawTinyGlyph(line, 42, sAn, 8);
+    /* 居中排布：原版 PRESS START 视觉中心为 71.5（抵消 START_BANNER_X 偏右 8px），
+     * 按(8) + 4 + START(42) + 4 + 开(7) + 2 + 始(8) = 75px，起点 l = 34（中心 71.5）。 */
+    ZhDrawTinyGlyph(line, 34, sAn, 8);
     for (x = 83; x <= 124; x++)
         for (y = 0; y < 8; y++)
         {
             unsigned v = source[y][x];
-            int at = 54 + (x - 83);
+            int at = 46 + (x - 83);
             if (v != 0 && at < 160 && (line[y][at] == 0 || line[y][at] == 1))
                 line[y][at] = (unsigned char)v;
         }
-    ZhDrawTinyGlyph(line, 100, sKai, 7);
-    ZhDrawTinyGlyph(line, 109, sShi, 8);
+    ZhDrawTinyGlyph(line, 92, sKai, 7);
+    ZhDrawTinyGlyph(line, 101, sShi, 8);
 
     for (l = 0; l < 160; l++)
         for (y = 0; y < 8; y++)
@@ -882,9 +816,13 @@ void Port_TransformAsset(const char *path, unsigned char *data, unsigned size)
 {
     unsigned i;
 
-    if (ZhEndsWith(path, "title_screen/emerald_version.8bpp") && size >= 128u * 32u)
+    if (ZhEndsWith(path, "title_screen/pokemon_logo.8bpp") && size >= 16384u)
     {
-        ZhDrawTitleLogo(data);
+        ZhUnlzTo(sZhTitleLogoLz, sizeof(sZhTitleLogoLz), data, size);
+    }
+    else if (ZhEndsWith(path, "title_screen/emerald_version.8bpp") && size >= 4096u)
+    {
+        ZhUnlzTo(sZhTitleVersionLz, sizeof(sZhTitleVersionLz), data, size);
     }
     else if (ZhEndsWith(path, "title_screen/press_start.4bpp") && size >= 21u * 32u)
     {

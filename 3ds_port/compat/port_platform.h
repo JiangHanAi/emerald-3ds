@@ -132,6 +132,11 @@ static inline void Port_SetGfxMetatileDebug(u16 id, u8 resolved, u16 first, u16 
     (void)id; (void)resolved; (void)first; (void)second;
 }
 
+#if CTR_LANG_ZH_CN
+const unsigned short *Port_ZhTitleBgPal(void);
+const unsigned short *Port_ZhTitleVersionPal(void);
+#endif
+
 /* The soft reset: L+R+START+SELECT, as in the 3DS games, in place of the
  * GBA's A+B+START+SELECT (src/main.c, patch 0080; 3ds_game_full.c). */
 #define CTR_SOFT_RESET_KEYS (L_BUTTON | R_BUTTON | START_BUTTON | SELECT_BUTTON)

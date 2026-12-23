@@ -4,7 +4,7 @@ Applies after 0005-port-hooks.patch; apply with tools/bootstrap.py.
 diff --git a/src/title_screen.c b/src/title_screen.c
 --- a/src/title_screen.c
 +++ b/src/title_screen.c
-@@ -44,10 +44,27 @@
+@@ -44,10 +44,34 @@
  #define TITLE_CENTER_X_OFFSET ((TITLE_SCREEN_WIDTH - DISPLAY_WIDTH) / 2)
  
  #define VERSION_BANNER_RIGHT_TILEOFFSET 64
@@ -26,6 +26,13 @@ diff --git a/src/title_screen.c b/src/title_screen.c
 +#define TITLE_BG_PALETTES 9
 +#define TITLE_RAYQUAZA_PALETTE 5
 +#define TITLE_LOGO_BG2X 0
++#elif defined(PORT_BRIDGE) && CTR_LANG_ZH_CN
++#define CHINESE_TITLE_SCREEN
++#define VERSION_BANNER_LEFT_X (172 + TITLE_CENTER_X_OFFSET)
++#define VERSION_BANNER_RIGHT_X (236 + TITLE_CENTER_X_OFFSET)
++#define VERSION_BANNER_Y 2
++#define VERSION_BANNER_Y_GOAL 58
++#define TITLE_LOGO_BG2X (-8 * 256)
 +#else
 +#define VERSION_BANNER_LEFT_X (98 + TITLE_CENTER_X_OFFSET)
 +#define VERSION_BANNER_RIGHT_X (162 + TITLE_CENTER_X_OFFSET)
@@ -56,32 +63,36 @@ diff --git a/src/title_screen.c b/src/title_screen.c
      .tileNum = 0,
      .priority = 0,
      .paletteNum = 0,
-@@ -649,7 +674,12 @@
+@@ -649,7 +674,14 @@
          // bg2
          LZ77UnCompVram(gTitleScreenPokemonLogoGfx, (void *)(BG_CHAR_ADDR(0)));
          LZ77UnCompVram(gTitleScreenPokemonLogoTilemap, (void *)(BG_SCREEN_ADDR(9)));
 +#ifdef JAPANESE_TITLE_SCREEN
 +        LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), TITLE_BG_PALETTES * PLTT_SIZE_4BPP);
 +        LoadPalette(&gTitleScreenBgPalettes[TITLE_RAYQUAZA_PALETTE * 16], BG_PLTT_ID(14), PLTT_SIZE_4BPP);
++#elif defined(CHINESE_TITLE_SCREEN)
++        LoadPalette(Port_ZhTitleBgPal(), BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
 +#else
          LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
 +#endif
          // bg3
          LZ77UnCompVram(sTitleScreenRayquazaGfx, (void *)(BG_CHAR_ADDR(2)));
          LZ77UnCompVram(sTitleScreenRayquazaTilemap, (void *)(BG_SCREEN_ADDR(26)));
-@@ -667,7 +697,11 @@
+@@ -667,7 +699,13 @@
          LoadCompressedSpriteSheet(&sSpriteSheet_EmeraldVersion[0]);
          LoadCompressedSpriteSheet(&sSpriteSheet_PressStart[0]);
          LoadCompressedSpriteSheet(&sPokemonLogoShineSpriteSheet[0]);
 +#ifdef JAPANESE_TITLE_SCREEN
 +        LoadPalette(gTitleScreenBgPalettes, OBJ_PLTT_ID(0), TITLE_BG_PALETTES * PLTT_SIZE_4BPP);
++#elif defined(CHINESE_TITLE_SCREEN)
++        LoadPalette(Port_ZhTitleVersionPal(), OBJ_PLTT_ID(0), 9 * PLTT_SIZE_4BPP);
 +#else
          LoadPalette(gTitleScreenEmeraldVersionPal, OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
 +#endif
          LoadSpritePalette(&sSpritePalette_PressStart[0]);
          gMain.state = 2;
          break;
-@@ -691,9 +725,9 @@
+@@ -691,11 +725,17 @@
          gMain.state = 4;
          break;
      case 4:
@@ -93,3 +104,22 @@ diff --git a/src/title_screen.c b/src/title_screen.c
          SetGpuReg(REG_OFFSET_BG2Y_L, -32 * 256);
          SetGpuReg(REG_OFFSET_BG2Y_H, -1);
  #if defined(PORT_BRIDGE) && !defined(CTR_GBA_STAGE)
++#ifdef CHINESE_TITLE_SCREEN
++        SetGpuReg(REG_OFFSET_BG2HOFS, -(16 + TITLE_CENTER_X_OFFSET));
++#else
+         // Visible logo pixels span x=4..168 (center 86), not the 256px canvas.
+         SetGpuReg(REG_OFFSET_BG2HOFS, -(TITLE_SCREEN_WIDTH / 2 - 86));
++#endif
++        SetGpuReg(REG_OFFSET_BG2VOFS, -32);
+@@ -815,7 +864,11 @@
+                                     | DISPCNT_BG2_ON
+                                     | DISPCNT_OBJ_ON);
+         CreatePressStartBanner(START_BANNER_X, TITLE_SCREEN_HEIGHT - 52);
++#ifdef CHINESE_TITLE_SCREEN
++        CreateCopyrightBanner(START_BANNER_X, TITLE_SCREEN_HEIGHT + 16);
++#else
+         CreateCopyrightBanner(START_BANNER_X, TITLE_SCREEN_HEIGHT - 12);
++#endif
+         gTasks[taskId].tBg1Y = 0;
+         gTasks[taskId].func = Task_TitleScreenPhase3;
+     }
