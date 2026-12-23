@@ -10,7 +10,7 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 
-from . import __version__
+from . import __version__, gen5
 from .build import LANGUAGE_NAMES, Payload, build_pack, default_payload
 from .errors import BuilderError
 from .install import APP_DIR, find_sd_cards, install
@@ -49,25 +49,37 @@ class App:
         self.language_codes: list[str] = []
         self.show_languages([])
 
+        ttk.Label(frame, text="Gen 5 battle sprites").grid(row=4, column=0, sticky="w", pady=(0, 10))
+        self.gen5_modes = [
+            ("off", "Off (classic 2D sprites)"),
+            ("normal", "Normal only"),
+            ("all", "Normal + Shiny"),
+        ]
+        self.gen5_var = tk.StringVar()
+        self.gen5_box = ttk.Combobox(frame, textvariable=self.gen5_var, state="readonly", width=30,
+                                     values=[label for _, label in self.gen5_modes])
+        self.gen5_box.current(0)
+        self.gen5_box.grid(row=4, column=0, sticky="e", pady=(0, 10))
+
         ttk.Label(frame, text="Install to (the root of your 3DS SD card)").grid(
-            row=4, column=0, columnspan=2, sticky="w")
+            row=5, column=0, columnspan=2, sticky="w")
         self.sd = tk.StringVar()
         self.sd_box = ttk.Combobox(frame, textvariable=self.sd, width=53)
-        self.sd_box.grid(row=5, column=0, sticky="we")
-        ttk.Button(frame, text="Browse...", command=self.pick_sd).grid(row=5, column=1, padx=(8, 0))
+        self.sd_box.grid(row=6, column=0, sticky="we")
+        ttk.Button(frame, text="Browse...", command=self.pick_sd).grid(row=6, column=1, padx=(8, 0))
         self.sd_status = ttk.Label(frame, text="")
-        self.sd_status.grid(row=6, column=0, columnspan=2, sticky="w", pady=(2, 10))
+        self.sd_status.grid(row=7, column=0, columnspan=2, sticky="w", pady=(2, 10))
 
         self.bar = ttk.Progressbar(frame, length=420, maximum=1000)
-        self.bar.grid(row=7, column=0, columnspan=2, sticky="we")
+        self.bar.grid(row=8, column=0, columnspan=2, sticky="we")
         self.step = ttk.Label(frame, text="")
-        self.step.grid(row=8, column=0, columnspan=2, sticky="w", pady=(2, 10))
+        self.step.grid(row=9, column=0, columnspan=2, sticky="w", pady=(2, 10))
 
         self.button = ttk.Button(frame, text="Install", command=self.start)
-        self.button.grid(row=9, column=0, columnspan=2)
+        self.button.grid(row=10, column=0, columnspan=2)
         ttk.Label(frame, text="The ROM never leaves this computer and is not copied; only the "
                               "generated data pack is written.", foreground="#555",
-                  wraplength=460).grid(row=10, column=0, columnspan=2, pady=(12, 0))
+                  wraplength=460).grid(row=11, column=0, columnspan=2, pady=(12, 0))
 
         self.rom.trace_add("write", lambda *a: self.check_rom())
         self.sd.trace_add("write", lambda *a: self.check_sd())
@@ -149,18 +161,27 @@ class App:
         self.busy = True
         self.warnings = []
         self.button.state(["disabled"])
-        threading.Thread(target=self.work, args=(Path(rom), Path(sd), self.chosen_language()),
+        threading.Thread(target=self.work,
+                         args=(Path(rom), Path(sd), self.chosen_language(), self.chosen_gen5_mode()),
                          daemon=True).start()
 
-    def work(self, rom: Path, sd: Path, language: str | None):
+    def chosen_gen5_mode(self) -> str:
+        index = self.gen5_box.current()
+        return self.gen5_modes[index][0] if index >= 0 else "off"
+
+    def work(self, rom: Path, sd: Path, language: str | None, gen5_mode: str = "off"):
         def progress(fraction, message):
             self.events.put(("progress", fraction, message))
         try:
             self.payload.check()
+            extra_kw = {}
+            if gen5_mode != "off":
+                extra_kw["gen5_fetcher"] = True
+                extra_kw["gen5_variants"] = gen5.VARIANTS if gen5_mode == "all" else ("normal",)
             with tempfile.TemporaryDirectory(prefix="emerald3ds-") as tmp:
                 pak_path = Path(tmp) / "emerald3ds.pak"
                 info = build_pack(rom, self.payload, pak_path, lambda f, m: progress(f * 0.9, m),
-                                  need_executables=True, language=language)
+                                  need_executables=True, language=language, **extra_kw)
                 files = {exe.name: exe for exe in info["payload"].executables()}
                 files["emerald3ds.pak"] = pak_path
                 dest = install(sd, files, lambda f: progress(0.9 + 0.1 * f, "Copying to the SD card"),

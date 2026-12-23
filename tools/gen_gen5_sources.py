@@ -2,7 +2,7 @@
 """Generate builder/emerald3ds_builder/gen5_sources.py from a local PokeAPI/sprites checkout.
 
 Usage:
-    python tools/gen_gen5_sources.py --sprites-repo C:\\Users\\Admin\\Desktop\\gen5_raw
+    python tools/gen_gen5_sources.py --sprites-repo path/to/sprites
 """
 
 from __future__ import annotations

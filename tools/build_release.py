@@ -219,6 +219,8 @@ def main() -> None:
                     help="clean Japanese (BPEJ) ROM: also build the Japanese variant (payload/ja/)")
     ap.add_argument("--portuguese", action="store_true",
                     help="also build the Brazilian Portuguese translation from the English ROM (payload/pt/)")
+    ap.add_argument("--chinese", action="store_true",
+                    help="also build the Simplified Chinese translation from the English ROM (payload/zh/)")
     ap.add_argument("--platform", choices=["Windows", "macOS"], default="Windows",
                     help="platform of the standalone builder ZIP (default: Windows)")
     ap.add_argument("--nm", default=os.environ.get("NM", "arm-none-eabi-nm"))
@@ -310,6 +312,9 @@ def main() -> None:
     if args.portuguese:
         locales.append({"code": "pt", "stem": "portuguese", "rom": args.rom, "script": "localize_portuguese.py",
                         "port_lang": "pt_br", "translation": "tools/locales/pt_br"})
+    if args.chinese:
+        locales.append({"code": "zh", "stem": "chinese", "rom": args.rom, "script": "localize_chinese.py",
+                        "port_lang": "zh_cn", "translation": "tools/locales/zh_cn"})
     for locale in locales:
         build_localized_variant(args, tag, payload / locale["code"], locale)
 

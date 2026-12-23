@@ -22,9 +22,9 @@ EXECUTABLE_NAMES = ("Emerald3DS.3dsx", "Emerald3DS.smdh")
 DEFAULT_LANGUAGE = "en"       # the default variant's (payload/ itself)
 # Each game language in itself (the window's choice) and in English (messages).
 LANGUAGE_NAMES = {"en": "English", "es": "Español", "fr": "Français", "it": "Italiano", "de": "Deutsch",
-                  "ja": "日本語", "pt": "Português (Brasil)"}
+                  "ja": "日本語", "pt": "Português (Brasil)", "zh": "简体中文"}
 LANGUAGE_NAMES_EN = {"en": "English", "es": "Spanish", "fr": "French", "it": "Italian", "de": "German",
-                     "ja": "Japanese", "pt": "Brazilian Portuguese"}
+                     "ja": "Japanese", "pt": "Brazilian Portuguese", "zh": "Simplified Chinese"}
 
 
 def language_code(language: str) -> str:

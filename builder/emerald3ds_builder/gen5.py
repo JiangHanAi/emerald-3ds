@@ -463,7 +463,7 @@ def _convert_task(entry: dict, raw: bytes, cache_path_str: str | None) -> tuple[
 def _resolve_convert_workers(pending_count: int, convert_workers: int | None) -> int:
     if pending_count <= 1:
         return 1
-    if sys.platform == "emscripten" or getattr(sys, "frozen", False):
+    if sys.platform == "emscripten":
         return 1
     if convert_workers is not None:
         return max(1, min(int(convert_workers), pending_count))
@@ -480,8 +480,8 @@ def build_section(fetcher: followers.Fetcher, progress=None,
     Returns (files_dict, summary) where summary has {sprites, cached, missing, downloaded}.
     Converted .g5s outputs are cached by source SHA-256 so repeated builds skip
     re-quantizing and re-compressing already-converted sprites. On desktop Python
-    (outside Pyodide and frozen executables), CPU-bound GIF transcoding runs in a
-    ProcessPoolExecutor to bypass the GIL.
+    (outside Pyodide), CPU-bound GIF transcoding runs in a ProcessPoolExecutor
+    to bypass the GIL.
     """
     sources = fetcher.sources
     entries = sprite_files(sources, variants=variants)
