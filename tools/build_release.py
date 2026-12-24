@@ -142,6 +142,10 @@ def build_localized_variant(args, tag: str, out: Path, locale: dict) -> None:
              "--gba-elf", reference, "--image-elf", port / "build/gamedata_image.elf",
              "--image-map", port / "build/gamedata_image.map", "--nm", args.nm, "--decomp", tree,
              "--report", DIST / ("recipe-literal-report-%s.txt" % locale["code"])]
+            + (["--max-literal", str(locale["max_literal"])]
+               if locale.get("max_literal") else [])
+            + (["--max-game-literal", str(locale["max_game_literal"])]
+               if locale.get("max_game_literal") else [])
             + (["--translation", ROOT / locale["translation"]] if locale.get("translation") else []))
     precompile(recipe, locale["rom"], port)
     out.mkdir(parents=True, exist_ok=True)
@@ -314,7 +318,8 @@ def main() -> None:
                         "port_lang": "pt_br", "translation": "tools/locales/pt_br"})
     if args.chinese:
         locales.append({"code": "zh", "stem": "chinese", "rom": args.rom, "script": "localize_chinese.py",
-                        "port_lang": "zh_cn", "translation": "tools/locales/zh_cn"})
+                        "port_lang": "zh_cn", "translation": "tools/locales/zh_cn",
+                        "max_literal": 73728, "max_game_literal": 12288})
     for locale in locales:
         build_localized_variant(args, tag, payload / locale["code"], locale)
 

@@ -59,7 +59,7 @@ diff --git a/src/title_screen.c b/src/title_screen.c
      .tileNum = 0,
      .priority = 0,
      .paletteNum = 0,
-@@ -649,7 +682,14 @@ void CB2_InitTitleScreen(void)
+@@ -649,7 +682,15 @@ void CB2_InitTitleScreen(void)
          // bg2
          LZ77UnCompVram(gTitleScreenPokemonLogoGfx, (void *)(BG_CHAR_ADDR(0)));
          LZ77UnCompVram(gTitleScreenPokemonLogoTilemap, (void *)(BG_SCREEN_ADDR(9)));
@@ -67,14 +67,15 @@ diff --git a/src/title_screen.c b/src/title_screen.c
 +        LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), TITLE_BG_PALETTES * PLTT_SIZE_4BPP);
 +        LoadPalette(&gTitleScreenBgPalettes[TITLE_RAYQUAZA_PALETTE * 16], BG_PLTT_ID(14), PLTT_SIZE_4BPP);
 +#elif defined(CHINESE_TITLE_SCREEN)
-+        LoadPalette(Port_ZhTitleBgPal(), BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
++        LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
++        LoadPalette(Port_ZhTitleBgPal(), BG_PLTT_ID(0), 4 * PLTT_SIZE_4BPP);
 +#else
          LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
 +#endif
          // bg3
          LZ77UnCompVram(sTitleScreenRayquazaGfx, (void *)(BG_CHAR_ADDR(2)));
          LZ77UnCompVram(sTitleScreenRayquazaTilemap, (void *)(BG_SCREEN_ADDR(26)));
-@@ -667,7 +707,13 @@ void CB2_InitTitleScreen(void)
+@@ -667,7 +708,13 @@ void CB2_InitTitleScreen(void)
          LoadCompressedSpriteSheet(&sSpriteSheet_EmeraldVersion[0]);
          LoadCompressedSpriteSheet(&sSpriteSheet_PressStart[0]);
          LoadCompressedSpriteSheet(&sPokemonLogoShineSpriteSheet[0]);

@@ -158,7 +158,11 @@ class ChineseCharset:
         self.codes: dict[str, bytes] = {}
         self.names: set[str] = set()
         self.sizes: dict[str, int] = {}
-        for line in (tree / "charmap.txt").read_text(encoding="utf-8").splitlines():
+        charmap_text = (tree / "charmap.txt").read_text(encoding="utf-8")
+        zh_map = tree / "3ds_port" / "assets" / "fonts" / "charmap_zh.txt"
+        if "@ Simplified Chinese" not in charmap_text and zh_map.is_file():
+            charmap_text += "\n" + zh_map.read_text(encoding="utf-8")
+        for line in charmap_text.splitlines():
             line = line.split("@")[0].strip()
             m = re.match(r"^'(.+)'\s*=\s*([0-9A-Fa-f]{2}(?:\s+[0-9A-Fa-f]{2})?)\b", line)
             if m:
@@ -523,6 +527,9 @@ def validate_catalog(tree: Path, catalog: Path) -> tuple[list[str], dict[Path, l
 
 
 def apply_catalog(tree: Path, catalog: Path) -> tuple[int, int]:
+    if (tree / "charmap.txt").is_file() and (tree / "3ds_port" / "assets" / "fonts" / "charmap_zh.txt").is_file():
+        import bootstrap
+        bootstrap.stage_chinese_charmap(tree)
     errors, files = validate_catalog(tree, catalog)
     if errors:
         raise ValueError("Validation failed:\n  " + "\n  ".join(errors[:30]))
