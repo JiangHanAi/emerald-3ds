@@ -89,7 +89,7 @@ jobs:
             -v "/tmp/rom_bundle:/rom:ro" \
             -w /work \
             emerald3ds-release-env \
-            bash -lc "JOBS=\$(nproc) && make -j\$JOBS tools && make -j\$JOBS generated && python3 tools/build_release.py --version '$VERSION' --rom /rom/baserom.gba --gba-elf /rom/pokeemerald.elf $CH_FLAG --skip-exe --skip-cia --make \"make -j\$JOBS\""
+            bash -c "JOBS=\$(nproc) && make -j\$JOBS tools && make -j\$JOBS generated && python3 tools/build_release.py --version '$VERSION' --rom /rom/baserom.gba --gba-elf /rom/pokeemerald.elf $CH_FLAG --skip-exe --skip-cia --make \"make -j\$JOBS\""
 
       - name: Clean temporary ROM bundle
         if: always()
