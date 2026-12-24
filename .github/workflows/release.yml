@@ -1,0 +1,223 @@
+name: Build Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (must match 3ds_port/Makefile APP_VERSION)"
+        required: true
+        default: "0.6.1"
+      chinese:
+        description: "Include Simplified Chinese (--chinese) variant"
+        type: boolean
+        required: true
+        default: true
+      publish_release:
+        description: "Publish assets to GitHub Releases (tag v<version>)"
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-engine:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Check release secrets
+        env:
+          ROM_BUNDLE_URL: ${{ secrets.ROM_BUNDLE_URL }}
+          ROM_BUNDLE_PASSWORD: ${{ secrets.ROM_BUNDLE_PASSWORD }}
+        run: |
+          if [ -z "$ROM_BUNDLE_URL" ] || [ -z "$ROM_BUNDLE_PASSWORD" ]; then
+            echo "::error::Missing ROM_BUNDLE_URL or ROM_BUNDLE_PASSWORD repository secrets."
+            exit 1
+          fi
+
+      - name: Download and decrypt ROM + pokeemerald.elf bundle
+        env:
+          ROM_BUNDLE_URL: ${{ secrets.ROM_BUNDLE_URL }}
+          ROM_BUNDLE_PASSWORD: ${{ secrets.ROM_BUNDLE_PASSWORD }}
+          ROM_BUNDLE_TOKEN: ${{ secrets.ROM_BUNDLE_TOKEN }}
+        run: |
+          mkdir -p /tmp/rom_bundle
+          if [ -n "$ROM_BUNDLE_TOKEN" ]; then
+            curl -fsSL -H "Authorization: Bearer $ROM_BUNDLE_TOKEN" -H "Accept: application/octet-stream" \
+              "$ROM_BUNDLE_URL" -o /tmp/rom_bundle/bundle.tar.gz.enc
+          else
+            curl -fsSL "$ROM_BUNDLE_URL" -o /tmp/rom_bundle/bundle.tar.gz.enc
+          fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ROM_BUNDLE_PASSWORD \
+            -in /tmp/rom_bundle/bundle.tar.gz.enc -out /tmp/rom_bundle/bundle.tar.gz
+          tar -xzf /tmp/rom_bundle/bundle.tar.gz -C /tmp/rom_bundle
+          rm -f /tmp/rom_bundle/bundle.tar.gz.enc /tmp/rom_bundle/bundle.tar.gz
+          test -f /tmp/rom_bundle/baserom.gba
+          test -f /tmp/rom_bundle/pokeemerald.elf
+
+      - name: Bootstrap patched tree
+        run: python3 tools/bootstrap.py --dir build/release-tree
+
+      - name: Build release_env Docker image from upstream.lock
+        run: |
+          python3 - <<'PY'
+          import subprocess, tomllib
+          from pathlib import Path
+          lock = tomllib.loads(Path("upstream.lock").read_text(encoding="utf-8"))
+          subprocess.run([
+              "docker", "build", "-t", "emerald3ds-release-env",
+              "--build-arg", f"PYTHON_IMAGE={lock['python']['image']}",
+              "--build-arg", f"DEVKITARM_IMAGE={lock['devkitarm']['image']}",
+              "--build-arg", f"PILLOW={lock['python']['pillow']}",
+              "tools/release_env",
+          ], check=True)
+          PY
+
+      - name: Build 3DSX, recipes, precompiled voxels, and WebPayload in container
+        env:
+          VERSION: ${{ inputs.version }}
+          CHINESE: ${{ inputs.chinese }}
+        run: |
+          CH_FLAG=""
+          if [ "$CHINESE" = "true" ]; then
+            CH_FLAG="--chinese"
+          fi
+          docker run --rm \
+            -v "$PWD/build/release-tree:/work" \
+            -v "/tmp/rom_bundle:/rom:ro" \
+            -w /work \
+            emerald3ds-release-env \
+            bash -lc "make -j\$(nproc) tools && make -j\$(nproc) generated && python3 tools/build_release.py --version '$VERSION' --rom /rom/baserom.gba --gba-elf /rom/pokeemerald.elf $CH_FLAG --skip-exe --skip-cia --make 'make -j\$(nproc)'"
+
+      - name: Clean temporary ROM bundle
+        if: always()
+        run: rm -rf /tmp/rom_bundle
+
+      - name: Upload engine and WebPayload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine-dist
+          path: |
+            build/release-tree/dist/Emerald3DS-v${{ inputs.version }}-Windows/
+            build/release-tree/dist/Emerald3DS*.3dsx
+            build/release-tree/dist/Emerald3DS.smdh
+            build/release-tree/dist/Emerald3DS-WebPayload.zip
+            build/release-tree/dist/web-manifest.json
+          retention-days: 7
+
+  package-windows:
+    needs: build-engine
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Read Python and Pillow pins from upstream.lock
+        id: pins
+        shell: python
+        run: |
+          import os, tomllib
+          from pathlib import Path
+          lock = tomllib.loads(Path("upstream.lock").read_text(encoding="utf-8"))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            print(f"python={lock['python']['image'].removeprefix('python:').split('-', 1)[0]}", file=f)
+            print(f"pillow={lock['python']['pillow']}", file=f)
+
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: ${{ steps.pins.outputs.python }}
+
+      - name: Install Pillow and PyInstaller
+        run: python -m pip install "Pillow==${{ steps.pins.outputs.pillow }}" pyinstaller
+
+      - name: Download engine-dist artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: engine-dist
+          path: dist
+
+      - name: Download baserom.gba for strict ROM audit
+        env:
+          ROM_BUNDLE_URL: ${{ secrets.ROM_BUNDLE_URL }}
+          ROM_BUNDLE_PASSWORD: ${{ secrets.ROM_BUNDLE_PASSWORD }}
+          ROM_BUNDLE_TOKEN: ${{ secrets.ROM_BUNDLE_TOKEN }}
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/rom_bundle"
+          if [ -n "$ROM_BUNDLE_TOKEN" ]; then
+            curl -fsSL -H "Authorization: Bearer $ROM_BUNDLE_TOKEN" -H "Accept: application/octet-stream" \
+              "$ROM_BUNDLE_URL" -o "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc"
+          else
+            curl -fsSL "$ROM_BUNDLE_URL" -o "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc"
+          fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ROM_BUNDLE_PASSWORD \
+            -in "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc" -out "$RUNNER_TEMP/rom_bundle/bundle.tar.gz"
+          tar -xzf "$RUNNER_TEMP/rom_bundle/bundle.tar.gz" -C "$RUNNER_TEMP/rom_bundle" baserom.gba
+          rm -f "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc" "$RUNNER_TEMP/rom_bundle/bundle.tar.gz"
+
+      - name: Bundle Windows Builder EXE, zip release, audit, and checksum
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          import build_release
+
+          ver = os.environ["VERSION"]
+          tag = "v" + ver
+          dist = Path("dist")
+          release = dist / f"Emerald3DS-{tag}-Windows"
+          archive = dist / f"Emerald3DS-{tag}-Windows.zip"
+          _, external = build_release.local_closure(Path("3ds_port/scripts"), build_release.GENERATORS)
+          build_release.bundle_builder(release, external, "Windows")
+          build_release.write_builder_zip(release, archive, "Windows")
+
+          rom = Path(os.environ["RUNNER_TEMP"]) / "rom_bundle" / "baserom.gba"
+          subprocess.run([sys.executable, "tools/release_audit.py", "--zip", str(archive), "--strict", "--rom", str(rom)], check=True)
+          subprocess.run([sys.executable, "tools/release_audit.py", "--zip", str(dist / "Emerald3DS-WebPayload.zip"), "--strict", "--rom", str(rom), "--web-payload"], check=True)
+
+          assets = [archive] + sorted(dist.glob("Emerald3DS*.3dsx")) + sorted(dist.glob("Emerald3DS*.smdh")) + [dist / "Emerald3DS-WebPayload.zip", dist / "web-manifest.json"]
+          lines = [f"{build_release.sha256(p)}  {p.name}" for p in assets if p.is_file()]
+          payload = release / "payload"
+          for p in sorted(payload.rglob("*")):
+              if p.is_file():
+                  lines.append(f"{build_release.sha256(p)}  payload/{p.relative_to(payload).as_posix()}")
+          (dist / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="ascii")
+          PY
+
+      - name: Clean temporary ROM bundle
+        if: always()
+        shell: bash
+        run: rm -rf "$RUNNER_TEMP/rom_bundle"
+
+      - name: Upload final release assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: Emerald3DS-v${{ inputs.version }}-Release
+          path: |
+            dist/Emerald3DS-v${{ inputs.version }}-Windows.zip
+            dist/Emerald3DS*.3dsx
+            dist/Emerald3DS*.smdh
+            dist/Emerald3DS-WebPayload.zip
+            dist/web-manifest.json
+            dist/SHA256SUMS.txt
+          retention-days: 30
+
+      - name: Create GitHub Release (optional)
+        if: ${{ inputs.publish_release }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ inputs.version }}
+        shell: bash
+        run: |
+          TAG="v${VERSION}"
+          gh release create "$TAG" --title "Emerald 3DS $TAG" --generate-notes \
+            dist/Emerald3DS-${TAG}-Windows.zip \
+            dist/Emerald3DS*.3dsx \
+            dist/Emerald3DS*.smdh \
+            dist/Emerald3DS-WebPayload.zip \
+            dist/web-manifest.json \
+            dist/SHA256SUMS.txt
