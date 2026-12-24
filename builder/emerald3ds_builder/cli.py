@@ -51,21 +51,29 @@ def cmd_build(args) -> int:
     need_executables = variant.language is not None
     if need_executables:
         variant.check(need_executables=True)
+    embedded = getattr(args, "embedded", False)
+    if embedded:
+        need_executables = True
+        variant.check(need_executables=True)
     out_dir.mkdir(parents=True, exist_ok=True)
     gen5_mode = getattr(args, "gen5_sprites", "off")
     extra_kw = {}
     if gen5_mode != "off":
         extra_kw["gen5_fetcher"] = True
         extra_kw["gen5_variants"] = gen5.VARIANTS if gen5_mode == "all" else ("normal",)
-    info = build_pack(Path(args.rom), payload, out_dir / "emerald3ds.pak", _progress, args.keep_workdir,
+    if embedded:
+        extra_kw["embedded_3dsx"] = out_dir / "Emerald3DS.3dsx"
+    info = build_pack(Path(args.rom), payload, None if embedded else (out_dir / "emerald3ds.pak"),
+                      _progress, args.keep_workdir,
                       rom=rom, need_executables=need_executables, language=getattr(args, "language", None),
                       **extra_kw)
     print("Times (%s): %s" % (info["rom"], ", ".join("%s %.1f s" % t for t in info["timings"])))
     for exe in info["payload"].executables():
-        if exe.exists():
+        if exe.exists() and not (embedded and exe.name == "Emerald3DS.3dsx"):
             shutil.copy2(exe, out_dir / exe.name)
-    print("Data pack: %d files, %.1f MiB, release %s" % (info["entries"], info["bytes"] / 1048576,
-                                                         info["release"]))
+    label = "Embedded 3DSX" if embedded else "Data pack"
+    print("%s: %d files, %.1f MiB, release %s" % (label, info["entries"], info["bytes"] / 1048576,
+                                                  info["release"]))
     if info.get("followers"):
         f = info["followers"]
         print("Followers: %d sprites, %d texts (%d downloaded)%s" % (f["sprites"], f.get("texts", 0), f["downloaded"],
@@ -82,17 +90,25 @@ def cmd_install(args) -> int:
     payload = Payload(args.payload)
     payload.check()
     sd = Path(args.sd)
+    embedded = getattr(args, "embedded", False)
     gen5_mode = getattr(args, "gen5_sprites", "off")
     extra_kw = {}
     if gen5_mode != "off":
         extra_kw["gen5_fetcher"] = True
         extra_kw["gen5_variants"] = gen5.VARIANTS if gen5_mode == "all" else ("normal",)
     with tempfile.TemporaryDirectory(prefix="emerald3ds-") as tmp:
-        pak_path = Path(tmp) / "emerald3ds.pak"
-        info = build_pack(Path(args.rom), payload, pak_path, _progress, need_executables=True,
-                          language=getattr(args, "language", None), **extra_kw)
+        tmp_dir = Path(tmp)
+        pak_path = tmp_dir / "emerald3ds.pak"
+        emb_path = tmp_dir / "Emerald3DS.3dsx"
+        if embedded:
+            extra_kw["embedded_3dsx"] = emb_path
+        info = build_pack(Path(args.rom), payload, None if embedded else pak_path, _progress,
+                          need_executables=True, language=getattr(args, "language", None), **extra_kw)
         files = {exe.name: exe for exe in info["payload"].executables()}
-        files["emerald3ds.pak"] = pak_path
+        if embedded:
+            files["Emerald3DS.3dsx"] = emb_path
+        else:
+            files["emerald3ds.pak"] = pak_path
         dest = install(sd, files, lambda f: _progress(f, "Copying to the SD card"), warn=_warn)
     print("Installed to %s" % dest)
     return 0
@@ -147,6 +163,8 @@ def main(argv=None) -> int:
     b.add_argument("--language", help=LANGUAGE_HELP)
     b.add_argument("--gen5-sprites", choices=["off", "normal", "all"], default="off",
                    help="include Gen 5 animated battle sprites in the optional pack section")
+    b.add_argument("--embedded", action="store_true",
+                   help="embed game data directly into a standalone Emerald3DS.3dsx (personal use only)")
     b.add_argument("--keep-workdir", action="store_true", help=argparse.SUPPRESS)
     i = sub.add_parser("install", help="install straight onto an SD card")
     i.add_argument("--rom", required=True)
@@ -154,6 +172,8 @@ def main(argv=None) -> int:
     i.add_argument("--language", help=LANGUAGE_HELP)
     i.add_argument("--gen5-sprites", choices=["off", "normal", "all"], default="off",
                    help="include Gen 5 animated battle sprites in the optional pack section")
+    i.add_argument("--embedded", action="store_true",
+                   help="embed game data directly into a standalone Emerald3DS.3dsx (personal use only)")
     v = sub.add_parser("verify", help="check a data pack against this release")
     v.add_argument("--pak", required=True)
     sub.add_parser("detect", help="list SD cards that look like a 3DS card")

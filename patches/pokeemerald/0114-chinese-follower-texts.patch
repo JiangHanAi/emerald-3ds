@@ -1,0 +1,113 @@
+--- a/src/follower_mon.c
++++ b/src/follower_mon.c
+@@ -9,6 +9,9 @@
+ #include "3ds_extras.h" // optional settings (OPTIONS pages)
+ #include "3ds_log.h"
+ #include "3ds_platform.h"
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++#include "3ds_zh_text.h"
++#endif
+ #include "event_data.h"
+ #include "event_object_lock.h"
+ #include "event_object_movement.h"
+@@ -1530,7 +1533,9 @@
+ 
+ static const char *LanguageCode(void)
+ {
+-#if GAME_LANGUAGE == LANGUAGE_SPANISH
++#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    return "zh";
++#elif GAME_LANGUAGE == LANGUAGE_SPANISH
+     return "es";
+ #elif GAME_LANGUAGE == LANGUAGE_FRENCH
+     return "fr";
+@@ -1553,6 +1558,8 @@
+     sTextsTried = TRUE;
+     snprintf(path, sizeof(path), "followers/text/%s.bin", LanguageCode());
+     sTexts = CtrData_Load(path, &size);
++    if (sTexts == NULL && strcmp(LanguageCode(), "en") != 0)
++        sTexts = CtrData_Load("followers/text/en.bin", &size);
+     /* the last string ends the file: any offset inside it reads to an EOS */
+     if (sTexts != NULL && (size < 8 + 4 * TEXT_COUNT || memcmp(sTexts, "FMT1", 4) != 0
+                            || (sTexts[4] | (sTexts[5] << 8)) != TEXT_COUNT || sTexts[size - 1] != EOS))
+@@ -1629,6 +1636,72 @@
+     word[0] = CHAR_SPACE;
+     word[1] = EOS;
+     spaceWidth = GetStringWidth(FONT_NORMAL, word, 0);
++#if defined(PORT_BRIDGE) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    {
++        bool8 prevSpaceable = FALSE;
++        for (src = expanded; *src != EOS;)
++        {
++            u32 n = 0;
++            s32 width;
++            bool8 isZh = FALSE;
++            bool8 needSpace = FALSE;
++
++            if (*src == CHAR_PROMPT_CLEAR)
++            {
++                if (out != dest)
++                    *out++ = CHAR_PROMPT_CLEAR;
++                lineWidth = 0;
++                lines = 0;
++                prevSpaceable = FALSE;
++                src++;
++                continue;
++            }
++            if (*src == CHAR_SPACE)
++            {
++                prevSpaceable = (lineWidth > 0);
++                src++;
++                continue;
++            }
++            if (src[1] != EOS && CtrZh_IsPair(src[0], src[1]))
++            {
++                word[0] = src[0];
++                word[1] = src[1];
++                n = 2;
++                isZh = TRUE;
++            }
++            else
++            {
++                while (src[n] != EOS && src[n] != CHAR_SPACE && src[n] != CHAR_PROMPT_CLEAR
++                       && !(src[n + 1] != EOS && CtrZh_IsPair(src[n], src[n + 1])) && n < sizeof(word) - 1)
++                {
++                    word[n] = src[n];
++                    n++;
++                }
++            }
++            word[n] = EOS;
++            width = GetStringWidth(FONT_NORMAL, word, 0);
++            needSpace = (lineWidth > 0 && prevSpaceable && !isZh);
++            if (out + n + 2 >= dest + TEXT_MAX)
++                break;
++            if (lineWidth > 0 && lineWidth + (needSpace ? spaceWidth : 0) + width > TEXT_WIDTH)
++            {
++                *out++ = (lines % 2 == 0) ? CHAR_NEWLINE : CHAR_PROMPT_SCROLL;
++                lines++;
++                lineWidth = 0;
++            }
++            else if (needSpace)
++            {
++                *out++ = CHAR_SPACE;
++                lineWidth += spaceWidth;
++            }
++            memcpy(out, word, n);
++            out += n;
++            lineWidth += width;
++            prevSpaceable = !isZh;
++            src += n;
++        }
++    }
++#else
+     for (src = expanded; *src != EOS;)
+     {
+         u32 n = 0;
+@@ -1673,6 +1746,7 @@
+         lineWidth += width;
+         src += n;
+     }
++#endif
+     *out = EOS;
+ }
+ 

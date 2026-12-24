@@ -152,6 +152,16 @@ def build_localized_variant(args, tag: str, out: Path, locale: dict) -> None:
     for name in ("Emerald3DS.3dsx", "Emerald3DS.smdh"):
         shutil.copy2(port / "dist" / name, out / name)
     shutil.copy2(recipe, out / "emerald3ds.recipe")
+    if locale["code"] == "zh":
+        zh_txt = ROOT / "tools" / "locales" / "zh_cn_followers.txt"
+        zh_map = ROOT / "3ds_port" / "assets" / "fonts" / "charmap_zh.txt"
+        if zh_txt.is_file() and zh_map.is_file():
+            sys.path.insert(0, str(ROOT / "builder"))
+            from emerald3ds_builder import followers as _followers
+            lines = zh_txt.read_text(encoding="utf-8").splitlines()
+            (out / "followers_zh.bin").write_bytes(
+                _followers.convert_zh_texts(lines, zh_map.read_text(encoding="utf-8"))
+            )
 
 
 VOXEL_GENERATE: list[str] = []      # --voxel-generate: files left to the builders' generators

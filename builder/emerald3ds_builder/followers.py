@@ -98,7 +98,7 @@ def pack_paths(sources: dict | None = None) -> list[str]:
     """Every path the section can hold."""
     sources = sources or load_sources()
     return (["%smon/%s.bin" % (PREFIX, f["key"]) for f in sprite_files(sources)]
-            + ["%stext/%s.bin" % (PREFIX, lang) for lang in LANGUAGES] + [PREFIX + "sources.txt"])
+            + ["%stext/%s.bin" % (PREFIX, lang) for lang in (*LANGUAGES, "zh")] + [PREFIX + "sources.txt"])
 
 
 def urls(sources: dict, entry: dict, hosts=HOSTS) -> list[str]:
@@ -246,6 +246,47 @@ def convert_texts(corpus: str) -> bytes:
     if len(messages) != TEXT_COUNT:
         raise FollowersError("bank %d has %d messages, not %d" % (TEXT_BANK, len(messages), TEXT_COUNT))
     blobs = [encode_message(m) for m in messages]
+    offsets, at = [], 8 + 4 * len(blobs)
+    for b in blobs:
+        offsets.append(at)
+        at += len(b)
+    return (TEXT_MAGIC + struct.pack("<HH", len(blobs), 0) + struct.pack("<%dI" % len(blobs), *offsets)
+            + b"".join(blobs))
+
+
+def convert_zh_texts(lines: list[str], charmap_zh: str) -> bytes:
+    """Encode 759 Simplified Chinese follower messages into an FMT1 binary."""
+    if len(lines) != TEXT_COUNT:
+        raise FollowersError("zh follower texts have %d messages, not %d" % (len(lines), TEXT_COUNT))
+    zh_codes: dict[str, bytes] = {}
+    for line in charmap_zh.splitlines():
+        m = re.match(r"^'(.+)'\s*=\s*([0-9A-Fa-f]{2}\s+[0-9A-Fa-f]{2})\b", line.split("@")[0].strip())
+        if m:
+            zh_codes[m.group(1)] = bytes(int(tok, 16) for tok in m.group(2).split())
+    zh_punct = {"…": 0xB0, "。": 0xAD, "！": 0xAB, "？": 0xAC}
+    blobs = []
+    for msg in lines:
+        out = bytearray()
+        for var, esc, ch in _TOKEN.findall(msg):
+            if var:
+                if var not in _VARS:
+                    raise FollowersError("unknown text variable %s" % var)
+                out += _VARS[var]
+            elif esc:
+                out.append(0xFB if esc == "c" else 0x00)
+            elif ch in zh_codes:
+                out += zh_codes[ch]
+            elif ch in zh_punct:
+                out.append(zh_punct[ch])
+            elif "0" <= ch <= "9":
+                out.append(0xA1 + ord(ch) - ord("0"))
+            elif "A" <= ch <= "Z":
+                out.append(0xBB + ord(ch) - ord("A"))
+            elif "a" <= ch <= "z":
+                out.append(0xD5 + ord(ch) - ord("a"))
+            else:
+                out.append(_CHARS.get(ch, 0xAC))
+        blobs.append(bytes(out) + b"\xFF")
     offsets, at = [], 8 + 4 * len(blobs)
     for b in blobs:
         offsets.append(at)

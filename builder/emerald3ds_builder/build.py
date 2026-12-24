@@ -10,7 +10,7 @@ import zlib
 from dataclasses import dataclass
 from pathlib import Path
 
-from . import followers, gen5, pak, precompiled
+from . import followers, gen5, pak, precompiled, romfs
 from .errors import BuilderError
 from .recipe import Recipe, RecipeError, build_entry, recipe_rom_sha1
 from .rom import Rom, load_rom, reject_unsupported_rom
@@ -232,13 +232,14 @@ def build_generated(recipe: Recipe, rom: bytes, progress=None, timings: list | N
     return out
 
 
-def build_pack(rom_path: Path, payload: Payload, out_pak: Path, progress=None,
+def build_pack(rom_path: Path, payload: Payload, out_pak: Path | None, progress=None,
                keep_workdir: bool = False, runner: str = "subprocess", rom: Rom | None = None,
                follower_fetcher: "followers.Fetcher | None | bool" = True,
                need_executables: bool = False, precompiled_ok: bool = True,
                language: str | None = None,
                gen5_fetcher: "followers.Fetcher | None | bool" = False,
-               gen5_variants=gen5.VARIANTS) -> dict:
+               gen5_variants=gen5.VARIANTS,
+               embedded_3dsx: Path | None = None) -> dict:
     """Generate emerald3ds.pak from the ROM. Returns a summary.
 
     `runner` picks how the voxel generators run (see voxel.py); `rom` lets a
@@ -349,6 +350,9 @@ def build_pack(rom_path: Path, payload: Payload, out_pak: Path, progress=None,
             follower_fetcher, report.span(0.9, 0.91, "Fetching the follower sprites"),
             languages=[followers.ROM_LANGUAGES.get(rom.code[3:4], "en")])
         optional.update(f_files)
+        zh_texts = payload.root / "followers_zh.bin"
+        if zh_texts.is_file():
+            optional["followers/text/zh.bin"] = zh_texts.read_bytes()
         timings.append(("followers", time.perf_counter() - start))
     gen5_info = None
     if gen5_fetcher is True:
@@ -361,15 +365,23 @@ def build_pack(rom_path: Path, payload: Payload, out_pak: Path, progress=None,
             variants=gen5_variants)
         optional.update(g_files)
         timings.append(("gen5", time.perf_counter() - start))
-    report(0.92, "Writing the data pack")
-    start = time.perf_counter()
-    info = pak.write_pak(out_pak, sorted({**files, **optional}.items()), abi, bytes.fromhex(rom.sha1))
-    timings.append(("write_pack", time.perf_counter() - start))
-    report(0.96, "Verifying the data pack")
-    start = time.perf_counter()
-    with pak.PakReader(out_pak) as reader:
-        reader.verify()
-    timings.append(("verify_pack", time.perf_counter() - start))
+    if embedded_3dsx is not None:
+        report(0.92, "Embedding game data into Emerald3DS.3dsx")
+        start = time.perf_counter()
+        merged_count = romfs.embed_files_in_3dsx(payload.root / "Emerald3DS.3dsx", {**files, **optional},
+                                                 embedded_3dsx)
+        info = {"entries": merged_count, "bytes": embedded_3dsx.stat().st_size}
+        timings.append(("embed_3dsx", time.perf_counter() - start))
+    else:
+        report(0.92, "Writing the data pack")
+        start = time.perf_counter()
+        info = pak.write_pak(out_pak, sorted({**files, **optional}.items()), abi, bytes.fromhex(rom.sha1))
+        timings.append(("write_pack", time.perf_counter() - start))
+        report(0.96, "Verifying the data pack")
+        start = time.perf_counter()
+        with pak.PakReader(out_pak) as reader:
+            reader.verify()
+        timings.append(("verify_pack", time.perf_counter() - start))
     report(1.0, "Done")
     return {"entries": info["entries"], "bytes": info["bytes"], "abi": abi, "release": recipe.release,
             "rom": rom.code, "timings": [(name, round(sec, 4)) for name, sec in timings],
