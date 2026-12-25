@@ -159,6 +159,7 @@ jobs:
       - name: Bundle Windows Builder EXE, zip release, audit, and checksum
         env:
           VERSION: ${{ inputs.version }}
+        shell: bash
         run: |
           python - <<'PY'
           import os, subprocess, sys
