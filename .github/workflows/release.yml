@@ -153,7 +153,7 @@ jobs:
           fi
           openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ROM_BUNDLE_PASSWORD \
             -in "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc" -out "$RUNNER_TEMP/rom_bundle/bundle.tar.gz"
-          tar -xzf "$RUNNER_TEMP/rom_bundle/bundle.tar.gz" -C "$RUNNER_TEMP/rom_bundle" baserom.gba
+          (cd "$RUNNER_TEMP/rom_bundle" && tar -xzf bundle.tar.gz baserom.gba)
           rm -f "$RUNNER_TEMP/rom_bundle/bundle.tar.gz.enc" "$RUNNER_TEMP/rom_bundle/bundle.tar.gz"
 
       - name: Bundle Windows Builder EXE, zip release, audit, and checksum
