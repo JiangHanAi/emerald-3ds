@@ -1,0 +1,5 @@
+[LilycoveCity_House4_Text_MysteriesAtBottomOfSea] a253649475
+这颗星球最大的谜团\n就在海底。\p有人这么说过，不过我也不清楚……$
+
+[LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis] 9db6ba8516
+绿岭市和琉璃市之间有一条\n很深的海沟。\p不管怎么说，是有人这样告诉我的。$

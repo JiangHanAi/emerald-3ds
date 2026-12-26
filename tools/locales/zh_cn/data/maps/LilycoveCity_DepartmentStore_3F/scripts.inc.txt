@@ -1,0 +1,8 @@
+[LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon] 75ec6e71ba
+要快速强化宝可梦，\n道具最好。\p攻击增强剂提升攻击，\n特攻增强剂提升特攻。$
+
+[LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance] 1f8381b694
+我想让我的宝可梦更有耐力。\p我正在犹豫是用防御增强剂提升\n防御，还是用特防增强剂提升特防。$
+
+[LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon] 5540082cf4
+我给宝可梦用了速度增强剂，\n它的速度提升了。$

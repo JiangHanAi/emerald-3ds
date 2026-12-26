@@ -1,0 +1,29 @@
+[MeteorFalls_1F_1R_Text_WithThisMeteorite] 4b83844b42
+嘿嘿嘿！\p有了这块陨石，烟囱山里的\n那个东西就会……$
+
+[MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma] 88a9203f07
+嗯？\p我不知道你是谁，但你要是\n妨碍熔岩队，就别想\l得到任何留情！$
+
+[MeteorFalls_1F_1R_Text_HoldItRightThereMagma] da1be21fb7
+站住，熔岩队！\p你以为能随便摆布世界，\n那可就大错特错了！$
+
+[MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua] b29c3ff7ad
+嘿嘿嘿！\n连水舰队也来了！\p不过对付你们太麻烦了……\p嘿，没关系！\p我们拿到陨石了，\n这就去烟囱山！\p嘿嘿嘿！再见啦，你们这些\n水舰队的笨蛋！$
+
+[MeteorFalls_1F_1R_Text_ArchieSeenYouBefore] 281ead993e
+水梧桐：我是不是见过你？\n在凯那市的博物馆？\p啊，原来你叫{PLAYER}。\p当时我还以为你是\n熔岩队的走狗。\p哼……\n你是个奇怪的小孩。\p熔岩队是一群危险的\n狂热分子。\p他们打着扩大陆地的旗号\n搞破坏。\p他们是我们这些热爱大海的\n水舰队的对头！$
+
+[MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma] 4cfc5a3f15
+老大，我们该去追熔岩队……$
+
+[MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo] 361396cf82
+水梧桐：对，对，必须去！\n我们得快点。\p谁也不知道熔岩队\n在烟囱山会做出什么！$
+
+[MeteorFalls_1F_1R_Text_ArchieFarewell] 1396759050
+水梧桐：{PLAYER}，你也该\n留意熔岩队的动向。\p再会！$
+
+[MeteorFalls_1F_1R_Text_MeetProfCozmo] a65800e284
+我……我是索蓝斯……\n我是位博士……\p熔岩队让我带他们去\n流星瀑布……\p可他们骗了我。\n还把我的陨石抢走了……\p接着又冒出一伙很像的人，\n是水舰队。\p之后……\n我完全搞不明白了。\p可那个熔岩队……\p他们拿那块陨石到烟囱山\n想干什么？$
+
+[MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney] 08c5f1f7dd
+索蓝斯博士：可那个熔岩队……\p他们拿那块陨石到烟囱山\n想干什么？$

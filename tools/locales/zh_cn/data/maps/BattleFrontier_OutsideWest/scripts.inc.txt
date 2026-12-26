@@ -1,0 +1,110 @@
+[BattleFrontier_OutsideWest_Text_BattleDomeSign] 5e43198536
+这里是对战巨蛋！\n通往无敌超级明星之路！$
+
+[BattleFrontier_OutsideWest_Text_BattleFactorySign] feea8b6938
+这里是对战工厂！\n去寻找最强硬的宝可梦吧！$
+
+[BattleFrontier_OutsideWest_Text_BattlePikeSign] 3b03472754
+这里是对战管道！\n从三条路中选一条！$
+
+[BattleFrontier_OutsideWest_Text_ThisIsBattleTower] d0190cd18e
+这里是对战塔。\p训练家带着他们培养得最好的\n宝可梦来参加淘汰赛。$
+
+[BattleFrontier_OutsideWest_Text_MayISeeYourTicket] c88f6aefb6
+你好，你是来坐渡船的吗？\n能让我看看你的船票吗？$
+
+[BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard] 90de1176e6
+{PLAYER}没有船票……\p非常抱歉。\p要乘坐渡船，\n你必须持有船票。$
+
+[BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo] 463fa0f54d
+{PLAYER}出示了船票。\p太好了！这就够了！\p那么，你想去哪里？$
+
+[BattleFrontier_OutsideWest_Text_SlateportItIs] ea33741c4f
+那就去凯那市吧！$
+
+[BattleFrontier_OutsideWest_Text_LilycoveItIs] 3470f80517
+那就去水静市吧！$
+
+[BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime] a605570b92
+请下次再乘我们的船！$
+
+[BattleFrontier_OutsideWest_Text_PleaseBoardFerry] 5b33ea42e0
+请登上渡船，\n等待出发。$
+
+[BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo] 4198824131
+那么，你想去哪里？$
+
+[BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends] 44afad6765
+我在我所有朋友里是最强的。\n可在这里……\l我真是一点用都没有！$
+
+[BattleFrontier_OutsideWest_Text_CantFindBattleTower] 7126e82d85
+我想去对战塔，\n可虽然我有对战开拓区的地图，\l却找不到它。\p这地方实在太大了！$
+
+[BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere] 33c20099b4
+我到了这里就想马上\n接受挑战。\p可路上我晕船了……\n呕……$
+
+[BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere] 96804c4446
+并不是随便什么人都能\n来这里的，你知道吗？\p只有被认可为强硬的训练家\n才会被带到这里。\p所以很多训练家甚至\n不知道对战开拓区的存在。$
+
+[BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons] 7968ac7222
+嘿，兄弟……\p你确定我们就算没有宝可梦\n也能接受挑战吗？$
+
+[BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons] 983d9bd1a0
+呃……\n我相信没问题的。\p我想……\p可你还记得那个可怕的大个子吗？\n他说：“我会借你宝可梦的！”$
+
+[BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons] 9a88929251
+那是对战工厂。\n你可以在那里租到强力的宝可梦。\p不过我不禁好奇。\n那些租借的宝可梦是谁培养的？$
+
+[BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper] 09c3cdab61
+因为饭匙蛇，我很怕\n进对战管道……\p可、可我大老远来到这里，\n所以我要征服一切！\l……发抖……$
+
+[BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors] 8e00139050
+我们来玩石头剪刀布吧！\n一、二、三！\p………………$
+
+[BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge] 18b97bc305
+耶！我赢了！\n我要去挑战对战管道！$
+
+[BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge] 3b7994ca49
+哦，不……\n我输了。\p看来我今天运气不好。\n我把对战管道的挑战\l推迟到明天。$
+
+[BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling] b01004c282
+我相信我是这里唯一一个\n不知为何会选择钓鱼\l而不是对战的人。\p嗯？这里什么都钓不到？\n真让人失望……$
+
+[BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol] 80017ccad0
+今天不管怎样，我都要一直\n对战下去，直到拿到象征。$
+
+[BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome] d6d2e797c1
+哦？你要去挑战\n对战巨蛋？\p祝你运气最好。\n让我们都一路获胜，\l在挑战中再见吧。$
+
+[BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa] acf766b9ff
+爷爷，这边！\n对战巨蛋在这里！\l加油，爷爷！$
+
+[BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe] 887ead0447
+啊，这里就是对战巨蛋？\n我可不会输给绅士们！\p可入口在哪里？$
+
+[BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo] 620ba433ec
+不久以前，这里还什么都\n没有。\p可现在，看看这地方！太惊人了！\n我要带我母亲来看看。$
+
+[BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier] 920f68f168
+我终于到达对战\n开拓区了！\p凭我的长相和本事，\n一定会引人注目！$
+
+[BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople] e2def3e6c9
+咔嚓，咔嚓……\p看来这个广场上挤满了\n厉害的人。\p咔嚓，咔嚓……$
+
+[BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike] 607f14ac38
+咔嚓，咔嚓……\p前一阵子，我在对战管道\n遇见一个大姐姐。\p她那双眼睛凶得\n让人害怕。\p咔嚓，咔嚓……\p她火冒三丈：“你能不能别吃了！”\n然后她把我揍了一顿。\p那经历确实让人\n吓得起鸡皮疙瘩。\p咔嚓，咔嚓……$
+
+[BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet] c09167ccb4
+嗯？你在说什么？\n那算什么！\p上次我为他加油的时候，\n我们目光相接，火花四射！$
+
+[BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering] e4d2210b97
+什么——？！\n噗！\p那只是因为我正好\n坐在你旁边！\p巨蛋之星会看向我们这边，\n只是因为我的加油声最响！$
+
+[BattleFrontier_OutsideWest_Text_DomeAceIsMine] 051e75c384
+哦，别说了！\n把声音放低点！\p你们这种随大流的粉丝\n还是去给道馆馆主加油吧！\p巨蛋之星是我的！\n是我唯一的偶像！$
+
+[BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers] 2c52d2cb53
+在那边吵吵闹闹的那些人……\p很难相信，但他们曾经\n也是训练家，而且很优秀。\p他们过去强得惊人，\n而且很有名。\p可他们在一场锦标赛上\n被某位训练家彻底击溃。\p他们被打得太惨，\n反而迷上了那位训练家。\p现在他们只是那位训练家的粉丝。\n他们每天都会去对战巨蛋\l为偶像加油。$
+
+[BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier] d2a355f79f
+我听说有人在\n对战开拓区的某处看到过\l一只尾巴特别长的宝可梦。\p它一定很可爱。我敢肯定……\p哦，挑战可以等。我觉得\n非找到那可爱的小家伙不可！$

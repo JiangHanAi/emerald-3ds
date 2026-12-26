@@ -86,6 +86,7 @@ static const OptRowDef sRowsEffects[] = {
     EXTRA_ROW("battle_slow_faint"),
 #endif
     EXTRA_ROW("fly_enhanced"),
+    EXTRA_ROW("battle_gen5"),
 };
 #ifdef CTR_STEREO_BATTLE
 /* The battle's Pokémon in depth planes (3ds_stereo_battle.c), experimental:

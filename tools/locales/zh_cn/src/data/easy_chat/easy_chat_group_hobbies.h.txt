@@ -1,0 +1,161 @@
+[gEasyChatWord_Idol] 009285ed4f width=72
+偶像
+
+[gEasyChatWord_Anime] 80b75c1aab width=72
+动画
+
+[gEasyChatWord_Song] b29ff6abcf width=72
+歌曲
+
+[gEasyChatWord_Movie] 83d1753db5 width=72
+电影
+
+[gEasyChatWord_Sweets] d62b88673e width=72
+甜点
+
+[gEasyChatWord_Chat] 26bc51b8c2 width=72
+聊天
+
+[gEasyChatWord_ChildsPlay] 73269e8c39 width=72
+小孩子玩
+
+[gEasyChatWord_Toys] e3dd5e4c84 width=72
+玩具
+
+[gEasyChatWord_Music] bf3af1f80f width=72
+音乐
+
+[gEasyChatWord_Cards] 2cb47ee37c width=72
+卡片
+
+[gEasyChatWord_Shopping] 3bf6960da0 width=72
+购物
+
+[gEasyChatWord_Camera] 7d20393155 width=72
+相机
+
+[gEasyChatWord_Viewing] 0aa82bd790 width=72
+观赏
+
+[gEasyChatWord_Spectator] 589d489cd6 width=72
+观众
+
+[gEasyChatWord_Gourmet] d98a025796 width=72
+美食
+
+[gEasyChatWord_Game] 5787309be0 width=72
+游戏
+
+[gEasyChatWord_Rpg] be38e4ffb7 width=72
+角色扮演
+
+[gEasyChatWord_Collection] 30109b0a1d width=72
+收藏
+
+[gEasyChatWord_Complete] 2c85a73cd1 width=72
+齐集
+
+[gEasyChatWord_Magazine] bc3948d57f width=72
+杂志
+
+[gEasyChatWord_Walk] abe59e364f width=72
+步行
+
+[gEasyChatWord_Bike] a3a29b90d8 width=72
+自行车
+
+[gEasyChatWord_Hobby] a28961bbf7 width=72
+爱好
+
+[gEasyChatWord_Sports] 3beef3c74f width=72
+运动
+
+[gEasyChatWord_Software] fea459b94c width=72
+软件
+
+[gEasyChatWord_Songs] 0307dd09fb width=72
+歌曲
+
+[gEasyChatWord_Diet] a3d0ddc1db width=72
+节食
+
+[gEasyChatWord_Treasure] a77ab52e6f width=72
+寻宝
+
+[gEasyChatWord_Travel] dd99db139f width=72
+旅行
+
+[gEasyChatWord_Dance] 15838af745 width=72
+跳舞
+
+[gEasyChatWord_Channel] f1947067fc width=72
+频道
+
+[gEasyChatWord_Making] 3a6e6d9795 width=72
+制作
+
+[gEasyChatWord_Fishing] 51989c2081 width=72
+钓鱼
+
+[gEasyChatWord_Date] 8c76abdec4 width=72
+约会
+
+[gEasyChatWord_Design] 8d2fccfa70 width=72
+设计
+
+[gEasyChatWord_Locomotive] 9100af3bb5 width=72
+火车
+
+[gEasyChatWord_PlushDoll] 10150939a1 width=72
+毛绒玩偶
+
+[gEasyChatWord_Pc] 36f780fdbd width=72
+电脑
+
+[gEasyChatWord_Flowers] a95303dff4 width=72
+鲜花
+
+[gEasyChatWord_Hero] 55d54c6783 width=72
+英雄
+
+[gEasyChatWord_Nap] fca8c44fb6 width=72
+午睡
+
+[gEasyChatWord_Heroine] 1727d7eafb width=72
+女英雄
+
+[gEasyChatWord_Fashion] 210e079c15 width=72
+时尚
+
+[gEasyChatWord_Adventure] 6d39913fd3 width=72
+冒险
+
+[gEasyChatWord_Board] 3e91add48a width=72
+桌游
+
+[gEasyChatWord_Ball] 9f27bdbf8c width=72
+球
+
+[gEasyChatWord_Book] b47d3753e8 width=72
+书
+
+[gEasyChatWord_Festival] 1873a9a959 width=72
+庆典
+
+[gEasyChatWord_Comics] 417845e765 width=72
+漫画
+
+[gEasyChatWord_Holiday] c25a2e049c width=72
+假日
+
+[gEasyChatWord_Plans] ef82938a8b width=72
+计划
+
+[gEasyChatWord_Trendy] bb2d30788e width=72
+流行
+
+[gEasyChatWord_Vacation] 2e12d10e1e width=72
+休假
+
+[gEasyChatWord_Look] de42400c95 width=72
+打扮

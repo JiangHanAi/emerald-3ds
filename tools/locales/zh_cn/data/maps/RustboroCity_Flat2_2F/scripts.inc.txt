@@ -1,0 +1,8 @@
+[RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays] 93d42fef83
+很久以前，得文只是\n一家很小的公司。$
+
+[RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt] 412a0a7355
+我爸爸在公司上班。\p这个是我爸爸做的！\n可我用不了，就给你吧。$
+
+[RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo] e02c45799f
+我爸爸在公司上班。\p等我长大了，我也要\n进得文工作。$

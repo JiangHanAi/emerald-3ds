@@ -1,0 +1,17 @@
+[Route114_Text_AllMyMonDoesIsRoarTakeThis] 4982efe490
+我的宝可梦只会吼叫……\n没人敢靠近我……\p唉……如果你愿意，请把这个\n招式学习器拿走……$
+
+[Route114_Text_ExplainRoar] 79a37a81e7
+招式学习器05里教学的是吼叫。\n吼叫会把宝可梦吓跑。$
+
+[Route114_Text_Poochyena] 25be4b1c3f
+汪！汪汪！$
+
+[Route114_Text_MeteorFallsSign] 9ca57553ce
+流星瀑布\n从这里通往卡那兹市$
+
+[Route114_Text_FossilManiacsHouseSign] ddab699986
+化石狂的家\n“化石欢迎捐赠！”$
+
+[Route114_Text_LanettesHouse] 797db9c6ff
+兰奈特的家$

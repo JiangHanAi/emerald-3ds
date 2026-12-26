@@ -1,0 +1,122 @@
+[BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere] b3e5ffbf0b
+……你有什么事？\p没看到我们正忙着吗？\n你的事不能等等？$
+
+[BattleFrontier_Lounge3_Text_YouLookToughExplainGambling] 415049a429
+……嗯？\n你看起来像个强硬的训练家。\p嘿嘿……\n听着，我有个提议。\p我们这儿有个小圈子，\n会拿对战开拓区里的事\l来玩个小游戏。\p规则很简单。\p首先，我们各自选一个\n对战开拓区里的设施。\p然后，我们各自挑一位\n不同的、正在挑战那个\l设施的训练家，用对战点数\l下注。\p押中成绩最好那位训练家的人，\n赢走池子里的全部对战点数。\p听起来很简单吧？\n总之……$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle] e324a7dd2f
+我正在找的是即将挑战\n对战塔\l单打对战房间的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble] 05fd70013a
+我正在找的是即将挑战\n对战塔\l双打对战房间的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti] afa8733349
+我正在找的是即将挑战\n对战塔\l多人对战房间的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle] 18181591b3
+我正在找的是即将参加\n对战巨蛋\l单打对战锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble] 8989f99f24
+我正在找的是即将参加\n对战巨蛋\l双打对战锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle] 81fbf761ec
+我正在找的是即将参加\n对战工厂\l对战交换单打锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble] f138c61414
+我正在找的是即将参加\n对战工厂\l对战交换双打锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle] b8ad144260
+我正在找的是即将挑战\n对战宫殿\l单打对战大厅的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble] 904201a136
+我正在找的是即将挑战\n对战宫殿\l双打对战大厅的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattleArena] 6a7d42f960
+我正在找的是即将参加\n对战竞技场\l定点击倒锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattlePike] bdb57d3b24
+我正在找的是即将参加\n对战管道的对战选择的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_ChallengeBattlePyramid] 140b4e08cf
+我正在找的是即将参加\n对战金字塔\l冒险任务的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+
+[BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe] db554b6094
+我会确保你也有好处。\n所以怎么样？\l替我参加那个活动吧？$
+
+[BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints] d5161c35f8
+好，太完美了。\n那么，呃……能借我一些\l你的对战点数吗？\p相信我，事后我会好好\n感谢你的。$
+
+[BattleFrontier_Lounge3_Text_HowMuchCanYouSpot] a97131f002
+好，好！\n那你能借我多少？$
+
+[BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints] cfe0b7a691
+哦，不，不，不！\n你的对战点数不够！\p我希望你别再胡闹，\n浪费大家的时间了！$
+
+[BattleFrontier_Lounge3_Text_ThanksOffYouGo] a493b31e2b
+嘿嘿！多谢了！\n那么，你去吧！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleTowerSingle] 8c75ae90c0
+马上到对战塔的\n单打对战房间去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleTowerDouble] 63c03d3bf2
+马上到对战塔的\n双打对战房间去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleTowerMulti] fd90855e58
+马上到对战塔的\n多人对战房间去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleDomeSingle] 8f52336e0a
+马上到对战巨蛋的\n单打对战锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleDomeDouble] 5e3fe1369b
+马上到对战巨蛋的\n双打对战锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleFactorySingle] d0225bcd81
+马上到对战工厂的\n对战交换单打锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble] 4e8c090230
+马上到对战工厂的\n对战交换双打锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle] e43c3b9dc0
+马上到对战宫殿的\n单打对战大厅去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble] 6a656e7f4b
+马上到对战宫殿的\n双打对战大厅去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattleArena] 7128a01040
+马上到对战竞技场的\n定点击倒锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattlePike] 10869b19b6
+马上到对战管道的\n对战选择去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_GetToBattlePyramid] 963ee58b41
+马上到对战金字塔的\n冒险任务去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+
+[BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints] 9b66df5f36
+哦，是你啊……\n努力过了……\p可惜我不太好意思告诉你，\n你的对战点数没法还你……\p就让它督促我们\n下次更努力吧！$
+
+[BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints] c984882b16
+哦，太好了！\n你好啊，冠军！\p我就知道你能行！\n我就知道你会赢！\l我们俩都是大赢家！\p我把你的对战点数还给你，\n当然，还加上我的一点心意！$
+
+[BattleFrontier_Lounge3_Text_ObtainedBattlePoints] c2bbcdc909
+{PLAYER}获得了\n{STR_VAR_1}点对战点数。$
+
+[BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge] 6846489d3b
+如果你还想再来挑战，\n请一定想到我！$
+
+[BattleFrontier_Lounge3_Text_NotInterested] fd04e5518f
+不感兴趣？！你不该\n这么害怕冒险！$
+
+[BattleFrontier_Lounge3_Text_Oh] 7d6e6f3637
+哦……$
+
+[BattleFrontier_Lounge3_Text_BackedWrongTrainer] 6126613dc0
+我又押错了训练家！\p也许我该像大家一样\n正常地去对战……$
+
+[BattleFrontier_Lounge3_Text_TrainerGoodButRattled] 70323c3821
+那位训练家……\p他很厉害，但太容易慌乱，\n在对战巨蛋撑不下去……$
+
+[BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne] d14a2ccf08
+嘻嘻！\n我一眼就能看出谁是赢家！$
+
+[BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges] 3baf911c14
+那些训练家……\n他们在干什么？\l他们该去接受挑战才对。$

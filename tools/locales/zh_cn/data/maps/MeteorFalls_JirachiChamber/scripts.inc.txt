@@ -1,0 +1,5 @@
+[MeteorFalls_JirachiChamber_Text_WhiteRock] bd7085415a
+这是一块白色的岩石……\p内部似乎搏动着微弱的温暖，\n宛如心跳一般……$
+
+[MeteorFalls_JirachiChamber_Text_ItsAWhiteRock] 23acb82f0d
+是一块白色的石头。$

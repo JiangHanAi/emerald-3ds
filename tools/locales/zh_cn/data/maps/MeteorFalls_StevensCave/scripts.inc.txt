@@ -1,0 +1,11 @@
+[MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst] 4fe1efd46e
+大吾：哦，哇，{PLAYER}{KUN}。\n你居然知道在哪里能找到我，我很惊讶。\p你，呃……是不是把我\n当成一个石头狂？\p不，那不对。\p我们在琉璃市宇宙中心\n并肩作战过。\p你应该很清楚\n我有多强。\p好，{PLAYER}{KUN}，如果你要发起\n严肃的挑战，就做好最坏的准备！$
+
+[MeteorFalls_StevensCave_Text_StevenDefeat] 2a324c2e7d
+你……\n我没想到你会变得这么强……$
+
+[MeteorFalls_StevensCave_Text_MyPredictionCameTrue] a94ca14839
+大吾：说起来，自从我们在武斗镇的\n石之洞窟第一次相遇，\l我就有这种感觉。\p我觉得你总有一天\n会成为冠军。\p我的预言通常会成真。\p至于你今后会走向哪里？\p……………………\n……………………\p呵呵呵，连我也说不出来。$
+
+[MeteorFalls_StevensCave_Text_CosmicHint] 7f4969ec6d
+大吾：哦，你也注意到了吗？\n也许你也听到了那股声音。\p宇宙中心从这瀑布深处\n观测到了微弱的信号。\p我分析过它，这绝非寻常地质。\n它像{STR_VAR_1}那招一样律动，\l那股力量仿佛来自宇宙深处。\p在宝贝龙栖息的深处石壁上\n刻着印记……\l太阳，还有月亮。\p白天太阳岩在此穿行，\n夜晚则是月石。\p至于一块石头会许下什么愿，\n连我也猜不透啊。$

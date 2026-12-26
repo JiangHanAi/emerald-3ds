@@ -1,0 +1,464 @@
+[ABILITY_STENCH] b4780b244e
+恶臭
+
+[ABILITY_DRIZZLE] 361a3e6619
+降雨
+
+[ABILITY_SPEED_BOOST] 6d21ad5e06
+加速
+
+[ABILITY_BATTLE_ARMOR] 02381d34c3
+战斗盔甲
+
+[ABILITY_STURDY] 55bbbb9b5a
+结实
+
+[ABILITY_DAMP] 007da5ba32
+湿气
+
+[ABILITY_LIMBER] f8745286d3
+柔软
+
+[ABILITY_SAND_VEIL] b21862ac95
+沙隐
+
+[ABILITY_STATIC] bfead412ae
+静电
+
+[ABILITY_VOLT_ABSORB] 38c281f835
+蓄电
+
+[ABILITY_WATER_ABSORB] 1c2f9cb2eb
+储水
+
+[ABILITY_OBLIVIOUS] 2bc702a341
+迟钝
+
+[ABILITY_CLOUD_NINE] ad2a345c77
+无关天气
+
+[ABILITY_COMPOUND_EYES] 6654e13087
+复眼
+
+[ABILITY_INSOMNIA] b5814858c8
+不眠
+
+[ABILITY_COLOR_CHANGE] 06c31dba97
+变色
+
+[ABILITY_IMMUNITY] d1343bfd33
+免疫
+
+[ABILITY_FLASH_FIRE] ddb458531e
+引火
+
+[ABILITY_SHIELD_DUST] 7def04513b
+鳞粉
+
+[ABILITY_OWN_TEMPO] 23a27fb563
+我行我素
+
+[ABILITY_SUCTION_CUPS] 3079f8aedd
+吸盘
+
+[ABILITY_INTIMIDATE] 4327310e2b
+威吓
+
+[ABILITY_SHADOW_TAG] d8e4581b30
+踩影
+
+[ABILITY_ROUGH_SKIN] dd466e319a
+粗糙皮肤
+
+[ABILITY_WONDER_GUARD] 40135006f6
+神奇守护
+
+[ABILITY_LEVITATE] eb245603ec
+飘浮
+
+[ABILITY_EFFECT_SPORE] 3da5ef96fd
+孢子
+
+[ABILITY_SYNCHRONIZE] 76dd117a27
+同步
+
+[ABILITY_CLEAR_BODY] b9612dcfdc
+恒净之躯
+
+[ABILITY_NATURAL_CURE] 3f4d215937
+自然回复
+
+[ABILITY_LIGHTNING_ROD] 1344642e8f
+避雷针
+
+[ABILITY_SERENE_GRACE] 28abec83a3
+天恩
+
+[ABILITY_SWIFT_SWIM] bbd2aa2c5d
+悠游自如
+
+[ABILITY_CHLOROPHYLL] 36346d53c6
+叶绿素
+
+[ABILITY_ILLUMINATE] c50a91ac09
+发光
+
+[ABILITY_TRACE] ddf8a55c68
+复制
+
+[ABILITY_HUGE_POWER] 34f346b852
+大力士
+
+[ABILITY_POISON_POINT] ad14c311a3
+毒刺
+
+[ABILITY_INNER_FOCUS] 642a5f3ce9
+精神力
+
+[ABILITY_MAGMA_ARMOR] 7703485ca4
+熔岩铠甲
+
+[ABILITY_WATER_VEIL] 7f1a151db7
+水幕
+
+[ABILITY_MAGNET_PULL] 485afec024
+磁力
+
+[ABILITY_SOUNDPROOF] 8787fc1beb
+隔音
+
+[ABILITY_RAIN_DISH] 62e61237e9
+雨盘
+
+[ABILITY_SAND_STREAM] 004712edde
+扬沙
+
+[ABILITY_PRESSURE] 3be14e228b
+压迫感
+
+[ABILITY_THICK_FAT] 4635864623
+厚脂肪
+
+[ABILITY_EARLY_BIRD] a90ee4ec38
+早起
+
+[ABILITY_FLAME_BODY] c9650cb4a6
+火焰之躯
+
+[ABILITY_RUN_AWAY] d63e941270
+逃跑
+
+[ABILITY_KEEN_EYE] d77db38c6b
+锐利目光
+
+[ABILITY_HYPER_CUTTER] 6bffdea92e
+怪力钳
+
+[ABILITY_PICKUP] 9478ed024b
+捡拾
+
+[ABILITY_TRUANT] 95bd71e828
+懒惰
+
+[ABILITY_HUSTLE] 2f66200974
+活力
+
+[ABILITY_CUTE_CHARM] 200773d44b
+迷人之躯
+
+[ABILITY_PLUS] c1ff976fc2
+正电
+
+[ABILITY_MINUS] 73ed84efb9
+负电
+
+[ABILITY_FORECAST] 1c77ffc092
+阴晴不定
+
+[ABILITY_STICKY_HOLD] 52f396d6e5
+黏着
+
+[ABILITY_SHED_SKIN] d600bbd62b
+蜕皮
+
+[ABILITY_GUTS] 65f937109d
+毅力
+
+[ABILITY_MARVEL_SCALE] 90fd75002a
+神奇鳞片
+
+[ABILITY_LIQUID_OOZE] 3c5f50cc1e
+污泥浆
+
+[ABILITY_OVERGROW] 441f5a1373
+茂盛
+
+[ABILITY_BLAZE] 5f693375f9
+猛火
+
+[ABILITY_TORRENT] 23264a4269
+激流
+
+[ABILITY_SWARM] 88d69174bb
+虫之预感
+
+[ABILITY_ROCK_HEAD] 2eda95ecfb
+坚硬脑袋
+
+[ABILITY_DROUGHT] d39c56e602
+日照
+
+[ABILITY_ARENA_TRAP] 530285ee91
+沙穴
+
+[ABILITY_VITAL_SPIRIT] 2df08999d1
+干劲
+
+[ABILITY_WHITE_SMOKE] 5359c5b305
+白色烟雾
+
+[ABILITY_PURE_POWER] b3c0c42ef3
+瑜伽之力
+
+[ABILITY_SHELL_ARMOR] 9a8d3602a8
+硬壳盔甲
+
+[ABILITY_CACOPHONY] 1f4d164f7e
+噪音
+
+[ABILITY_AIR_LOCK] 2311877388
+气闸
+
+[sNoneDescription] dd85959536
+没有特殊能力。
+
+[sStenchDescription] b7e3cfbd60
+更容易赶走野生宝可梦。
+
+[sDrizzleDescription] 343480f38f
+战斗中引发降雨。
+
+[sSpeedBoostDescription] 8d7b359989
+速度逐渐提升。
+
+[sBattleArmorDescription] e2c9f18b73
+不会被击中要害。
+
+[sSturdyDescription] be2afe9715
+使一击必杀招式无效。
+
+[sDampDescription] 8db783959d
+不会自爆。
+
+[sLimberDescription] c2181c828a
+不会陷入麻痹。
+
+[sSandVeilDescription] dd2fe727da
+沙暴中提升闪避率。
+
+[sStaticDescription] 78866a0892
+被接触时使对手麻痹。
+
+[sVoltAbsorbDescription] e175072962
+把电变成HP。
+
+[sWaterAbsorbDescription] 5ac30f416c
+把水变成HP。
+
+[sObliviousDescription] 4b133c8a03
+不会被引诱。
+
+[sCloudNineDescription] b7e8a2b701
+使天气效果无效。
+
+[sCompoundEyesDescription] 482b88ff77
+提升命中率。
+
+[sInsomniaDescription] 315a592f99
+不会陷入睡眠。
+
+[sColorChangeDescription] 5900e4150f
+属性变成对手招式的属性。
+
+[sImmunityDescription] 49f6057130
+不会陷入中毒。
+
+[sFlashFireDescription] bf6b08d3dd
+被火击中时威力提升。
+
+[sShieldDustDescription] 69c14d123e
+不会被附加效果影响。
+
+[sOwnTempoDescription] 8b2c3e4fb8
+不会陷入混乱。
+
+[sSuctionCupsDescription] c09060968e
+把身体牢牢固定住。
+
+[sIntimidateDescription] 6849c34446
+降低对手的攻击。
+
+[sShadowTagDescription] b9d2875a6b
+阻止对手逃跑。
+
+[sRoughSkinDescription] b3032308c7
+碰到就会受伤。
+
+[sWonderGuardDescription] 4141a82ffb
+能击中“效果绝佳”的位置。
+
+[sLevitateDescription] 6cbb94b1c9
+不会被地面招式击中。
+
+[sEffectSporeDescription] 86a53f34b2
+被接触时散出孢子。
+
+[sSynchronizeDescription] 97cc53f288
+把异常状态传染给别人。
+
+[sClearBodyDescription] 7eeada55d4
+能力不会被降低。
+
+[sNaturalCureDescription] aaecf2cf7d
+换上时恢复。
+
+[sLightningRodDescription] bed51bb40d
+吸引电属性招式。
+
+[sSereneGraceDescription] e9d6821b88
+更容易产生附加效果。
+
+[sSwiftSwimDescription] 22c68bf7c1
+下雨时速度提升。
+
+[sChlorophyllDescription] 158578d8a9
+晴天时速度提升。
+
+[sIlluminateDescription] f23df33650
+更容易遇到野生宝可梦。
+
+[sTraceDescription] be4a435394
+复制特殊能力。
+
+[sHugePowerDescription] e39892bba3
+提升攻击。
+
+[sPoisonPointDescription] b7180ceb67
+被接触时使对手中毒。
+
+[sInnerFocusDescription] 8bced0c8e6
+不会畏缩。
+
+[sMagmaArmorDescription] 494c0e503b
+不会陷入冰冻。
+
+[sWaterVeilDescription] 5605ae1c1c
+不会陷入灼伤。
+
+[sMagnetPullDescription] b64b654c5c
+困住钢属性的宝可梦。
+
+[sSoundproofDescription] dba4d65b72
+避开声音类招式。
+
+[sRainDishDescription] 3a2173dc85
+下雨时稍微恢复HP。
+
+[sSandStreamDescription] 76313a260e
+引发沙暴。
+
+[sPressureDescription] e79db60803
+增加对手的PP消耗。
+
+[sThickFatDescription] 5c8e56d4a7
+耐热又耐寒。
+
+[sEarlyBirdDescription] cabe981c9b
+从睡眠中很快醒来。
+
+[sFlameBodyDescription] 36ed8a7cbb
+被接触时使对手灼伤。
+
+[sRunAwayDescription] 62504d35fb
+更容易逃跑。
+
+[sKeenEyeDescription] f6b8162502
+命中率不会被降低。
+
+[sHyperCutterDescription] 6fb9efddd1
+攻击不会被降低。
+
+[sPickupDescription] 67fd230053
+有时能捡到道具。
+
+[sTruantDescription] 63eda52541
+每两回合才能行动一次。
+
+[sHustleDescription] 72de02b2f1
+用命中率换取威力。
+
+[sCuteCharmDescription] f63fe800aa
+被接触时使对手着迷。
+
+[sPlusDescription] b19ab7c00b
+与正电同伴并肩时能力提升。
+
+[sMinusDescription] 21c81e0122
+与负电同伴并肩时能力提升。
+
+[sForecastDescription] 0502ffbc63
+随天气变化。
+
+[sStickyHoldDescription] ef969aa0ce
+道具不会被偷。
+
+[sShedSkinDescription] 6baa1bbc6f
+通过蜕皮恢复身体。
+
+[sGutsDescription] 0e62db249e
+陷入异常状态时攻击提升。
+
+[sMarvelScaleDescription] 10fc8e3436
+陷入异常状态时防御提升。
+
+[sLiquidOozeDescription] 88d2ce0997
+被吸取时会让对方受伤。
+
+[sOvergrowDescription] 63bb6b7a64
+危机时草属性招式威力提升。
+
+[sBlazeDescription] fbf461e956
+危机时火属性招式威力提升。
+
+[sTorrentDescription] 2cb0646a30
+危机时水属性招式威力提升。
+
+[sSwarmDescription] 27f9b69b98
+危机时虫属性招式威力提升。
+
+[sRockHeadDescription] 7db58cfa81
+不会受到反作用伤害。
+
+[sDroughtDescription] 9666d81d4e
+战斗中引发日晒。
+
+[sArenaTrapDescription] 33c44974da
+不会逃走。
+
+[sVitalSpiritDescription] 315a592f99
+不会陷入睡眠。
+
+[sWhiteSmokeDescription] 7eeada55d4
+能力不会被降低。
+
+[sPurePowerDescription] e39892bba3
+提升攻击。
+
+[sShellArmorDescription] e2c9f18b73
+不会被击中要害。
+
+[sCacophonyDescription] dba4d65b72
+避开声音类招式。
+
+[sAirLockDescription] b7e8a2b701
+使天气效果无效。

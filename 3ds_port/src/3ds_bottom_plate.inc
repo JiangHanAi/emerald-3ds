@@ -1578,8 +1578,9 @@ static int TextLinesBy(const u8 *str, int x, int y, int w, int lineH, int max, c
 
     while (str && *str != EOS && lines < max)
     {
-        const u8 *p = str, *end = str, *next = str, *space = NULL;
+        const u8 *p = str, *end = str, *next = str, *breakEnd = NULL, *breakNext = NULL;
         int thin = 0, n;
+        bool8 prevZh = FALSE;
 
         for (;;)
         {
@@ -1592,13 +1593,26 @@ static int TextLinesBy(const u8 *str, int x, int y, int w, int lineH, int max, c
                 next = p;
                 break;
             }
-            if (g == CHAR_SPACE)
-                space = at;
-            thin += GlyphWidth(narrow, g);
-            if (thin > w && space)
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+            if (at > str && (prevZh || g >= CTR_ZH_GLYPH_BASE) && !CtrZh_IsNoLineStartGlyph(g))
             {
-                end = space;
-                next = space + 1;
+                breakEnd = at;
+                breakNext = at;
+            }
+            prevZh = (g >= CTR_ZH_GLYPH_BASE);
+#else
+            (void)prevZh;
+#endif
+            if (g == CHAR_SPACE)
+            {
+                breakEnd = at;
+                breakNext = at + 1;
+            }
+            thin += GlyphWidth(narrow, g);
+            if (thin > w && breakEnd)
+            {
+                end = breakEnd;
+                next = breakNext;
                 break;
             }
         }

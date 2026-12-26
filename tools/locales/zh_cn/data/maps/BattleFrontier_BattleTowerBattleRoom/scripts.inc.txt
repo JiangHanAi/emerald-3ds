@@ -1,0 +1,77 @@
+[BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth] d9000e5bda
+我们将让你的宝可梦\n恢复全部体力。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent] 85eb870c83
+你将面对第{STR_VAR_1}号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent] 8c8a66dfdc
+你将面对第2号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent] 52e997eb18
+你将面对第3号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent] aea9acc8b3
+你将面对第4号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent] cc0eaa24c4
+你将面对第5号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent] 0381379465
+你将面对第6号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent] 5641ee1029
+你将面对第7号对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle] 3aead366a1
+要把对战记录到\n开拓区通行证上吗？$
+
+[BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass] 97ca68d630
+{PLAYER}的对战已记录\n在开拓区通行证上。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame] d6632fe4e1
+要保存并\n退出游戏吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait] 10f5098460
+正在保存你的对战数据。\n请稍等。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge] 5ec4856ada
+你想取消对战房间的\n挑战吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved] d65072437a
+好像出了某种错误。\n你的记录无法保存。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay] 5c48a6e956
+打扰一下，不过……\p我们的首领，沙龙少女，正在\n赶来，希望与你对战。\p她应该很快就到。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden] a9bb25739b
+你将面对沙龙少女。\n你准备好了吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel] c10b61946d
+你好……\n我叫阿娜贝尔。\p我是沙龙少女，负责\n管理对战塔……\p我听过关于你的\n一些传闻……\p说实话，我听到的内容\n似乎一点都不讨喜……\p我来见你的原因……\n嗯，只有一个原因……$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent] a67734a08a
+让我看看你的才华\n全部展现出来……$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized] 007ac97642
+阿娜贝尔：呵呵呵，做得不错……\p请把你的开拓区通行证给我……\n你的才华将得到认可。$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol] 324e50483d
+能力象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime] 212c39afd6
+………………\p你对自己的宝可梦对战\n才华很有信心，对吧？\p我劝你继续对战，\n继续赢下去。\p我会等着你。\n直到我们下次相见……$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack] 887ced565f
+阿娜贝尔：你真的回来\n见我了……\p………………\p你连胜才来到我面前……\n我不用再对你留手了……\p已经太久了……\p太久没有能什么都不想\n地对战了……$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe] 920e4412a6
+我们开始吧，好吗？$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease] 11584e1712
+阿娜贝尔：呵呵，恭喜你……\n请把你的开拓区通行证给我……$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine] 58137a6577
+能力象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain] b45342ccf5
+真有趣……\p我从来没有过这么愉快的\n宝可梦对战……\p希望能再和你对战……$

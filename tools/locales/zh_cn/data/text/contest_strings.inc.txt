@@ -1,0 +1,599 @@
+[gText_HighlyAppealingMove] ab30dac186
+非常受欢迎的表演招式。$
+
+[gText_UserMoreEasilyStartled] 07911b8c64
+使用此招后，\n自己更容易被惊吓。$
+
+[gText_GreatAppealButNoMoreToEnd] e1b53871f9
+表演效果很好，\n但之后不能再表演。$
+
+[gText_UsedRepeatedlyWithoutBoringJudge] 8e3721e0a2
+反复使用也\n不会让评审厌烦。$
+
+[gText_AvoidStartledByOthersOnce] f5d0e968ab
+可以躲过一次\n其他宝可梦的惊吓。$
+
+[gText_AvoidStartledByOthers] ae8adc4749
+可以躲开\n其他宝可梦的惊吓。$
+
+[gText_AvoidStartledByOthersLittle] c30c1a0f38
+可以稍稍躲开\n其他宝可梦的惊吓。$
+
+[gText_UserLessLikelyStartled] 8c31237b14
+使用此招后，\n自己不容易被惊吓。$
+
+[gText_SlightlyStartleFrontMon] ee4b958519
+稍稍惊吓\n前面的宝可梦。$
+
+[gText_SlightlyStartleAppealed] 76c0a802fa
+稍稍惊吓已经\n表演过的宝可梦。$
+
+[gText_StartleAppealedBeforeUser] 7a94949d30
+惊吓在自己之前\n表演的宝可梦。$
+
+[gText_StartleAllAppealed] 9412f13403
+惊吓所有已经\n表演过的宝可梦。$
+
+[gText_BadlyStartleFrontMon] c49cd8f4ce
+严重惊吓\n前面的宝可梦。$
+
+[gText_BadlyStartleAppealed] 1aecb26025
+严重惊吓已经\n表演过的宝可梦。$
+
+[gText_StartleAppealedBeforeUser2] 7a94949d30
+惊吓在自己之前\n表演的宝可梦。$
+
+[gText_StartleAllAppealed2] 9412f13403
+惊吓所有已经\n表演过的宝可梦。$
+
+[gText_ShiftJudgesAttentionFromOthers] 8c98dee937
+把评审的注意力\n从别人身上引开。$
+
+[gText_StartleMonHasJudgesAttention] 116f8520f1
+惊吓正被评审\n关注的宝可梦。$
+
+[gText_JamOthersMissesTurn] fef6ebf020
+干扰其他宝可梦，\n但自己会错过一次表演。$
+
+[gText_StartleMonsMadeSameTypeAppeal] 9ba86ce16f
+惊吓做了同属性\n表演的宝可梦。$
+
+[gText_BadlyStartleCoolAppeals] f731efe9cb
+严重惊吓做了\n帅气表演的宝可梦。$
+
+[gText_BadlyStartleBeautyAppeals] 0408d6c8e1
+严重惊吓做了\n美丽表演的宝可梦。$
+
+[gText_BadlyStartleCuteAppeals] c636292a56
+严重惊吓做了\n可爱表演的宝可梦。$
+
+[gText_BadlyStartleSmartAppeals] 95e1747b1e
+严重惊吓做了\n聪明表演的宝可梦。$
+
+[gText_BadlyStartleToughAppeals] d899aa49a0
+严重惊吓做了\n强壮表演的宝可梦。$
+
+[gText_MakeMonAfterUserNervous] 3fcd41a230
+让使用者之后的\n一只宝可梦紧张。$
+
+[gText_MakeAllMonsAfterUserNervous] f0b4259f38
+让使用者之后的所有\n宝可梦紧张。$
+
+[gText_WorsenConditionOfThoseMadeAppeals] 3486649c7c
+让已经表演过的宝可梦\n状态变差。$
+
+[gText_BadlyStartleMonsGoodCondition] 8106b4cbb6
+严重惊吓状态\n很好的宝可梦。$
+
+[gText_AppealGreatIfPerformedFirst] ce4fd8c2ed
+第一个表演的话\n效果极佳。$
+
+[gText_AppealGreatIfPerformedLast] ce3ec5e228
+最后一个表演的话\n效果极佳。$
+
+[gText_AppealAsGoodAsThoseBeforeIt] 836e00ad25
+让自己的表演和之前\n的一样好。$
+
+[gText_AppealAsGoodAsOneBeforeIt] 13d323d3f7
+让自己的表演和上一只\n的一样好。$
+
+[gText_AppealBetterLaterItsPerformed] 8f4c565112
+表演得越晚\n效果越好。$
+
+[gText_AppealVariesDependingOnTiming] 798340457e
+表演效果会随\n出场时机变化。$
+
+[gText_WorksWellIfSameTypeAsBefore] 78472c8539
+和上一只同属性时\n效果很好。$
+
+[gText_WorksWellIfDifferentTypeAsBefore] 516ef99f8f
+和上一只属性不同时\n效果很好。$
+
+[gText_AffectedByAppealInFront] d855ac20aa
+会受到前面表演\n效果的影响。$
+
+[gText_UpsConditionHelpsPreventNervousness] d7a971e904
+提升自己的状态。\n不容易紧张。$
+
+[gText_AppealWorksWellIfConditionGood] 272212d1d1
+自己状态好时\n表演效果好。$
+
+[gText_NextAppealMadeEarlier] 93ce69b8d9
+下一回合的行动\n顺序会提前。$
+
+[gText_NextAppealMadeLater] ee7359483a
+下一回合的行动\n顺序会推后。$
+
+[gText_TurnOrderMoreEasilyScrambled] 078b0f6af9
+下一回合的顺序\n更容易被打乱。$
+
+[gText_ScrambleOrderOfNextAppeals] da9daf34fd
+打乱下一回合的\n表演顺序。$
+
+[gText_AppealExcitesAudienceInAnyContest] 2314cd48fd
+在任何华丽大赛中\n都能让观众兴奋。$
+
+[gText_BadlyStartlesMonsGoodAppeals] 5a3a9a9e1b
+严重惊吓所有表演\n得好的宝可梦。$
+
+[gText_AppealBestMoreCrowdExcited] 5b3bcfb978
+观众越兴奋\n效果越好。$
+
+[gText_TemporarilyStopCrowdExcited] 48e5d35f10
+暂时阻止观众\n变得更兴奋。$
+
+[gText_RainDance] b5c2c9e188
+求雨$
+
+[gText_Rage] 7a557f03ee
+愤怒$
+
+[gText_FocusEnergy] 5ce5acb525
+聚气$
+
+[gText_Hypnosis] ebbc8d6df6
+催眠术$
+
+[gText_Softboiled] 9527ac59b6
+生蛋$
+
+[gText_HornAttack] eebf36103b
+角撞$
+
+[gText_SwordsDance] 99731a2eb7
+剑舞$
+
+[gText_Conversion] d2f9591666
+纹理$
+
+[gText_SunnyDay] b1ad74f279
+大晴天$
+
+[gText_Rest2] 9c2529dd84
+睡觉$
+
+[gText_Vicegrip] b57e62bcf8
+夹住$
+
+[gText_DefenseCurl] 8d73d11a33
+变圆$
+
+[gText_LockOn] d3897e7ddb
+锁定$
+
+[gContestMoveTypeCoolText] 20ef494b67
+帅气$
+
+[gContestMoveTypeBeautyText] 0113cb0592
+美丽$
+
+[gContestMoveTypeCuteText] 083936aece
+可爱$
+
+[gContestMoveTypeSmartText] 08a49986bf
+聪明$
+
+[gContestMoveTypeToughText] dd290f699e
+强壮$
+
+[gText_AppealNumWhichMoveWillBePlayed] fb769a61d7
+第{STR_VAR_1}次表演！\n要用哪个招式？$
+
+[gText_AppealNumButItCantParticipate] e4164ffd85
+第{STR_VAR_1}次表演！\n但它无法参加！$
+
+[gText_MonAppealedWithMove] 0917deaea9
+{STR_VAR_1}用{STR_VAR_2}\n进行了表演！$
+
+[gText_MonWasWatchingOthers] c9a7256701
+{STR_VAR_1}正在\n看着其他宝可梦。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_AllOutOfAppealTime] 2480af6765
+表演时间\n结束了！{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_ButAppealWasJammed] 6f57e63da7
+但表演被\n干扰了。$
+
+[gText_FollowedAnotherMonsLead] b3f78eec6c
+它跟随了其他\n宝可梦的表现。$
+
+[gText_ButItMessedUp] 58f41aa185
+但搞砸了。$
+
+[gText_WentBetterThanUsual] be3d76e88d
+比平时\n表现更好。$
+
+[gText_JudgeLookedAwayForSomeReason] f627d95ad9
+评审不知为何\n移开了目光。$
+
+[gText_WorkedHardToBuildOnPastMistakes] faf6dcc0a0
+它努力弥补了\n之前的失误。$
+
+[gText_CantMakeAnyMoreMoves] d55a442486
+它不能再\n表演了。$
+
+[gText_WorkedFrighteninglyWell] 00d105138d
+效果好得\n惊人。$
+
+[gText_WorkedHardAsStandoutMon] b8e5c06a64
+和表现最突出的\n宝可梦一样努力。$
+
+[gText_JudgedLookedOnExpectantly] c3ecc5d56a
+评审期待地\n看着。$
+
+[gText_WorkedRatherWell] f78d9267e2
+效果相当好。$
+
+[gText_WorkedLittleBetterThanUsual] c8f862b765
+比平时\n稍好一些。$
+
+[gText_MonFailedToStandOutAtAll] 143cab4a77
+{STR_VAR_1}完全\n没能突出……{PAUSE_UNTIL_PRESS}$
+
+[gText_MonDidntStandOutVeryMuch] cabbbd0828
+{STR_VAR_1}没怎么\n突出……{PAUSE_UNTIL_PRESS}$
+
+[gText_MonCaughtALittleAttention] f8cc0eb9c0
+{STR_VAR_1}吸引了\n一点注意。{PAUSE_UNTIL_PRESS}$
+
+[gText_MonAttractedALotOfAttention] fa152cde65
+{STR_VAR_1}吸引了\n很多注意。{PAUSE_UNTIL_PRESS}$
+
+[gText_MonCommandedTotalAttention] 7c66982271
+{STR_VAR_1}吸引了\n全部的注意。{PAUSE_UNTIL_PRESS}$
+
+[gText_MonHasntMadeItsAppeal] b53b582456
+{STR_VAR_1}还没有\n表演。{PAUSE_UNTIL_PRESS}$
+
+[gText_AnticipationSwelledForMonsAppealNext2] c5e91ebba6
+大家对{STR_VAR_1}\n接下来的表演充满期待。$
+
+[gText_EmptyContestString] 3cdf2936da
+$
+
+[gText_JudgesViewsOnMonHeldFirm] e7be0f68e9
+评审对{STR_VAR_1}的\n评价没有改变。$
+
+[gText_MonsXChangedPerceptions] f4e8f725f3
+{STR_VAR_1}的{STR_VAR_3}\n改变了大家的看法。$
+
+[gText_MonsAppealEffectWoreOff] cbb28f9492
+{STR_VAR_1}的表演\n效果消失了。$
+
+[gText_SpecialAppealsEffectWoreOff] c7d9717a40
+特殊表演的\n效果消失了。$
+
+[gText_EveryonesAppealsMadeToLookSame] a6934f165d
+大家的表演\n看起来都一样了。$
+
+[gText_CheapenedMonsAppeal] c3172baf9c
+它拉低了\n{STR_VAR_2}的表演。$
+
+[gText_CheapenedAppealOfThoseAhead] 44d5d3605c
+它拉低了前面\n宝可梦的表演。$
+
+[gText_StoleAttentionAwayFromMon] dcfb9c6a4d
+它抢走了\n{STR_VAR_2}的注意。$
+
+[gText_CheapenedMonsAppeal2] c3172baf9c
+它拉低了\n{STR_VAR_2}的表演。$
+
+[gText_SeverelyCheapenedOtherAppeals] cfa0836c13
+它严重拉低了\n其他宝可梦的表演。$
+
+[gText_AnticipationSwelledForMonsAppealNext] c5e91ebba6
+大家对{STR_VAR_1}\n接下来的表演充满期待。$
+
+[gText_CheapenedAppealOfThoseAhead2] 44d5d3605c
+它拉低了前面\n宝可梦的表演。$
+
+[gText_CheapenedJudgesFavoriteAppeal] 3298da9164
+它拉低了评审\n最喜欢的表演。$
+
+[gText_AppealsOfOthersCheapenedByHalf] 1b8a51dfde
+其他宝可梦的表演\n效果减半。$
+
+[gText_StoodOutToMakeUpForBeingJammed] 7ff6a48124
+它表现突出，\n弥补了被干扰的影响。$
+
+[gText_CantParticipateInAppealsAnyMore] 28017cae7a
+它不能再参加\n表演了。$
+
+[gText_TouchedJudgeForFantasticAppeal] cfde527f8b
+它打动了评审，\n做出了精彩表演。$
+
+[gText_AnticipationRoseForUpcomingAppeals] d124460b47
+大家对后面的表演\n更加期待了。$
+
+[gText_StoodOutAsMuchAsSpecialAppeals] a3349ab5cb
+它和特殊表演\n一样突出。$
+
+[gText_StoodOutAsMuchAsMon] 3689c01cce
+它和{STR_VAR_1}\n一样突出。$
+
+[gText_JammedAppealsMadeEvenLessNoticeable] 4ebd979be3
+被干扰的表演变得\n更不显眼。$
+
+[gText_EveryonesAppealsMadeSame] c8b4a51afb
+大家的表演\n变得一样了。$
+
+[gText_BecameMoreConsciousOfOtherMons] 5214dae976
+它更在意\n其他宝可梦了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonCantMakeAnAppealAfterThis] 532f6c160d
+{STR_VAR_1}之后\n不能再表演。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_SettledDownJustLittleBit] db135b4920
+它稍微\n平静了一些。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_BecameObliviousToOtherMons] e12f7641fe
+它不再注意\n其他宝可梦了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_BecameLessAwareOfOtherMons] 91bbce9aaf
+它不太注意\n其他宝可梦了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_StoppedCaringAboutOtherMons] bc6ac6ddec
+它不再那么在意\n其他宝可梦了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_TriedToStartleOtherMons] cdb4d981d5
+它想让其他宝可梦\n吓一跳。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_TriedToDazzleOthers] 0f741371a8
+它想让大家\n眼花缭乱。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_JudgeLookedAwayFromMon] 2260c71552
+评审把目光从\n{STR_VAR_1}身上移开了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_TriedToUnnerveNextMon] 6fb361706d
+它想让下一只\n宝可梦紧张。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonBecameNervous] bf28fe00c8
+{STR_VAR_1}变得\n紧张了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_AppealTriedToUnnerveWaitingMons] e0e6175294
+这次表演想\n让待场的宝可梦紧张。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_TauntedMonsDoingWell] 1fa87a6aef
+它挑衅了表现\n很好的宝可梦。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonRegainedItsForm] 27cbfb3a3a
+{STR_VAR_1}恢复了\n状态。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_TriedToJamMonDoingWell] cf9bc71e67
+它想干扰表现\n很好的宝可梦。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_StandoutMonHustledEvenMore] 0df2031686
+表现突出的{STR_VAR_1}\n更加卖力了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_LargelyUnnoticedMonWorkedHard] 4b6d0f10d3
+不太受关注的{STR_VAR_1}\n努力了一番。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_WorkedAsMuchAsMonBefore] 179cfb94e0
+它和之前的宝可梦\n一样努力。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealDidNotGoWell] bf6b65d324
+{STR_VAR_1}的表演\n不太顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_WorkedAsMuchAsPrecedingMon] a39e92bfb0
+它和上一只宝可梦\n表现相当。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealDidNotGoWell2] bf6b65d324
+{STR_VAR_1}的表演\n不太顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealDidNotGoWell3] bf6b65d324
+{STR_VAR_1}的表演\n不太顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentSlightlyWell] c44a06cc3a
+{STR_VAR_1}的表演\n还算顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentPrettyWell] 482414cd5a
+{STR_VAR_1}的表演\n相当顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentExcellently] 3c6872f482
+{STR_VAR_1}的表演\n非常出色。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWasDud] 6081de4402
+{STR_VAR_1}的表演\n失败了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealDidNotWorkVeryWell] 15dc8b301f
+{STR_VAR_1}的表演\n不太成功。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentSlightlyWell2] c44a06cc3a
+{STR_VAR_1}的表演\n还算顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentPrettyWell2] 482414cd5a
+{STR_VAR_1}的表演\n相当顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentVeryWell] 15d0bd1791
+{STR_VAR_1}的表演\n非常顺利。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsAppealWentExcellently2] 3c6872f482
+{STR_VAR_1}的表演\n非常出色。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_SameTypeAsOneBeforeGood] 72752506b4
+和上一只属性相同\n——很好！{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_NotSameTypeAsOneBeforeGood] bba8d04aa4
+和上一只属性不同\n——很好！{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_StoodOutMuchMoreThanMonBefore] 8fae9746b4
+它比上一只宝可梦\n突出得多。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_DidntDoAsWellAsMonBefore] c9490abcff
+它不如上一只\n宝可梦表现好。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsConditionRoseAboveUsual] ad8d4232b4
+{STR_VAR_1}的状态\n提升到了平时之上。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MonsHotStatusMadeGreatAppeal] 831c97b089
+{STR_VAR_1}状态火热，\n表演非常精彩！{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MovedUpInLineForNextAppeal] 04e8ecc2c0
+它下一次表演的\n顺序提前了。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_MovedBackInLineForNextAppeal] a27dad2e0a
+它下一次表演的\n顺序推后了一位。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_ScrambledUpOrderForNextTurn] 5128c3faae
+它打乱了下一回合\n的顺序。{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$
+
+[gText_JudgeLookedAtMonExpectantly] c4219b26bf
+评审期待地\n看着{STR_VAR_1}。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_AppealComboWentOverWell] 5bf0014ba8
+表演组合\n效果不错。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_AppealComboWentOverVeryWell] 86397ca3eb
+表演组合\n效果很好。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_AppealComboWentOverExcellently] 712c3d56ab
+表演组合\n效果非常出色。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonManagedToAvertGaze] 4092530135
+{STR_VAR_1}成功\n移开了目光。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonManagedToAvoidSeeingIt] 74790b3331
+{STR_VAR_1}成功\n躲开了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonIsntFazedByThatSortOfThing] 4a183b7d33
+{STR_VAR_1}对这种\n事毫不在意。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonBecameALittleDistracted] 828c9b3334
+{STR_VAR_1}有点\n分心了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_TriedToStartleOtherPokemon] cb48bd8738
+它想让其他宝可梦\n吓一跳。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonLookedDownOutOfDistraction] 73089bba7b
+{STR_VAR_1}因为分心\n低下了头。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonTurnedBackOutOfDistraction] bcab9e4d76
+{STR_VAR_1}因为分心\n转过身去。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonCouldntHelpUtteringCry] d92afbccde
+{STR_VAR_1}忍不住\n叫了一声。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonCouldntHelpLeapingUp] 46f7675d87
+{STR_VAR_1}忍不住\n跳了起来。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonTrippedOutOfDistraction] c5687cb9be
+{STR_VAR_1}因为分心\n绊了一跤。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonWasTooNervousToMove] 38fcceeb0a
+{STR_VAR_1}紧张得\n动不了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_ButItMessedUp2] 1dfe025a8d
+但搞砸了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_ButItFailedToMakeTargetNervous] 7866b8279a
+但没能让目标\n紧张。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_ButItFailedToMakeAnyoneNervous] 06b26d4aac
+但没能让任何\n宝可梦紧张。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_ButItWasIgnored] af8bf54f4f
+但被无视了……{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_CouldntImproveItsCondition] c2b8b49892
+但没能提升\n自己的状态……{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_BadConditionResultedInWeakAppeal] 0a257c72e8
+状态不好，\n表演效果很弱。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonWasUnaffected] 85a0c551b1
+{STR_VAR_1}没有\n受到影响。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_RepeatedAppeal] 638677bcb3
+{STR_VAR_1}重复表演，\n让大家失望了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonsXWentOverGreat] 5874c26a2c
+{STR_VAR_1}的{STR_VAR_3}\n大受好评。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonsXDidntGoOverWell] e20efd16dc
+{STR_VAR_1}的{STR_VAR_3}\n在这里不受欢迎……{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonsXGotTheCrowdGoing] c28d27699e
+{STR_VAR_1}的{STR_VAR_3}\n让观众沸腾了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonCantAppealNextTurn] 2aadf8fb44
+{STR_VAR_1}下一回合\n不能表演……{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_AttractedCrowdsAttention] c693ad0f37
+它吸引了观众的\n注意。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_CrowdContinuesToWatchMon] 909f76e17b
+观众继续\n关注{STR_VAR_3}。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_MonsMoveIsIgnored] 7cb04ff8c0
+{STR_VAR_1}的\n{STR_VAR_2}被无视了。{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$
+
+[gText_Contest_Shyness] fd1c64760a
+害羞$
+
+[gText_Contest_Anxiety] 5df715dc27
+不安$
+
+[gText_Contest_Laziness] 825beef9a4
+懒散$
+
+[gText_Contest_Hesitancy] 634f96d6a6
+犹豫$
+
+[gText_Contest_Fear] c2ab6585fe
+恐惧$
+
+[gText_Contest_Coolness] a1d0886544
+帅气$
+
+[gText_Contest_Beauty] c6b692e8df
+美丽$
+
+[gText_Contest_Cuteness] ce35b77c3e
+可爱$
+
+[gText_Contest_Smartness] 2f1d4e706f
+聪明$
+
+[gText_Contest_Toughness] f7394e5675
+强壮$
+
+[gText_Tension] 77fa228c80
+紧张$
+
+[gText_CoolMove] 532ebe616b
+帅气招式$
+
+[gText_BeautyMove] 0fafe46309
+美丽招式$
+
+[gText_CuteMove] 3d17ee5109
+可爱招式$
+
+[gText_SmartMove] 6da390de2a
+聪明招式$
+
+[gText_ToughMove] 2280093321
+强壮招式$
+
+[gText_3QuestionMarks] 1b609b46cc
+???$

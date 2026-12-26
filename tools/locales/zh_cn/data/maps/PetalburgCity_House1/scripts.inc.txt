@@ -1,0 +1,5 @@
+[PetalburgCity_House1_Text_TravelingIsWonderful] 6e68423236
+旅行真是美好！\p我年轻的时候，\n走遍了海洋和群山！$
+
+[PetalburgCity_House1_Text_GoOnAdventure] e53be08069
+唉……\p真希望能和宝可梦\n一起去冒险……\p在潮湿的草丛里穿行……\n爬上崎岖的岩石山……\p渡过汹涌的大海……\n在黑暗的洞窟里徘徊……\p有时，还会有点想家……\p旅行一定很棒！$

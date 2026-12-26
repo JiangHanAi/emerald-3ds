@@ -1,0 +1,77 @@
+[SlateportCity_Harbor_Text_FerryServiceUnavailable] b59851f23b
+恕我冒昧？\n你在找船？\p很抱歉，渡船服务\n目前还没有开通……$
+
+[SlateportCity_Harbor_Text_MayISeeYourTicket] c88f6aefb6
+你好，你是来坐渡船的吗？\n能让我看看你的船票吗？$
+
+[SlateportCity_Harbor_Text_YouMustHaveTicket] 90de1176e6
+{PLAYER}没有船票……\p非常抱歉。\p要乘坐渡船，\n你必须持有船票。$
+
+[SlateportCity_Harbor_Text_FlashedTicketWhereTo] 463fa0f54d
+{PLAYER}出示了船票。\p太好了！这就够了！\p那么，你想去哪里？$
+
+[SlateportCity_Harbor_Text_SailAnotherTime] a605570b92
+请下次再乘我们的船！$
+
+[SlateportCity_Harbor_Text_LilycoveItIs] 3470f80517
+那就去水静市吧！$
+
+[SlateportCity_Harbor_Text_BattleFrontierItIs] 137da3457a
+那就去对战开拓区！$
+
+[SlateportCity_Harbor_Text_PleaseBoardFerry] 5b33ea42e0
+请登上渡船，\n等待出发。$
+
+[SlateportCity_Harbor_Text_WhereWouldYouLikeToGo] 4198824131
+那么，你想去哪里？$
+
+[SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday] 513adf32cf
+海底之旅……\n那会是什么样的呢？\p我也想有一天那样\n潜入深海。$
+
+[SlateportCity_Harbor_Text_AbnormalWeather] d9e0099c3a
+船要安全航行，\n就得了解天气！\p说到天气，我从天气研究所\n的人那里听说了一件事。\p他说各地都报告了\n异常天气！\p你该去天气研究所\n打听打听！$
+
+[SlateportCity_Harbor_Text_SubTooSmallForMe] 1c6ea362a4
+我本想跟库斯诺吉馆长\n一起去海底探险。\p可潜水艇对我来说太小了。\p我要是挤进去，\n馆长就没地方了……$
+
+[SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum] 8a5136ca3e
+库斯诺吉馆长：那些混混……\p他们就是在博物馆想抢\n得文货物的那伙人。$
+
+[SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove] c94f0f388c
+水梧桐：哦？\n又是你……\p你居然追到这儿来，\n这一点我承认你有毅力。\p不过现在……\n没人能阻止我们！没人！\p或者，你要跟着我们\n回水静市的基地去？\p呼哈哈哈哈……$
+
+[SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine] 51b9a01d50
+库斯诺吉馆长：为什么……\p水舰队为什么要偷我的\n潜水探险者1号？\p他们不会是冲着海底\n沉睡的宝可梦去的吧……\p可就算我去追，\n也打不过他们……$
+
+[SlateportCity_Harbor_Text_TeamAquaLeftNeedDive] eb9ddc2f75
+库斯诺吉馆长：哦，{PLAYER}{KUN}……\p好吧……水舰队在你阻止他们\n之前就走了……\p哦，不，别自责。\n这不是你的责任。\p想追上潜水艇……\n对大多数人来说不可能。\p你需要一只会潜水的宝可梦……\p也许你去绿岭市看看……\p那里住了很多潜水员，\n说不定有人能教你……$
+
+[SlateportCity_Harbor_Text_NeedDiveToCatchSub] ea60195b66
+库斯诺吉馆长：想追上潜水艇……\n那是不可能的。\p你需要一只会潜水的宝可梦……\p也许你去绿岭市看看……\p那里住了很多潜水员，\n说不定有人能教你……$
+
+[SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry] d15f1aac10
+库斯诺吉馆长：哦，对了。\n布里尼先生来过我们的造船厂。\p我们很快就能造好\n那艘渡轮了！$
+
+[SlateportCity_Harbor_Text_FinishedMakingFerry] c6a325cc18
+库斯诺吉馆长：{PLAYER}{KUN}！\p我们终于造好了\n渡轮潮汐号！\p没有你的朋友布里尼先生，\n我们可做不到。\p请坐它去兜一圈吧！$
+
+[SlateportCity_Harbor_Text_WouldYouTradeScanner] 5b0f39ddcb
+库斯诺吉馆长：哦？\n{PLAYER}{KUN}，你那个道具……\p那是探测器！对我们探险\n一定很有帮助。\p{PLAYER}{KUN}，你愿意用探测器\n和我换点东西吗？\p比如，我这边的深海之牙\n或者深海之鳞？$
+
+[SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow] caceeac0c1
+库斯诺吉馆长：你确定吗？\n{PLAYER}{KUN}，它对你没用……\p好吧，那么，如果你想换\n探测器，就告诉我。$
+
+[SlateportCity_Harbor_Text_TradeForDeepSeaTooth] 37c069e1b4
+库斯诺吉馆长：那么，你要换\n我的深海之牙？$
+
+[SlateportCity_Harbor_Text_TradeForDeepSeaScale] 2ac2184ced
+库斯诺吉馆长：那么，你要换\n我的深海之鳞？$
+
+[SlateportCity_Harbor_Text_WhichOneDoYouWant] c24d664968
+库斯诺吉馆长：你想要哪一个？$
+
+[SlateportCity_Harbor_Text_HandedScannerToStern] 54f7a087d4
+{PLAYER}把探测器交给了\n库斯诺吉馆长。$
+
+[SlateportCity_Harbor_Text_ThisWillHelpResearch] 8d1c97a2df
+库斯诺吉馆长：谢谢你，{PLAYER}{KUN}！\n这对我们的研究帮助很大！$

@@ -133,20 +133,24 @@ static void DrawTitleCredit(void)
         DrawStr(&sNormal, str, W - TITLE_MARGIN_X - ix1, y0 + 8 + (12 - (bottom - top)) / 2 - top, grey, 0);
     }
     /* The id's capitals 4 pixels over the logo, its first ink on the logo's. */
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    (void)ink;
+#else
     if (LocalLink_BuildName() && sSmall.glyphs)
     {
         char text[40];
         const u8 *str;
         int ix0, ix1, top, bottom;
 
-        snprintf(text, sizeof(text), "%s %s",
-                 CTR_TEXT("Build", "Compilación", "Build", "Build", "Versão", "Build", "ビルド"),
-                 LocalLink_BuildName());
+        const char *buildWord = CTR_TEXT("Build", "Compilación", "Build", "Build", "Versão", "Build", "ビルド");
+
+        snprintf(text, sizeof(text), "%s %s", buildWord, LocalLink_BuildName());
         str = Ascii(text);
         InkColumns(&sSmall, str, &ix0, &ix1);
         CapRows(&sSmall, &top, &bottom);
         DrawStr(&sSmall, str, x0 + ink - ix0, y0 - 4 - bottom, grey, 0);
     }
+#endif
 }
 
 /*

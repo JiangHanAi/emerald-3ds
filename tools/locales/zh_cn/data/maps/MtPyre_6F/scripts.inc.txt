@@ -1,0 +1,29 @@
+[MtPyre_6F_Text_ValerieIntro] 3307e74374
+我站在这里的时候……\n一股奇妙的力量会流进我身体……$
+
+[MtPyre_6F_Text_ValerieDefeat] daab8984a8
+力量正在消退……$
+
+[MtPyre_6F_Text_ValeriePostBattle] a818925755
+也许这股力量来自在这里\n不安地睡着的宝可梦的灵魂……$
+
+[MtPyre_6F_Text_ValerieRegister] 0d2d425267
+呵呵呵……我输了，可是……\n我有这点小本事……\p连碰都不用碰你的领航员……嘿呀！$
+
+[MtPyre_6F_Text_ValerieRematchIntro] c9e173ce96
+在你身后……\n那是什么……$
+
+[MtPyre_6F_Text_ValerieRematchDefeat] 354a647769
+有什么东西消失了……$
+
+[MtPyre_6F_Text_ValeriePostRematch] 74d4957b39
+在这里安息的宝可梦……\n有时候会玩耍……$
+
+[MtPyre_6F_Text_CedricIntro] d81d3d8245
+你迷路了吗？\n别怕，有我在！$
+
+[MtPyre_6F_Text_CedricDefeat] 16bc160242
+你不是迷路了吗？$
+
+[MtPyre_6F_Text_CedricPostBattle] 6472dc2946
+我觉得迷路的训练家会惊慌失措，\n很好打。\p这很卑鄙，我不会再这么做了……$

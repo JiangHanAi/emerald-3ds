@@ -1,0 +1,53 @@
+[VictoryRoad_B2F_Text_VitoIntro] 85d9720e78
+我是和全家人一起训练的，\n一个都没落下！\l我不会输给任何人！$
+
+[VictoryRoad_B2F_Text_VitoDefeat] 13325db434
+比我全家都强？！\n这有可能吗？！$
+
+[VictoryRoad_B2F_Text_VitoPostBattle] 41a68e8d1b
+我比家里所有人都强。\n我从没输过……\p我的自信没了……\n也许我该回家……$
+
+[VictoryRoad_B2F_Text_OwenIntro] fc7044cf06
+听说这里有个很强的小孩。\n说的是你吗？$
+
+[VictoryRoad_B2F_Text_OwenDefeat] 1c18baeaca
+这小家伙真强！$
+
+[VictoryRoad_B2F_Text_OwenPostBattle] 44beae911e
+我听说的那个很强的小孩，\n是橙华市来的。$
+
+[VictoryRoad_B2F_Text_CarolineIntro] 959c8c2226
+你一定有点累了吧。$
+
+[VictoryRoad_B2F_Text_CarolineDefeat] eab8740bbf
+一点都看不出来累！$
+
+[VictoryRoad_B2F_Text_CarolinePostBattle] 369cfaacfd
+冠军之路和宝可梦联盟\n是漫长而艰苦的挑战。\l要小心疲劳！$
+
+[VictoryRoad_B2F_Text_JulieIntro] b92a439de1
+别因为道馆徽章多\n就自满。\p总有人会\n比你更强！$
+
+[VictoryRoad_B2F_Text_JulieDefeat] a1feeff14c
+你比我强！$
+
+[VictoryRoad_B2F_Text_JuliePostBattle] 39170b9a1d
+看着你收集的徽章，\n回想你面对过的那些训练家吧。$
+
+[VictoryRoad_B2F_Text_FelixIntro] 1f874fc742
+我走到这里了，可紧张得\n胃都疼了……$
+
+[VictoryRoad_B2F_Text_FelixDefeat] f2e5cb075b
+哦……\n好疼……$
+
+[VictoryRoad_B2F_Text_FelixPostBattle] 6a04244258
+一想到快到宝可梦联盟了，\n我就忍不住紧张起来。\p我只能勉强装出冷静的样子。$
+
+[VictoryRoad_B2F_Text_DianneIntro] d031563c21
+精英中的精英聚集在\n这个洞窟里。\p你觉得怎么样？$
+
+[VictoryRoad_B2F_Text_DianneDefeat] e3d4a6e7a6
+一点都不慌！$
+
+[VictoryRoad_B2F_Text_DiannePostBattle] f9ca1e33cd
+你真有胆量！我喜欢！\n继续加油！$

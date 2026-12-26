@@ -1,0 +1,8 @@
+[RustboroCity_House3_Text_IGivePerfectlySuitedNicknames] 854a30d220
+给我自己的宝可梦，\n我会给它们取非常合适的昵称！\p这是我表达，呃……\n独创性的方式，没错，就是这样！$
+
+[RustboroCity_House3_Text_NamingPikachuPekachu] 7a96f9a36e
+可给皮卡丘取名叫皮卡丘？\n那似乎没什么意义。\p我想用个好懂的名字也不错，\n不过……$
+
+[RustboroCity_House3_Text_Pekachu] 3f63947e1a
+皮卡丘：皮卡！$

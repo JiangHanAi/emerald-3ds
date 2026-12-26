@@ -1,0 +1,29 @@
+[RS_MysteryEventsHouse_Text_OldManGreeting] d7b7c21f2e
+我年轻时以宝可梦训练家的身份\n周游世界。\p如今我这个老东西唯一的乐趣，\n就是看年轻训练家对战。$
+
+[RS_MysteryEventsHouse_Text_DoorIsLocked] bbdfbcb3fb
+门好像锁着。$
+
+[RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer] 73edcb7851
+一位叫{STR_VAR_1}的训练家\n正在我家做客。\p要挑战{STR_VAR_1}吗？$
+
+[RS_MysteryEventsHouse_Text_YouWontBattle] 53519fd794
+不打了？看不到你对战，\n真让我失望……$
+
+[RS_MysteryEventsHouse_Text_KeepItToA3On3] 31dfcab749
+哦，好好！\p不过我家房子不太结实。\p能请你只打三对三吗？$
+
+[RS_MysteryEventsHouse_Text_SaveYourProgress] 6fba1ce09a
+你们俩对战之前，\n最好先保存进度。$
+
+[RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch] 36c11f2106
+我希望能看到一场好比赛！$
+
+[RS_MysteryEventsHouse_Text_BattleTie] 33c8bcde7e
+结果成了僵局。\p这是一场双方都不肯退让\n半步的精彩比赛！$
+
+[RS_MysteryEventsHouse_Text_BattleWon] 8bfc117f3d
+那真是太好了！\p哎呀，就像看到了\n年轻时的自己！$
+
+[RS_MysteryEventsHouse_Text_BattleLost] 8e29057573
+啊，你运气不好！\p不过这是场好比赛。\n希望下次你能赢。$

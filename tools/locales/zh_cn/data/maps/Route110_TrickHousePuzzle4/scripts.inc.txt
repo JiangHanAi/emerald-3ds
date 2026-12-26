@@ -1,0 +1,29 @@
+[Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened] 45421a543a
+{PLAYER}把暗号写在了\n门上。\p“戏法大师很酷。”\n……………………\p锁咔哒一声打开了！$
+
+[Route110_TrickHousePuzzle4_Text_CoraIntro] 13fada56de
+想这种谜题太麻烦了。\n我只想对战！$
+
+[Route110_TrickHousePuzzle4_Text_CoraDefeat] 26947196e0
+虽然我输了，我还是最喜欢\n对战！$
+
+[Route110_TrickHousePuzzle4_Text_CoraPostBattle] 47ca5e865b
+你不觉得吗？只要有训练家在，\n你哪儿都愿意去。$
+
+[Route110_TrickHousePuzzle4_Text_YujiIntro] 8f729a7b81
+嘿！这种石头，我一根\n手指就能推开！$
+
+[Route110_TrickHousePuzzle4_Text_YujiDefeat] 61b9dc97d5
+我能推动石头，却解不开\n这个谜题……$
+
+[Route110_TrickHousePuzzle4_Text_YujiPostBattle] 4e2ceb1eb4
+光有肌肉可不行……\n得动脑子。要聪明！$
+
+[Route110_TrickHousePuzzle4_Text_PaulaIntro] 5a7a7f2799
+戏法屋越来越难了，\n不是吗？$
+
+[Route110_TrickHousePuzzle4_Text_PaulaDefeat] 97471b6bb4
+啊！$
+
+[Route110_TrickHousePuzzle4_Text_PaulaPostBattle] 348e79e45f
+有人成功到达终点了吗？$

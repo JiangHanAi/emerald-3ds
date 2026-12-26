@@ -1,0 +1,5 @@
+[RustboroCity_Flat1_1F_Text_EveryPokemonHasAbility] ad3b1e6e5c
+每只宝可梦都有\n自己能使用的特殊特性。$
+
+[RustboroCity_Flat1_1F_Text_PokemonStrange] 8ebcde1e82
+宝可梦真是神奇的生物。$

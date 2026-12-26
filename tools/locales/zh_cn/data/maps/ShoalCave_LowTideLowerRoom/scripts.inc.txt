@@ -1,0 +1,5 @@
+[ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus] ef9c231989
+这一带刺骨的寒冷\n会妨碍训练。\p但只要集中精神，就能克服！\p用这条气势头带，咬紧牙关\n抵御寒冷吧！$
+
+[ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus] 6e64ec0176
+一切都从专注开始！$

@@ -29,6 +29,7 @@
 #include "3ds_stereo_mon.h"
 #include "3ds_stereo_gate.h"
 #endif
+#include "3ds_gen5_sprite.h"
 #include "3ds_obj_list.h"
 #include "../compat/port_prof.h"
 #include "../compat/ctr_gba_battle.h"
@@ -192,6 +193,8 @@ bool CtrVideo_Init(void)
     /* The developer feature is OFF unless selected explicitly. */
     if (CtrStereoBattle_Enabled()) CtrStereoBattle_Reserve();
 #endif
+    /* 128 KiB fixed linear heap atlas for optional Gen 5 battle sprites (0 KiB VRAM). */
+    CtrGen5_Reserve();
     LeavesLoad();
     /* The intro's margins are made now, before the voxel world takes its
      * share of linear memory: made on the scene's first frame they could
@@ -409,6 +412,7 @@ void CtrVideo_Shutdown(void)
     LeavesRelease();
     CornerArtRelease();
     if (sAtlas.data) C3D_TexDelete(&sAtlas);
+    CtrGen5_Shutdown();
     if (sC3d) C3D_Fini();
     sLogical = sTop = sTopRight = NULL;
     sC2d = sC3d = false;

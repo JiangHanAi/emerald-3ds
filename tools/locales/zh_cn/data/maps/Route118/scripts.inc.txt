@@ -1,0 +1,26 @@
+[Route118_Text_StevenQuestions] 5f8a94a702
+大吾：嗨，{PLAYER}{KUN}！\p是我，大吾！\n我们是在武斗镇附近的洞窟见的。\p自从上次见面，你见过\n很多种宝可梦了吗？\p在这广阔的世界里，有许许多多\n种类的宝可梦。\p如果你只想培养自己喜欢的，\n那也没关系。\p也许你会觉得培养各种各样\n的宝可梦更有趣。\p作为一位宝可梦训练家，\n你怎么想？\p当然，这不关我的事。\p如果我们能在某处再见\n就好了。$
+
+[Route118_Text_YouAgreeGoodRodIsGood] f48b0c1684
+嗯！\n好钓竿真是好东西！\p你不觉得吗？$
+
+[Route118_Text_IdenticalMindsTakeThis] d31b07af07
+嗯！\n我们想到一块去了！\p嗯！\n收下这个好钓竿！$
+
+[Route118_Text_TryYourLuckFishing] a3c9dee4b7
+只要有水的地方，\n就试试钓鱼的运气吧。$
+
+[Route118_Text_DontYouLikeToFish] 29135364a6
+你不喜欢钓鱼吗？$
+
+[Route118_Text_TryCatchingMonWithGoodRod] bc527fdf99
+用你的好钓竿去抓\n各种各样的宝可梦吧。$
+
+[Route118_Text_CanCrossRiversWithSurf] 293a9a60f3
+即使没有船，只要有会冲浪的\n宝可梦，你也能渡过\l河流和大海。\p宝可梦真是可靠，\n能做这么多事！$
+
+[Route118_Text_RouteSignMauville] 1e8b1d4884
+118号道路\n{LEFT_ARROW} 紫堇市$
+
+[Route118_Text_RouteSign119] 01dbf6a240
+118号道路\n{UP_ARROW} 119号道路$

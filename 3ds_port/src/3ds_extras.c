@@ -11,6 +11,7 @@
 #ifdef CTR_STEREO_BATTLE
 #include "3ds_stereo_mon.h"
 #endif
+#include "3ds_gen5_sprite.h"
 #include "3ds_randomizer.h"
 #include "3ds_nuzlocke_ui.h"
 #include "3ds_platform.h"
@@ -281,6 +282,11 @@ bool CtrExtras_Available(const CtrExtra *extra)
     return true;
 }
 
+static void Gen5EnabledChanged(void)
+{
+    CtrGen5_OnSettingChanged();
+}
+
 const CtrExtra gCtrExtras[] =
 {
     /* Features add their lines here. */
@@ -296,6 +302,7 @@ const CtrExtra gCtrExtras[] =
     {CTR_EXTRAS_OPTIONS, CTR_TEXT("SLOW FAINT", "DEBILIT. LENTO", "K.O. LENT", "K.O. LENTO", "DESMAIO LENTO", "LANGSAMES K.O.", "ゆっくり ひんし"), "battle_slow_faint", 2, 1, gCtrExtrasOffOn, NULL, NULL, NULL},
 #endif
     {CTR_EXTRAS_SCREEN(CTR_EXTRAS_OPTIONS, 1), CTR_TEXT("SPEED EFFECTS", "EFECTOS VELOC.", "EFFETS VITESSE", "EFFETTI VELOC.", "EFEITOS VELOC.", "TEMPO-EFFEKTE", "スピード こうか"), "battle_speed_fx", 2, 1, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT("GEN 5 SPRITES", "SPRITES GEN 5", "SPRITES 5G", "SPRITE 5G", "SPRITES G5", "GEN-5-SPRITES", "5せだい スプライト"), CTR_GEN5_SETTINGS_KEY, 2, 1, gCtrExtrasOffOn, Gen5EnabledChanged, NULL, NULL},
 #ifdef CTR_STEREO_BATTLE
     /* Optional #68 stereoscopic Pokémon depth planes. These rows are present
      * only in a developer build with valid depth packs; OFF by default. */

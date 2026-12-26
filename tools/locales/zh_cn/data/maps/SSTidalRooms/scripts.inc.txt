@@ -1,0 +1,77 @@
+[SSTidalRooms_Text_TakeRestOnBed] b47a5c76d3
+有一张床……\n休息一下吧。$
+
+[SSTidalRooms_Text_ColtonIntro] 93caf5e919
+我经常坐船去水静市。\p你知道，我喜欢看\n华丽大赛。$
+
+[SSTidalRooms_Text_ColtonDefeat] 631d8fc1cf
+那真是一场愉快的比赛！$
+
+[SSTidalRooms_Text_ColtonPostBattle] 9a5c87a052
+一想到下一场华丽大赛能看到\n什么样的宝可梦，我就兴奋不已。\l光是期待就让人心跳！$
+
+[SSTidalRooms_Text_MicahIntro] 5502b52e28
+你的朋友们强吗？$
+
+[SSTidalRooms_Text_MicahDefeat] 7db840eeec
+你的朋友们确实很强。$
+
+[SSTidalRooms_Text_MicahPostBattle] 3273222dcd
+朋友不一定是人类。\n对我来说，宝可梦就是珍贵的朋友！$
+
+[SSTidalRooms_Text_ThomasIntro] a6cca7d23f
+孩子……\n你敲门了吗？$
+
+[SSTidalRooms_Text_ThomasDefeat] 71d8b454f3
+失败要坦然接受，\n不慌不忙。$
+
+[SSTidalRooms_Text_ThomasPostBattle] 3a7a71364a
+在任何情况下都不慌乱，\n是绅士的行为准则。$
+
+[SSTidalRooms_Text_JedIntro] c639541342
+杰德：我有点不好意思，不过……\n让你见识我们的甜蜜力量！$
+
+[SSTidalRooms_Text_JedDefeat] 7928d3d779
+杰德：唉……$
+
+[SSTidalRooms_Text_JedPostBattle] e96b50f5be
+杰德：这是第一次我们的\n甜蜜力量不管用！\l你一定是位了不起的训练家！$
+
+[SSTidalRooms_Text_JedNotEnoughMons] 192fe70573
+杰德：你只有一只宝可梦？\n那不太孤单了吗？$
+
+[SSTidalRooms_Text_LeaIntro] c8737b03ba
+莉娅：我觉得有点傻，不过……\n让你见识我们的甜蜜力量！$
+
+[SSTidalRooms_Text_LeaDefeat] 70fa1f3eaf
+莉娅：哎呀！$
+
+[SSTidalRooms_Text_LeaPostBattle] a4488ab721
+莉娅：真不敢相信！\n我们的甜蜜力量失败了……\l你一定是位了不起的训练家！$
+
+[SSTidalRooms_Text_LeaNotEnoughMons] 0af4b7b376
+莉娅：我本想对战的……\n可你连两只宝可梦都没有……$
+
+[SSTidalRooms_Text_GarretIntro] 8edb8c89cd
+啊，你来得正是时候。\p你看，我正无聊。\n就来陪陪我吧。$
+
+[SSTidalRooms_Text_GarretDefeat] e85965a7f1
+……可以了。$
+
+[SSTidalRooms_Text_GarretPostBattle] ac7ae32a19
+也许我该让父亲\n给我买一艘游艇。\l给我和宝可梦的游艇！$
+
+[SSTidalRooms_Text_NaomiIntro] 62bfe504d5
+哦，你真是位可爱的训练家。\n要喝茶吗？\l还是更想对战？$
+
+[SSTidalRooms_Text_NaomiDefeat] b2e318914a
+原来如此。\n你是好动的那一类。$
+
+[SSTidalRooms_Text_NaomiPostBattle] 184275b948
+坐豪华客轮环游世界\n确实有它的魅力……\p但我得承认，坐渡轮\n游览丰缘也有吸引人的地方。$
+
+[SSTidalRooms_Text_NotSuspiciousTakeThis] 2c65822ca4
+呃……你好！我……我不是\n什么可疑的人！\n呃……这个给你！免费！\p……说真的，我不是从别人那里\n抢来的！我绝不会做那种事！\l很干净！你可以用！$
+
+[SSTidalRooms_Text_ExplainSnatch] 330aade75b
+抢夺会在对手或同伴使用之前，\n抢走某些招式的有益效果。$

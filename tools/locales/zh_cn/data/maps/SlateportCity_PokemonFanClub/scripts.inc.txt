@@ -1,0 +1,65 @@
+[SlateportCity_PokemonFanClub_Text_MeetChairman] e7bfca4784
+咳咳！我是宝可梦\n粉丝俱乐部的会长！\p身为会长，我当然\n是最重要的！\p论培养宝可梦，没人比得上我。没人！\p那么，让我来给你讲讲\n宝可梦华丽大赛。\p那是能让宝可梦在全世界\n面前展现自己的活动！\p不过，比赛都在遥远的城市举行，\n所以我不能经常参加。\p所以我们才聚在这里，展示\n自己的宝可梦，\l也看看别人的宝可梦。$
+
+[SlateportCity_PokemonFanClub_Text_LikeToSeeEnteredContestPokemon] 8a80e68242
+参加过宝可梦华丽大赛的\n训练家的宝可梦……\l那个我很想看看。$
+
+[SlateportCity_PokemonFanClub_Text_AllowMeToExamineYourPokemon] 10569fc39c
+咳咳！看来你参加过\n宝可梦华丽大赛！\p拜托！让我看看你是\n怎么培养宝可梦的。\p看到别的训练家培养的宝可梦，\n我高兴得不得了。\p被细心照料长大的宝可梦\n那幸福的表情……\p培育宝可梦的训练家\n那温柔的眼神……\p光是想想，我的心\n就充满喜悦。\p哦！失礼了！\n请原谅我啰嗦了这么多！\p拜托！让我看看你的\n宝可梦成长到什么程度了吧！$
+
+[SlateportCity_PokemonFanClub_Text_HowIsYourPokemonGrowing] ce2f3cc070
+你的宝可梦成长得怎么样？\n让我看看吧。$
+
+[SlateportCity_PokemonFanClub_Text_HmHmISee] 6d7e7ec297
+嗯，嗯……\n原来如此……$
+
+[SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks] 55dab9b313
+嗯……不算差，但也不算好……\p作为训练家，\n你得在培养上多下功夫！\p比如，我建议你多给它\n喂些{POKEBLOCK}吧？$
+
+[SlateportCity_PokemonFanClub_Text_NoSpaceForReward] f7877b580b
+哎呀……\p你的宝可梦成长得很好，\n该给你个奖励。\p可惜你的背包里\n没有位置放这个。$
+
+[SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis] 2167fd5e4a
+你的{STR_VAR_1}，\n成长得非常出色！\l是只了不起的宝可梦！\p不过！如果你给它这个，\n它会成长得更好！真的！$
+
+[SlateportCity_PokemonFanClub_Text_ExplainRedScarf] 12ca412cbb
+让宝可梦带上那条红色头巾吧。\p这样大家都会看出\n那只宝可梦的帅气！$
+
+[SlateportCity_PokemonFanClub_Text_ExplainBlueScarf] 75000a2aa2
+让宝可梦带上那条蓝色头巾吧。\p它的美丽会比现在\n更加突出！$
+
+[SlateportCity_PokemonFanClub_Text_ExplainPinkScarf] 4c5c1bc03c
+让宝可梦带上那条粉色头巾吧。\p它能更多地引出\n宝可梦的可爱！$
+
+[SlateportCity_PokemonFanClub_Text_ExplainGreenScarf] 55b6db8d37
+让宝可梦带上那条绿色头巾吧。\p那会提升\n宝可梦的聪明！$
+
+[SlateportCity_PokemonFanClub_Text_ExplainYellowScarf] 2a62c78a08
+让宝可梦带上那条黄色头巾吧。\p它会大大增强你的宝可梦\n的强壮！$
+
+[SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou] 6749d0a502
+抱歉，我没有别的东西\n可以给你了！一点也没有！\p毕竟，你天生就有\n不靠道具培养宝可梦的本事！$
+
+[SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou] c5e334c6a9
+我最爱看宝可梦\n爱着它们的训练家。\p宝可梦对训练家的\n感情非常敏感。\p如果你用爱心照料宝可梦，\n它们也会用爱回报你。\p当你的宝可梦爱上你的时候，\n请来让我看看。$
+
+[SlateportCity_PokemonFanClub_Text_PokemonAdoresYou] de0ef79c93
+你的宝可梦真的很喜欢你。\p送给最温柔的您，\n粉丝俱乐部的礼物！$
+
+[SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove] cd9f102cbc
+宝可梦对训练家的\n感情非常敏感。\p如果你用爱心照料宝可梦，\n它们也会用爱回报你。$
+
+[SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting] 290253cfef
+要是你老让宝可梦在对战中\n倒下，它会渐渐怨恨你。\p很快，它就会越来越不信任\n训练家。\p也就是说，它肯定不会\n很喜欢你。$
+
+[SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein] 9b1a57d400
+宝可梦喜欢被人\n用道具吗？\p我给自己的喂活力剂时，\n它看起来很高兴。$
+
+[SlateportCity_PokemonFanClub_Text_Skitty] bac30747ce
+向尾喵：喵嗷呜……$
+
+[SlateportCity_PokemonFanClub_Text_Zigzagoon] aa4ac73931
+蛇纹熊：啾……$
+
+[SlateportCity_PokemonFanClub_Text_Azumarill] 3522d6fd17
+玛力露丽：玛力玛力？$

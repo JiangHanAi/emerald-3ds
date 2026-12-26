@@ -1,0 +1,149 @@
+[sCreditsText_PkmnEmeraldVersion] 361a466bdc
+宝可梦 绿宝石版
+
+[sCreditsText_Credits] bfac50d642
+制作人员
+
+[sCreditsText_ExecutiveDirector] 3cbb27537a
+执行总监
+
+[sCreditsText_Director] 12a447b6bd
+总监
+
+[sCreditsText_ArtDirector] f6cf557d45
+美术总监
+
+[sCreditsText_BattleDirector] 2803f03319
+对战总监
+
+[sCreditsText_MainProgrammer] 7a5adad82d
+主程序
+
+[sCreditsText_BattleSystemPgrms] 1e99e6c77f
+对战系统程序
+
+[sCreditsText_FieldSystemPgrms] 251053c4dc
+地图系统程序
+
+[sCreditsText_Programmers] 77ad8d3525
+程序
+
+[sCreditsText_MainGraphicDesigner] 3e0403a11b
+主美术设计
+
+[sCreditsText_GraphicDesigners] 2c46d9eed6
+美术设计
+
+[sCreditsText_PkmnDesigners] 09c75dae8d
+宝可梦设计
+
+[sCreditsText_MusicComposition] fff0a87fea
+音乐作曲
+
+[sCreditsText_SoundEffectsAndPkmnVoices] e0b5afb797
+音效与宝可梦配音
+
+[sCreditsText_GameDesigners] e73f44a397
+游戏设计
+
+[sCreditsText_ScenarioPlot] e9afd5aab6
+剧本构思
+
+[sCreditsText_Scenario] 569aae5b47
+剧本
+
+[sCreditsText_ScriptDesigners] 727333c341
+脚本人
+
+[sCreditsText_MapDesigners] dcef80fe75
+地图设计
+
+[sCreditsText_MapDataDesigners] a24d1c6531
+地图数据设计
+
+[sCreditsText_ParametricDesigners] 31e1dc5181
+参数设计
+
+[sCreditsText_PokedexText] c915f7a4d8
+图鉴文本
+
+[sCreditsText_EnvAndToolPgrms] fca52df010
+环境与工具程序
+
+[sCreditsText_NCLProductTesting] 1a3eeea811
+NCL 产品测试
+
+[sCreditsText_SpecialThanks] 1e13913c68
+特别鸣谢
+
+[sCreditsText_Coordinators] 4e66ee78e4
+协调
+
+[sCreditsText_Producers] a44fa04fe0
+制作人
+
+[sCreditsText_ExecProducers] 3c82fb8ea1
+执行制作人
+
+[sCreditsText_InfoSupervisors] 3be827c51f
+信息监督
+
+[sCreditsText_TaskManagers] 9b9d4f21d1
+任务管理
+
+[sCreditsText_BrailleCodeCheck] 0b907ef318
+盲文校对
+
+[sCreditsText_WorldDirector] 196f6c0449
+世界总监
+
+[sCreditsText_BattleFrontierData] 7af7708307
+对战开拓区数据
+
+[sCreditsText_SupportProgrammers] 1a3ca97b2c
+支持程序
+
+[sCreditsText_Artwork] bfbeaf93f0
+美术
+
+[sCreditsText_LeadProgrammer] 53879577c3
+主程序
+
+[sCreditsText_LeadGraphicArtist] 93826032e3
+主美术
+
+[sCreditsText_PackageAndManual] 24502bdbde
+包装与说明书插画
+
+[sCreditsText_EnglishVersion] e909990abc
+英文版协调
+
+[sCreditsText_Translator] 1fafc51374
+翻译
+
+[sCreditsText_TextEditor] 35b97fcded
+文本编辑
+
+[sCreditsText_NCLCoordinator] 549c5178b9
+NCL 协调
+
+[sCreditsText_GraphicDesigner] a6424ed124
+美术设计
+
+[sCreditsText_NOAProductTesting] e5df9ad3c6
+NOA 产品测试
+
+[sCreditsText_NationalFederationBlind] 11ea3a53d0
+美国盲人联合会
+
+[sCreditsText_PatriciaAMaurer] 1fcf617282
+帕特里夏·A·毛雷尔
+
+[sCreditsText_EuropeanBlindUnion] 0b0123eb6b
+欧洲盲人联盟
+
+[sCreditsText_AustralianBrailleAuthority] 9588e06ea3
+澳大利亚盲文协会
+
+[sCreditsText_RoyalNewZealandFederationBlind] 21560b13d8
+新西兰皇家盲人联合会

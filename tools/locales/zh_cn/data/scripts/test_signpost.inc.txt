@@ -1,0 +1,2 @@
+[Text_ThisIsATestSignpostMsg] b78d05bc6b
+这是一条测试消息。\n这是一个路牌。$

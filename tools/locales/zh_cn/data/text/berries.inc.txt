@@ -1,0 +1,122 @@
+[PetalburgCity_Gym_Text_GiveEnigmaBerry] b6a07869cf
+爸爸：嗨，{PLAYER}！\p我刚得到一颗非常稀有的树果。\n我想把它送给你。$
+
+[Route104_Text_PlantBerriesInSoilTakeThis] 3a37b9d77d
+如果你看到肥沃的土壤里\n长着树果，尽管摘吧。\p不过一定要在原地\n再种下一颗。这是基本的礼貌。\p来，这个分给你。$
+
+[Route104_Text_TrainersOftenMakeMonHoldBerries] 87eacf8f54
+看你的样子，一定是\n训练家吧？\p训练家常常让宝可梦\n携带树果。\p是种下树果还是用掉它们，\n都由你决定。$
+
+[Route111_Text_WateredPlantsEveryDayTakeBerry] b7fca0a4e0
+我每天都给植物浇水。\n它们开了很多花。\p还给了我很多树果。\p给你！\n拿去吧！$
+
+[Route111_Text_GoingToTryToMakeDifferentColorBerries] bd6d0f094e
+我要努力种出\n各种颜色的树果。\p希望你也要加油！$
+
+[Route111_Text_WhatColorBerriesToLookForToday] 5833c465fc
+今天该去找什么颜色的\n树果呢？$
+
+[Route114_Text_LoveUsingBerryCrushShareBerry] 49f11d7d86
+我很喜欢用树果粉碎机，\n所以一直在收集树果。\p你想要的话，\n我分你一颗。$
+
+[Route114_Text_TryBerryCrushWithFriends] a1f4e3d374
+你该和朋友们一起\n用用树果粉碎机。$
+
+[Route114_Text_FunToThinkAboutBerries] 0c446e6eb0
+该种哪颗树果？\n树果是吃掉还是存起来？\p想这些真有意思。$
+
+[Route120_Text_BerriesExpressionOfLoveIsntIt] eee1b52b66
+树果靠吸收阳光生长。\p我们定期浇水，\n帮树果长大。\p这也是一种爱的表达，对吧？$
+
+[Route120_Text_YesYouUnderstand] 88c9822704
+对，对。\n你懂我的意思。\p这个你收下吧。$
+
+[Route120_Text_MakeYourOwnImpressions] 9128495dc7
+哦……不过，我想自己\n去体会也很重要……\p这个给你。$
+
+[Route120_Text_BerryIsRareRaiseItWithCare] 8ca7ca8ec7
+我觉得那种树果很稀有。\n希望你用心栽培它。$
+
+[Route120_Text_IllGetMoreBerriesFromBerryMaster] 24af869b02
+我要去树果名人那里\n再要些树果。$
+
+[LilycoveCity_Text_BerrySuitsYou] a5941b6bac
+说到底……\p就像西装最适合我，\n清爽的微风最适合大海。\p而你，树果最适合你不过了……\p为什么会这样呢？$
+
+[LilycoveCity_Text_BecauseYoureTrainer] 4fe5a810bb
+说到底……\p因为你是个训练家！$
+
+[LilycoveCity_Text_PokeblocksSuitPokemon] 43233930b2
+说到底……\p就像庄重朴素最适合我，\n{POKEBLOCK}最适合宝可梦。$
+
+[Route123_BerryMastersHouse_Text_YoureDeservingOfBerry] 059fc84e7d
+你可以叫我树果名人。\p我的梦想是让世界开满美丽的花，\n所以我在种树果，\l再分给大家。\p你也该得一颗！$
+
+[Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother] 0a011337c1
+何必那么小气？\n再来一颗！$
+
+[Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop] cc4314089b
+一定要去卡那兹市附近的\n美丽花瓣花店看看。\p让世界开满鲜花吧！$
+
+[Route123_BerryMastersHouse_Text_DoneForToday] a992444800
+今天到此为止。\n改天再来吧。\p让世界开满鲜花吧！$
+
+[Route123_BerryMastersHouse_Text_HeardAGoodSayingLately] 7b69acc84a
+我丈夫种树果的本事，\n哦，那是世界第一。\p他让我很自豪。\p顺便问一句，孩子，\n你最近听到什么好句子了吗？$
+
+[Route123_BerryMastersHouse_Text_InspirationalTakeThis] eedc3b3617
+啊！多么了不起的句子！\n真让人受启发！\p这个我想送给你。$
+
+[Route123_BerryMastersHouse_Text_GoodSayingTakeThis] da095f6db7
+哦！真是句好句子。\n你真了不起。\p这个我想送给你。$
+
+[Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife] 4157c99f09
+我们的四个孙子应该会\n比我的丈夫更有出息。\p我的生活里从不缺欢乐！$
+
+[Route123_BerryMastersHouse_Text_Ah] e637fbb5d4
+啊……$
+
+[Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop] 406cd74007
+你好！\p这里是美丽花瓣花店。\n让鲜花开遍全世界！$
+
+[Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries] 5274814d61
+{PLAYER}{KUN}，你想了解\n树果的事吗？$
+
+[Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries] 805f9eec80
+你叫什么名字？\p{PLAYER}{KUN}。\n真是个好名字。\p{PLAYER}{KUN}，你想了解\n树果的事吗？$
+
+[Route104_PrettyPetalFlowerShop_Text_BerriesExplanation] 78caa4adf8
+树果只生长在松软肥沃\n土壤里的树上。\p如果你摘了树果，\n一定要在肥土里再种一颗。\p种下的树果很快就会发芽，\n长成植物，开出美丽的花，\l然后再次结出树果。\p我想看到整个世界\n都开满美丽的花。\l那是我的梦想。\p{PLAYER}{KUN}，请你帮帮我。种下树果，\n让世界上多开一些花吧。$
+
+[Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness] 1e8bd5b10f
+鲜花给人带来\n那么多幸福，对吧？$
+
+[Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis] 1830f02823
+你好！\p你对花越用心，\n它们就开得越美。\p你会喜欢照料花的。我相信。\n这个给你。$
+
+[Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation] 5dd0fb483a
+树果植物生长期间，\n要用吼吼鲸洒水壶浇水。\p哦，还有一件事。\p如果很久不去摘，\n树果会掉到地上。\l但它们还会再发芽。\p是不是很了不起？\n就像它们也有活下去的意志。$
+
+[Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers] 5bc25c3dc0
+我在学姐姐们的样子，\n也在种花！\p给你！\n这是给你的！$
+
+[Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries] 2acb56532f
+你可以种下树果把它养大，\n也可以让宝可梦携带它。\p不过现在有一种机器，\n能把不同的树果混合起来\l做成给宝可梦的糖果。\p我也想要糖果。$
+
+[SootopolisCity_Text_NameIsKiriHaveOneOfThese] f9f8d4d56f
+嗨，你叫什么名字？\p………………\n好。真好！\p我叫基莉。\p妈妈和爸爸给我起这个名字，\n是希望我长得健康又温暖。\l他们是这样许愿的。\p这个你可以拿一颗。$
+
+[SootopolisCity_Text_GiveYouThisBerryToo] cc339a13a9
+基莉再给你一颗树果！\n我真的很喜欢它！$
+
+[SootopolisCity_Text_WhatKindOfWishInYourName] dd20da0b46
+不知道你的名字里\n藏着什么样的愿望。$
+
+[SootopolisCity_Text_LikeSeasonBornIn] 638b7016bc
+春、夏、秋、冬。\p如果你生在春天，你会喜欢\n春天吗？如果生在夏天，\l你会喜欢夏天吗？$
+
+[SootopolisCity_Text_ThenILoveAutumn] 61b1305aa5
+基莉生在秋天，\n所以我最喜欢秋天！\p你喜欢哪个季节？$
+
+[SootopolisCity_Text_OhDoesntMatter] 295dac9a83
+哦……\n没关系……\p我想知道的事情\n实在太多了……$

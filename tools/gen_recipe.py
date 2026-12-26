@@ -414,7 +414,11 @@ def translation_texts(catalog: Path, decomp: Path) -> tuple[set[bytes], set[byte
     it is credited only where a string starts."""
     sys.path.insert(0, str(ROOT / "tools"))
     import localize_portuguese
-    codes = localize_portuguese.Charset(decomp).codes
+    if catalog.name == "zh_cn":
+        import localize_chinese
+        codes = localize_chinese.ChineseCharset(decomp).codes
+    else:
+        codes = localize_portuguese.Charset(decomp).codes
     runs: set[bytes] = set()
     shorts: set[bytes] = set()
     for path in sorted(catalog.rglob("*.txt")):
@@ -447,7 +451,11 @@ def translation_texts(catalog: Path, decomp: Path) -> tuple[set[bytes], set[byte
                     close()
                     i += 1
                 elif c in codes:
-                    run.append(codes[c])
+                    val = codes[c]
+                    if isinstance(val, (bytes, bytearray)):
+                        run.extend(val)
+                    else:
+                        run.append(val)
                     i += 1
                 else:
                     close()

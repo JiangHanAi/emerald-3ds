@@ -1,0 +1,29 @@
+[Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened] 500cad9580
+{PLAYER}在门上写下了密码。\p“魔术大师很聪明。”\n……………………\p锁咔嗒一声开了！$
+
+[Route110_TrickHousePuzzle2_Text_TedIntro] 97b6272d6e
+哪个开关能关上哪个洞？$
+
+[Route110_TrickHousePuzzle2_Text_TedDefeat] 5ab15d36f4
+那场对战之后，\n我更糊涂了！$
+
+[Route110_TrickHousePuzzle2_Text_TedPostBattle] 2681befac7
+能请你替我把所有按钮\n都按一遍吗？$
+
+[Route110_TrickHousePuzzle2_Text_PaulIntro] 6c8b13ca50
+哦！你已经在挑战\n第二个机关屋了！$
+
+[Route110_TrickHousePuzzle2_Text_PaulDefeat] 4b37f2ee8e
+你对战也很擅长吗？$
+
+[Route110_TrickHousePuzzle2_Text_PaulPostBattle] 954316cb39
+这栋房子里的机关，\n全是魔术大师一个人做的。$
+
+[Route110_TrickHousePuzzle2_Text_GeorgiaIntro] e22bc9309e
+将来我想建一座自己的道馆。\n所以我在研究怎么布置陷阱。$
+
+[Route110_TrickHousePuzzle2_Text_GeorgiaDefeat] c46b67fc87
+我对战练得太少了！$
+
+[Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle] 25d2a4d8cc
+你很强，对吧？\n说不定都能当道馆馆主了！$

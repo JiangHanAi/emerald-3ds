@@ -1,0 +1,23 @@
+[EventTicket_Text_ShowOldSeaMap] 52f6680f6b
+前往凯那市的渡船是……\p恕我冒昧？\n我们能按地图上的这个地方航行吗？\p我知道有人能更好地帮你。\n请稍等。$
+
+[EventTicket_Text_ThatPass] c96e2c1944
+前往凯那市的渡船是……\p哦？\n那张通行证……$
+
+[EventTicket_Text_ShowEonTicket] 7423c68f7a
+哎，老兄，就是你带来了那张\n非常奇怪的通行证吗？\p我告诉你，你要去的是\n南方很远的一座小岛。\p到了那里会遇到什么，\n谁也说不准，哎。\l真让我浑身发毛！\p全体上船！$
+
+[EventTicket_Text_SouthernIslandSailBack] 93058b2485
+哎，老兄，这座不值得记住的小岛上\n没什么可看可做的。\p我们开回水静市怎么样？$
+
+[EventTicket_Text_SailHome] 0bb0af0db5
+哎，好，那么！\n我们就开回家！$
+
+[EventTicket_Text_AsYouLike] d415416ecf
+哎，好，随你的便吧。$
+
+[SouthernIsland_Interior_Text_Sign] 3e32c3fc7d
+“一切梦境都不过是另一种现实。\n永远不要忘记……”$
+
+[SouthernIsland_Exterior_Text_Sign] 586bbaeff7
+“那些记忆褪去的人，\n试图将它们刻在心里……”$

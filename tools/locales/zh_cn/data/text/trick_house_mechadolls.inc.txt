@@ -1,0 +1,134 @@
+[gTrickHouse_Mechadoll_Oddish] 67f88ad6b4
+走路草$
+
+[gTrickHouse_Mechadoll_Poochyena] c265065fb2
+土狼犬$
+
+[gTrickHouse_Mechadoll_Taillow] 66d070755e
+傲骨燕$
+
+[gTrickHouse_Mechadoll_Azurill] 521d1108d0
+露力丽$
+
+[gTrickHouse_Mechadoll_Lotad] cf0b0715cb
+莲叶童子$
+
+[gTrickHouse_Mechadoll_Wingull] 0154404661
+长翅鸥$
+
+[gTrickHouse_Mechadoll_Dustox] 3ff06f05ab
+毒粉蛾$
+
+[gTrickHouse_Mechadoll_Zubat] 5dbe9b312f
+超音蝠$
+
+[gTrickHouse_Mechadoll_Nincada] eed6baac03
+土居忍士$
+
+[gTrickHouse_Mechadoll_Ralts] 9916e7c018
+拉鲁拉丝$
+
+[gTrickHouse_Mechadoll_Zigzagoon] b6587ddcd8
+蛇纹熊$
+
+[gTrickHouse_Mechadoll_Slakoth] 20554d7d59
+懒人獭$
+
+[gTrickHouse_Mechadoll_Poochyena2] c265065fb2
+土狼犬$
+
+[gTrickHouse_Mechadoll_Shroomish] cd3ba3a2c4
+蘑蘑菇$
+
+[gTrickHouse_Mechadoll_Zigzagoon2] b6587ddcd8
+蛇纹熊$
+
+[gTrickHouse_Mechadoll_Poochyena3] c265065fb2
+土狼犬$
+
+[gTrickHouse_Mechadoll_Zubat2] 5dbe9b312f
+超音蝠$
+
+[gTrickHouse_Mechadoll_Carvanha] 3841fc2ba7
+利牙鱼$
+
+[gTrickHouse_Mechadoll_BurnHeal] f24cde0083
+灼伤药$
+
+[gTrickHouse_Mechadoll_HarborMail] 150e120b26
+港口邮件$
+
+[gTrickHouse_Mechadoll_SamePrice] 228b032d5b
+价格相同$
+
+[gTrickHouse_Mechadoll_60Yen] df19279925
+¥60$
+
+[gTrickHouse_Mechadoll_55Yen] 4faef8b560
+¥55$
+
+[gTrickHouse_Mechadoll_Nothing] 5e09e844eb
+什么都没有$
+
+[gTrickHouse_Mechadoll_CostMore] 8a3d13f8ce
+价格会更高。$
+
+[gTrickHouse_Mechadoll_CostLess] f3761a0dc8
+价格会更低。$
+
+[gTrickHouse_Mechadoll_SamePrice2] 228b032d5b
+价格相同$
+
+[gTrickHouse_Mechadoll_Male] 4e0529239c
+雄性$
+
+[gTrickHouse_Mechadoll_Female] 39f309962f
+雌性$
+
+[gTrickHouse_Mechadoll_Neither] 684ee78eec
+都不是$
+
+[gTrickHouse_Mechadoll_ElderlyMen] c9d5e7488f
+老年男性$
+
+[gTrickHouse_Mechadoll_ElderlyLadies] c33881a825
+老年女性$
+
+[gTrickHouse_Mechadoll_SameNumber] 3caa474ef1
+数量相同$
+
+[gTrickHouse_Mechadoll_None] e980d81336
+没有$
+
+[gTrickHouse_Mechadoll_One] 433c7e770b
+1$
+
+[gTrickHouse_Mechadoll_Two] 8d4fd74a74
+2$
+
+[gTrickHouse_Mechadoll_Two2] 8d4fd74a74
+2$
+
+[gTrickHouse_Mechadoll_Three] a473a4cbe4
+3$
+
+[gTrickHouse_Mechadoll_Four] 7782f6db03
+4$
+
+[gTrickHouse_Mechadoll_Six] 8c15ed4d3a
+6$
+
+[gTrickHouse_Mechadoll_Seven] 8a8f135daa
+7$
+
+[gTrickHouse_Mechadoll_Eight] a798b5cda7
+8$
+
+[gTrickHouse_Mechadoll_Six2] 8c15ed4d3a
+6$
+
+[gTrickHouse_Mechadoll_Seven2] 8a8f135daa
+7$
+
+[gTrickHouse_Mechadoll_Eight2] a798b5cda7
+8$

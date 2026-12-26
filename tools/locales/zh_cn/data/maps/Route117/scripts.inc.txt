@@ -1,0 +1,17 @@
+[Route117_Text_DayCarePokemonHadNewMove] a4c531e374
+我把宝可梦寄放在寄养屋了。\p等我把它取回来时，它学会了一个\n我没教过的新招式。\l我真的、真的很吃惊。$
+
+[Route117_Text_ArentTheseFlowersPretty] 3c015fdd7b
+你觉得怎么样？\n这些花不漂亮吗？\p全是我种的！$
+
+[Route117_Text_AirIsTastyHere] 9b6f40c323
+这里的空气真好喝！$
+
+[Route117_Text_RouteSignVerdanturf] 6c6fa951bd
+117号道路\n{LEFT_ARROW} 绿荫镇$
+
+[Route117_Text_RouteSignMauville] 014f4f5db1
+117号道路\n{RIGHT_ARROW} 紫堇市$
+
+[Route117_Text_DayCareSign] 0f72cec9ae
+宝可梦寄养屋\n“让我们来培育你的宝可梦。”$

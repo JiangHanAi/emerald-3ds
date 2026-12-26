@@ -1,0 +1,20 @@
+[Route101_Text_HelpMe] 1efa8c91e1
+救、救命！$
+
+[Route101_Text_PleaseHelp] 4aac48044b
+喂！那边那位！\n求你了！帮帮我！\p我的包里！\n里面有精灵球！$
+
+[Route101_Text_DontLeaveMe] 3ea3e91ea6
+你、你要去哪儿？！\n别把我丢在这儿啊！$
+
+[Route101_Text_YouSavedMe] 188c1baa41
+小田卷博士：呼……\p我刚才在草丛里调查野生宝可梦，\n结果被袭击了。\p你救了我。\n太谢谢你了！\p咦？\p你好，你就是{PLAYER}{KUN}吧！\p这里不是说话的地方，\n回头请到我的宝可梦研究所来，好吗？$
+
+[Route101_Text_TakeTiredPokemonToPokeCenter] ae94e6e204
+宝可梦累了，就带它们去\n宝可梦中心吧。\p古辰镇就有一家宝可梦中心，\n离这里很近。$
+
+[Route101_Text_WildPokemonInTallGrass] 1544e0445a
+野生宝可梦会从高草里\n跳出来扑向你。\p如果你想抓宝可梦，就得\n走进高草里寻找。$
+
+[Route101_Text_RouteSign] 16b383f5fe
+101号道路\n{UP_ARROW} 未白镇$

@@ -1,0 +1,26 @@
+[gText_ObtainedTheItem] 93580f3714
+获得了{STR_VAR_2}！$
+
+[gText_TheBagIsFull] b547b9c2c4
+背包满了……$
+
+[gText_PutItemInPocket] 54d6ba9342
+{PLAYER}把{STR_VAR_2}放进了\n{STR_VAR_3}口袋。$
+
+[gText_PlayerFoundOneItem] 1fdc249f79
+{PLAYER}找到了一个{STR_VAR_2}！$
+
+[gText_TooBadBagIsFull] 9b81d84920
+太可惜了！\n背包满了……$
+
+[gText_PlayerPutItemInBag] 2e6013ec81
+{PLAYER}把{STR_VAR_2}放进了\n背包。$
+
+[gText_ObtainedTheDecor] 93580f3714
+获得了{STR_VAR_2}！$
+
+[gText_NoRoomLeftForAnother] 114dee2f5e
+太可惜了！没有空间再放\n一个{STR_VAR_2}了……$
+
+[gText_TheDecorWasTransferredToThePC] b3d55a8913
+{STR_VAR_2}已被传送到\n电脑。$

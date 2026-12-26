@@ -1,0 +1,32 @@
+[PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation] 93a57c73d9
+咳咳！\p我是宝可梦粉丝俱乐部\n最重要的人物——\l会长的弟弟。\p我正带着宝可梦\n在这里度假，没错。$
+
+[PacifidlogTown_House2_Text_AhYourPokemon] 1c2432aee3
+啊！\n你的宝可梦……$
+
+[PacifidlogTown_House2_Text_AdoringPokemonTakeThis] 9c0946db64
+它显然非常喜欢你。\p这么黏人又可爱的宝可梦，\n该得到这样的招式学习器吧？$
+
+[PacifidlogTown_House2_Text_PutInSomeMoreEffort] 1ba22f3487
+嗯……\n不算差，但也不算好。\p作为训练家，\n你还得多下点功夫。$
+
+[PacifidlogTown_House2_Text_ViciousPokemonTakeThis] 7222d22d49
+它看起来挺凶的。\p这么吓人的宝可梦，\n该得到这样的招式学习器。$
+
+[PacifidlogTown_House2_Text_ExplainReturnFrustration] 27c648330e
+宝可梦越喜欢你，\n“报恩”的威力就越大。\p如果它不喜欢你，\n“迁怒”的威力就会上升。$
+
+[PacifidlogTown_House2_Text_GetGoodTMInXDays] de984393df
+哦，对了。再过大约{STR_VAR_1}天，\n我应该会拿到一两个好招式学习器。\p到时候你来看看。\n我会给你一个适合\l你宝可梦的招式学习器。$
+
+[PacifidlogTown_House2_Text_Rurii] 3fd82a6482
+露力丽：露利。$
+
+[PacifidlogTown_House2_Text_VeryFriendlyWithTrainer] c24a402400
+它看起来和训练家很亲近。$
+
+[PacifidlogTown_House2_Text_Rururi] f0e692729e
+露力丽：露露利！$
+
+[PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch] 51bfbec63e
+它看起来不太喜欢\n这个训练家。$

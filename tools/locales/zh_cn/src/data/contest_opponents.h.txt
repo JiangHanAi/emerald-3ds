@@ -1,0 +1,575 @@
+[CONTEST_OPPONENT_JIMMY__nickname] 189f55ff39
+波奇
+
+[CONTEST_OPPONENT_JIMMY__trainerName] a5a90ea2ee
+吉米
+
+[CONTEST_OPPONENT_EDITH__nickname] f4ba2a91c6
+缪茜尔
+
+[CONTEST_OPPONENT_EDITH__trainerName] 9821761aad
+伊迪丝
+
+[CONTEST_OPPONENT_EVAN__nickname] accde4f6a4
+达斯特
+
+[CONTEST_OPPONENT_EVAN__trainerName] b7b5fad388
+埃文
+
+[CONTEST_OPPONENT_KELSEY__nickname] 0dbeabd42f
+多茨
+
+[CONTEST_OPPONENT_KELSEY__trainerName] 1ff5ee4dc4
+凯尔西
+
+[CONTEST_OPPONENT_MADISON__nickname] 2b979e9c0b
+塔泰
+
+[CONTEST_OPPONENT_MADISON__trainerName] 81bcbdeab2
+麦迪逊
+
+[CONTEST_OPPONENT_RAYMOND__nickname] 39043113d6
+宁达
+
+[CONTEST_OPPONENT_RAYMOND__trainerName] 33eefd0ea4
+雷蒙德
+
+[CONTEST_OPPONENT_GRANT__nickname] f7445ec01d
+斯米什
+
+[CONTEST_OPPONENT_GRANT__trainerName] 46e5d5c005
+格兰特
+
+[CONTEST_OPPONENT_PAIGE__nickname] 6a69133aaa
+斯利尔
+
+[CONTEST_OPPONENT_PAIGE__trainerName] d33c149222
+佩姬
+
+[CONTEST_OPPONENT_ALEC__nickname] 92bcf9e55b
+斯洛克
+
+[CONTEST_OPPONENT_ALEC__trainerName] 60ad91a046
+亚历克
+
+[CONTEST_OPPONENT_SYDNEY__nickname] 697dd662a5
+薇莉丝
+
+[CONTEST_OPPONENT_SYDNEY__trainerName] 3def8956c4
+西德尼
+
+[CONTEST_OPPONENT_MORRIS__nickname] b8f0da50ff
+玛希塔
+
+[CONTEST_OPPONENT_MORRIS__trainerName] 38a9dd8ce8
+莫里斯
+
+[CONTEST_OPPONENT_MARIAH__nickname] 5e2b7ce18e
+罗纳尔
+
+[CONTEST_OPPONENT_MARIAH__trainerName] bacdedc5c1
+玛丽亚
+
+[CONTEST_OPPONENT_RUSSELL__nickname] e8910815d6
+巴特罗
+
+[CONTEST_OPPONENT_RUSSELL__trainerName] 6ca80cf73b
+拉塞尔
+
+[CONTEST_OPPONENT_MELANIE__nickname] dcd19298ef
+古林
+
+[CONTEST_OPPONENT_MELANIE__trainerName] bd00967699
+梅兰妮
+
+[CONTEST_OPPONENT_CHANCE__nickname] 0f46d28c56
+里凯莱克
+
+[CONTEST_OPPONENT_CHANCE__trainerName] 132fd1bc0e
+钱斯
+
+[CONTEST_OPPONENT_AGATHA__nickname] f64c53673a
+布尔比
+
+[CONTEST_OPPONENT_AGATHA__trainerName] e07c6f0739
+阿加莎
+
+[CONTEST_OPPONENT_BEAU__nickname] 6ff2b3cbfe
+富特比
+
+[CONTEST_OPPONENT_BEAU__trainerName] 211dfd89f4
+博
+
+[CONTEST_OPPONENT_KAY__nickname] 7a256d9d0e
+皮迪欧
+
+[CONTEST_OPPONENT_KAY__trainerName] 0d402bdb27
+凯
+
+[CONTEST_OPPONENT_CALE__nickname] 44ed1e9923
+迪格尔
+
+[CONTEST_OPPONENT_CALE__trainerName] 7d71dc3d5b
+凯尔
+
+[CONTEST_OPPONENT_CAITLIN__nickname] af3d193bc8
+瓦吉尔
+
+[CONTEST_OPPONENT_CAITLIN__trainerName] 31790941b6
+凯特琳
+
+[CONTEST_OPPONENT_COLBY__nickname] 44c635b7d6
+托特迪尔
+
+[CONTEST_OPPONENT_COLBY__trainerName] 0f8b839736
+科尔比
+
+[CONTEST_OPPONENT_KYLIE__nickname] 69496c9369
+巴莱迪
+
+[CONTEST_OPPONENT_KYLIE__trainerName] d20fb74f41
+凯莉
+
+[CONTEST_OPPONENT_LIAM__nickname] c497acdeec
+伯德利
+
+[CONTEST_OPPONENT_LIAM__trainerName] 7b06f72f05
+利亚姆
+
+[CONTEST_OPPONENT_MILO__nickname] 8cc103c078
+塔维塔
+
+[CONTEST_OPPONENT_MILO__trainerName] ab71ab12c0
+米洛
+
+[CONTEST_OPPONENT_KARINA__nickname] aa384d6735
+蕾莉亚
+
+[CONTEST_OPPONENT_KARINA__trainerName] 04e1b5c6bd
+卡莉娜
+
+[CONTEST_OPPONENT_BOBBY__nickname] 6af07a26c0
+杜奥多
+
+[CONTEST_OPPONENT_BOBBY__trainerName] 459a84bde9
+鲍比
+
+[CONTEST_OPPONENT_CLAIRE__nickname] f8a25c6e09
+平钦
+
+[CONTEST_OPPONENT_CLAIRE__trainerName] bb1f377c57
+克莱尔
+
+[CONTEST_OPPONENT_WILLIE__nickname] a5c505aa6e
+纳卡克
+
+[CONTEST_OPPONENT_WILLIE__trainerName] b910091191
+威利
+
+[CONTEST_OPPONENT_CASSIDY__nickname] 00d8312c46
+施兰德
+
+[CONTEST_OPPONENT_CASSIDY__trainerName] 2cfc98a095
+卡西迪
+
+[CONTEST_OPPONENT_MORGAN__nickname] a439762777
+托伊波
+
+[CONTEST_OPPONENT_MORGAN__trainerName] 3a1ac9c812
+摩根
+
+[CONTEST_OPPONENT_SUMMER__nickname] e46648ffbe
+恰恰姆
+
+[CONTEST_OPPONENT_SUMMER__trainerName] 38b64509e7
+萨默
+
+[CONTEST_OPPONENT_MILES__nickname] eba0600976
+斯皮宁
+
+[CONTEST_OPPONENT_MILES__trainerName] 4858f68e5d
+迈尔斯
+
+[CONTEST_OPPONENT_AUDREY__nickname] 32190c9031
+斯瓦比
+
+[CONTEST_OPPONENT_AUDREY__trainerName] 6f464af512
+奥黛丽
+
+[CONTEST_OPPONENT_AVERY__nickname] 66b1ed8a92
+波因克
+
+[CONTEST_OPPONENT_AVERY__trainerName] bbf221c751
+艾弗里
+
+[CONTEST_OPPONENT_ARIANA__nickname] a2b85a362d
+凯康
+
+[CONTEST_OPPONENT_ARIANA__trainerName] 97a659c37e
+阿丽娅
+
+[CONTEST_OPPONENT_ASHTON__nickname] fef5d355f0
+戈尔登
+
+[CONTEST_OPPONENT_ASHTON__trainerName] 8f59f7926d
+阿什顿
+
+[CONTEST_OPPONENT_SANDRA__nickname] 556b662e36
+波波奇
+
+[CONTEST_OPPONENT_SANDRA__trainerName] a12284d3f1
+桑德拉
+
+[CONTEST_OPPONENT_CARSON__nickname] d1e4c6de03
+科尔皮
+
+[CONTEST_OPPONENT_CARSON__trainerName] 147006d175
+卡森
+
+[CONTEST_OPPONENT_KATRINA__nickname] 290029a379
+塔多
+
+[CONTEST_OPPONENT_KATRINA__trainerName] a912bd2c8b
+卡特琳
+
+[CONTEST_OPPONENT_LUKE__nickname] b51cf2a292
+布罗洛
+
+[CONTEST_OPPONENT_LUKE__trainerName] fbfddc0672
+卢克
+
+[CONTEST_OPPONENT_RAUL__nickname] 78fab9ec5c
+费钦
+
+[CONTEST_OPPONENT_RAUL__trainerName] 5f0de1bc42
+劳尔
+
+[CONTEST_OPPONENT_JADA__nickname] 7b4e1d65f0
+西利
+
+[CONTEST_OPPONENT_JADA__trainerName] dfe89fa769
+杰达
+
+[CONTEST_OPPONENT_ZEEK__nickname] 263b1aa36d
+德罗辛
+
+[CONTEST_OPPONENT_ZEEK__trainerName] f434bca5bd
+齐克
+
+[CONTEST_OPPONENT_DIEGO__nickname] 2715e9b37e
+海特蒙
+
+[CONTEST_OPPONENT_DIEGO__trainerName] 6f852b13b9
+迭戈
+
+[CONTEST_OPPONENT_ALIYAH__nickname] c2f10797e1
+布利斯
+
+[CONTEST_OPPONENT_ALIYAH__trainerName] 77933a24c0
+阿莉娅
+
+[CONTEST_OPPONENT_NATALIA__nickname] 055be960c2
+基德莱克
+
+[CONTEST_OPPONENT_NATALIA__trainerName] 0ccdee654e
+娜塔莉
+
+[CONTEST_OPPONENT_DEVIN__nickname] a91dababe8
+斯纳宾
+
+[CONTEST_OPPONENT_DEVIN__trainerName] 49085b4997
+德文
+
+[CONTEST_OPPONENT_TYLOR__nickname] b562030808
+德里维斯
+
+[CONTEST_OPPONENT_TYLOR__trainerName] e50453cae4
+泰勒
+
+[CONTEST_OPPONENT_RONNIE__nickname] 0fc37e83b4
+莱恩
+
+[CONTEST_OPPONENT_RONNIE__trainerName] e8efa0889d
+罗尼
+
+[CONTEST_OPPONENT_CLAUDIA__nickname] 782e046df7
+希夫提
+
+[CONTEST_OPPONENT_CLAUDIA__trainerName] 16562992f7
+克劳迪
+
+[CONTEST_OPPONENT_ELIAS__nickname] 7d7ab2a257
+妮娜丝
+
+[CONTEST_OPPONENT_ELIAS__trainerName] 3682577ab4
+伊莱亚
+
+[CONTEST_OPPONENT_JADE__nickname] 14b4f1bdc8
+威洛
+
+[CONTEST_OPPONENT_JADE__trainerName] 8f03696a2f
+杰德
+
+[CONTEST_OPPONENT_FRANCIS__nickname] 9083af931e
+耶娜
+
+[CONTEST_OPPONENT_FRANCIS__trainerName] 6ba3b377e9
+弗朗西
+
+[CONTEST_OPPONENT_ALISHA__nickname] ce85bcab7c
+蒂芙莉
+
+[CONTEST_OPPONENT_ALISHA__trainerName] 1b9aa7c11d
+阿莉莎
+
+[CONTEST_OPPONENT_SAUL__nickname] af0ff91c6f
+金希
+
+[CONTEST_OPPONENT_SAUL__trainerName] 3d4d1d0954
+索尔
+
+[CONTEST_OPPONENT_FELICIA__nickname] 45d7b7e604
+卡斯特
+
+[CONTEST_OPPONENT_FELICIA__trainerName] b9c4000e0d
+费莉夏
+
+[CONTEST_OPPONENT_EMILIO__nickname] 04b2d477ca
+乔肯
+
+[CONTEST_OPPONENT_EMILIO__trainerName] 0f70d719a4
+埃米尔
+
+[CONTEST_OPPONENT_KARLA__nickname] cde642dc39
+隆贝
+
+[CONTEST_OPPONENT_KARLA__trainerName] 1c6b8aaf61
+卡拉
+
+[CONTEST_OPPONENT_DARRYL__nickname] 6aaacfc034
+薇佩丝
+
+[CONTEST_OPPONENT_DARRYL__trainerName] 58a3f225ad
+达里尔
+
+[CONTEST_OPPONENT_SELENA__nickname] 2ad897c18f
+梅雷尔
+
+[CONTEST_OPPONENT_SELENA__trainerName] 36019cc043
+塞莱娜
+
+[CONTEST_OPPONENT_NOEL__nickname] 5bcd1e249d
+卡帕格
+
+[CONTEST_OPPONENT_NOEL__trainerName] 0e07955ef7
+诺艾尔
+
+[CONTEST_OPPONENT_LACEY__nickname] e300b82275
+露诺妮
+
+[CONTEST_OPPONENT_LACEY__trainerName] 8fd5794978
+莱西
+
+[CONTEST_OPPONENT_CORBIN__nickname] 1582a71070
+阿布索
+
+[CONTEST_OPPONENT_CORBIN__trainerName] 2446511ba4
+科尔宾
+
+[CONTEST_OPPONENT_GRACIE__nickname] 29e3996e96
+埃格索
+
+[CONTEST_OPPONENT_GRACIE__trainerName] 9c35da5ad4
+格雷西
+
+[CONTEST_OPPONENT_COLTIN__nickname] 06eeec6f1e
+库宾
+
+[CONTEST_OPPONENT_COLTIN__trainerName] 0f27aeee70
+科尔廷
+
+[CONTEST_OPPONENT_ELLIE__nickname] 9b35c9139b
+希特蒙
+
+[CONTEST_OPPONENT_ELLIE__trainerName] f84d3744bc
+艾莉
+
+[CONTEST_OPPONENT_MARCUS__nickname] c1ce2bef51
+苏特尔
+
+[CONTEST_OPPONENT_MARCUS__trainerName] df720dde5e
+马库斯
+
+[CONTEST_OPPONENT_KIARA__nickname] 646985ef3f
+康康
+
+[CONTEST_OPPONENT_KIARA__trainerName] f00d5f18e1
+琪亚拉
+
+[CONTEST_OPPONENT_BRYCE__nickname] fd2ada2da2
+皮诺克
+
+[CONTEST_OPPONENT_BRYCE__trainerName] b3fea50f8a
+布莱斯
+
+[CONTEST_OPPONENT_JAMIE__nickname] 9826cb0ea7
+迪尔托特
+
+[CONTEST_OPPONENT_JAMIE__trainerName] 48eee67d59
+杰米
+
+[CONTEST_OPPONENT_JORGE__nickname] 04a7e377f9
+杜蒙德
+
+[CONTEST_OPPONENT_JORGE__trainerName] 89508fd331
+豪尔赫
+
+[CONTEST_OPPONENT_DEVON__nickname] d5350405fa
+米尔康
+
+[CONTEST_OPPONENT_DEVON__trainerName] d71b247934
+德文
+
+[CONTEST_OPPONENT_JUSTINA__nickname] 2c47eea0a7
+拉多斯
+
+[CONTEST_OPPONENT_JUSTINA__trainerName] 2506fa7131
+贾丝蒂
+
+[CONTEST_OPPONENT_RALPH__nickname] 631a7726d9
+劳德德
+
+[CONTEST_OPPONENT_RALPH__trainerName] 63ad5710e2
+拉尔夫
+
+[CONTEST_OPPONENT_ROSA__nickname] 3797355f7c
+西蒂
+
+[CONTEST_OPPONENT_ROSA__trainerName] 0325f7f1cb
+罗莎
+
+[CONTEST_OPPONENT_KEATON__nickname] b6f786caf4
+斯林
+
+[CONTEST_OPPONENT_KEATON__trainerName] 9eb39f69d1
+基顿
+
+[CONTEST_OPPONENT_MAYRA__nickname] 49f6929f09
+塔莉亚
+
+[CONTEST_OPPONENT_MAYRA__trainerName] eb61767308
+迈拉
+
+[CONTEST_OPPONENT_LAMAR__nickname] f23a755f6b
+莉尔基
+
+[CONTEST_OPPONENT_LAMAR__trainerName] e15f262040
+拉马尔
+
+[CONTEST_OPPONENT_AUBREY__nickname] f89ed60e46
+布洛索姆
+
+[CONTEST_OPPONENT_AUBREY__trainerName] ac12f85a98
+奥布里
+
+[CONTEST_OPPONENT_NIGEL__nickname] ef47073bff
+艾萨布
+
+[CONTEST_OPPONENT_NIGEL__trainerName] cc2e056e55
+奈杰尔
+
+[CONTEST_OPPONENT_CAMILLE__nickname] b41d8b364a
+乌坦
+
+[CONTEST_OPPONENT_CAMILLE__trainerName] 0599505c36
+卡米尔
+
+[CONTEST_OPPONENT_DEON__nickname] 051d0b0d88
+佩多斯
+
+[CONTEST_OPPONENT_DEON__trainerName] 7e62552fb6
+迪昂
+
+[CONTEST_OPPONENT_JANELLE__nickname] ed78a44b0e
+露薇丝
+
+[CONTEST_OPPONENT_JANELLE__trainerName] e6d4dce08f
+珍妮尔
+
+[CONTEST_OPPONENT_HEATH__nickname] b5e3754e57
+希罗斯
+
+[CONTEST_OPPONENT_HEATH__trainerName] 8fa8aa0218
+希斯
+
+[CONTEST_OPPONENT_SASHA__nickname] dd41ae0eae
+罗德莱克特
+
+[CONTEST_OPPONENT_SASHA__trainerName] 64f76177be
+萨莎
+
+[CONTEST_OPPONENT_FRANKIE__nickname] b0e68fd4ff
+丘比
+
+[CONTEST_OPPONENT_FRANKIE__trainerName] 2b7b53513e
+弗兰基
+
+[CONTEST_OPPONENT_HELEN__nickname] 552aae6e63
+沃贝特
+
+[CONTEST_OPPONENT_HELEN__trainerName] a8095971fd
+海伦
+
+[CONTEST_OPPONENT_CAMILE__nickname] 1f8ec315ab
+加伦
+
+[CONTEST_OPPONENT_CAMILE__trainerName] 2fa325ab81
+卡米尔
+
+[CONTEST_OPPONENT_MARTIN__nickname] 9b71fdecbb
+冈波尔
+
+[CONTEST_OPPONENT_MARTIN__trainerName] f3b9b87a2f
+马丁
+
+[CONTEST_OPPONENT_SERGIO__nickname] 3a31515774
+德莱特
+
+[CONTEST_OPPONENT_SERGIO__trainerName] b4a35b297d
+塞尔吉
+
+[CONTEST_OPPONENT_KAILEY__nickname] 94fb3ffa25
+喵威
+
+[CONTEST_OPPONENT_KAILEY__trainerName] 74dfca70fb
+凯莉
+
+[CONTEST_OPPONENT_PERLA__nickname] fc8623dee5
+尼克斯
+
+[CONTEST_OPPONENT_PERLA__trainerName] e97008fdd4
+佩尔拉
+
+[CONTEST_OPPONENT_CLARA__nickname] 42cbc67612
+格皮托
+
+[CONTEST_OPPONENT_CLARA__trainerName] 84ff77ad8a
+克拉拉
+
+[CONTEST_OPPONENT_JAKOB__nickname] a176fdc434
+斯皮昂
+
+[CONTEST_OPPONENT_JAKOB__trainerName] a90bc4c0bb
+雅各布
+
+[CONTEST_OPPONENT_TREY__nickname] 8cd3c8a7ca
+斯洛戈
+
+[CONTEST_OPPONENT_TREY__trainerName] 5cd8b8d82b
+特雷
+
+[CONTEST_OPPONENT_LANE__nickname] 0a9259b499
+厄辛
+
+[CONTEST_OPPONENT_LANE__trainerName] 89ae8c1621
+莱恩

@@ -1,0 +1,8 @@
+[LilycoveCity_DepartmentStore_2F_Text_LearnToUseItemsProperly] a6dd067e05
+学会正确使用道具。\n那才是基本。$
+
+[LilycoveCity_DepartmentStore_2F_Text_GoodGiftForHusband] fe2c692375
+我丈夫在家等着。\n给他买什么礼物好呢？$
+
+[LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems] ee52d7522a
+我很快要出远门了。\n得囤一些道具。$

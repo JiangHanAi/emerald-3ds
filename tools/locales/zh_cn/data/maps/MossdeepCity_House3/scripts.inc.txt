@@ -1,0 +1,14 @@
+[MossdeepCity_House3_Text_YouWantSuperRod] f9d7695247
+嘿，训练家！\n厉害钓竿真的很厉害！\p随你怎么说，这宝贝能从\n海底钓上宝可梦！\p你觉得怎么样？\n你想要，对吧？$
+
+[MossdeepCity_House3_Text_SuperRodIsSuper] 4ee923232f
+当然了，当然了！\n毕竟，厉害钓竿真的很厉害！$
+
+[MossdeepCity_House3_Text_TryDroppingRodInWater] 0ed297676b
+只要有水，就把钓竿\n放下去看看有什么上钩！$
+
+[MossdeepCity_House3_Text_DontYouLikeToFish] efcf05fcc3
+嗯？\n你不喜欢钓鱼吗？$
+
+[MossdeepCity_House3_Text_GoAfterSeafloorPokemon] c63b7df73e
+用你的厉害钓竿去钓\n海底的宝可梦吧。$

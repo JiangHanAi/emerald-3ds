@@ -1,0 +1,935 @@
+[gText_MatchCallAromaLady_Rose_Strategy] 3a6c858fe0 width=147
+平复战斗的情绪。
+
+[gText_MatchCallAromaLady_Rose_Pokemon] da99f39078 width=147
+散发香气的草属性宝可梦。
+
+[gText_MatchCallAromaLady_Rose_Intro1] a2b571b356 width=147
+舒缓的香气让
+
+[gText_MatchCallAromaLady_Rose_Intro2] 274299c072 width=147
+身心都健康。
+
+[gText_MatchCallRuinManiac_Andres_Strategy] 39f99cca7d width=147
+我不太擅长这个。
+
+[gText_MatchCallRuinManiac_Andres_Pokemon] e07b2e5834 width=147
+遗迹探索的伙伴。
+
+[gText_MatchCallRuinManiac_Andres_Intro1] 0070531a6f width=147
+我正在寻找海底的
+
+[gText_MatchCallRuinManiac_Andres_Intro2] 56036af173 width=147
+遗迹和遗物。
+
+[gText_MatchCallRuinManiac_Dusty_Strategy] d8b1bf3b80 width=147
+用力量压倒对手！
+
+[gText_MatchCallRuinManiac_Dusty_Pokemon] 5207b26aed width=147
+布满岩石的岩石属性宝可梦。
+
+[gText_MatchCallRuinManiac_Dusty_Intro1] fb5336b64e width=147
+为了寻找古代的传说，
+
+[gText_MatchCallRuinManiac_Dusty_Intro2] 5069713556 width=147
+我周游世界。
+
+[gText_MatchCallTuber_Lola_Strategy] 41e6bc1b8a width=147
+我会努力的！
+
+[gText_MatchCallTuber_Lola_Pokemon] 53c598d16d width=147
+擅长游泳的宝可梦。
+
+[gText_MatchCallTuber_Lola_Intro1] c4eb5e1d21 width=147
+真希望我不用游泳圈
+
+[gText_MatchCallTuber_Lola_Intro2] ed09057b0f width=147
+也能游泳。
+
+[gText_MatchCallTuber_Ricky_Strategy] f5afcfc278 width=147
+我不知道。我会努力。
+
+[gText_MatchCallTuber_Ricky_Pokemon] 52eae53ec3 width=147
+水属性宝可梦是我的伙伴。
+
+[gText_MatchCallTuber_Ricky_Intro1] b59780fe33 width=147
+我又不是不会游泳。
+
+[gText_MatchCallTuber_Ricky_Intro2] b0b8b5dd1e width=147
+我只是喜欢我的游泳圈。
+
+[gText_MatchCallSisAndBro_LilaAndRoy_Strategy] 131994f138 width=147
+我们分工合作。
+
+[gText_MatchCallSisAndBro_LilaAndRoy_Pokemon] 242108593d width=147
+我们喜欢友善的宝可梦。
+
+[gText_MatchCallSisAndBro_LilaAndRoy_Intro1] f7f1021a42 width=147
+我们姐弟俩一起
+
+[gText_MatchCallSisAndBro_LilaAndRoy_Intro2] dff9542647 width=147
+享受宝可梦。
+
+[gText_MatchCallCooltrainer_Cristin_Strategy] dbbf47895e width=147
+我用强力招式结束战斗！
+
+[gText_MatchCallCooltrainer_Cristin_Pokemon] 82fa400fd2 width=147
+各种属性混合使用。
+
+[gText_MatchCallCooltrainer_Cristin_Intro1] b383cfb38f width=147
+我的目标是成为终极的
+
+[gText_MatchCallCooltrainer_Cristin_Intro2] c6842e4a11 width=147
+训练家！
+
+[gText_MatchCallCooltrainer_Brooke_Strategy] 074edc5b72 width=147
+抓住对手的弱点。
+
+[gText_MatchCallCooltrainer_Brooke_Pokemon] 76d53ed862 width=147
+平衡最重要。
+
+[gText_MatchCallCooltrainer_Brooke_Intro1] 1821266f29 width=147
+我的目标是成为
+
+[gText_MatchCallCooltrainer_Brooke_Intro2] 878c27b489 width=147
+宝可梦冠军。
+
+[gText_MatchCallCooltrainer_Wilton_Strategy] 92260e0d39 width=147
+打乱对手的节奏。
+
+[gText_MatchCallCooltrainer_Wilton_Pokemon] 8574155414 width=147
+属性不重要。
+
+[gText_MatchCallCooltrainer_Wilton_Intro1] db9a0112c7 width=147
+我是训练家学校的
+
+[gText_MatchCallCooltrainer_Wilton_Intro2] 27cf512c90 width=147
+优等生。
+
+[gText_MatchCallHexManiac_Valerie_Strategy] 3248ddae8c width=147
+慢慢地、持续地折磨对手。
+
+[gText_MatchCallHexManiac_Valerie_Pokemon] 3231d122f1 width=147
+晚上遇见会很吓人。
+
+[gText_MatchCallHexManiac_Valerie_Intro1] a9c31ed9b6 width=147
+我能看到别人
+
+[gText_MatchCallHexManiac_Valerie_Intro2] c51374fccd width=147
+看不到的东西……
+
+[gText_MatchCallLady_Cindy_Strategy] f625172ad8 width=147
+为了赢什么都做。
+
+[gText_MatchCallLady_Cindy_Pokemon] c8b81d3f2b width=147
+华丽的类型！
+
+[gText_MatchCallLady_Cindy_Intro1] b107ac7462 width=147
+我家有专门给
+
+[gText_MatchCallLady_Cindy_Intro2] 43f48d1572 width=147
+宝可梦用的泳池。
+
+[gText_MatchCallBeauty_Thalia_Strategy] 90decfad46 width=147
+你会被我迷住的！
+
+[gText_MatchCallBeauty_Thalia_Pokemon] 19d0138ac5 width=147
+成熟的水属性。
+
+[gText_MatchCallBeauty_Thalia_Intro1] 9548eb14f2 width=147
+我梦想乘豪华客轮
+
+[gText_MatchCallBeauty_Thalia_Intro2] bbdfd6a031 width=147
+环游世界。
+
+[gText_MatchCallBeauty_Jessica_Strategy] 9da9c5116b width=147
+我会把你带坏。
+
+[gText_MatchCallBeauty_Jessica_Pokemon] 9d02dc33e9 width=147
+当然是可爱。
+
+[gText_MatchCallBeauty_Jessica_Intro1] 49dc806f14 width=147
+我最爱狩猎地带。
+
+[gText_MatchCallBeauty_Jessica_Intro2] bc465166b8 width=147
+我总是会去那里。
+
+[gText_MatchCallRichBoy_Winston_Strategy] bffe96cbe9 width=147
+策略？谁需要那个？
+
+[gText_MatchCallRichBoy_Winston_Pokemon] 20d8c3aae8 width=147
+我在它身上花了大钱！
+
+[gText_MatchCallRichBoy_Winston_Intro1] 35e3822070 width=147
+我有钱，睡在
+
+[gText_MatchCallRichBoy_Winston_Intro2] 465d469b27 width=147
+定制的宝可梦床上。
+
+[gText_MatchCallPokeManiac_Steve_Strategy] 2ab612490e width=147
+用力量压制对手。
+
+[gText_MatchCallPokeManiac_Steve_Pokemon] 1d262b5168 width=147
+抓它花了一整夜。
+
+[gText_MatchCallPokeManiac_Steve_Intro1] 388f142142 width=147
+又大又壮又结实
+
+[gText_MatchCallPokeManiac_Steve_Intro2] 0d8ce87f4c width=147
+的宝可梦最棒……
+
+[gText_MatchCallSwimmer_Tony_Strategy] 0323dc7dcc width=147
+全速冲撞！
+
+[gText_MatchCallSwimmer_Tony_Pokemon] c55867dd57 width=147
+时髦的水属性！
+
+[gText_MatchCallSwimmer_Tony_Intro1] 701cee74f9 width=147
+如果不能在外面游泳，
+
+[gText_MatchCallSwimmer_Tony_Intro2] cfee003da5 width=147
+我就去举铁。
+
+[gText_MatchCallBlackBelt_Nob_Strategy] e47efd9796 width=147
+全垒打式的猛击！
+
+[gText_MatchCallBlackBelt_Nob_Pokemon] 73a02d6771 width=147
+格斗属性。
+
+[gText_MatchCallBlackBelt_Nob_Intro1] 8a04372714 width=147
+不是吹牛，我能打碎
+
+[gText_MatchCallBlackBelt_Nob_Intro2] c1203d5aa1 width=147
+十片屋瓦！
+
+[gText_MatchCallBlackBelt_Koji_Strategy] 9edfb34bf8 width=147
+见识一下空手道的力量！
+
+[gText_MatchCallBlackBelt_Koji_Pokemon] 422e2d1fda width=147
+我的训练伙伴！
+
+[gText_MatchCallBlackBelt_Koji_Intro1] f1add05392 width=147
+让我们用赤手空拳
+
+[gText_MatchCallBlackBelt_Koji_Intro2] 36557437d8 width=147
+讨论世界大事！
+
+[gText_MatchCallGuitarist_Fernando_Strategy] 9670fe5e30 width=147
+用惊人的声音摇滚！
+
+[gText_MatchCallGuitarist_Fernando_Pokemon] a93f7eea21 width=147
+电与声音的组合！
+
+[gText_MatchCallGuitarist_Fernando_Intro1] f1f278d872 width=147
+我的作品会电到
+
+[gText_MatchCallGuitarist_Fernando_Intro2] 6f7a5d8237 width=147
+你、震住你！
+
+[gText_MatchCallGuitarist_Dalton_Strategy] 2c359890a2 width=147
+我会让你通电！
+
+[gText_MatchCallGuitarist_Dalton_Pokemon] 89a08b5b5d width=147
+它们是电属性的！
+
+[gText_MatchCallGuitarist_Dalton_Intro1] e8162ae945 width=147
+我想用发自内心的歌声
+
+[gText_MatchCallGuitarist_Dalton_Intro2] 3121967912 width=147
+让人落泪。
+
+[gText_MatchCallKindler_Bernie_Strategy] d8c239c859 width=147
+全部烧掉！
+
+[gText_MatchCallKindler_Bernie_Pokemon] 9cc6ee7ff2 width=147
+会让人灼伤的宝可梦。
+
+[gText_MatchCallKindler_Bernie_Intro1] d16e8d4488 width=147
+点篝火的时候，
+
+[gText_MatchCallKindler_Bernie_Intro2] 7afdc63fcd width=147
+一定要备好水。
+
+[gText_MatchCallCamper_Ethan_Strategy] 07225ae72d width=147
+坚持住，要顽强！
+
+[gText_MatchCallCamper_Ethan_Pokemon] 897046c754 width=147
+什么宝可梦我都养。
+
+[gText_MatchCallCamper_Ethan_Intro1] c17e50afd3 width=147
+在野外长大的宝可梦
+
+[gText_MatchCallCamper_Ethan_Intro2] 688021f6a5 width=147
+会变得很强！
+
+[gText_MatchCallOldCouple_JohnAndJay_Strategy] feec068406 width=147
+我们的爱让我们取胜。
+
+[gText_MatchCallOldCouple_JohnAndJay_Pokemon] f68f6fad49 width=147
+我们养了它们很多年。
+
+[gText_MatchCallOldCouple_JohnAndJay_Intro1] cc4d4dc112 width=147
+结婚五十年，我们
+
+[gText_MatchCallOldCouple_JohnAndJay_Intro2] 988df36316 width=147
+一心一意地养宝可梦。
+
+[gText_MatchCallBugManiac_Jeffrey_Strategy] ed9371f382 width=147
+一波一波地进攻！
+
+[gText_MatchCallBugManiac_Jeffrey_Pokemon] 1e8c137b8a width=147
+虫宝可梦很酷。
+
+[gText_MatchCallBugManiac_Jeffrey_Intro1] 3ea641cadd width=147
+我每天都进森林
+
+[gText_MatchCallBugManiac_Jeffrey_Intro2] 45eedcaec0 width=147
+去抓虫宝可梦。
+
+[gText_MatchCallPsychic_Cameron_Strategy] 85a5b9320b width=147
+让对手发懵、混乱！
+
+[gText_MatchCallPsychic_Cameron_Pokemon] 110aef964e width=147
+拥有奇怪力量的宝可梦。
+
+[gText_MatchCallPsychic_Cameron_Intro1] 1d921c3d0f width=147
+我能看穿你
+
+[gText_MatchCallPsychic_Cameron_Intro2] 71b9734b5c width=147
+到底在想什么！
+
+[gText_MatchCallPsychic_Jacki_Strategy] 8fe1621257 width=147
+全力对战。
+
+[gText_MatchCallPsychic_Jacki_Pokemon] b62ad4f912 width=147
+充满谜团的宝可梦。
+
+[gText_MatchCallPsychic_Jacki_Intro1] 440df7120e width=147
+我们说话的时候，我其实
+
+[gText_MatchCallPsychic_Jacki_Intro2] 9374e8b4d5 width=147
+在用心灵感应。
+
+[gText_MatchCallGentleman_Walter_Strategy] f90e5e8d12 width=147
+冷静沉着。
+
+[gText_MatchCallGentleman_Walter_Pokemon] f202bb1c01 width=147
+出众的宝可梦。
+
+[gText_MatchCallGentleman_Walter_Intro1] 2ccb5fdf72 width=147
+我们每天都会享用
+
+[gText_MatchCallGentleman_Walter_Intro2] 9f5e3b29e7 width=147
+一杯茶。是进口的。
+
+[gText_MatchCallSchoolKid_Karen_Strategy] d28b7c4010 width=147
+我用头脑对战。
+
+[gText_MatchCallSchoolKid_Karen_Pokemon] cddfba49cc width=147
+什么宝可梦我都喜欢！
+
+[gText_MatchCallSchoolKid_Karen_Intro1] a4bee450c0 width=147
+如果我考试拿满分，
+
+[gText_MatchCallSchoolKid_Karen_Intro2] aba169b494 width=147
+爸爸就给我零花钱。
+
+[gText_MatchCallSchoolKid_Jerry_Strategy] 24e8931abe width=147
+我的知识最强！
+
+[gText_MatchCallSchoolKid_Jerry_Pokemon] aad77a6811 width=147
+任何聪明的宝可梦！
+
+[gText_MatchCallSchoolKid_Jerry_Intro1] efb22ccd67 width=147
+我将来想成为
+
+[gText_MatchCallSchoolKid_Jerry_Intro2] 6bb9ee06ea width=147
+宝可梦研究者。
+
+[gText_MatchCallSrAndJr_AnnaAndMeg_Strategy] 1a479d1e9a width=147
+我们先商量好。
+
+[gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon] 89c03fda52 width=147
+我们俩都喜欢的宝可梦。
+
+[gText_MatchCallSrAndJr_AnnaAndMeg_Intro1] c49eb322ab width=147
+我们是喜欢宝可梦的
+
+[gText_MatchCallSrAndJr_AnnaAndMeg_Intro2] 17fa9f3097 width=147
+学姐和学弟！
+
+[gText_MatchCallPokefan_Isabel_Strategy] 3f820c6faa width=147
+去吧，亲爱的们！
+
+[gText_MatchCallPokefan_Isabel_Pokemon] a26adbf84b width=147
+我没有特别喜欢或不喜欢的。
+
+[gText_MatchCallPokefan_Isabel_Intro1] 559bc846e6 width=147
+出去买晚饭的食材时，
+
+[gText_MatchCallPokefan_Isabel_Intro2] b570616613 width=147
+我也会顺便对战。
+
+[gText_MatchCallPokefan_Miguel_Strategy] 0762a3dae9 width=147
+我用爱对战！
+
+[gText_MatchCallPokefan_Miguel_Pokemon] a56be83790 width=147
+用爱培养出来的宝可梦！
+
+[gText_MatchCallPokefan_Miguel_Intro1] 48cea017a1 width=147
+和宝可梦建立信任
+
+[gText_MatchCallPokefan_Miguel_Intro2] dc31cacc56 width=147
+是很重要的。
+
+[gText_MatchCallExpert_Timothy_Strategy] d3c073f91a width=147
+我能看穿你的招数！
+
+[gText_MatchCallExpert_Timothy_Pokemon] 982b559ebc width=147
+格斗的精髓。
+
+[gText_MatchCallExpert_Timothy_Intro1] 3916bc07a7 width=147
+我可还不打算
+
+[gText_MatchCallExpert_Timothy_Intro2] 2b7e5fa5e3 width=147
+让位给年轻人！
+
+[gText_MatchCallExpert_Shelby_Strategy] 1fcd07e2ff width=147
+边防守边攻击。
+
+[gText_MatchCallExpert_Shelby_Pokemon] bd6093c67e width=147
+格斗属性。
+
+[gText_MatchCallExpert_Shelby_Intro1] b632789508 width=147
+年纪大了，我有自己的
+
+[gText_MatchCallExpert_Shelby_Intro2] 1ffdde5b2e width=147
+对战风格。
+
+[gText_MatchCallYoungster_Calvin_Strategy] 1f97fc99c1 width=147
+我做我能做的。
+
+[gText_MatchCallYoungster_Calvin_Pokemon] e7555f77fb width=147
+我使用各种属性。
+
+[gText_MatchCallYoungster_Calvin_Intro1] a0f7a42a79 width=147
+我要一直努力，
+
+[gText_MatchCallYoungster_Calvin_Intro2] 34a8dcb815 width=147
+直到打败一位道馆馆主。
+
+[gText_MatchCallFisherman_Elliot_Strategy] 9f7e08116a width=147
+我耐心地对战。
+
+[gText_MatchCallFisherman_Elliot_Pokemon] da6c940cab width=147
+用水属性宝可梦对战！
+
+[gText_MatchCallFisherman_Elliot_Intro1] 56031ff85c width=147
+我是世界上唯一
+
+[gText_MatchCallFisherman_Elliot_Intro2] 703a3888a1 width=147
+抓到过巨大宝可梦的人！
+
+[gText_MatchCallTriathlete_Isaiah_Strategy] adbf577305 width=147
+利用环境！
+
+[gText_MatchCallTriathlete_Isaiah_Pokemon] 2de7d45d84 width=147
+水属性万岁！
+
+[gText_MatchCallTriathlete_Isaiah_Intro1] 8211d4a04c width=147
+我才不会被海滩上那些
+
+[gText_MatchCallTriathlete_Isaiah_Intro2] 9f92de47d6 width=147
+游泳者打败！
+
+[gText_MatchCallTriathlete_Maria_Strategy] 8f554e15ce width=147
+速度高于一切！
+
+[gText_MatchCallTriathlete_Maria_Pokemon] 116a68579c width=147
+我使用速度快的宝可梦。
+
+[gText_MatchCallTriathlete_Maria_Intro1] 20063eb91d width=147
+马拉松是与自己
+
+[gText_MatchCallTriathlete_Maria_Intro2] 37497ba997 width=147
+的一场较量。
+
+[gText_MatchCallTriathlete_Abigail_Strategy] 155e9b6b77 width=147
+防御最重要。
+
+[gText_MatchCallTriathlete_Abigail_Pokemon] f1f04bf01c width=147
+我的宝可梦很结实。
+
+[gText_MatchCallTriathlete_Abigail_Intro1] ca57d14137 width=147
+我开始做这个是为了减肥，
+
+[gText_MatchCallTriathlete_Abigail_Intro2] cf6a15d188 width=147
+但我一下子就迷上了。
+
+[gText_MatchCallTriathlete_Dylan_Strategy] 9ce1060271 width=147
+在被击中之前先出手！
+
+[gText_MatchCallTriathlete_Dylan_Pokemon] 4495ee3afe width=147
+跑得快的宝可梦！
+
+[gText_MatchCallTriathlete_Dylan_Intro1] 48778b648a width=147
+如果一直跑一直跑，
+
+[gText_MatchCallTriathlete_Dylan_Intro2] 88f161513d width=147
+你就会与风融为一体。
+
+[gText_MatchCallTriathlete_Katelyn_Strategy] c69daea8e6 width=147
+全力进攻！
+
+[gText_MatchCallTriathlete_Katelyn_Pokemon] c6df90af7e width=147
+水属性宝可梦最强！
+
+[gText_MatchCallTriathlete_Katelyn_Intro1] 50277631ce width=147
+我每天必须游
+
+[gText_MatchCallTriathlete_Katelyn_Intro2] 34c58f1b4f width=147
+六英里以上。
+
+[gText_MatchCallTriathlete_Benjamin_Strategy] 99a4e53f82 width=147
+推，再推一次！
+
+[gText_MatchCallTriathlete_Benjamin_Pokemon] 850289ed37 width=147
+钢的力量。
+
+[gText_MatchCallTriathlete_Benjamin_Intro1] 7579486cb2 width=147
+如果你在流汗，
+
+[gText_MatchCallTriathlete_Benjamin_Intro2] fb6c6040ff width=147
+就要定期补充水分。
+
+[gText_MatchCallTriathlete_Pablo_Strategy] 72b32701c9 width=147
+引出水的力量。
+
+[gText_MatchCallTriathlete_Pablo_Pokemon] dd3bbba922 width=147
+锻炼得很强的水属性宝可梦。
+
+[gText_MatchCallTriathlete_Pablo_Intro1] 7feebb2cb9 width=147
+训练宝可梦很好，
+
+[gText_MatchCallTriathlete_Pablo_Intro2] 7d4ac2b76a width=147
+但别忽视了自己。
+
+[gText_MatchCallDragonTamer_Nicolas_Strategy] 5f6cd4e12d width=147
+靠的是宝可梦的力量！
+
+[gText_MatchCallDragonTamer_Nicolas_Pokemon] 3da0d6ffbf width=147
+见识龙的力量！
+
+[gText_MatchCallDragonTamer_Nicolas_Intro1] 0c07f5b4cf width=147
+总有一天我会作为最强的
+
+[gText_MatchCallDragonTamer_Nicolas_Intro2] 9411e64d3f width=147
+那一位成为传说！
+
+[gText_MatchCallBirdKeeper_Robert_Strategy] d81471eed5 width=147
+让你看看我的技术！
+
+[gText_MatchCallBirdKeeper_Robert_Pokemon] 67f8c50647 width=147
+优雅盘旋的鸟宝可梦。
+
+[gText_MatchCallBirdKeeper_Robert_Intro1] 5d4ce672d7 width=147
+我的鸟宝可梦，把我的
+
+[gText_MatchCallBirdKeeper_Robert_Intro2] 58c31476b0 width=147
+爱意转达给那个女孩！
+
+[gText_MatchCallNinjaBoy_Lao_Strategy] 989fc02b3f width=147
+你会中毒受苦！
+
+[gText_MatchCallNinjaBoy_Lao_Pokemon] 6f5d095bea width=147
+有毒的宝可梦。
+
+[gText_MatchCallNinjaBoy_Lao_Intro1] 37d01b19b4 width=147
+我坚持修行，
+
+[gText_MatchCallNinjaBoy_Lao_Intro2] 8475eb4b38 width=147
+为了能成为忍者。
+
+[gText_MatchCallBattleGirl_Cyndy_Strategy] d4a32f4009 width=147
+先出手者胜！
+
+[gText_MatchCallBattleGirl_Cyndy_Pokemon] f8fba581ce width=147
+速度快的格斗属性。
+
+[gText_MatchCallBattleGirl_Cyndy_Intro1] 5763851c1f width=147
+如果我的宝可梦输了，
+
+[gText_MatchCallBattleGirl_Cyndy_Intro2] 28ce0fc595 width=147
+我就继续战斗下去！
+
+[gText_MatchCallParasolLady_Madeline_Strategy] 452a232a8e width=147
+上啊，上啊，我的宝可梦！
+
+[gText_MatchCallParasolLady_Madeline_Pokemon] 77dbf723da width=147
+什么我都养。
+
+[gText_MatchCallParasolLady_Madeline_Intro1] 7c8cd5ab93 width=147
+紫外线是皮肤的
+
+[gText_MatchCallParasolLady_Madeline_Intro2] 2e03273e03 width=147
+敌人。要做好防护。
+
+[gText_MatchCallSwimmer_Jenny_Strategy] f9a91e0801 width=147
+绝不留情！
+
+[gText_MatchCallSwimmer_Jenny_Pokemon] 2b9b6ccb12 width=147
+可爱的水属性宝可梦。
+
+[gText_MatchCallSwimmer_Jenny_Intro1] c6db02f752 width=147
+我的粉丝太多了。
+
+[gText_MatchCallSwimmer_Jenny_Intro2] 7fd48529e8 width=147
+我上过电视采访。
+
+[gText_MatchCallPicnicker_Diana_Strategy] 2d10cc4488 width=147
+我会想这想那。
+
+[gText_MatchCallPicnicker_Diana_Pokemon] 9cdf910b36 width=147
+我喜欢所有宝可梦。
+
+[gText_MatchCallPicnicker_Diana_Intro1] 7f62532651 width=147
+那座山的那一边，
+
+[gText_MatchCallPicnicker_Diana_Intro2] 4df58318a4 width=147
+到底有什么？
+
+[gText_MatchCallTwins_AmyAndLiv_Strategy] 24c6d48f43 width=147
+我们一起对战！
+
+[gText_MatchCallTwins_AmyAndLiv_Pokemon] 229caa82b8 width=147
+我们一起训练！
+
+[gText_MatchCallTwins_AmyAndLiv_Intro1] 7b4262b13e width=147
+我们喜欢同样的宝可梦，
+
+[gText_MatchCallTwins_AmyAndLiv_Intro2] a8dbb1e387 width=147
+但喜欢不同的甜点。
+
+[gText_MatchCallSailor_Ernest_Strategy] eb65350467 width=147
+我用力量强行突破！
+
+[gText_MatchCallSailor_Ernest_Pokemon] 7eb8c683fa width=147
+水属性和格斗属性。
+
+[gText_MatchCallSailor_Ernest_Intro1] 14270709f5 width=147
+水手都是粗犷的汉子！
+
+[gText_MatchCallSailor_Ernest_Intro2] 0693541e70 width=147
+有意见吗？
+
+[gText_MatchCallSailor_Cory_Strategy] b3dd6aabd9 width=147
+随时准备开打！
+
+[gText_MatchCallSailor_Cory_Pokemon] 780dfac099 width=147
+水属性宝可梦是我的最爱！
+
+[gText_MatchCallSailor_Cory_Intro1] bd9c31d04b width=147
+想喊得大声，
+
+[gText_MatchCallSailor_Cory_Intro2] e3c9624fa3 width=147
+就用肚子吸气！
+
+[gText_MatchCallCollector_Edwin_Strategy] b7c9f4a86b width=147
+保护宝可梦不受伤害。
+
+[gText_MatchCallCollector_Edwin_Pokemon] dd9979bc43 width=147
+我喜欢稀有的宝可梦。
+
+[gText_MatchCallCollector_Edwin_Intro1] 3e0e7a815e width=147
+我想收集世界上
+
+[gText_MatchCallCollector_Edwin_Intro2] 9798a4b824 width=147
+所有的稀有宝可梦。
+
+[gText_MatchCallPkmnBreeder_Lydia_Strategy] aaa39a314e width=147
+我靠的是力量。
+
+[gText_MatchCallPkmnBreeder_Lydia_Pokemon] 453d51386d width=147
+宝可梦就是我的孩子。
+
+[gText_MatchCallPkmnBreeder_Lydia_Intro1] fb13c85ded width=147
+培养宝可梦需要
+
+[gText_MatchCallPkmnBreeder_Lydia_Intro2] 9a84479ba3 width=147
+知识和爱。
+
+[gText_MatchCallPkmnBreeder_Isaac_Strategy] a1bc68d256 width=147
+全力进攻！
+
+[gText_MatchCallPkmnBreeder_Isaac_Pokemon] 907cbcefdc width=147
+什么都可以。我都养。
+
+[gText_MatchCallPkmnBreeder_Isaac_Intro1] 4381f3ab08 width=147
+我给它们{POKEBLOCK}，
+
+[gText_MatchCallPkmnBreeder_Isaac_Intro2] 0a74f996ea width=147
+让它们去争夺大赛冠军。
+
+[gText_MatchCallPkmnBreeder_Gabrielle_Strategy] 493bd8e3b1 width=147
+我用心培养宝可梦。
+
+[gText_MatchCallPkmnBreeder_Gabrielle_Pokemon] ccab1aaf00 width=147
+培养起来很有趣的宝可梦。
+
+[gText_MatchCallPkmnBreeder_Gabrielle_Intro1] 0eefe93aba width=147
+对每一只遇见的宝可梦
+
+[gText_MatchCallPkmnBreeder_Gabrielle_Intro2] ba07478c74 width=147
+都要以尊重的态度对待。
+
+[gText_MatchCallPkmnRanger_Catherine_Strategy] f5a2a57f92 width=147
+我相信我的宝可梦。
+
+[gText_MatchCallPkmnRanger_Catherine_Pokemon] a6102df84f width=147
+我喜欢强大的宝可梦。
+
+[gText_MatchCallPkmnRanger_Catherine_Intro1] f8801f8854 width=147
+我和宝可梦正在
+
+[gText_MatchCallPkmnRanger_Catherine_Intro2] 97e37709ef width=147
+为救援工作训练。
+
+[gText_MatchCallPkmnRanger_Jackson_Strategy] ed9371f382 width=147
+一波一波地进攻！
+
+[gText_MatchCallPkmnRanger_Jackson_Pokemon] e7555f77fb width=147
+我使用各种属性。
+
+[gText_MatchCallPkmnRanger_Jackson_Intro1] afe8861d58 width=147
+破坏自然的人
+
+[gText_MatchCallPkmnRanger_Jackson_Intro2] faa00700da width=147
+绝不能原谅！
+
+[gText_MatchCallLass_Haley_Strategy] a4c329d3d5 width=147
+让你看看我的胆量！
+
+[gText_MatchCallLass_Haley_Pokemon] c50ceae42a width=147
+可爱的宝可梦是我的最爱！
+
+[gText_MatchCallLass_Haley_Intro1] 410b746047 width=147
+对战后，我总是
+
+[gText_MatchCallLass_Haley_Intro2] c6e8cd518a width=147
+和我的宝可梦一起洗澡。
+
+[gText_MatchCallBugCatcher_James_Strategy] b99b5aefe2 width=147
+闪电般的攻击！
+
+[gText_MatchCallBugCatcher_James_Pokemon] 3afb4b2a91 width=147
+虫宝可梦是第一名！
+
+[gText_MatchCallBugCatcher_James_Intro1] 51bf326cda width=147
+想抓虫宝可梦
+
+[gText_MatchCallBugCatcher_James_Intro2] 2c0679c1ec width=147
+就得早起。
+
+[gText_MatchCallHiker_Trent_Strategy] 98c6c6971f width=147
+我用力量对战。
+
+[gText_MatchCallHiker_Trent_Pokemon] 6281574fd1 width=147
+身体坚硬的宝可梦。
+
+[gText_MatchCallHiker_Trent_Intro1] 9a0660dde0 width=147
+我为今天的登山
+
+[gText_MatchCallHiker_Trent_Intro2] 23087445c3 width=147
+计划了一个月。
+
+[gText_MatchCallHiker_Sawyer_Strategy] b772c86d53 width=147
+我喜欢热的！
+
+[gText_MatchCallHiker_Sawyer_Pokemon] 205695cc12 width=147
+火热的宝可梦！
+
+[gText_MatchCallHiker_Sawyer_Intro1] 55602e0185 width=147
+我有多爱宝可梦，
+
+[gText_MatchCallHiker_Sawyer_Intro2] 57df591d1b width=147
+就有多喜欢登山！
+
+[gText_MatchCallYoungCouple_LoisAndHal_Strategy] b687d0c37c width=147
+甜蜜的策略！
+
+[gText_MatchCallYoungCouple_LoisAndHal_Pokemon] 4f6d2540d6 width=147
+甜蜜的宝可梦！
+
+[gText_MatchCallYoungCouple_LoisAndHal_Intro1] 408dec531c width=147
+我们很甜蜜！
+
+[gText_MatchCallYoungCouple_LoisAndHal_Intro2] 75a0499d3e width=147
+永远甜蜜！
+
+[gText_MatchCallPkmnTrainer_Wally_Strategy] d04e413a23 width=147
+我们尽情放松。
+
+[gText_MatchCallPkmnTrainer_Wally_Pokemon] ffc4569e24 width=147
+我抓到的第一只宝可梦。
+
+[gText_MatchCallPkmnTrainer_Wally_Intro1] 9c622f0e9a width=147
+我和宝可梦一起
+
+[gText_MatchCallPkmnTrainer_Wally_Intro2] 7cd2f383b5 width=147
+变强了。
+
+[gText_MatchCallRockinWhiz_Roxanne_Strategy] 6812639c0b width=147
+岩石属性的力量攻击。
+
+[gText_MatchCallRockinWhiz_Roxanne_Pokemon] ff79d6f9de width=147
+喜爱像岩石般坚硬的宝可梦。
+
+[gText_MatchCallRockinWhiz_Roxanne_Intro1] 20deec8b96 width=147
+大道馆的馆主要承担
+
+[gText_MatchCallRockinWhiz_Roxanne_Intro2] 1ab605d983 width=147
+很多责任。
+
+[gText_MatchCallTheBigHit_Brawly_Strategy] f73f3b315e width=147
+直接的身体对抗！
+
+[gText_MatchCallTheBigHit_Brawly_Pokemon] c8b85c81ab width=147
+格斗宝可梦最强！
+
+[gText_MatchCallTheBigHit_Brawly_Intro1] c190f64460 width=147
+世界在等我成为
+
+[gText_MatchCallTheBigHit_Brawly_Intro2] a8fdd0fe35 width=147
+下一个大浪潮！
+
+[gText_MatchCallSwellShock_Wattson_Strategy] 2a84a1e69b width=147
+我选择通电。
+
+[gText_MatchCallSwellShock_Wattson_Pokemon] 309488599c width=147
+被电击到吧！
+
+[gText_MatchCallSwellShock_Wattson_Intro1] 3494612c8e width=147
+绝不能故意输掉
+
+[gText_MatchCallSwellShock_Wattson_Intro2] 2980a25b80 width=147
+比赛。连我也不行。
+
+[gText_MatchCallPassionBurn_Flannery_Strategy] c52d1e5ff0 width=147
+积极对战。
+
+[gText_MatchCallPassionBurn_Flannery_Pokemon] 89ad6b37fb width=147
+用热情燃烧！
+
+[gText_MatchCallPassionBurn_Flannery_Intro1] db859d0cf5 width=147
+在温泉里把日常的
+
+[gText_MatchCallPassionBurn_Flannery_Intro2] 83136eaf00 width=147
+疲劳彻底洗掉！
+
+[gText_MatchCallReliableOne_Dad_Strategy] 48e9739fdb width=147
+我会灵活调整风格。
+
+[gText_MatchCallReliableOne_Dad_Pokemon] 225ce92a77 width=147
+均衡地培养。
+
+[gText_MatchCallReliableOne_Dad_Intro1] 867264a9b3 width=147
+我每天从家走到这里
+
+[gText_MatchCallReliableOne_Dad_Intro2] 8dcda59f32 width=147
+走30分钟。
+
+[gText_MatchCallSkyTamer_Winona_Strategy] 52dda163fd width=147
+我利用速度。
+
+[gText_MatchCallSkyTamer_Winona_Pokemon] a93f5a4c9b width=147
+优雅的天空舞者。
+
+[gText_MatchCallSkyTamer_Winona_Intro1] fe81602ce9 width=147
+最理想的境界是
+
+[gText_MatchCallSkyTamer_Winona_Intro2] e55ae674f4 width=147
+与自然融为一体。
+
+[gText_MatchCallMysticDuo_TateAndLiza_Strategy] 4215826fbc width=147
+我们协作对战。
+
+[gText_MatchCallMysticDuo_TateAndLiza_Pokemon] 2f04ea5f42 width=147
+永远友善的宝可梦。
+
+[gText_MatchCallMysticDuo_TateAndLiza_Intro1] b31d21066f width=147
+爸爸都分不清
+
+[gText_MatchCallMysticDuo_TateAndLiza_Intro2] 92e2022eb3 width=147
+我们俩！
+
+[gText_MatchCallDandyCharm_Juan_Strategy] 2eb9fa2e01 width=147
+我使用绝妙的水之力。
+
+[gText_MatchCallDandyCharm_Juan_Pokemon] 9b805f84eb width=147
+优雅的宝可梦！
+
+[gText_MatchCallDandyCharm_Juan_Intro1] f6608de9a7 width=147
+美丽女士的赞美
+
+[gText_MatchCallDandyCharm_Juan_Intro2] 7d7818004d width=147
+让我充满力量！
+
+[gText_MatchCallEliteFour_Sidney_Strategy] ea8a329913 width=147
+攻重于守！
+
+[gText_MatchCallEliteFour_Sidney_Pokemon] b391d92be6 width=147
+恶属性一方的美。
+
+[gText_MatchCallEliteFour_Sidney_Intro1] a1d48508e1 width=147
+他们说我是不良少年，
+
+[gText_MatchCallEliteFour_Sidney_Intro2] 3a25435881 width=147
+可我是四天王之一！
+
+[gText_MatchCallEliteFour_Phoebe_Strategy] 5cfd4b0b67 width=147
+让对手混乱、迷惑。
+
+[gText_MatchCallEliteFour_Phoebe_Pokemon] bbd90798c0 width=147
+没有什么是一定的。
+
+[gText_MatchCallEliteFour_Phoebe_Intro1] 620e34657c width=147
+不知道在送火山的
+
+[gText_MatchCallEliteFour_Phoebe_Intro2] c4ad93b44e width=147
+奶奶还好吗？
+
+[gText_MatchCallEliteFour_Glacia_Strategy] ce98826b39 width=147
+我用道具帮忙。
+
+[gText_MatchCallEliteFour_Glacia_Pokemon] 2cef8b639e width=147
+冰冷中的炽热热情！
+
+[gText_MatchCallEliteFour_Glacia_Intro1] a108e332f0 width=147
+冰属性在这片炎热的
+
+[gText_MatchCallEliteFour_Glacia_Intro2] 5cd355a87c width=147
+土地上能训练得更好。
+
+[gText_MatchCallEliteFour_Drake_Strategy] fe6128a7ca width=147
+发挥强大的能力。
+
+[gText_MatchCallEliteFour_Drake_Pokemon] 3a24f5e70b width=147
+龙属性的原始力量！
+
+[gText_MatchCallEliteFour_Drake_Intro1] 3e9c17dc8c width=147
+我把自己献给
+
+[gText_MatchCallEliteFour_Drake_Intro2] ce4649a752 width=147
+救了我的那只宝可梦。
+
+[gText_MatchCallChampion_Wallace_Strategy] 154b555c1e width=147
+尊严与敬意。
+
+[gText_MatchCallChampion_Wallace_Pokemon] ea1e50bf58 width=147
+我更喜欢优雅的宝可梦。
+
+[gText_MatchCallChampion_Wallace_Intro1] 7689bdad35 width=147
+我代表着美丽，
+
+[gText_MatchCallChampion_Wallace_Intro2] 6d0db50944 width=147
+也代表着智慧。

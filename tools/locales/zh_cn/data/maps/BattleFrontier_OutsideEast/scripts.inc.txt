@@ -1,0 +1,95 @@
+[BattleFrontier_OutsideEast_Text_BattleTowerSign] d705e59f18
+这里是对战塔！\n保持连胜，做最强硬的\l训练家！$
+
+[BattleFrontier_OutsideEast_Text_BattlePalaceSign] d83be12f40
+这里是对战宫殿！\n把目光放在宝可梦对战上！$
+
+[BattleFrontier_OutsideEast_Text_BattleArenaSign] 0175d9e024
+这里是对战竞技场！\n让最强的队伍聚集于此！$
+
+[BattleFrontier_OutsideEast_Text_BattlePyramidSign] ac2a56a8ed
+这里是对战金字塔！\n一路推进冒险任务！$
+
+[BattleFrontier_OutsideEast_Text_RankingHallSign] f53f6f620e
+对战开拓区名人堂\n向着新的纪录努力！$
+
+[BattleFrontier_OutsideEast_Text_ExchangeCornerSign] 7ec09717bc
+对战点数兑换服务中心\n兑换你的对战点数！$
+
+[BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial] 691ef24726
+哇！\n好大！\p对战塔感觉很特别。\n和其他的不一样。$
+
+[BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier] 239510d624
+我最大的愿望是同时征服\n对战开拓区和宝可梦\l联盟。\p如果我的梦想实现……\p我……我要去问隔壁的小美，\n愿不愿意和我做朋友！$
+
+[BattleFrontier_OutsideEast_Text_PyramidTooHarsh] 28b4d07b42
+对战金字塔太严酷了！\n我怎么都登不上塔顶！\p既然没办法，也许我可以\n从外面爬上去……$
+
+[BattleFrontier_OutsideEast_Text_ThriveInDarkness] 5ce18c2e3e
+我在黑暗中昌盛……\n没错……什么才配得上我？\l只有对战金字塔……\p在黑暗与彻底的绝望中\n徘徊，你觉得如何？$
+
+[BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam] d86321cad5
+我一周没睡，然后\n组出了究极的队伍！\p我实在不觉得自己会输，真的。\n我们要冲进对战竞技场！$
+
+[BattleFrontier_OutsideEast_Text_DidScottBringYouHere] f44fa545a7
+斯科特也把你带到这里来了？\n那人到底怎么回事？\p听说他确实很会发现\n有才华的训练家，不过……\p我从没见过他本人\n亲自对战。$
+
+[BattleFrontier_OutsideEast_Text_BelieveInYouBuddy] 2f74295828
+吉吉！\n我相信你，小伙伴！\p你要是赢了，我就给我的小吉吉\n做你最喜欢的点心！$
+
+[BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant] f213caa53b
+蛇纹熊一脸茫然……$
+
+[BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody] 6bd6d15218
+别人都说我爱管闲事，\n可我忍不住。\p你的帽子歪了！\n哦不，地上有垃圾！\l哎呀，快到晚饭时间了！\p在对战宫殿只能干看着，\n我真不知道能不能忍得住……$
+
+[BattleFrontier_OutsideEast_Text_OnceBeatGymLeader] 546563b7c9
+我现在看着也许不怎么样，\n可我曾经赢过道馆馆主。\p谁知道呢，也许我该再试一次\n去争取荣耀。$
+
+[BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles] 3ecf26ee28
+我骑自行车很快，\n对战的方式也一样。\p我一眨眼就能赢下比赛！$
+
+[BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon] 4d99be7a00
+我在宝可梦方面比我爸爸厉害。$
+
+[BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy] 68e84f7ff1
+去吧，我的小宝贝！\n去给爸爸赢几场！\p你就像你妈妈一样，\n一定会碾压对手！$
+
+[BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena] 937d329b91
+我费了不少劲才来到这里，\n不过我听说对战竞技场\l有个很厉害的美女。\p你知道我找到的\n不是她，而是什么吗？\p是一大群满头大汗、\n臭烘烘、粗野的武术家！$
+
+[BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere] 3430983233
+我有时会看到一位看起来很\n了不起的老先生走进那里。\p他有着非常厉害的宝可梦。\n不过他看起来人很好。$
+
+[BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid] 66cad4317b
+你知道吗？\n对战金字塔的传说？\p当一位自信的训练家\n伸手去够那金色顶峰时，\l会有一位人中之龙出现。\p没听过这个传说？\n那当然了！\l是我刚编的！\p那是什么意思？\n朋友，这我可不能说！$
+
+[BattleFrontier_OutsideEast_Text_GotWipedOut] 9656b55144
+天啊！哦天啊！\n我以前从来没输过！\p可这次我被彻底打爆，\n一点挽回的余地都没有！\p然后我被告知我根本没有\n才能？！天啊！$
+
+[BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower] cd2c33ce24
+这家伙在挑战对战塔时\n碰上了一个极其强硬的\l训练家。\p看看他现在的样子……\p你如果决定去对战塔，\n一定要小心谨慎。$
+
+[BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll] dbfb346f40
+太好了！\n我终于攒够对战点数了！\p我想我应该再去换一个\n巨大的毛绒玩偶！$
+
+[BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere] 7a0d8c7c70
+哦，对，好吧！\n这里就是名人堂！\p我想作为超级冠军被载入史册，\n让我的名字\l永远留在这里。$
+
+[BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou] d99c2cbcdf
+有你在身边，我什么都能做到。$
+
+[BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome] 12c08b6ae8
+哦，亲爱的，你真是太棒了！\p哦，我一刻也等不了了！\p我们现在就去\n多人对战房间！\p只要我们在对战沙龙会合，\n我们爱的力量就会战胜\l我们遇到的每一个人。\p为什么，在我们面前，亲爱的，\n一切都会像多米诺骨牌一样倒下！$
+
+[BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers] f3c32ce332
+对战开拓区并非只为\n强硬的训练家而设。\p看来许多拥有特殊能力的人\n也收到了邀请。\p那个男人斯科特……\p他建造这个地方，也许是为了\n实现一个更大的目标……$
+
+[BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle] 65c9e658ef
+打扰一下，年轻人。\n你眼力好吗？\p这前面有一棵奇怪的树，\n在我这疲惫的眼里，它好像在动。$
+
+[BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere] 546f69dfc2
+打扰一下，年轻人。\n你记性好吗？\p我总觉得这前面曾经\n有一棵奇怪的树。$
+
+[BattleFrontier_OutsideEast_Text_StickyMonWithLongTail] bcb7f00090
+我……\n我看到了！\p前面有一只黏糊糊的、\n尾巴很长的宝可梦！\p它躲在石头下面，\n一直盯着我看！$

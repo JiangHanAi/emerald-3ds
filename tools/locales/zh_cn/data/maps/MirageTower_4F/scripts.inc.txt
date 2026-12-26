@@ -1,0 +1,11 @@
+[MirageTower_4F_Text_TakeRootFossil] f192db18fa
+你找到了根状化石。\p如果拿走这块化石，\n它周围的地面很可能会塌陷……\p还是要拿走根状化石吗？$
+
+[MirageTower_4F_Text_LeftRootFossilAlone] 794b87e6dd
+{PLAYER}没有动根状化石。$
+
+[MirageTower_4F_Text_TakeClawFossil] 5f15d56815
+你找到了爪状化石。\p如果拿走这块化石，\n它周围的地面很可能会塌陷……\p还是要拿走爪状化石吗？$
+
+[MirageTower_4F_Text_LeaveClawFossilAlone] 279fb4c5da
+{PLAYER}没有动爪状化石。$

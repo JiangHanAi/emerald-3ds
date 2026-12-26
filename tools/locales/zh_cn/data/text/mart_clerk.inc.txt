@@ -1,0 +1,8 @@
+[gText_HowMayIServeYou] b0fe8101f3
+欢迎光临！\p有什么可以为您效劳？$
+
+[gText_PleaseComeAgain] 7c3fb31d53
+欢迎再次光临！$
+
+[gText_PlayerWhatCanIDoForYou] 5c1f3cf577
+{PLAYER}{STRING 5}，欢迎光临！\p有什么可以为您效劳？$

@@ -1,0 +1,95 @@
+[Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon] 4f2045cbbd
+我是寄养屋的老爷爷。\p我帮忙照顾训练家们\n珍贵的宝可梦。\p如果你想让我培育你的宝可梦，\n请和我妻子说一声。$
+
+[Route117_Text_DoYouWantEgg] 3bef200773
+啊，是你！\p我们正在培育你的宝可梦，\n天哪，我们可吃了一惊！\p你的宝可梦有一颗蛋！\p我们不知道它是怎么来的，\n但你的宝可梦有了它。\p你想要它，对吧？$
+
+[Route117_Text_YourMonIsDoingFine] b19199e545
+啊，是你！见到你真好。\n你的{STR_VAR_1}很好。$
+
+[Route117_Text_IllKeepIt] 125eb27e0d
+那么，我就留下了。\n谢谢！$
+
+[Route117_Text_YouHaveNoRoomForIt] eb20a87b0d
+你没有地方放它……\n等你腾出地方再来。$
+
+[Route117_Text_ReceivedEgg] 1dafe4a4f1
+{PLAYER}从寄养屋的老爷爷那里\n得到了蛋。$
+
+[Route117_Text_TakeGoodCareOfIt] 2c5004b5c4
+请好好照顾它。$
+
+[Route117_Text_FriendlyWithOtherTrainersMon] 9ccce97abe
+顺便说一下，你的{STR_VAR_1}，\n似乎和{STR_VAR_2}的{STR_VAR_3}\l关系很好。\p我好像还看到它收到了\n一封信件。$
+
+[Route117_Text_SeeWifeIfYouWantToPickUpMon] f8be6f7dc1
+如果你想取回你的宝可梦，\n请和我妻子说一声。$
+
+[Route117_Text_YourMonsAreDoingFine] c10ec20d7f
+啊，是你！你的{STR_VAR_1}和\n{STR_VAR_2}都很好。$
+
+[Route117_Text_IWillKeepDoYouWantIt] 1120a67d5a
+我真的会留下的。\n你确实想要这个，对吧？$
+
+[Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon] b30ea43a1f
+我是寄养屋的老奶奶。\p我们可以替你培育宝可梦。\p你要让我们培育一只吗？$
+
+[Route117_PokemonDayCare_Text_WhichMonShouldWeRaise] 060710fe8e
+要让我们替你培育\n哪只宝可梦？$
+
+[Route117_PokemonDayCare_Text_WellRaiseYourMon] 0ff1118d56
+好，我们就培育你的{STR_VAR_1}\n一段时间。\p以后再来取吧。$
+
+[Route117_PokemonDayCare_Text_WeCanRaiseOneMore] 56b5391aa5
+我们可以培育你两只宝可梦。\n要再让我们培育一只吗？$
+
+[Route117_PokemonDayCare_Text_HusbandWasLookingForYou] af3d326cb6
+我丈夫在找你。$
+
+[Route117_PokemonDayCare_Text_FineThenComeAgain] 39fa607b48
+哦，那好吧。\n再来。$
+
+[Route117_PokemonDayCare_Text_NotEnoughMoney] d9a092107c
+你的钱不够……$
+
+[Route117_PokemonDayCare_Text_TakeOtherOneBackToo] 298c595aa3
+另一只也要取回吗？$
+
+[Route117_PokemonDayCare_Text_ComeAgain] 61a0eea496
+好。\n再来。$
+
+[Route117_PokemonDayCare_Text_GoodToSeeYou] 50c1df2318
+啊，是你！见到你真好。\n你的宝可梦一定很好！$
+
+[Route117_PokemonDayCare_Text_YourMonHasGrownXLevels] e57b34ef68
+按等级算，你的{STR_VAR_1}\n成长了{STR_VAR_2}。$
+
+[Route117_PokemonDayCare_Text_YourTeamIsFull] 2dc8ba2364
+你的宝可梦队伍满了。\n腾出位置后再来找我。$
+
+[Route117_PokemonDayCare_Text_TakeBackWhichMon] d416af10c4
+你要取回哪只宝可梦？$
+
+[Route117_PokemonDayCare_Text_ItWillCostX] ec2943b31e
+如果你要取回你的{STR_VAR_1}，\n需要付{STR_VAR_2}元。$
+
+[Route117_PokemonDayCare_Text_HeresYourMon] 91465178ba
+太好了！\n这是你的宝可梦。$
+
+[Route117_PokemonDayCare_Text_TookBackMon] 4d38483e76
+{PLAYER}从寄养屋的老奶奶那里\n取回了{STR_VAR_1}。$
+
+[Route117_PokemonDayCare_Text_YouHaveJustOneMon] 4312d92451
+哦？可你只有\n一只宝可梦。\p下次再来吧。$
+
+[Route117_PokemonDayCare_Text_TakeYourMonBack] 35a8f4b834
+你要取回你的宝可梦吗？$
+
+[Route117_PokemonDayCare_Text_WhatWillYouBattleWith] fc16299c71
+如果你把那只宝可梦留给我，\n你要用什么对战呢？\p下次再来吧。$
+
+[Text_EggHatchHuh] 7ba16a5b28
+嗯？$
+
+[Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne] 6c0f2a7b09
+嗯？\n别急，别急。\p如果你把那只宝可梦留给我，\n你就只剩一只了。\p我劝你还是多抓几只\n比较好。$

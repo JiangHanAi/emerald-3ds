@@ -1,0 +1,77 @@
+[BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons] 3c5ef9b451
+太好了……\n让我恢复你的宝可梦。$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent] eae4239a4c
+接下来是第二位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent] d90378feec
+接下来是第三位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent] 58d4a9fbbd
+接下来是第四位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent] 2d5b017183
+接下来是第五位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent] d6af92fb36
+接下来是第六位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent] d5b27345ea
+接下来是第七位对手。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame] 879f49737c
+要保存并退出\n游戏吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge] f01e09481d
+你想放弃挑战吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SavingData] 6b0c539fb8
+正在保存数据。\n请耐心等待……$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch] bd06f37978
+要把你最近一场比赛记录到\n开拓区通行证上吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven] b7379a8859
+而现在……\p凭借连续获胜，你赢得了\n挑战我们主人——宫殿达人——\l的资格……$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven] 0ea4245600
+我会去请宫殿达人。\n你准备好了吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser] 4caa6bad16
+让我们以盛大的号角声宣布\n宫殿达人斯宾塞的登场！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro] 56f9dc834b
+斯宾塞：我的身体永远\n与宝可梦同在！\p我的心永远与\n宝可梦一同跳动！\p年轻的训练家！\n你相信你的宝可梦吗？\p你能彻底地相信它们吗？\p如果你的信赖不够坚固，\n就永远赢不了我的伙伴们！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons] 5511cb511e
+你与宝可梦之间的羁绊！\n就在这里向我证明！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle] 380bc99e0e
+斯宾塞：哇哈哈哈！\p哈，你居然没被我的虚张声势骗到！\n抱歉耍了那种花招！\p喂！\n把那东西拿来！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass] c114050527
+哎呀呀，真希望你能一直保持\n那份威严的样子……\p喂！\n让我看看你的开拓区通行证！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol] f4cac6e2bc
+精神象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime] 3005961d58
+斯宾塞：你宝可梦的眼睛\n真是清澈无云。\p我会热切期待下一次\n与你相见。$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack] 8e892cae42
+斯宾塞：哇哈哈哈！\n你又一路打上来了？\p你一定与你的宝可梦建立了\n非常惊人的羁绊。\p那就来吧！\p这次我不会虚张声势，也不会留手。\n这次没有玩笑可开。\p准备好了吗？\n准备输吧！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah] 2b3298fe44
+…………喝啊！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable] 8ca97895e6
+斯宾塞：哎呀，真是精彩的表现！\n即使全力解放，我的伙伴们\l也无法压过你。\p你的团队精神真是令人钦佩！\p喂！\n把那东西拿来，好吗？$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass] 2c1b55f06a
+哎呀呀，真希望你能保持\n一定的体面……\p啊啊，喂！\n快点把开拓区通行证拿来！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine] e5fd907919
+精神象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain] 4df17bab35
+斯宾塞：哇哈哈哈！\p一次又一次来这里找我吧！\n我和我的伙伴们都会等着你！$

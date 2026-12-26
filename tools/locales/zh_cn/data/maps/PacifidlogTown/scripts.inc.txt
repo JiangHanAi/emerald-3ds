@@ -1,0 +1,11 @@
+[PacifidlogTown_Text_FastRunningCurrent] 7c3a65c54e
+比奇镇和凯那市之间的海\n有湍急的潮流。\p如果你决定冲浪，可能会\n被冲到一个别的地方。$
+
+[PacifidlogTown_Text_NeatHousesOnWater] 4b4c5548d1
+你看，这不是很棒吗？\n这些房子都建在水上！\p我就在这里出生！$
+
+[PacifidlogTown_Text_SkyPillarTooScary] a3fd26731e
+天空之柱？\p……哦，你一定是指再往外\n那座很高很高的塔。\p要我说，我可不会去爬。\n爬那么高太吓人了。\p在比奇镇的海平面上生活，\n这才适合我。$
+
+[PacifidlogTown_Text_TownSign] f79135880e
+比奇镇\p“朝阳在水面上微笑的\n地方。”$

@@ -1,0 +1,17 @@
+[MagmaHideout_3F_1R_Text_Grunt9Intro] e8ad00bb61
+我做了什么才被派到\n这个岗哨？\p我的左耳都要烧起来了！$
+
+[MagmaHideout_3F_1R_Text_Grunt9Defeat] bb0ddf120d
+我快中暑了……$
+
+[MagmaHideout_3F_1R_Text_Grunt9PostBattle] 4bacc1011e
+你不觉得我们在这座满是岩浆的\n火山里戴兜帽很奇怪吗？$
+
+[MagmaHideout_3F_1R_Text_Grunt16Intro] 16dc12b417
+我们加入是为了帮老大\n实现他美妙的愿景。\p我不管你是水舰队的，\n还是只是路过的小孩。\p谁妨碍我们，\n都别想全身而退！$
+
+[MagmaHideout_3F_1R_Text_Grunt16Defeat] 793bf38cce
+哦，不！\n你完全不可信任！$
+
+[MagmaHideout_3F_1R_Text_Grunt16PostBattle] de47e03e66
+听我说。\n熔岩队才是对的！\p别听水舰队的。\n别相信他们的谎言！$

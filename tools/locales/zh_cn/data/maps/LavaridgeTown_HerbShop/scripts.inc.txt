@@ -1,0 +1,11 @@
+[LavaridgeTown_HerbShop_Text_WelcomeToHerbShop] 57c2b05dda
+欢迎来到药草商店，这里是\n有效又便宜的药材之家！$
+
+[LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine] 2f3e3a4469
+你是来看釜炎镇的\n药草的吗？\p那相当值得称赞。\p我喜欢你！拿着这个！$
+
+[LavaridgeTown_HerbShop_Text_ExplainCharcoal] ce290f3148
+我给你的那块木炭，\n是用来制作药草的。\p由宝可梦携带时也有奇效。\p它能增强火属性招式的力量。$
+
+[LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike] a2bf231c3e
+药草的效果好得惊人。\n但你的宝可梦会因此不喜欢你。\l它一定苦得可怕！$

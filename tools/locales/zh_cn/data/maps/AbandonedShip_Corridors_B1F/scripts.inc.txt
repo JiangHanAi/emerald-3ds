@@ -1,0 +1,20 @@
+[AbandonedShip_Corridors_B1F_Text_DuncanIntro] f21647202c
+我们水手出海时，总是\n带着宝可梦。\l要不要来场快速对战？$
+
+[AbandonedShip_Corridors_B1F_Text_DuncanDefeat] 969ae41660
+糟糕，我完蛋了！$
+
+[AbandonedShip_Corridors_B1F_Text_DuncanPostBattle] f9b40d8458
+这艘船的船底已经沉入\n深渊。\p如果有宝可梦会潜水，\n我们也许能有所进展……$
+
+[AbandonedShip_Corridors_B1F_Text_YayItsAShip] fde369dc3c
+耶！\n是船！$
+
+[AbandonedShip_Corridors_B1F_Text_DoorIsLocked] 34f33b5bcd
+门锁着。\p门上写着“储物室”。$
+
+[AbandonedShip_Corridors_B1F_Text_InsertedStorageKey] e0b2dc26ee
+{PLAYER}插入并转动了\n储物室钥匙。\p插进去的钥匙卡住了，\n但门开了。$
+
+[AbandonedShip_Text_TheDoorIsOpen] f4f785ca71
+门开着。$

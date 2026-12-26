@@ -1,0 +1,14 @@
+[FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid] 077679cbb5
+呼呼呼呼呼。\p我要让所有人都以为\n我只是个小孩，让他们掉以轻心。\p然后，我就让他们大吃一惊，\n把冠军头衔夺过来！$
+
+[FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite] d8d3109892
+你知道对战帐篷在不同城镇\n提供不同的活动吧？\p我最喜欢的绝对是在秋叶镇的\n对战帐篷。\p训练家们凭着对宝可梦的全部\n信任去争取胜利，\l我觉得这太棒了。$
+
+[FallarborTown_BattleTentLobby_Text_CameToCampOut] fb25f49c5b
+我听说了关于某个帐篷的事，\n所以来露营。\p我不知道现在的帐篷\n竟然这么豪华！\p既然来了，我也试试\n对战吧！$
+
+[FallarborTown_BattleTentLobby_Text_ScottLookingForSomeone] f524b1bb38
+斯科特：嗨，{PLAYER}{KUN}！\n你也来这个对战帐篷了！\p这一带的人往往\n悠闲而从容。\p不过你知道，我在找的是\n有着……\p该怎么说呢？\p是那种充满求胜的欲望\n和冲劲的人。\p如果有那样的训练家，\n我马上就会……\p哎呀！没什么！\n继续努力吧！$
+
+[FallarborTown_BattleTentLobby_Text_ScottMakeChallenge] b086e367f2
+斯科特：与其和我这样的人\n浪费时间，不如去\l接受一场挑战？$

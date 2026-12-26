@@ -98,7 +98,7 @@ def pack_paths(sources: dict | None = None) -> list[str]:
     """Every path the section can hold."""
     sources = sources or load_sources()
     return (["%smon/%s.bin" % (PREFIX, f["key"]) for f in sprite_files(sources)]
-            + ["%stext/%s.bin" % (PREFIX, lang) for lang in LANGUAGES] + [PREFIX + "sources.txt"])
+            + ["%stext/%s.bin" % (PREFIX, lang) for lang in (*LANGUAGES, "zh")] + [PREFIX + "sources.txt"])
 
 
 def urls(sources: dict, entry: dict, hosts=HOSTS) -> list[str]:
@@ -254,6 +254,47 @@ def convert_texts(corpus: str) -> bytes:
             + b"".join(blobs))
 
 
+def convert_zh_texts(lines: list[str], charmap_zh: str) -> bytes:
+    """Encode 759 Simplified Chinese follower messages into an FMT1 binary."""
+    if len(lines) != TEXT_COUNT:
+        raise FollowersError("zh follower texts have %d messages, not %d" % (len(lines), TEXT_COUNT))
+    zh_codes: dict[str, bytes] = {}
+    for line in charmap_zh.splitlines():
+        m = re.match(r"^'(.+)'\s*=\s*([0-9A-Fa-f]{2}\s+[0-9A-Fa-f]{2})\b", line.split("@")[0].strip())
+        if m:
+            zh_codes[m.group(1)] = bytes(int(tok, 16) for tok in m.group(2).split())
+    zh_punct = {"…": 0xB0, "。": 0xAD, "！": 0xAB, "？": 0xAC}
+    blobs = []
+    for msg in lines:
+        out = bytearray()
+        for var, esc, ch in _TOKEN.findall(msg):
+            if var:
+                if var not in _VARS:
+                    raise FollowersError("unknown text variable %s" % var)
+                out += _VARS[var]
+            elif esc:
+                out.append(0xFB if esc == "c" else 0x00)
+            elif ch in zh_codes:
+                out += zh_codes[ch]
+            elif ch in zh_punct:
+                out.append(zh_punct[ch])
+            elif "0" <= ch <= "9":
+                out.append(0xA1 + ord(ch) - ord("0"))
+            elif "A" <= ch <= "Z":
+                out.append(0xBB + ord(ch) - ord("A"))
+            elif "a" <= ch <= "z":
+                out.append(0xD5 + ord(ch) - ord("a"))
+            else:
+                out.append(_CHARS.get(ch, 0xAC))
+        blobs.append(bytes(out) + b"\xFF")
+    offsets, at = [], 8 + 4 * len(blobs)
+    for b in blobs:
+        offsets.append(at)
+        at += len(b)
+    return (TEXT_MAGIC + struct.pack("<HH", len(blobs), 0) + struct.pack("<%dI" % len(blobs), *offsets)
+            + b"".join(blobs))
+
+
 def default_cache() -> Path:
     base = os.environ.get("LOCALAPPDATA") or os.environ.get("XDG_CACHE_HOME") \
         or os.path.join(os.path.expanduser("~"), ".cache")
@@ -298,9 +339,12 @@ class Fetcher:
                     return data
         cached = self.cache / entry["sha256"] if self.cache else None
         if cached is not None and cached.is_file():
-            data = cached.read_bytes()
-            if check(entry, data):
-                return data
+            try:
+                data = cached.read_bytes()
+                if check(entry, data):
+                    return data
+            except OSError:
+                pass
         if not self.network:
             return None
         for url in urls(self.sources, entry, self.hosts):
@@ -312,13 +356,17 @@ class Fetcher:
                 with self._lock:
                     self.downloaded += 1
                 if cached is not None:
+                    # 按进程与线程 ID 生成唯一临时文件名，避免 Windows 并发读写同 SHA-256 缓存文件竞争
+                    tmp = cached.with_name("%s.%d.%d.tmp" % (cached.name, os.getpid(), threading.get_ident()))
                     try:
                         cached.parent.mkdir(parents=True, exist_ok=True)
-                        tmp = cached.with_suffix(".tmp")
                         tmp.write_bytes(data)
                         tmp.replace(cached)
                     except OSError:
-                        pass
+                        try:
+                            tmp.unlink(missing_ok=True)
+                        except OSError:
+                            pass
                 return data
         return None
 

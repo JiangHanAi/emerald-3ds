@@ -1,0 +1,56 @@
+[MossdeepCity_Text_WantKingsRockStevenGaveMe] 8bfce38487
+这是我从大吾那里拿到的，\n可我不知道它有什么用。\p好像叫王者之证。\n你要吗？$
+
+[MossdeepCity_Text_YouCanKeepIt] 058e93c8d7
+你要它做什么？\n你真奇怪。\p你可以留着，但要对大吾\n保密。$
+
+[MossdeepCity_Text_StevensHouseOverThere] 9a3ff41ad5
+大吾的家就在那边！$
+
+[MossdeepCity_Text_WhatToDoWithWeirdRock] 2c74aa45e2
+是啊，你也这么想吧！一块奇怪的石头\n到底能干什么用？$
+
+[MossdeepCity_Text_WailmerWatching] 1c1a850c95
+在绿岭市附近，可以看到野生的\n吼吼鲸。\p这叫做……\n叫什么来着……\p看、看、看……\p看吼吼鲸！$
+
+[MossdeepCity_Text_SpaceCenterReceivedLetter] ce60928c4b
+岛上的宇宙中心\n一直在发射巨大的火箭。\p最近他们收到一封信，\n好像引起了不小的骚动。$
+
+[MossdeepCity_Text_SpaceCenterLaunchingRockets] e320092dca
+岛上的宇宙中心\n一直在发射巨大的火箭。$
+
+[MossdeepCity_Text_MossdeepTargetedByMagma] a095043288
+我听一个水手朋友说，\n水舰队在水静市落脚了。\p我还听说，有人过去\n把他们打得落花流水！\p但绿岭市这里,\n被熔岩队盯上了。\p想知道他们要干什么，\n就去宇宙中心看看。$
+
+[MossdeepCity_Text_FeelReliefOnLand] ef840c4620
+我是水手，所以大海\n对我来说当然更重要。\p不过你知道吗？长时间航行后\n回到陆地，我确实会松一口气！$
+
+[MossdeepCity_Text_NiceIfWorldCoveredByFlowers] e631cd15d1
+不是很好吗？\p要是整个世界都像这座岛一样\n长满花草树木？$
+
+[MossdeepCity_Text_LifeNeedsSeaToLive] 1eed6c0f48
+所有生命都要靠大海才能存活，\n哪怕它们的家在大地上。\p生命走到尽头，\n就化为土壤回到大地。\p而大海总是与\n大地相连。\p是的，就像这里的海岸线。$
+
+[MossdeepCity_Text_SurfExhilarating] 92e33d4c23
+坐船航行当然不错。\p但和宝可梦一起\n用冲浪横渡大海……\p那才是让人兴奋的旅行！\n你不觉得吗，年轻人？$
+
+[MossdeepCity_Text_SpecialSpaceCenterRock] f1c16ba9ac
+这块石头对宇宙中心的人\n有特别的意义。\p他们把它放在这里，\n祝愿火箭平安飞行。\p你许愿的时候用什么？\n向星星许愿吗？\p我是用许愿签来许愿的。\n就是这样。$
+
+[MossdeepCity_Text_ItsAWhiteRock] 23acb82f0d
+是一块白色的石头。$
+
+[MossdeepCity_Text_GymSign] 8000cf1254
+绿岭市宝可梦道馆\n馆主：小兰和小南\p“神秘的组合！”$
+
+[MossdeepCity_Text_CitySign] 92ac66a3af
+绿岭市\n“我们的口号：珍爱宝可梦！”$
+
+[MossdeepCity_Text_SpaceCenterSign] 4e7119ba59
+绿岭宇宙中心\n“离宇宙最近的地方。”$
+
+[MossdeepCity_Text_ScottSomethingWrongWithTown] 3a239ab4d8
+斯科特：{PLAYER}{KUN}，感觉好吗？\n我很好！\p听说绿岭市的道馆馆主\n相当强，我就决定\l亲自来看一看。\p不过这座城镇有点不对劲。\p人们都在谈论一封警告信\n和宇宙中心……\p不过我觉得\n那跟我没什么关系。$
+
+[MossdeepCity_Text_SootopolisNewGymLeader] b1c68146f0
+啊……让浪花冲过脚背\n真舒服……\p说到浪花，你知道\n那座叫琉璃市的海岛城市吗？\p我想那里的道馆\n来了位新馆主。\p听说那位新馆主\n曾经是米可利的师父。$

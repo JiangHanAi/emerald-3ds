@@ -1,0 +1,8 @@
+[FortreeCity_Mart_Text_SuperRepelBetter] 24b045e187
+白银喷雾能持续很久，\n而且确实管用。\p比普通的驱虫喷雾\n好得多。$
+
+[FortreeCity_Mart_Text_StockUpOnItems] 43382c7aa2
+我总会囤积比我需要的\n更多的道具。\p你永远不知道会发生什么。\n有备无患！$
+
+[FortreeCity_Mart_Text_RareCandyMakesMonGrow] 1470f42b12
+神奇糖果能让宝可梦\n立刻升一级。$

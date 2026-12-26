@@ -1,0 +1,17 @@
+[PacifidlogTown_House3_Text_WillingToTradeIt] 259d90aeae
+看看这个{STR_VAR_2}！\p这是我昨天为了庆祝生日\n抓到的{STR_VAR_2}！\p哦，我看得出你想要它！\n毕竟，它是无价的！\p这样吧。也许我愿意用它\n换一只{STR_VAR_1}。$
+
+[PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou] 2d0f745115
+哦，这就是{STR_VAR_1}？\p它有点像{STR_VAR_2}，\n但又有微妙的不同。\p谢谢你！$
+
+[PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon] 7792b82b3e
+不，不，不！我只要真正的\n{STR_VAR_1}，别的都不行！$
+
+[PacifidlogTown_House3_Text_NotDesperateOrAnything] 9297b6cfc4
+哦，所以你不打算\n换了？\p那没事。我也不是非要\n换不可。$
+
+[PacifidlogTown_House3_Text_ReallyWantedToGetBagon] a8eddb996d
+我知道我可以自己去找一只，\n不过……\p可我真的很想得到一只别的\n训练家抓到的宝贝龙……$
+
+[PacifidlogTown_House3_Text_IsThatAPokedex] de009a8667
+那是宝可梦图鉴吗？\p你见到了很多不同的\n宝可梦吗？\p真希望我也像你一样。$

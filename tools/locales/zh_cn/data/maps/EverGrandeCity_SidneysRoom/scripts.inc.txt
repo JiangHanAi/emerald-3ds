@@ -1,0 +1,8 @@
+[EverGrandeCity_SidneysRoom_Text_IntroSpeech] e98657a7dc
+欢迎，挑战者！\n我是四天王的花月。\p我喜欢你给我的那个眼神。\n我猜你会给我一场好比赛。\l很好！看起来真的很不错！\p好！你和我，来享受一场\n只能在宝可梦联盟\l上演的对战吧！$
+
+[EverGrandeCity_SidneysRoom_Text_Defeat] f1aa72edaa
+哦，你瞧瞧，我输了！\n唉，反正很有趣，那也没关系。$
+
+[EverGrandeCity_SidneysRoom_Text_PostBattleSpeech] edfa79a61c
+那么，听听这个败者\n要说的话吧。\p你有走得很远的本事。\n现在，去下一个房间，\l享受你的下一场对战吧！$

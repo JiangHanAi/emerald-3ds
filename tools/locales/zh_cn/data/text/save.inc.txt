@@ -1,0 +1,20 @@
+[gText_ConfirmSave] 93a55ddcb0
+要保存游戏吗？$
+
+[gText_AlreadySavedFile] d51d90d1e1
+已经有一个存档了。\n要覆盖它吗？$
+
+[gText_SavingDontTurnOff] 66d1e58f35
+正在保存……\n请不要关闭电源。$
+
+[gText_PlayerSavedGame] 1d30fbfda4
+{PLAYER}保存了游戏。$
+
+[gText_DifferentSaveFile] cfa51c5b32
+警告！\p已经存在另一个游戏存档。\p如果现在保存，那个存档里的\n冒险、道具和\l宝可梦都会全部丢失。\p确定要现在保存\n覆盖另一个存档吗？$
+
+[gText_SaveError] 671495ebc3
+保存失败。\p请更换\n备份记忆。$
+
+[gText_SavingDontTurnOffPower] 66d1e58f35
+正在保存……\n请不要关闭电源。$

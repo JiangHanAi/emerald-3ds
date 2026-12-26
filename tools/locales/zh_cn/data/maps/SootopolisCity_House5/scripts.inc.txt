@@ -1,0 +1,5 @@
+[SootopolisCity_House5_Text_SootopolisMtPyreConnection] 3b66fad539
+琉璃市和送神山之间\n似乎有某种联系。\p我和朋友们在我以前工作的\n研究所做过这方面的研究。$
+
+[SootopolisCity_House5_Text_BrotherUsedToStudySea] b2446600dc
+我哥哥以前研究海洋。$

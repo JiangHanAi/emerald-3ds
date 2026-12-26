@@ -1,0 +1,5 @@
+[SlateportCity_House_Text_NatureToDoWithStatGains] 48aa5be49d
+我的宝可梦是急躁性格。\p和我其他的宝可梦相比，\n它的速度更高。\p也许宝可梦的性格和能力值的\n成长有关系。$
+
+[SlateportCity_House_Text_MustBeGoingToBattleTent] aa7250d6e1
+你是训练家，对吧？\p既然你来到凯那市，\n那你一定是要去对战帐篷。$

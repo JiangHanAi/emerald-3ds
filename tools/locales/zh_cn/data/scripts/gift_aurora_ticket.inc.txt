@@ -1,0 +1,11 @@
+[sText_AuroraTicketForYou] 4742421319
+感谢你使用神秘\n礼物系统。\p你一定是{PLAYER}。\n这里有一张给你的票。$
+
+[sText_AuroraTicketUseAtPort] 92253a72d5
+看起来是在水静市的港口\n使用的。\p何不去试试，看看\n那是什么？$
+
+[sText_AuroraTicketThankYou] d213ee074c
+感谢你使用神秘\n礼物系统。$
+
+[sText_AuroraTicketBagFull] a2d54d9296
+哦，抱歉，{PLAYER}。\n你背包的关键道具口袋满了。\p请先把东西存到电脑，\n再回来领取这个。$

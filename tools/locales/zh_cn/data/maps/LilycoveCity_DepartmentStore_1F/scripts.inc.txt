@@ -1,0 +1,23 @@
+[LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore] 70d3b1c690
+欢迎来到水静市百货商店。$
+
+[LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings] 782412aa61
+每次来百货商店，\n我都会因为太好玩而\l买一大堆东西。$
+
+[LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture] 7c92cb7f38
+今天，我妈妈要给我买\n好看的家具。$
+
+[LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill] 878e268d0c
+我在给我家的玛力露丽买\n东西，奖励它赢下华丽大赛。$
+
+[LilycoveCity_DepartmentStore_1F_Text_Azumarill] dd15ec6c9e
+玛力露丽：玛哩哩噜！$
+
+[LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign] 96adcc6045
+1F：服务台\n    抽奖角\p2F：训练家区\p3F：对战收藏\p4F：招式学习器区\p5F：宝可玩偶层\p顶层：顶层广场$
+
+[LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun] 4d50f8f678
+无线通信真的很有趣，\n不是吗？\p我觉得它让人们能做到\n以前做不到的事。\p比如，现在你可以和以前\n没法交换的人交换了。\p我觉得这会很令人兴奋！$
+
+[LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm] ea0c113c3f
+我想把无线通信有多有趣\n这件事传播出去。$

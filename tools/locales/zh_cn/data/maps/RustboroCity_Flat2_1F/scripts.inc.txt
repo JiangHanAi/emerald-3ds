@@ -1,0 +1,5 @@
+[RustboroCity_Flat2_1F_Text_DevonWorkersLiveHere] e6b6e81220
+得文公司的员工\n住在这栋楼里。$
+
+[RustboroCity_Flat2_1F_Text_Skitty] 6687b62b00
+向尾喵：呀啊啊！$

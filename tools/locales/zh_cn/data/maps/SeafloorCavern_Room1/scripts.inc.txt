@@ -1,0 +1,17 @@
+[SeafloorCavern_Room1_Text_Grunt1Intro] 9b6df9b0c3
+我们不需要小鬼在旁边！\n快回家去吧！$
+
+[SeafloorCavern_Room1_Text_Grunt1Defeat] 04bcaf8719
+我想回家……$
+
+[SeafloorCavern_Room1_Text_Grunt1PostBattle] b6895f868a
+我想升职，这样就能\n使唤那些小兵了……$
+
+[SeafloorCavern_Room1_Text_Grunt2Intro] 097649eac2
+那艘潜水艇……里面真小。\n我全身都酸疼！$
+
+[SeafloorCavern_Room1_Text_Grunt2Defeat] 213155b33e
+输了让我浑身酸痛！$
+
+[SeafloorCavern_Room1_Text_Grunt2PostBattle] 2e49e03c36
+我们抢来的那艘潜水艇，兄弟，\n坐起来真是难受。\l里面挤得要命！$

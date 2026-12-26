@@ -1,0 +1,233 @@
+[SlateportCity_Text_EnergyGuruSellWhatYouNeed] eb2e3754ec
+我就是努力大师！我也会努力，\n把你要的东西卖给你！$
+
+[SlateportCity_Text_OhYourPokemon] 8728c2e727
+哦？\n你的{STR_VAR_1}……$
+
+[SlateportCity_Text_PleaseGiveItThisEffortRibbon] c2cccc04d5
+努力得真了不起！\p作为奖励，请把这个\n努力奖章给它。$
+
+[SlateportCity_Text_ReceivedEffortRibbon] 084f8c52e1
+{PLAYER}得到了努力奖章。$
+
+[SlateportCity_Text_PutEffortRibbonOnMon] 4042aaf463
+{PLAYER}把努力奖章\n给{STR_VAR_1}戴上了。$
+
+[SlateportCity_Text_GoForItLittleHarder] 952477333c
+还得再努力一点。\p那样的话，我会给你的宝可梦\n一件好东西。$
+
+[SlateportCity_Text_EffortRibbonLooksGoodOnIt] 27db1e5116
+哦！你的{STR_VAR_1}，\n那枚努力奖章很适合它！$
+
+[SlateportCity_Text_WonderIfLighthouseStartlesPokemon] 40fce64941
+灯塔的光能照到\n几十公里外。\p不知道会不会吓到\n海里的宝可梦。$
+
+[SlateportCity_Text_SeaweedFullOfLife] 285b4b9997
+哦，你看这个！\p这一带能采到的海藻\n新鲜得充满活力。\p简直像是能立起来\n攻击人一样！$
+
+[SlateportCity_Text_HowTownIsBornAndGrows] c66c8b7d59
+水清的地方，\n丰收的果实就会聚集。\p人聚集起来，\n市场就会兴起。\p城镇就是这样诞生、成长的。$
+
+[SlateportCity_Text_SlateportWonderfulPlace] 6f80f33ae5
+能闻着海风购物的地方……\p凯那市真是太棒了！$
+
+[SlateportCity_Text_BuyBricksSoDecorWontGetDirty] 50c5aa2dc6
+把玩偶或靠垫放在\n地上会弄脏的。\p我要买些地砖，\n这样把玩偶和靠垫\l摆出来也不会脏。$
+
+[SlateportCity_Text_GoingToCompeteInBattleTent] 2a7650243a
+呜嗷！我也要参加\n对战帐篷！\p不过在那之前，\n我得先抓些宝可梦！$
+
+[SlateportCity_Text_BushedHikingFromMauville] 5c2ffda273
+呼……我累坏了……\p我从紫堇市走过来的。\n可是这城市真大啊。\p早知道就骑自行车来了。$
+
+[SlateportCity_Text_EveryoneCallsHimCaptStern] 0b9c1d6fe8
+建造博物馆的库斯诺吉，\n同时也是海底\l探查队的队长。\p所以大家都叫他库斯诺吉馆长。$
+
+[SlateportCity_Text_WhatsLongLineOverThere] b5b037d33e
+那边是什么？\n那么长的队伍……$
+
+[SlateportCity_Text_VisitedMuseumOften] d86696ff1d
+我小时候常来\n博物馆。\p看完展览之后，\n总会梦见大海的谜团。$
+
+[SlateportCity_Text_QuitPushing] d7b3f7356a
+喂！别推！\n这是队伍，看不见吗？$
+
+[SlateportCity_Text_AquaHasPolicy] 6737672a38
+水舰队的规矩是\n在行动地点\l集合和分散。$
+
+[SlateportCity_Text_BossIsBrilliant] 5565801df2
+我们的首领很聪明。\p他现在想对博物馆\n做什么呢？$
+
+[SlateportCity_Text_WhatsNewSchemeIWonder] 46b53ccacd
+这次又是什么计划呢？\p首领生气很可怕，\n我可不能搞砸……$
+
+[SlateportCity_Text_ShouldTakeItAll] 702f70e073
+博物馆里有我们需要的东西，\n就全拿走！$
+
+[SlateportCity_Text_DontButtIn] eb13054a1b
+喂，你！\n别插队！$
+
+[SlateportCity_Text_RemindsMeOfLongLineForGames] 184319fb75
+好长的队伍啊。\p让我想起排队买\n热门游戏的时候……$
+
+[SlateportCity_Text_WhyAreWeLiningUp] b15e9daf4a
+为什么要排队付钱？\n直接冲进去不就行了！$
+
+[SlateportCity_Text_WhatDoYouWant] 790644edef
+什么？\n你想干嘛？$
+
+[SlateportCity_Text_IllReadSignForYou] 33b9103d9e
+你想看这牌子？\n我念给你听！$
+
+[SlateportCity_Text_SaysSomethingLikeSeaIsEndless] 27795ce5d3
+我看看……\p嗯……好像是写着\n“海中的生命无穷无尽”。\p对，我确定\n就是这么写的。$
+
+[SlateportCity_Text_ShouldveBroughtMyGameBoy] ced2c7bcac
+嘀咕……\p早知道就带上Game Boy\nAdvance，排队就不会无聊了……\p嘀咕……$
+
+[SlateportCity_Text_HotSpringsAfterOperation] 7c876e3f8b
+这次行动结束后，\n我带你们去泡温泉！\p首领是这么说的。\n我都等不及了！$
+
+[SlateportCity_Text_SeaIsSoWet] 270f01d6a6
+大海真是辽阔……\p大海会不会是\n宝可梦流下的眼泪形成的？$
+
+[SlateportCity_Text_SinkOldBoats] 8cb4907770
+你知道那些破得\n不能再航行的旧船怎么处理吗？\p它们会被沉进海里，\n成为宝可梦的栖息地。$
+
+[SlateportCity_Text_BuyTooMuch] 981a71c216
+我每次来这里\n都会买太多。$
+
+[SlateportCity_Text_GetNameRaterToHelpYou] 9635858b6b
+想改宝可梦的昵称，\n就得请\l姓名占卜师帮忙。$
+
+[SlateportCity_Text_CantChangeTradeMonName] 496eb699c7
+交换来的宝可梦，\n昵称是改不了的。\p因为原来的训练家\n对它的爱就在名字里。$
+
+[SlateportCity_Text_BattleTentBuiltRecently] e9d66eb1bc
+最近凯那市建起了\n对战帐篷。\p道馆很有趣，\n但对战帐篷也别有魅力。\p你该为对战帐篷\n去抓些强力的宝可梦！$
+
+[SlateportCity_Text_CaptSternBeingInterviewed] 15f6adefb6
+我还以为是哪位明星，\n想讨个签名。\p不过受访的是谁？\n那不是库斯诺吉馆长吗？$
+
+[SlateportCity_Text_InterviewerSoCool] 68fbac73bc
+那位女记者\n又酷又漂亮。\p我长大要当\n国际记者！$
+
+[SlateportCity_Text_SternSaysDiscoveredSomething] 50dd05c6c5
+库斯诺吉馆长说他们在\n海底发现了东西。\p是什么呢？\n会是什么呢？$
+
+[SlateportCity_Text_CaptainComeBackWithBigFish] 3635a40078
+这是在干什么？\p是馆长从海底\n带回了什么大发现吗？$
+
+[SlateportCity_Text_AmIOnTV] 9835fbf26d
+喂！你在看吗？\n我上电视了吗？$
+
+[SlateportCity_Text_CaptainsACelebrity] b782b4580b
+电视采访！在这里！\n馆长成了名人！$
+
+[SlateportCity_Text_BigSmileForCamera] 6d035f13f5
+泰：好，库斯诺吉馆长，\n对着镜头笑一个！$
+
+[SlateportCity_Text_MostInvaluableExperience] 38165fc990
+加比：原来如此。\n真是一次宝贵的经历……$
+
+[SlateportCity_Text_SternMoveAheadWithExploration] bc1327ac96
+库斯诺吉馆长：确实如此。\n我们打算继续推进探查。$
+
+[SlateportCity_Text_GabbyWonderfulThanksForInterview] a99a824d21
+加比：太棒了，库斯诺吉馆长！\n感谢您在百忙之中\l接受我们的采访。\p希望有新的发现时\n能再次采访您！$
+
+[SlateportCity_Text_SternWhewFirstInterview] 352e8760ae
+库斯诺吉馆长：呼……\p这是我第一次\n上电视。真紧张。$
+
+[SlateportCity_Text_OhPlayerWeMadeDiscovery] fea9b399e1
+哦！{PLAYER}{KUN}！\n你看起来很有精神！\p上次海底探查中\n我们有了重大发现。\p我们在128号水路发现了\n一个海底洞窟。\p我们觉得那里栖息着一种\n据说早已灭绝的宝可梦。$
+
+[SlateportCity_Text_AquaWillAssumeControlOfSubmarine] 5cae993ad5
+呵呵……\n你就是库斯诺吉馆长吧。\p我们水舰队要接管\n你的潜水艇！\p你的反对毫无意义！\n请全面配合我们！\p呵呵……\n就看着吧，让你见识\l水舰队的计划！$
+
+[SlateportCity_Text_SternWhatWasAllThat] ad9df20ce3
+库斯诺吉馆长：那是怎么回事？\p好像有人在用\n扩音器……\p声音是从哪儿来的？$
+
+[SlateportCity_Text_FromHarborTryingToTakeSub] 33e234b2c0
+是从港口传来的！\p潜水艇！\n他们想抢走潜水艇！$
+
+[SlateportCity_Text_PleaseComeWithMe] 85867d3757
+{PLAYER}{KUN}！\n请跟我来！$
+
+[SlateportCity_Text_BattleTentSign] c4658b1c32
+对战帐篷 凯那会场\n“去找吧！究极的宝可梦！”$
+
+[SlateportCity_Text_SternsShipyardWantedSign] c24d1f5c23
+库斯诺吉造船厂\p“诚征能在任何水流中\n航行的水手。”$
+
+[SlateportCity_Text_SternsShipyardNearsCompletion] 00b2b84187
+库斯诺吉造船厂\p“往返凯那市与水静市\n的渡轮潮汐号\l即将完工。”$
+
+[SlateportCity_Text_SternsShipyardFerryComplete] 6ed10d30be
+库斯诺吉造船厂\p“凯那市—水静市的渡轮\n潮汐号，请在\l港口登船。”$
+
+[SlateportCity_Text_PokemonFanClubSign] 14a372700a
+宝可梦粉丝俱乐部\n“召集所有宝可梦粉丝！”$
+
+[SlateportCity_Text_OceanicMuseumSign] bf7f683308
+“无尽的大海\n孕育一切生命。”\p海洋博物馆$
+
+[SlateportCity_Text_CitySign] 1fdb572900
+凯那市\p“人与宝可梦\n交汇的港口。”$
+
+[SlateportCity_Text_MarketSign] 93c564e8f4
+凯那市场\n“别处找不到的独特商品！”$
+
+[SlateportCity_Text_HarborFerryUnderConstruction] 6e75eed133
+凯那港\p“渡轮潮汐号正在\n造船厂建造中。\p“即将开始\n运营。”$
+
+[SlateportCity_Text_HarborSign] a21b2338d2
+凯那港\p“欢迎乘坐渡轮潮汐号\n享受愉快的航程。”$
+
+[SlateportCity_Text_NameRatersHouseSign] 804eb3093d
+姓名占卜师的家\n“为宝可梦的昵称评点。”$
+
+[SlateportCity_Text_ExplainBerries] abbd1b3100
+野生的宝可梦受伤时，\n会嚼树果来治疗自己。\p你知道吗？\p有人看到这一点，\n就想到用树果做药。\p你知道吗？\p要把树果变成药，\n必须磨成粉末。\p你知道吗？\p你好像对树果\n很感兴趣！\p我有好东西给\n你这样的人。$
+
+[SlateportCity_Text_ExplainBerryPowder] 07c0a44ebe
+最近我在宝可梦中心\n装了粉碎树果的机器。\p树果粉碎机就在\n二楼的直连角。\p你知道吗？\p能用那些机器\n帮我做树果粉末吗？\p只要你带来很多树果粉末，\n我就能给你做出各种药。$
+
+[SlateportCity_Text_BroughtMeSomeBerryPowder] 32900150d2
+你带来树果粉末了吗？$
+
+[SlateportCity_Text_ExchangeWhatWithIt] fabc095a78
+你想用它换什么？$
+
+[SlateportCity_Text_ExchangeBerryPowderForItem] 24c1be6dd8
+好，你想用树果粉末\n换一个{STR_VAR_1}吗？$
+
+[SlateportCity_Text_DontHaveEnoughBerryPowder] 2486a1b40c
+哎呀，你的树果粉末\n不够。$
+
+[SlateportCity_Text_FineBerryPowderTradeSomethingElse] 2b1f2d3c45
+这是很好的树果粉末。\n能做出极好的药。\p还想再用树果粉末\n换点别的吗？$
+
+[SlateportCity_Text_WhenYouGetMoreBringItToMe] 5b061bb82a
+好！等你再有树果粉末，\n请拿来给我！$
+
+[SlateportCity_Text_ComeBackToTradeBerryPowder] a362c2a404
+想用树果粉末换药的话，\n就再来吧。\p我在这里常年摆摊。\p你知道吗？$
+
+[SlateportCity_Text_YouDroveTeamAquaAway] 8bfe61f6d0
+斯科特：嗯？\n我好像在哪儿见过你。\p我自我介绍过了吗？\n没有的话，我叫斯科特。\p我刚才看到水舰队\n像被蜇了一样从这里逃走。\p让我猜猜——是你赶走他们的？$
+
+[SlateportCity_Text_MaybeThisTrainer] 1d9f0850ff
+斯科特：嗯……\n说不定，这个训练家……$
+
+[SlateportCity_Text_LetsRegisterEachOther] 3e9c86ca3c
+斯科特：好吧！我觉得\n我们会成为好朋友。\p那我们互相登录\n到领航员里吧。\p………………$
+
+[SlateportCity_Text_RegisteredScott] 1ff4c07ff8
+把这位斯科特\n登录到了领航员里。$
+
+[SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou] a7b7765afb
+斯科特：我真想\n跟着你一起走，\l不过我也想看看\l其他人的才能。\p所以我要再去别的城镇\n转一转。\p再见了，{PLAYER}{KUN}！$
+
+[SlateportCity_Text_TakingBattleTentChallenge] f6fab2d20d
+斯科特：哦，嘿！\n这不是{PLAYER}{KUN}吗！\p{PLAYER}{KUN}，让我猜猜——\n你是来挑战对战帐篷的吧？\p对！好主意！\n真是个好主意！\p毕竟强悍的训练家\n最适合对战帐篷！\p全力以赴吧！$

@@ -1,0 +1,80 @@
+[gContestHallPaintingCaption] b9eda9c3a9
+{STR_VAR_1}\n{STR_VAR_2}的{STR_VAR_3}$
+
+[gContestPaintingContest] b387108e7a
+华丽大赛$
+
+[gContestRankNormal] f6b9857fe1
+普通级别$
+
+[gContestRankSuper] 7c75dd68cb
+超级级别$
+
+[gContestRankHyper] 2895371d31
+高级级别$
+
+[gContestRankMaster] 983d0e6f29
+大师级别$
+
+[gContestLink] 624c5cbc02
+联机$
+
+[gContestCoolness] ec615db473
+帅气$
+
+[gContestBeauty] 0113cb0592
+美丽$
+
+[gContestCuteness] 935f6980e0
+可爱$
+
+[gContestSmartness] b2f1e9344c
+聪明$
+
+[gContestToughness] 5ccacc3e9a
+强壮$
+
+[gContestPaintingCool1] c803652775
+永不停歇的超酷——\n无价的{STR_VAR_1}$
+
+[gContestPaintingCool2] 1837aa069f
+嘿，你好！\n俊俏的宝可梦{STR_VAR_1}$
+
+[gContestPaintingCool3] 2e52dc44d9
+奇妙、精彩，\n而且非常伟大的{STR_VAR_1}$
+
+[gContestPaintingBeauty1] 658321df25
+本世纪最后的维纳斯——\n美丽的{STR_VAR_1}$
+
+[gContestPaintingBeauty2] 668b5ef6b5
+{STR_VAR_1}耀眼而\n闪烁的笑容$
+
+[gContestPaintingBeauty3] 514ac4a5da
+宝可梦中心的超级偶像——\n无可比拟的{STR_VAR_1}$
+
+[gContestPaintingCute1] 52a41085c4
+可爱又甜美的{STR_VAR_1}$
+
+[gContestPaintingCute2] 568d879705
+漂亮的{STR_VAR_1}的\n胜利画像$
+
+[gContestPaintingCute3] c9e21ff9fd
+给我们眨个眼！\n可爱的宝可梦{STR_VAR_1}$
+
+[gContestPaintingSmart1] 8d5872d373
+聪明的大师——\n睿智的宝可梦{STR_VAR_1}$
+
+[gContestPaintingSmart2] a9c5888c0d
+{STR_VAR_1}——在所有宝可梦\n中被选中者$
+
+[gContestPaintingSmart3] 7e0a3527c3
+出色的{STR_VAR_1}的\n优雅时刻$
+
+[gContestPaintingTough1] e8bdc5551f
+力量强健的\n速度型选手{STR_VAR_1}$
+
+[gContestPaintingTough2] 15f249b6f6
+强壮、更强、\n最强壮的{STR_VAR_1}$
+
+[gContestPaintingTough3] 057019b8da
+强大的强韧\n超级宝可梦{STR_VAR_1}$

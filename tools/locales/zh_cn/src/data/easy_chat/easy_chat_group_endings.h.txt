@@ -1,0 +1,206 @@
+[gEasyChatWord_Will] 7389d63e2f width=72
+会
+
+[gEasyChatWord_WillBeHere] 8dbe7d0ac2 width=72
+会在这里
+
+[gEasyChatWord_Or] f579c52396 width=72
+或者
+
+[gEasyChatWord_Times] 098fa67dec width=72
+倍
+
+[gEasyChatWord_Wonder] 336a115f4d width=72
+想知道
+
+[gEasyChatWord_IsItQues] ce824fed0f width=72
+是吗？
+
+[gEasyChatWord_Be] 3472ff5765 width=72
+是
+
+[gEasyChatWord_Gimme] d11f4a1809 width=72
+给我
+
+[gEasyChatWord_Could] 7c8bc842f5 width=72
+能够
+
+[gEasyChatWord_LikelyTo] 9f8ff14a76 width=72
+可能会
+
+[gEasyChatWord_Would] a6c8aa671e width=72
+会
+
+[gEasyChatWord_Is] ec4a2a5056 width=72
+是
+
+[gEasyChatWord_IsntItQues] 8231b99b19 width=72
+不是吗？
+
+[gEasyChatWord_Lets] d3a071cb2e width=72
+来吧
+
+[gEasyChatWord_Other] 957c024b38 width=72
+其他
+
+[gEasyChatWord_Are] c75343feaa width=72
+是
+
+[gEasyChatWord_Was] fca8e05c6f width=72
+曾是
+
+[gEasyChatWord_Were] 2a5a5bd58d width=72
+曾是
+
+[gEasyChatWord_Those] 7b280dd23f width=72
+那些
+
+[gEasyChatWord_Isnt] 42f4299ad4 width=72
+不是
+
+[gEasyChatWord_Wont] db75d1b430 width=72
+不会
+
+[gEasyChatWord_Cant] 0a426506fe width=72
+不能
+
+[gEasyChatWord_Can] aa884ac537 width=72
+能
+
+[gEasyChatWord_Dont] fc92a7267e width=72
+不要
+
+[gEasyChatWord_Do] 8feb29077a width=72
+做
+
+[gEasyChatWord_Does] 02f41a4450 width=72
+做
+
+[gEasyChatWord_Whom] b3e329f0b9 width=72
+谁
+
+[gEasyChatWord_Which] ab31531272 width=72
+哪个
+
+[gEasyChatWord_Wasnt] 54b14d221e width=72
+不是
+
+[gEasyChatWord_Werent] a26e9fad8c width=72
+不是
+
+[gEasyChatWord_Have] 3eeb2596cd width=72
+拥有
+
+[gEasyChatWord_Havent] b9ca9edb72 width=72
+没有
+
+[gEasyChatWord_A] 6dcd4ce23d width=72
+一个
+
+[gEasyChatWord_An] bce92920ac width=72
+一个
+
+[gEasyChatWord_Not] 969e7d8dee width=72
+不
+
+[gEasyChatWord_There] 76a80340f8 width=72
+那里
+
+[gEasyChatWord_OkQues] 8fa4a19cbd width=72
+好吗？
+
+[gEasyChatWord_So] 2290cf6ba4 width=72
+所以
+
+[gEasyChatWord_Maybe] f6fdca81ca width=72
+也许
+
+[gEasyChatWord_About] 4012d26e8e width=72
+关于
+
+[gEasyChatWord_Over] cc11826689 width=72
+超过
+
+[gEasyChatWord_It] 5422031a52 width=72
+它
+
+[gEasyChatWord_All] 6b42874e3c width=72
+全部
+
+[gEasyChatWord_For] cffc20d5a5 width=72
+为了
+
+[gEasyChatWord_On] 387d7a59db width=72
+在
+
+[gEasyChatWord_Off] ad50489054 width=72
+关闭
+
+[gEasyChatWord_As] d00bb3f3b7 width=72
+作为
+
+[gEasyChatWord_To] 15f51444be width=72
+到
+
+[gEasyChatWord_With] 7913945997 width=72
+和
+
+[gEasyChatWord_Better] 3bb9cdac38 width=72
+更好
+
+[gEasyChatWord_Ever] f7561734ae width=72
+曾经
+
+[gEasyChatWord_Since] 61fbacff67 width=72
+自从
+
+[gEasyChatWord_Of] 0cf81c47ab width=72
+的
+
+[gEasyChatWord_BelongsTo] 0e2f69ba57 width=72
+属于
+
+[gEasyChatWord_At] 031fd11ba8 width=72
+在
+
+[gEasyChatWord_In] 6fca55ca3c width=72
+里
+
+[gEasyChatWord_Out] 5d84eb9e92 width=72
+外面
+
+[gEasyChatWord_Too] c05d52a37f width=72
+也
+
+[gEasyChatWord_Like] 5ddf6f0473 width=72
+喜欢
+
+[gEasyChatWord_Did] f182818856 width=72
+做了
+
+[gEasyChatWord_Didnt] eca4c44c96 width=72
+没做
+
+[gEasyChatWord_Doesnt] ed338753c0 width=72
+不做
+
+[gEasyChatWord_Without] 56fbadc8d9 width=72
+没有
+
+[gEasyChatWord_After] aedfd73052 width=72
+之后
+
+[gEasyChatWord_Before] 90a72ea1d2 width=72
+之前
+
+[gEasyChatWord_While] 9916238294 width=72
+当…时
+
+[gEasyChatWord_Than] a89df9b6ec width=72
+比
+
+[gEasyChatWord_Once] adef8c4522 width=72
+曾经
+
+[gEasyChatWord_Anywhere] e25b3b0064 width=72
+任何地方

@@ -1,5 +1,9 @@
 /* Part of 3ds_bottom_ui.c: the game's fonts, strings, and the smooth labels made a slice at a time. */
 
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#include "3ds_zh_text.h"
+#endif
+
 /* ------------------------------------------------------------------------ */
 /* Text                                                                     */
 /* ------------------------------------------------------------------------ */
@@ -26,6 +30,15 @@ static Font sSmall, sNormal, sSmallNarrow, sNarrow;
  * further on (text.c's DecompressGlyph_*). */
 static inline u16 GlyphBits(const Font *font, u16 glyph, int row, int half)
 {
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (glyph >= CTR_ZH_GLYPH_BASE)
+    {
+        const u16 *cg = (const u16 *)Port_ChineseGlyph(font == &sSmall || font == &sSmallNarrow,
+                                                        (u16)(glyph - CTR_ZH_GLYPH_BASE));
+
+        return cg ? cg[(row >= 8 ? 0x10 : 0) + half * 8 + (row & 7)] : 0;
+    }
+#endif
     if (glyph & GLYPH_JAPANESE)
     {
         glyph &= 0xFF;
@@ -39,6 +52,10 @@ static inline u16 GlyphBits(const Font *font, u16 glyph, int row, int half)
 /* Japanese glyphs are all 8 pixels wide, as the game draws them. */
 static inline int GlyphWidth(const Font *font, u16 glyph)
 {
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (glyph >= CTR_ZH_GLYPH_BASE)
+        return (font == &sSmall || font == &sSmallNarrow) ? CTR_ZH_SMALL_WIDTH : CTR_ZH_NORMAL_WIDTH;
+#endif
     return font->japanese || (glyph & GLYPH_JAPANESE) ? 8 : font->widths[glyph];
 }
 
@@ -140,6 +157,19 @@ static u16 NextGlyph(const u8 **str)
             g = 0x100 | *(*str)++;
             goto done;
         default:
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+            if (!japanese && CtrZh_IsLeadByte(c))
+            {
+                uint16_t zhIndex = 0;
+
+                if (CtrZh_DecodePair(c, **str, &zhIndex))
+                {
+                    ++*str;
+                    g = (u16)(CTR_ZH_GLYPH_BASE + zhIndex);
+                    goto done;
+                }
+            }
+#endif
             g = japanese ? GLYPH_JAPANESE | c : c;
             goto done;
         }
@@ -326,7 +356,7 @@ static void CapRows(const Font *font, int *top, int *bottom)
  * kana for the Japanese game (3ds_locale_text.h). */
 static const u8 *Ascii(const char *text)
 {
-    static u8 ring[8][40];
+    static u8 ring[8][80];
     static u8 next;
     u8 *out = ring[next++ & 7];
     CtrLocale_ToGame(out, sizeof(ring[0]), text);
@@ -357,7 +387,7 @@ static const u8 *Number(u32 value, int digits, enum StringConvertMode mode)
 typedef struct
 {
     u32 age;
-    u8 key[40], font, k;
+    u8 key[80], font, k;
     Rgb fg, outline, shadow;
     bool8 hasShadow;
     u16 w, h;

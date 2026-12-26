@@ -1,0 +1,47 @@
+[BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo] 5bd66c4a63
+很高兴在这里见到你！\n你已经登上了\l对战金字塔的顶峰！\p在这上面是金字塔的\n瞭望台。\p那是一处只向征服了\n金字塔的人开放的地方。\p那么，请吧！\n上去吧！$
+
+[BattleFrontier_BattlePyramidTop_Text_PlayerConqueredPyramid] 5abf464e9c
+金字塔的新征服者！\n让{PLAYER}这个名字被世人知晓！$
+
+[BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere] 13f38fe178
+很高兴在这里见到你！\p很遗憾，你只差了\n一瞬间！\p我们的首领已经先于你\n征服了金字塔。\p不过，年轻的探险家……\n你是训练家！\p展现你的力量，从我们首领\n手中夺走顶峰的荣耀吧！\p那么，请吧！准备好了，\n就再踏出勇敢的一步！$
+
+[BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure] 47904494ff
+年轻的冒险者……\p你不觉得探索\n是最壮丽的冒险吗？\p你自己的智慧！\p你自己的力量！\p你自己的宝可梦！\p而且最重要的是，只有你自己的\n勇气能带你穿过未知的世界……$
+
+[BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon] a48d0cf693
+啊，是的，这样的人生真壮丽！\n真壮丽！嗯？\p我是布兰登！\p我是金字塔之王，也就是说\n这里由我负责。\p大多数人都叫我首领！\p你会来到这里，说明你对自己\n有那么大的自信，\l我说得对吗？\p哈哈哈！\n这一定会很有趣！$
+
+[BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle] f1c40e60de
+那么，来吧！\n把你的勇气带进我们的对战！$
+
+[BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease] ae8a5625dc
+布兰登：哈哈哈！真壮丽！\n是的，真壮丽！\p干得好！你赢得了认可！\n请把你的开拓区通行证给我！$
+
+[BattleFrontier_BattlePyramidTop_Text_ReceivedBraveSymbol] 8c51159c6a
+勇气象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting] cacb3fe38f
+年轻的探险家！\n我期待我们的下次相见！$
+
+[BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned] 6bd3ca3ad9
+布兰登：……你终于回来了，\n年轻的探险家……\p你对冒险的热爱似乎\n深深发自你的内心……\p没错……你正像\n我年轻时的样子……\p……啊……\p那份热情！\p那份危险！\p那份绝境！\p那些挑战死亡、肯定生命的\n冒险时光又回来了……$
+
+[BattleFrontier_BattlePyramidTop_Text_MyCourageIsOffMeter] 3e2ee3cb4d
+那么，来吧！\p我感觉自己的勇气\n已经爆表了！$
+
+[BattleFrontier_BattlePyramidTop_Text_EverythingYouHave] 656be83246
+拿出你的全部！\n我都准备好了！$
+
+[BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis] 528f3ca81a
+布兰登：哈哈哈！\n了不起！\l是的，真壮丽！\p年轻的探险家！\p你彻底胜过了我！\n来！我希望你收下这个！$
+
+[BattleFrontier_BattlePyramidTop_Text_BraveSymbolTookGoldenShine] fda70bf9f3
+勇气象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattlePyramidTop_Text_FarewellForNow] 684ce97dee
+啊，是的！这只说明\n我还有太多要学！\p愿我们再次相遇！\n暂别了，年轻的探险家！$
+
+[BattleFrontier_BattlePyramidTop_Text_StepForwardWhenReady] 0e9c1b5ac4
+那么，当你准备好时，鼓起勇气\n向前迈步。$

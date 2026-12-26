@@ -1,0 +1,74 @@
+[Route110_TrickHouseEntrance_Text_YoureBeingWatched] d34b794c4a
+有人在看着你……$
+
+[Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk] 9a17c0178b
+哈？唔……\p你怎么知道我藏在这张桌子底下？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedBehindTree] 59dc57fc4c
+哈？唔……\p你怎么知道我藏在这棵树后面？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedInDresser] eac4b024c0
+哈？唔……\p你怎么知道我藏在这个柜子里？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConealedBeyondWindow] d66905a176
+哈？唔……\p你怎么知道我藏在这扇窗外？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedInPlanter] 89f21b2bec
+哈？唔……\p你怎么知道我藏在这个花盆里？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedInCupboard] 3ba2e1e582
+哈？唔……\p你怎么知道我藏在这个橱柜里？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedBehindWindow] c65f701e09
+哈？唔……\p你怎么知道我藏在这扇窗后面？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion] 43a0c06e31
+哈？唔……\p你怎么知道我藏在这个靠垫底下？\n你眼力真好！$
+
+[Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster] 3ae1743436
+看好了！\p我就是整个丰缘\n最伟大的活着的谜团！\l别人都叫我……\p魔术大师！\n哇哈哈哈！很高兴见到你！$
+
+[Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse] 80cada3053
+你，你是来挑战我的\n机关屋的，对吧？\p所以才来这里的吧？\n是的！\p你的挑战我接下了！\p从那儿那幅卷轴进去，\n开始你的挑战吧！\p我会在最里面等着你！$
+
+[Route110_TrickHouseEntrance_Text_ItsAScroll] e9e574f3e4
+是一幅卷轴。$
+
+[Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll] 54153f0ede
+卷轴后面有一个大洞！\p要进去吗？$
+
+[Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote] 1a822c87d4
+卷轴上贴着一张纸条……\p“我要出门旅行了。\n别来找我。魔术大师”$
+
+[Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick] 81e056720c
+下一次，我要用这个机关、那个\n诡计，还有那些圈套……\p嗯哼哼……说起来，连我自己\n都觉得难得出神入化！$
+
+[Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges] 34fa291146
+哈？什么？！\n哦，是你啊！\p我正在设计新的机关\n挑战！\p我多花点时间想一想，\n这个要求不算过分吧？\l你不会连这个都不肯吧？\l过一会儿再来！$
+
+[Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward] e980e47b20
+啊，是你！你是来领\n上次的奖励的，对吧？\l是的，没错！\p来！\n我现在就给你！$
+
+[Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward] cb43ebb54c
+哈？\n你不是来领奖励的吗？$
+
+[Route110_TrickHouseEntrance_Text_MechadollWhichTent] 465a952c3b
+我是机械人偶5号！\n如果你不来领取奖励，\l魔术大师就不能继续前进了。\p红色帐篷还是蓝色帐篷，\n你更喜欢哪个？$
+
+[Route110_TrickHouseEntrance_Text_ThenFarewell] c9273b16f9
+那么，再见了。$
+
+[Route110_TrickHouseEntrance_Text_PCFullAgain] 763d65b0ab
+你的电脑状态：又满了。\n你就是这么贪心。$
+
+[Route110_TrickHousePuzzle_Text_FoundAScroll] 7c91619329
+{PLAYER}发现了一幅卷轴。$
+
+[Route110_TrickHousePuzzle_Text_MemorizedSecretCode] 973c8f3e38
+{PLAYER}记住了写在卷轴上的\n密码。$
+
+[Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt] bb1d6e7935
+上面写着密码。$
+
+[Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere] 1487e6d28e
+门锁着。\p……仔细一看，上面写着：\n“在这里写下密码。”$

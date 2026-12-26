@@ -1,0 +1,11 @@
+[DewfordTown_House2_Text_WantYouToHaveSilkScarf] b48e127211
+睁大眼睛看好了！\p这是丝巾，可是最前沿的时尚哦！\p哦，我看到你眼睛发亮了！\n你懂我的华丽品味！\p哦，你真让人喜欢！\n来，这个给你！$
+
+[DewfordTown_House2_Text_NoRoom] e14b6e4f07
+哦，没地方放吗？\p听好了，这条丝巾可是\n必备单品！为了它，\l我什么都愿意卖掉！$
+
+[DewfordTown_House2_Text_ExplainSilkScarf] 76e779f017
+丝绸围巾能提升\n一般属性招式的威力。\p这是一条几乎和所有宝可梦\n都相衬的绝妙围巾！$
+
+[DewfordTown_House2_Text_BrawlySoCool] ff876f6a29
+哇，你特意渡海来\n武斗镇？\p你该不会是因为听说了藤树\n才来的吧？\p他真是太酷了……\n大家都崇拜他。$

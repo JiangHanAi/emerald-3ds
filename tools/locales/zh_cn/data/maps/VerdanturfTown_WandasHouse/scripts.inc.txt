@@ -1,0 +1,35 @@
+[VerdanturfTown_WandasHouse_Text_StrongerSpeech] 43f180580c
+小胜：{PLAYER}，我输给了你，\n但我已经不再沮丧了。\p因为我有了新的人生目标。\n我要和我的拉鲁拉丝一起\l挑战宝可梦道馆，\l成为了不起的训练家。\p{PLAYER}，请看着我。\n我会变得比你更强。\p等我变强了，\n我要再向你挑战一次。$
+
+[VerdanturfTown_WandasHouse_Text_StrongerSpeechShort] 6cb83246ac
+小胜：{PLAYER}，请看着我。\n我会变得比你更强。\p等我变强了，\n我要再向你挑战一次。$
+
+[VerdanturfTown_WandasHouse_Text_WallysNextDoor] 3abe20c629
+叔叔：哦！{PLAYER}{KUN}！\n小胜在隔壁。\p不过，我有件事\n一定要告诉你。\p这里的自然环境对小胜的\n身体大有好处。\p也许不只是环境。\n给这孩子带来希望的，\l可能是宝可梦。$
+
+[VerdanturfTown_WandasHouse_Text_WallySlippedOff] 023553f4ce
+小胜已经走了……\n他自己一个人溜出去了……$
+
+[VerdanturfTown_WandasHouse_Text_WallyGoneThatFar] a02a15ca62
+叔叔：是这样吗？\n小胜一个人跑到那么远的地方去了……\p不过，我得夸夸他——\n他可是我弟弟的儿子。$
+
+[VerdanturfTown_WandasHouse_Text_MeetWanda] c4b92f3fc0
+旺达：你是？\n哦，对了，我明白了！\p你就是小胜跟我提起的\n那位{PLAYER}。\p我是小胜的表姐。\n很高兴认识你！\p我觉得小胜来这里之后\n变得活泼健康多了。$
+
+[VerdanturfTown_WandasHouse_Text_DontWorryAboutWally] aaad203565
+旺达：别担心小胜。\n他会没事的。\p我了解我这个小表弟，\n而且他身边还有宝可梦。$
+
+[VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay] 30da99be77
+多亏了你，我现在每天都能\n见到女朋友。\l开心？当然开心！$
+
+[VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven] d6e7a5d052
+我女儿的男朋友是个\n非常执着又热情的人。\p他为了见我女儿，\n一直在不停地挖隧道。\p我女儿有点担心，\n所以经常去隧道那边。$
+
+[VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging] 9a7a30091b
+真了不起。我女儿的男朋友\n是徒手挖的隧道！\p太不可思议了！$
+
+[VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally] 4dec5be398
+要是小胜出了什么事，\n我就再也无法面对\l他在橙华市的父母了……$
+
+[VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande] 9e2b1faa67
+小胜去了彩幽市？\p他在橙华市的父母\n听到一定会大吃一惊！$

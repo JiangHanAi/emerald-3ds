@@ -51,6 +51,7 @@ const void *Port_ResolveFontPointer(const void *ptr);
 void Port_TransformAsset(const char *path, unsigned char *data, unsigned size);
 void Port_TransformDecompressed(const void *source, void *data, unsigned size);
 const unsigned char *Port_LatinGlyph(unsigned font, unsigned char code, int *width);
+const unsigned char *Port_ChineseGlyph(bool small, u16 index);
 void Port_PreloadLatinFonts(void);
 u32 Port_GetDecompressedAssetSize(const void *ptr);
 const void *Port_ResolveEventPointer(const void *ptr);
@@ -130,6 +131,11 @@ static inline void Port_SetGfxMetatileDebug(u16 id, u8 resolved, u16 first, u16 
 {
     (void)id; (void)resolved; (void)first; (void)second;
 }
+
+#if CTR_LANG_ZH_CN
+const unsigned short *Port_ZhTitleBgPal(void);
+const unsigned short *Port_ZhTitleVersionPal(void);
+#endif
 
 /* The soft reset: L+R+START+SELECT, as in the 3DS games, in place of the
  * GBA's A+B+START+SELECT (src/main.c, patch 0080; 3ds_game_full.c). */

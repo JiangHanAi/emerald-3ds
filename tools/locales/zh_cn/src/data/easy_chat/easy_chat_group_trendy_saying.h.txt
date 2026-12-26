@@ -1,0 +1,98 @@
+[gEasyChatWord_KthxBye] 3b0cca9f36 width=72
+谢啦，拜。
+
+[gEasyChatWord_YesSirExcl] 22f6a2cbed width=72
+是的，先生！
+
+[gEasyChatWord_AvantGarde] 8942918b70 width=72
+前卫
+
+[gEasyChatWord_Couple] 2fe454c602 width=72
+情侣
+
+[gEasyChatWord_MuchObliged] edf7ed80c8 width=72
+非常感谢
+
+[gEasyChatWord_YeehawExcl] 504c0d52a4 width=72
+耶哈！
+
+[gEasyChatWord_Mega] bb17fdb81a width=72
+超
+
+[gEasyChatWord_1HitKOExcl] 63d27c3661 width=72
+一击必杀！
+
+[gEasyChatWord_Destiny] 4160c3ce1f width=72
+命运
+
+[gEasyChatWord_Cancel] 1507c40f04 width=72
+取消
+
+[gEasyChatWord_New] 66aabd91fc width=72
+新
+
+[gEasyChatWord_Flatten] 010ccc372f width=72
+压平
+
+[gEasyChatWord_Kidding] a6d1569418 width=72
+开玩笑
+
+[gEasyChatWord_Loser] 7f133b2b30 width=72
+输家
+
+[gEasyChatWord_Losing] f710add0b0 width=72
+输了
+
+[gEasyChatWord_Happening] 7bb3467e2f width=72
+流行中
+
+[gEasyChatWord_HipAnd] e2c57aece5 width=72
+时髦又
+
+[gEasyChatWord_Shake] 86ade94243 width=72
+摇摆
+
+[gEasyChatWord_Shady] 1b2231bdce width=72
+可疑
+
+[gEasyChatWord_Upbeat] d70b85b9fa width=72
+欢快
+
+[gEasyChatWord_Modern] 0fcf4bf29f width=72
+现代
+
+[gEasyChatWord_SmellYa] b1066a0d26 width=72
+闻到你
+
+[gEasyChatWord_Bang] 0a210d7056 width=72
+砰
+
+[gEasyChatWord_Knockout] c9a7b65527 width=72
+击倒
+
+[gEasyChatWord_Hassle] 960e48c1bf width=72
+麻烦
+
+[gEasyChatWord_Winner] ad6c671488 width=72
+赢家
+
+[gEasyChatWord_Fever] 55c5d7774e width=72
+热潮
+
+[gEasyChatWord_Wannabe] e456b27cfb width=72
+想红
+
+[gEasyChatWord_Baby] 76e7400910 width=72
+宝贝
+
+[gEasyChatWord_Heart] 454854292b width=72
+心
+
+[gEasyChatWord_Old] 5f06208efc width=72
+老
+
+[gEasyChatWord_Young] 05300c0f04 width=72
+年轻
+
+[gEasyChatWord_Ugly] 982b0f7f45 width=72
+丑

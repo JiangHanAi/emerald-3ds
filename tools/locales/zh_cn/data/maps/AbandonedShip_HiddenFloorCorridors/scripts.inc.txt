@@ -1,0 +1,14 @@
+[AbandonedShip_HiddenFloorCorridors_Text_Rm1DoorIsLocked] a3ae6fdc87
+门锁着。\p门上写着“1号房”。$
+
+[AbandonedShip_HiddenFloorCorridors_Text_Rm2DoorIsLocked] 1a5857d8d1
+门锁着。\p门上写着“2号房”。$
+
+[AbandonedShip_HiddenFloorCorridors_Text_Rm4DoorIsLocked] 99b6d36baf
+门锁着。\p门上写着“4号房”。$
+
+[AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked] 43cf5eefdb
+门锁着。\p门上写着“6号房”。$
+
+[AbandonedShip_HiddenFloorCorridors_Text_InsertedKey] e96238a8be
+{PLAYER}插入并转动了\n钥匙。\p插进去的钥匙卡住了，\n但门开了。$

@@ -1,0 +1,11 @@
+[SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn] 43a17e7e7e
+据说米可利是整个丰缘地区\n最强硬的训练家。\p这座城镇的道馆由教导\n米可利的那位训练家掌管。\p不过四天王……据说他们比\n米可利的老师还要强。\p他们到底有多强？$
+
+[SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge] 36666b74ca
+镇上的所有人都躲了起来，\n不肯出家门。\p连我也不想到\n外面去。$
+
+[SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon] 641fd1e855
+无论何时、何地、发生什么，\n我都会永远和宝可梦\l做朋友。\p因为和宝可梦在一起\n很开心！$
+
+[SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends] 4b846d178b
+宝可梦不是我们的朋友吗？\n它们为什么会这样暴动？$

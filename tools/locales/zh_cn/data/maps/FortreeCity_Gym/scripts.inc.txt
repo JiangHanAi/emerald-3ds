@@ -1,0 +1,98 @@
+[FortreeCity_Gym_Text_GymGuideAdvice] 8b57a91c7b
+哟，未来的冠军{PLAYER}，\n过得怎么样？\p茵郁道馆的馆主娜琪\n是飞行属性宝可梦的高手。\p她就在道馆最里面，\n旋转门的后面等着你。\p她在等着想要振翅高飞的\n新挑战者！\p好，加油！$
+
+[FortreeCity_Gym_Text_GymGuidePostVictory] dfb0ffee53
+你成功了！\n你顺利起飞了！$
+
+[FortreeCity_Gym_Text_JaredIntro] 66d53e7b2b
+见识一下鸟宝可梦\n优雅的战斗风格吧！$
+
+[FortreeCity_Gym_Text_JaredDefeat] d924a7e29f
+你……\n你很强……$
+
+[FortreeCity_Gym_Text_JaredPostBattle] e534b96877
+训练家要够聪明，\n才能应对突发状况。\p你有那个本事\n走到馆主面前吗？$
+
+[FortreeCity_Gym_Text_EdwardoIntro] cd735426b3
+热爱鸟宝可梦的人都\n向往加入这个道馆。\p作为茵郁道馆的一员，\n我可不能输！$
+
+[FortreeCity_Gym_Text_EdwardoDefeat] 6edec4ff77
+这个负担对我来说\n太重了……$
+
+[FortreeCity_Gym_Text_EdwardoPostBattle] 3dcc0984e0
+世界很大，\n强大的训练家数不胜数。\p我要继续训练，\n让自己变得更强。$
+
+[FortreeCity_Gym_Text_FlintIntro] 6962c7cb1a
+不用我们的馆主娜琪出手，\n我来对付你就够了！\p我足够强了！$
+
+[FortreeCity_Gym_Text_FlintDefeat] 79b012ba1f
+娜琪，我……\n我输了！$
+
+[FortreeCity_Gym_Text_FlintPostBattle] 65e728ee86
+娜琪又可爱又强。\n她是最棒的馆主！\p脸红……$
+
+[FortreeCity_Gym_Text_AshleyIntro] 244c913296
+是娜琪亲自教我的！\n你不会轻易赢我！$
+
+[FortreeCity_Gym_Text_AshleyDefeat] fc28388728
+我被打败了……$
+
+[FortreeCity_Gym_Text_AshleyPostBattle] 695cf0e017
+多亏了娜琪，\n茵郁市的居民才能安心生活。$
+
+[FortreeCity_Gym_Text_HumbertoIntro] 47480dd99a
+娜琪一投入对战，脸上就会\n闪耀着美丽的坚决神情……\p我可不会让你看到\n那美丽的一幕！$
+
+[FortreeCity_Gym_Text_HumbertoDefeat] 74650fdd23
+呜！\n我拦不住你。$
+
+[FortreeCity_Gym_Text_HumbertoPostBattle] a8aba3420e
+小心点！\n盯着娜琪看走神的话，\l会摔个稀巴烂的！$
+
+[FortreeCity_Gym_Text_DariusIntro] 6982ab315e
+你要知道，飞行属性的宝可梦\n有各种各样的。\p这你应该知道吧？$
+
+[FortreeCity_Gym_Text_DariusDefeat] 2a814252ff
+看来你挺内行的！$
+
+[FortreeCity_Gym_Text_DariusPostBattle] 5657ffd9a1
+你确实赢了我。\n不过小心点！我们馆主\l娜琪的宝可梦可不是好惹的。$
+
+[FortreeCity_Gym_Text_WinonaIntro] dc7e750279
+我是娜琪，茵郁市\n宝可梦道馆的馆主。\p我与鸟宝可梦融为一体，\n翱翔于天空……\p无论战斗多么艰苦，\n我们都优雅地取胜……\p来见识一下我和鸟宝可梦\n优雅的配合吧！$
+
+[FortreeCity_Gym_Text_WinonaDefeat] 6baeeb3935
+我还从未见过比你更优雅地\n指挥宝可梦的训练家……\p为了表彰你的实力，\n我把这枚道馆徽章送给你。$
+
+[FortreeCity_Gym_Text_ReceivedFeatherBadge] 94048dba86
+{PLAYER}从娜琪那里\n得到了羽翼徽章。$
+
+[FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis] 74f051a03d
+有了羽翼徽章，70级以下的宝可梦，\n包括交换来的，\l都会听从你的命令。\p还能在对战之外\n使用秘传招式飞翔。\p还有这个……\n这是我送你的礼物。$
+
+[FortreeCity_Gym_Text_ExplainAerialAce] 911c7f0292
+TM40里装着燕返。\p它的速度……\n没有宝可梦能躲开。\p………………$
+
+[FortreeCity_Gym_Text_RegisteredWinona] 8224456ec4
+把道馆馆主娜琪\n登录到了领航员里。$
+
+[FortreeCity_Gym_Text_WinonaPostBattle] 2912ad6d6c
+虽然输给了你，\n我依然会一心一意爱着鸟宝可梦。$
+
+[FortreeCity_Gym_Text_GymStatue] 04acc43305
+茵郁市宝可梦道馆$
+
+[FortreeCity_Gym_Text_GymStatueCertified] 33862b06f0
+茵郁市宝可梦道馆\p娜琪认可的挑战者：\n{PLAYER}$
+
+[FortreeCity_Gym_Text_WinonaPreRematch] 5be8e5d801
+娜琪：我们人类无法摆脱\n大地引力的束缚。\p但只要追求卓越，\n我们就有力量翱翔！\p你已经登上了冠军的\n顶峰。\p请让我见识你\n全速飞翔的力量！$
+
+[FortreeCity_Gym_Text_WinonaRematchDefeat] 17a00b36ce
+我又没能达到你的高度……$
+
+[FortreeCity_Gym_Text_WinonaPostRematch] 0c106132ce
+娜琪：虽然我输了，\n心中的翅膀依然没有折断。\p我可以一次又一次地\n重新飞起来。\p我坚信如此！$
+
+[FortreeCity_Gym_Text_WinonaRematchNeedTwoMons] 967014d806
+娜琪：我们人类无法摆脱\n大地引力的束缚。\p但只要追求卓越，\n我们就有力量翱翔！\p你已经登上了冠军的\n顶峰。\p请让我见识你\n全速飞翔的力量！\p哦，不行……你只带了\n一只宝可梦？\p请至少带两只宝可梦\n再来吧。$

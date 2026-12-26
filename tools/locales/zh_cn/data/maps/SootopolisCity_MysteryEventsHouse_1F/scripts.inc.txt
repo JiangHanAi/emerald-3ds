@@ -1,0 +1,41 @@
+[SootopolisCity_MysteryEventsHouse_1F_Text_OnlyAmusementWatchingBattles] d7b7c21f2e
+我年轻时以宝可梦训练家的身份\n周游世界。\p如今我这个老东西唯一的乐趣，\n就是看年轻训练家对战。$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_DoorAppearsToBeLocked] bbdfbcb3fb
+门好像锁着。$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_ChallengeVisitingTrainer] 8c2656916a
+一位名叫{STR_VAR_1}的训练家\n正来我家做客。\p你想挑战{STR_VAR_1}吗？$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_YouWontBattle] 53519fd794
+不打了？看不到你对战，\n真让我失望……$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_KeepItTo3On3] 31dfcab749
+哦，好好！\p不过我家房子不太结实。\p能请你只打三对三吗？$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_SaveProgressBeforeBattle] 6fba1ce09a
+你们俩对战之前，\n最好先保存进度。$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_HopeToSeeGoodMatch] 36c11f2106
+我希望能看到一场好比赛！$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Tie] ed70c47616
+{STR_VAR_1}$
+
+[SootopolisCity_MysteryEventsHouse_B1F_Text_MatchEndedUpDraw] 01310dac92
+比赛以平局告终。$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_BrilliantStandoff] 33c8bcde7e
+结果成了僵局。\p这是一场双方都不肯退让\n半步的精彩比赛！$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Won] ed70c47616
+{STR_VAR_1}$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_ThatWasSuperlative] 8bfc117f3d
+那真是太好了！\p哎呀，就像看到了\n年轻时的自己！$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Lost] ed70c47616
+{STR_VAR_1}$
+
+[SootopolisCity_MysteryEventsHouse_1F_Text_TooBadForYou] 8e29057573
+啊，你运气不好！\p不过这是场好比赛。\n希望下次你能赢。$

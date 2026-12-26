@@ -1,0 +1,8 @@
+[MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree] 2dac10d9fc
+我妹妹和她在茵郁市的男友\n互寄邮件。\p我一点都不羡慕她。$
+
+[MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth] 8b3ffcc683
+虽然我看不到我在茵郁市的朋友，\n但我的宝可梦替我们\l来回送邮件。\p虽然我们分隔两地，\n我并不孤单。$
+
+[MossdeepCity_House2_Text_Wingull] d6ce32141e
+长翅鸥：皮哟！$

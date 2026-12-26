@@ -1,0 +1,20 @@
+[LilycoveCity_CoveLilyMotel_1F_Text_GuestsDoubledByMascot] 3b72b49f3c
+嗯，所以他们用宝可梦当\n招揽客人，把客人数量翻倍了？\p嗯，也许我该让可爱的宝可梦\n当我们旅馆的吉祥物。\p不知道那样能不能吸引更多\n客人来住？$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua] 6cf78e7cde
+哦，抱歉，抱歉！\n我看电视太入迷了！\p自从水舰队来到镇上，\n游客就一直不肯来。$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV] c994780dcf
+嘿，前面那位让开！\n我看不到电视了！$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem] fc150aaf36
+真厉害！你是说宝可梦\n找到了别人丢失的东西？\p真了不得。如果我们也有\n那样聪明的宝可梦……\p客人弄丢的东西\n我们都能找回来……$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted] fafb717f3d
+哦，抱歉，抱歉！\n我看电视太入迷了！\p我听说有人捣毁了\n水舰队的藏身处。\p多亏如此，我们刚接到\n一个大团的预订。\p那家公司叫……呃……\n游戏什么来着……$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_HouseSittingMonCaughtBurglar] 0ff2094c85
+真厉害！一只看家的宝可梦\n抓住了小偷？\p真了不得。如果我们有一只\n强硬的宝可梦当保安……\p我们就能为客人提供\n更高的安全保障。$
+
+[LilycoveCity_CoveLilyMotel_1F_Text_BetterGetWorkingOnGuestsDinner] 58237a4304
+哦，抱歉，抱歉！\n我看电视太入迷了。\p哦，对。刚才有一大群\n客人到了。\p他们登记的是游戏狂公司，\n所以我想他们一定是做游戏的。\p哎呀，我得赶紧去\n准备他们的晚饭了！$

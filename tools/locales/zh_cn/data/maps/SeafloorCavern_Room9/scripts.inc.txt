@@ -1,0 +1,44 @@
+[SeafloorCavern_Room9_Text_ArchieHoldItRightThere] 0c4d3278dc
+水梧桐：站住。$
+
+[SeafloorCavern_Room9_Text_ArchieSoItWasYou] 130f5c4eb6
+水梧桐：呵呵呵……\n果然是你。$
+
+[SeafloorCavern_Room9_Text_ArchieBeholdKyogre] c58a5aad77
+水梧桐：看啊！\p看看远古宝可梦盖欧卡\n沉睡的样子，\l多么美丽！\p我为这一天等了太久……$
+
+[SeafloorCavern_Room9_Text_ArchieYouMustDisappear] 69fb50ac73
+水梧桐：你居然能追到这里来，\n真让我吃惊。\p不过，一切都结束了。\p为了实现我的梦想，\n你现在必须消失！$
+
+[SeafloorCavern_Room9_Text_ArchieDefeat] 5b020ee5ba
+什么？！\n我居然输给你这样的小孩？！$
+
+[SeafloorCavern_Room9_Text_ArchieWithThisRedOrb] 758e494568
+水梧桐：呵呵呵……\p我佩服你。我必须承认\n你确实很有天赋。\p但是！\n我还有这个！\p有了这颗朱红宝珠，\n我就能让盖欧卡……$
+
+[SeafloorCavern_Room9_Text_RedOrbShinesByItself] 41ee47429a
+朱红宝珠突然\n自己发出了光芒！$
+
+[SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo] d3135b4c6b
+水梧桐：什么？！\p我什么都没做。\n朱红宝珠为什么会……\p盖欧卡去哪里了？$
+
+[SeafloorCavern_Room9_Text_ArchieAMessageFromOutside] ecb5a7204a
+水梧桐：嗯？是外面的\n成员发来的消息……$
+
+[SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard] 3ae223c874
+水梧桐：好，什么事？\p嗯……\n正在下暴雨？\p很好……本该如此。\n我们唤醒盖欧卡，就是为了\l实现水舰队扩大海洋的构想。\p什么？！\p雨比我们预想的\n大得多？你们有危险？\p不可能……\n这根本不可能……\p守住位置，\n继续监视情况！$
+
+[SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear] 5cd20ea55e
+水梧桐：有点不对劲……\p朱红宝珠本该唤醒\n并控制盖欧卡……\p可是……为什么？\n盖欧卡为什么会消失？\p为什么？！$
+
+[SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought] a9a264b7aa
+赤焰松：你都干了些什么？\p水梧桐……你终于还是\n把盖欧卡唤醒了，对吧？\p如果这场暴雨永远不停，\n世界会变成什么样？\p世界的陆地会淹没在\n不断加深的海洋里……$
+
+[SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty] a60357221b
+水梧桐：什、什么？！\n你别来对我指手画脚！\p把固拉多激怒的，\n不就是你们熔岩队吗？\p只要有这颗朱红宝珠，\n我就应该能控制盖欧卡……\p我应该能控制它……$
+
+[SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue] 016914b403
+赤焰松：我们没时间\n在这里争吵！\p出去自己看看！\p看看你干出的事，\n是不是我们想要的世界！$
+
+[SeafloorCavern_Room9_Text_MaxieComeOnPlayer] eaa3501243
+赤焰松：{PLAYER}，来吧，\n你也得离开这里！$

@@ -1,0 +1,71 @@
+[Route119_WeatherInstitute_2F_Text_Grunt2Intro] 8b7c44a06b
+研究所造出了一种和天气\n有关的宝可梦。\l我们是来抢它的！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt2Defeat] 7769f58121
+我们的计划被一个小孩\n搅了？$
+
+[Route119_WeatherInstitute_2F_Text_Grunt2PostBattle] 2456e04d31
+要是这里造出的宝可梦\n能自由控制天气，\l那我们水舰队就非得拿到不可！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt3Intro] e25bec02e8
+我们是水舰队！\n哪里出现稀有的东西，\l我们就出现在哪里！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt3Defeat] 116fba1ca0
+你厉害！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt3PostBattle] 398349e4e8
+你根本不知道我们水舰队\n在做什么！\l别来碍事！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt5Intro] d67afe5b2a
+你不会也是在找那只\n天气宝可梦吧？\p那可不行！\n我们是先来拿的！$
+
+[Route119_WeatherInstitute_2F_Text_Grunt5Defeat] c0b9c8750d
+哦，你来看看我的宝可梦嘛？$
+
+[Route119_WeatherInstitute_2F_Text_Grunt5PostBattle] 88075ab5eb
+哼，那又怎么样？\n我们想要的……\p我们真正想要的\n不在这里……\l嘻嘻嘻嘻……$
+
+[Route119_WeatherInstitute_2F_Text_ShellyIntro] 98b0c53255
+啊哈哈哈！\p你要插手水舰队的事？\p你要么是天不怕地不怕，\n要么就是无知，或者两者都有！\p你可爱得让人恶心！\n我就来收拾你，小鬼！$
+
+[Route119_WeatherInstitute_2F_Text_ShellyDefeat] 4c8b1a961b
+啊哈哈哈！\n你强得让人恶心！$
+
+[Route119_WeatherInstitute_2F_Text_ShellyPostBattle] 505517d0c9
+熔岩队到处瞎折腾已经够糟了，\n现在还来一个你！\p你到底为什么\n要来打听我们的事？$
+
+[Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy] a99a086402
+有情况！\p一伙熔岩队刚刚经过了\n天气研究所。\p他们似乎正朝送火山\n去！$
+
+[Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre] 11ad790b77
+什么？！\p我们不能再浪费时间了！\n我们也得赶紧去送火山！\p啊哈哈哈！\n熔岩队，你们等着！$
+
+[Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon] 158a53502e
+谢谢！\n多亏了你，我们安全了！\p这样谢你也许有点奇怪，\n不过这只宝可梦送给你。$
+
+[Route119_WeatherInstitute_2F_Text_NoRoomForPokemon] 1dd09fd85a
+嗯？你好像没有位置\n放这只宝可梦。$
+
+[Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform] 51d7c82551
+{PLAYER}得到了漂浮泡泡！$
+
+[Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather] 7fbfe34e55
+那只宝可梦会根据天气\n改变外形。\p研究所里还有很多——\n你就带走吧。$
+
+[Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous] 63062e765d
+我研究雨很多年了，\n但要说人类能随意改变天气，\l那真是太荒唐了。$
+
+[Route119_WeatherInstitute_2F_Text_GroudonWeather] 462ee7c0f8
+我追踪丰缘地区的\n天气变化。\p目前，{STR_VAR_1}\n记录到了干旱。\p难道说，在{STR_VAR_1}\n附近的某处……$
+
+[Route119_WeatherInstitute_2F_Text_KyogreWeather] 2e5b2272a4
+我追踪丰缘地区的\n天气变化。\p目前，{STR_VAR_1}\n记录到了暴雨。\p难道说，在{STR_VAR_1}\n附近的某处……$
+
+[Route119_WeatherInstitute_2F_Text_NoAbnormalWeather] 9ed04eabc2
+现在不再有异常天气\n的报告了。\p偶尔下点雨，\n其实算是好事。$
+
+[Route119_WeatherInstitute_2F_Text_StrangeReading] 936b046c28
+各地的异常气象观测\n总算已经平息下来了。\p唯独有一组观测数据\n我怎么也解释不了……\p在遥远的外海，时而出现\n起伏的银色风暴，还有一道\l永不消散的彩虹。\p传说固拉多、盖欧卡与烈空坐\n塑成了丰缘的大地、海洋与天空。\p若是它们三只一起\n被带来这里……\p那组观测数据会有反应吗？$
+
+[Route119_WeatherInstitute_2F_Text_ReadingsAnswer] 9e40c2faea
+什、什么？！观测数据……\n正在对你的宝可梦产生共鸣！\p银色风暴与那道彩虹……\n都聚集在外海的同一座岩礁：\l肚脐岩之上。\p也许这个道具能帮你\n前往那里。$

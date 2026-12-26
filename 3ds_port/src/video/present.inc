@@ -633,11 +633,20 @@ VIDEO_PIECE void FrameStereo(PresentFrame *f)
     f->dexTop = f->down && CtrDexTop_Active();
     if (f->dexTop) f->stereo = sTopRight && f->slider > 0.02f;
     else CtrDexTop_Idle();
+    sGen5MonCount = CtrGen5_Frame(&sMemory, sBattle && !sTransition, sGen5MonSkip);
+    sGen5BgMask = CtrGen5_BgMask();
 #ifdef CTR_STEREO_BATTLE
     /* Use the latched, effective slider after the render route is known.
      * Flat frames clear previous matches without composing any textures. */
     sStereoMonCount = CtrStereoBattle_Frame(&sMemory, sBattle && !sTransition,
                                            f->stereo ? f->slider : 0.0f, sStereoMonSkip);
+    for (unsigned o = 0; o < 128 && sGen5MonCount && sStereoMonCount; ++o)
+        if ((sGen5MonSkip[o >> 5] & (1u << (o & 31)))
+         && (sStereoMonSkip[o >> 5] & (1u << (o & 31))))
+        {
+            CtrStereoBattle_Veto(o, sStereoMonSkip);
+            --sStereoMonCount;
+        }
 #endif
 }
 

@@ -37,6 +37,9 @@
 #include "3ds_log.h"
 #include "3ds_video.h"
 #include "3ds_platform.h"
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#include "3ds_zh_text.h"
+#endif
 #include "../compat/port_platform.h"
 
 #define ART_MAGIC "EM3DHUD1"
@@ -694,6 +697,10 @@ static int GlyphWidth(unsigned glyph)
     (void)glyph;
     return 8;
 #else
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (glyph >= CTR_ZH_GLYPH_BASE)
+        return CTR_ZH_NORMAL_WIDTH;
+#endif
     return (glyph & GLYPH_JAPANESE) ? 8 : gFontNormalLatinGlyphWidths[glyph];
 #endif
 }
@@ -701,6 +708,14 @@ static int GlyphWidth(unsigned glyph)
 /* The 2bpp bits of one 8-pixel half of a glyph's row. */
 static u16 GlyphRow(const u16 *glyphs, unsigned glyph, int row, int half)
 {
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (glyph >= CTR_ZH_GLYPH_BASE)
+    {
+        const u16 *cg = (const u16 *)Port_ChineseGlyph(false, (u16)(glyph - CTR_ZH_GLYPH_BASE));
+
+        return cg ? cg[(row >= 8 ? 0x10 : 0) + half * 8 + (row & 7)] : 0;
+    }
+#endif
 #if GAME_LANGUAGE != LANGUAGE_JAPANESE
     if (glyph & GLYPH_JAPANESE)
     {
@@ -757,6 +772,18 @@ static int NextGlyph(const uint8_t **str, bool *japanese)
         case CHAR_PROMPT_CLEAR:
             break;
         default:
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+            if (!*japanese && CtrZh_IsLeadByte(c))
+            {
+                uint16_t zhIndex = 0;
+
+                if (CtrZh_DecodePair(c, **str, &zhIndex))
+                {
+                    ++*str;
+                    return (int)(CTR_ZH_GLYPH_BASE + zhIndex);
+                }
+            }
+#endif
             return *japanese ? (GLYPH_JAPANESE | c) : c;
         }
     }
@@ -1101,8 +1128,12 @@ void CtrBattleHud_SetName(unsigned char id, const unsigned char *name, unsigned 
 
     if (!slot)
         return;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    StringCopy_Nickname(slot->name, name);
+#else
     StringCopyN(slot->name, name, POKEMON_NAME_LENGTH);
     slot->name[POKEMON_NAME_LENGTH] = EOS;
+#endif
     slot->gender = gender == MON_MALE ? 0 : gender == MON_FEMALE ? 1 : 2;
     MarkAll(slot);
 }

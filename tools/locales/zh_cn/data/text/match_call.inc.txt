@@ -1,0 +1,950 @@
+[MatchCall_WildBattleText1] fd4f880ea9
+嗨！{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}。\p刚才我看到一只{STR_VAR_2}，\n可是没抓到。\p就差一点点！\n那么，回头见！$
+
+[MatchCall_WildBattleText2] f19963b866
+你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p刚才我想抓一只不错的{STR_VAR_2}。\p可是它跑掉了。\n真是太失望了！\p好，再见！$
+
+[MatchCall_WildBattleText3] 54b0abcf65
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p我刚才想抓这只{STR_VAR_2}，\n可它跑了。\p就差那么一点！\p害我一整天都不开心……\n好，回见！$
+
+[MatchCall_WildBattleText4] 6ad1dc466b
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你知道{STR_VAR_2}这只宝可梦吗？\n我差点就抓到一只了。\p就在刚才。\n我以为稳了，结果它逃了。\p不过下次再见到，\n我一定能抓到。\p好，回头聊。$
+
+[MatchCall_WildBattleText5] 61a6a26526
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\l最近有在抓宝可梦吗？\p刚才我差点抓到一只，\n可它溜掉了。\p好了，保重！$
+
+[MatchCall_WildBattleText6] 93e506a3a2
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l最近抓到宝可梦了吗？\p前几天我差点抓到一只。\n可它不知怎么躲开了。\p你多保重。$
+
+[MatchCall_WildBattleText7] 2a3bdd4c2e
+……呃，{PLAYER}{KUN}？\n是我，{STR_VAR_1}。\p哦，等等！等等！\n我这就抓住这只{STR_VAR_2}……\p啊啊啊！它挣脱跑了！\n这可不只是“差一点”！$
+
+[MatchCall_WildBattleText8] 515db2e38a
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\p最近抓宝可梦顺利吗？\p刚才我差一点就成功了，\n可目标跑掉了。\p我得更努力才行！\n再见！$
+
+[MatchCall_WildBattleText9] 9f55eb8198
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p怎么？你又收了不少\n宝可梦吧？\p我可惨了！\n它们全都从我手里跑了！\p再见！$
+
+[MatchCall_WildBattleText10] a0a8e95567
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p我跟你说，我差一点点就\n抓到这只{STR_VAR_2}……\p可它还是溜了……\p我得更努力才行。\n回头见。$
+
+[MatchCall_WildBattleText11] 2de1892cf3
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l你最近怎么样？\p刚才我想抓一只野生的{STR_VAR_2}，\n可它逃走了。\p我感觉好挫败……$
+
+[MatchCall_WildBattleText12] 201013328b
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你还在抓宝可梦吗？\p我也一直在试着抓，\n可并不容易。\p宝可梦之道真深奥！$
+
+[MatchCall_WildBattleText13] f115d7c2b1
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l你最近在抓宝可梦吗？\p我也一直在试着抓，\n可成果不多。\p宝可梦之道真深奥！$
+
+[MatchCall_WildBattleText14] 5780d930a4
+哦，你好，{PLAYER}{KUN}，\n你好吗？我是{STR_VAR_1}。\p刚才我想抓一只可爱的\n{STR_VAR_2}。\p可它跑掉了！\n哦，我真的很失望！\p拜拜！$
+
+[MatchCall_WildBattleText15] 63a9b3e73b
+嘿，{PLAYER}！\n我是{STR_VAR_1}！\p我一直在想着\n抓些宝可梦。\p可好像一只都找不到。\n真让我想不通！\p我实在没辙了！\n回头见！$
+
+[MatchCall_NegativeBattleText1] be11ac12ef
+嗨！{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}。\p我和别的训练家对战，\n可是我输了。\p真让人失望。\n那么，回头见！$
+
+[MatchCall_NegativeBattleText2] 136ac4658f
+你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p我们打完那场之后，\n我又挑战了别人。\p差点就赢了，结果还是输。\n唉，算了！$
+
+[MatchCall_NegativeBattleText3] 8f0d6f0a62
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p我刚才在对战里被彻底打趴了。\p看来我得再培养一下队伍！$
+
+[MatchCall_NegativeBattleText4] 4ba7fcd841
+嘿，{PLAYER}。\n我是{STR_VAR_1}。\p昨天我又打了一场，\n可没能拿下胜利。\p我的队伍还得再培养。\n好，回头聊。$
+
+[MatchCall_NegativeBattleText5] 3481c7070e
+嗨，{PLAYER}！\n我是{STR_VAR_1}。\p你最近怎么样？\p我一直在对战，\n但赢的时候不多。\p我总是打不好。\n好了，保重！$
+
+[MatchCall_NegativeBattleText6] 755f53c245
+嘿，{PLAYER}。\n我是{STR_VAR_1}。\p你那边怎么样？\p我最近拼命对战，\n可成效不大。\p我就是找不到感觉。\n你多保重。$
+
+[MatchCall_NegativeBattleText7] 92baa6c0d8
+我是{STR_VAR_1}。\n最近怎么样？\p昨天我输了一场，\n满脑子都在想这件事。\p我得想个办法……\n回头见。$
+
+[MatchCall_NegativeBattleText8] 4eb76d3f17
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\p你的宝可梦怎么样？\n我前几天输了一场。\p我得更努力才行！\n再见！$
+
+[MatchCall_NegativeBattleText9] 5793c3ba95
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p听着，听着，你一定要\n听我说！\p刚才我打了一场宝可梦对战，\n可在最后关头输了。\p哦，真让我上火！$
+
+[MatchCall_NegativeBattleText10] 39b78aab56
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p刚才我打了一场对战，\n可是我输了。\p我得多培养宝可梦。\n回头见。$
+
+[MatchCall_NegativeBattleText11] 7bd5934b9b
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l你的宝可梦怎么样？\p我又输了一场。\p那么，再见！$
+
+[MatchCall_NegativeBattleText12] 07957affad
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你还在努力对战吗？\p我最近输了，所以到处\n训练我的队伍。\p下次再聊。$
+
+[MatchCall_NegativeBattleText13] da987759b6
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\p希望你一切安好。\p在这通电话之前，\n我刚打了一场对战。\p{PLAYER}{KUN}，你也像我一样\n活跃起来吧。再见！$
+
+[MatchCall_NegativeBattleText14] b4aa548f80
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你过得好吗？\p不过你也该时不时回趟家。\p拜拜！$
+
+[MatchCall_PositiveBattleText1] 83e9524875
+嗨！{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p刚才我和别的训练家对战，\n我赢了！我赢了！\p我的{STR_VAR_2}真的\n很努力。太好了！$
+
+[MatchCall_PositiveBattleText2] 754047bcf6
+你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\p昨天我打了一场，\n我赢了！太棒了！$
+
+[MatchCall_PositiveBattleText3] 141bb47cb5
+嘿，{PLAYER}！\n是我，{STR_VAR_1}！\l你的对战怎么样？\p我前几天打了一场，\n我的{STR_VAR_2}表现超强！\p下次和你对战，\n{PLAYER}，输的不会是我！$
+
+[MatchCall_PositiveBattleText4] 5b00cab2c7
+嘿，{PLAYER}。\n我是{STR_VAR_1}。\p刚才我打了一场。\n我赢了，不过很险。\p我的{STR_VAR_2}表现得\n非常出色。$
+
+[MatchCall_PositiveBattleText5] 3f654cf8af
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p你最近怎么样？\n对战多吗？\p我刚才赢了！\n我的{STR_VAR_2}太厉害了！\p你等着。下次我一定赢你！\n好了，保重！$
+
+[MatchCall_PositiveBattleText6] ea4e725b93
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你那边怎么样？\p我最近状态火热。\n你看，我刚赢了一场对战。\p下次我们对战时，\n我肯定不会输！$
+
+[MatchCall_PositiveBattleText7] 7f7e844658
+{PLAYER}{KUN}？\n我是{STR_VAR_1}。\p我的{STR_VAR_2}很强！\n刚才又帮我赢了一场！\p我迫不及待想再\n和你打一场。$
+
+[MatchCall_PositiveBattleText8] ebcd7139af
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\p希望你一切安好。\n我想告诉你，我刚赢了。\p我的{STR_VAR_2}为了赢\n特别努力。\p再见！$
+
+[MatchCall_PositiveBattleText9] 58ef49ce14
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p你的宝可梦还好吗？\n我的刚赢了一场对战！\p不得不说，我的{STR_VAR_2}\n太精彩了！\p真希望你能看到！\n再见！$
+
+[MatchCall_PositiveBattleText10] 6c510c5709
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p你最近过得怎么样？\p我的宝可梦看起来\n充满了活力。\p我刚和它们赢了一场。\n回头见。$
+
+[MatchCall_PositiveBattleText11] 25d214460a
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p最近有对战吗？\n我今天又赢了一场！\p我状态正旺！啊哈哈哈！\n那，再见！$
+
+[MatchCall_PositiveBattleText12] 208a983c8d
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\p我相信你一切安好？\n我依然精力充沛！\p你看，刚才我又赢了一场。\n我可还没打算让位给\l你们年轻人！$
+
+[MatchCall_PositiveBattleText13] 7c71eb70d5
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\p希望你一切安好。\n我依然脚步轻快！\p你看，我又赢了一场对战。\n哦，我可还不打算\l输给年轻人！\p再见！$
+
+[MatchCall_PositiveBattleText14] a4a619da2b
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p最近我打了一场，我的\n{STR_VAR_2}表现出色！\p真希望你能看到，\n{PLAYER}{KUN}。拜拜！$
+
+[MatchCall_SameRouteBattleRequestText1] 4965c02295
+嗨！{PLAYER}，你好！\n我是{STR_VAR_1}。\p咦？等等，你在\n{STR_VAR_2}附近？\p哦，哇，那我们必须打一场！\n我等你！再见！$
+
+[MatchCall_SameRouteBattleRequestText2] beb81802c9
+你好，{PLAYER}！\n我是{STR_VAR_1}。\p哦？你现在正好在\n{STR_VAR_2}附近？\p要不要现在对战？\n我等你！再见！$
+
+[MatchCall_SameRouteBattleRequestText3] 10a041a438
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p哦，嘿，你现在在\n{STR_VAR_2}附近吗？\p要不要现在和我打一场？\p我不会再输了！\n我等你！待会儿见！$
+
+[MatchCall_SameRouteBattleRequestText4] fc71018aab
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你现在在哪里？\n嗯？{STR_VAR_2}？\p想现在对战吗？\n我等你。再见！$
+
+[MatchCall_SameRouteBattleRequestText5] bb7c9e4954
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\l你那边怎么样？\p你现在在哪儿？\n{STR_VAR_2}？\p那么，要不要马上\n再打一场？\p我会留意你的。\n待会儿见！$
+
+[MatchCall_SameRouteBattleRequestText6] 504a3ec836
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l你的宝可梦还好吗？\p哦，是这样吗？你在\n{STR_VAR_2}附近？\p那我们该再打一场。\p我可以等，当然。\n再见！$
+
+[MatchCall_SameRouteBattleRequestText7] dc75f00edc
+……呃，{PLAYER}{KUN}？\n我是{STR_VAR_1}……\p哦，你正好在\n{STR_VAR_2}附近？\p那就来对战吧。\n我是说，马上。\p我让你看看我的宝可梦。\n我等你。$
+
+[MatchCall_SameRouteBattleRequestText8] dd37bcfba5
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\p希望你一切顺利。\n哦，你在{STR_VAR_2}附近。\p那要不要和我\n打一场？\p我等你。\n待会儿见！$
+
+[MatchCall_SameRouteBattleRequestText9] 55208636c5
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p你最近还好吗？\n哦，你在{STR_VAR_2}附近？\p哦，那你不觉得我们\n该打一场吗？\p别让我等太久！$
+
+[MatchCall_SameRouteBattleRequestText10] 562ef9ffa7
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p你那边怎么样？\n哦，你在{STR_VAR_2}附近。\p那我们现在就打一场吧。\p我准备好了，在等你。\n快点来！$
+
+[MatchCall_SameRouteBattleRequestText11] 1f23f13a0c
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p啊，你现在在\n{STR_VAR_2}？\p那么，我们就得打一场，\n你不觉得吗？\p我在这附近等你！\n马上见！$
+
+[MatchCall_SameRouteBattleRequestText12] dbc74517b8
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你现在在哪儿？\p{STR_VAR_2}？\n那挺近的！\p我们现在打一场怎么样？\p我可以等。\n再见！$
+
+[MatchCall_SameRouteBattleRequestText13] 272e3c947d
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\p希望你一切安好。\n哦，你在{STR_VAR_2}附近？\p既然不远，\n就过来和我打一场吧。\p我等你。\n先这样。$
+
+[MatchCall_SameRouteBattleRequestText14] 17dd43f824
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你说什么？……{STR_VAR_2}？\n那很近啊。\p你不觉得我们\n该打一场吗？\p我会找你的！\n拜拜！$
+
+[MatchCall_DifferentRouteBattleRequestText1] a054a08ead
+嗨！{PLAYER}，你好！\n我是{STR_VAR_1}。\p要不要和我打一场？\p我会在{STR_VAR_2}附近\n等你！$
+
+[MatchCall_DifferentRouteBattleRequestText2] eede8e0831
+你好，{PLAYER}！\n我是{STR_VAR_1}。\p要不要和我\n再打一场？\p你可以在{STR_VAR_2}附近\n找到我。我会等你的！$
+
+[MatchCall_DifferentRouteBattleRequestText3] 852c66dbba
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p上次之后，我的宝可梦\n变强了很多。\p我想看看它们和你的宝可梦\n比起来怎么样，{PLAYER}。\p所以，来打一场吧！\p我会在{STR_VAR_2}附近\n等你。$
+
+[MatchCall_DifferentRouteBattleRequestText4] 24c601e07e
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l你那边怎么样？\p我的宝可梦最近\n变强了不少。\p嘿，要不要再和我\n打一场？\p我们在{STR_VAR_2}附近\n碰面，好吗？$
+
+[MatchCall_DifferentRouteBattleRequestText5] 9ec5124438
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p我的宝可梦成长得\n还不错。\p我很想再和你\n打一场。\p我会在{STR_VAR_2}附近\n留意你。待会儿见！$
+
+[MatchCall_DifferentRouteBattleRequestText6] d2c6e590c6
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l希望你一切顺利。\p我在想和你再打一场。\n你觉得怎么样？\p如果你想打，\n就到{STR_VAR_2}来。\p再见！$
+
+[MatchCall_DifferentRouteBattleRequestText7] 3bf90e26ca
+……呃，{PLAYER}{KUN}？\n我是{STR_VAR_1}……\l怎么？你的宝可梦在成长吗？\p我的确实变强了。\n我想让你看看。\p我会在{STR_VAR_2}附近。\n来找我打一场吧。\p回头见。$
+
+[MatchCall_DifferentRouteBattleRequestText8] 06676b85c6
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\p希望你一切顺利。\n我的宝可梦非常有精神。\p如果你哪天路过，\n请再和我打一场。\p我会在{STR_VAR_2}附近。\n在那之前，再见！$
+
+[MatchCall_DifferentRouteBattleRequestText9] 7fcc44722d
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\l你的宝可梦怎么样？\p我的宝可梦越来越好了。\n我想让你看看，{PLAYER}{KUN}。\p我现在在{STR_VAR_2}附近，\n如果你离得近就来打一场吧。\p希望很快见到你！$
+
+[MatchCall_DifferentRouteBattleRequestText10] 27caafad34
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\l你那边怎么样？\p我的宝可梦比以前\n强了很多。\p我很想和你再打一场，\n{PLAYER}{KUN}。\p我会在{STR_VAR_2}附近。\n离得近就来找我。$
+
+[MatchCall_DifferentRouteBattleRequestText11] 2462a54248
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l你现在在哪儿？\p我的宝可梦充满活力。\n它们好像很期待\l见到你的宝可梦，{PLAYER}{KUN}。\p我现在在{STR_VAR_2}附近。\n希望你能来找我们。$
+
+[MatchCall_DifferentRouteBattleRequestText12] 9edeb95e34
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\p我得告诉你，我的宝可梦\n最近变得相当结实。\p我想看看它们和你\n对战的样子，{PLAYER}{KUN}。\p我们会在{STR_VAR_2}附近。\n随时来找我们！$
+
+[MatchCall_DifferentRouteBattleRequestText13] f03458d0af
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l你的宝可梦还好吗？\p我的宝可梦健康得\n看起来根本不会输！\p我真的很想和你\n再打一场。\p如果你在{STR_VAR_2}附近，\n一定来找我们。$
+
+[MatchCall_DifferentRouteBattleRequestText14] de80f81e42
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l希望你一切安好。\p哦，对了！我的宝可梦\n比以前强多了。\p你不觉得我们该\n打一场吗，{PLAYER}{KUN}？\p我们会在{STR_VAR_2}附近\n等你。\p随时来看我们，好吗？$
+
+[MatchCall_PersonalizedText1] 79f51cd249
+是我，热爱大山的\n{STR_VAR_1}！\p怎么样，自从我们认识，\n你是不是更喜欢山了？\p我在山里很少见到你……\p下次我们在{STR_VAR_2}\n附近碰面吧。$
+
+[MatchCall_PersonalizedText2] 27698544cf
+我是{STR_VAR_1}。\n你好。\p我刚才还在和一位新训练家\n说起你。\p我跟她讲了一位用心培养\n宝可梦的强大训练家。\p希望你能成为大家都\n敬仰的训练家。\p希望我们再见面！$
+
+[MatchCall_PersonalizedText3] 3ec3bba495
+你好！我是{STR_VAR_1}。\p我很喜欢现在待的地方。\n这里很舒服，还有甜甜的香味！\p我想是有人种了树果，\n它们开花了。\p改天再见！$
+
+[MatchCall_PersonalizedText4] 28bfb344ac
+你好！探索三十年，\n{STR_VAR_1}为您服务！\p看来你正精神百倍地\n到处旅行。\p你发现新的遗迹了吗？\n如果有，请告诉我！\p那么，恕我失陪，\n我还有遗迹要探索。$
+
+[MatchCall_PersonalizedText5] b3f341af4f
+我是{STR_VAR_1}！\p你知道我今天在做什么吗？\n在海滩上看浪！\p唉……浪花闪闪发光。\n从这里看，大海最美。\l我肚子饿了，拜拜！$
+
+[MatchCall_PersonalizedText6] 0a7333516c
+咔嚓咔嚓……\n哦，你好，我是{STR_VAR_1}。\l我喜欢在海滩上吃东西。\p我和我的宝可梦都很好。\n能量满满！\l我要去游泳了。拜！$
+
+[MatchCall_PersonalizedText7] 1ac4cc47ef
+你好，我是{STR_VAR_1}……\p我对这个“精英训练家”\n的身份有点厌倦了……\p大家都觉得我是完美的训练家，\n这让我总想\l去迎合那种期待。\p不过，这大概就是\n当精英训练家的代价吧。\p我只能咬牙……\n笑着忍下去。\p你是唯一一个\n我能这样倾诉的人。\p不过下次见面时，\n放心，我不会抱怨的！$
+
+[MatchCall_PersonalizedText8] 3e01c1575d
+呀吼，我是{STR_VAR_1}！\n你好吗？\p我一直以你为目标\n培养我的宝可梦。\p再对战时，我可没打算输。\p有训练家朋友真好，\n对吧？下次再见！$
+
+[MatchCall_PersonalizedText9] 7f26f4d3e2
+我是{STR_VAR_1}……\n现在，就在你身后……\l是不是有什么东西……？\p在送火山安息的宝可梦\n的力量……\p它正在告诉我\n关于你的事……\p你该快点走开，\n千万别回头……\p嘻嘻……\n告辞……$
+
+[MatchCall_PersonalizedText10] bfeaf00949
+我是{STR_VAR_1}。\n你好吗？\p能这样远距离聊天，\n是不是很方便？\p以前我想和谁说话，\n都得让父亲\l开车送我……\p我该挂电话了。\n很高兴和你聊。$
+
+[MatchCall_PersonalizedText11] 94b064d2a6
+我是{STR_VAR_1}！\n你愿意听听吗？\p我很喜欢狩猎区，\n但每次去都会迷路！\p那些高草！\n而且地方太大了！\p说出来心里舒服多了！\p我又要去狩猎区了！\n回见！$
+
+[MatchCall_PersonalizedText12] 65d188a67f
+你好，我是{STR_VAR_1}。\n是的，没错，我很有钱。\p我得告诉你，自从上次见面，\n我的财产又增加了。\p而且，我的宝可梦\n也变得更强了。\p我总觉得这个世界\n就是为我存在的！\p哦，不用说什么！\n大家都知道这是真的！\p哦，恕我失陪，我还要去\n参加一场正式的晚宴。$
+
+[MatchCall_PersonalizedText13] e111cdb805
+呵呵呵呵……\n是我，{STR_VAR_1}……\p你猜我在看什么？\n一对{STR_VAR_2}在对战。\p也许我该试着抓赢的那只……\n呵呵呵呵……\p我……我现在有点忙。\n得挂了。$
+
+[MatchCall_PersonalizedText14] 7e50ba61bb
+哦，我是{STR_VAR_1}！\p我刚才还在想，\n对这艘废弃船有点腻了。\p不过既然已经在这儿，\n而且我想赢你一次，\l我就再多待一阵子。\p如果你有兴趣，\n不如过来看看我？\p我想今天就是个好日子，\n去挑战隔壁那位\l打一场。\p回头见！$
+
+[MatchCall_PersonalizedText15] 61067d334c
+我是{STR_VAR_1}！\n大海的男人！\p你知道我怎么想吗？\p海上那些训练家\n才是真正的强者！\p你该学我，到海里\n去训练……\p哎呀，好大的浪头！\p这可是绝佳的训练机会！\n抱歉，我得走了！$
+
+[MatchCall_PersonalizedText16] 2097e4b7c3
+我是{STR_VAR_1}！听着，我一直在\n教我的宝可梦空手道。\p可现在它们比我还强！\n我一直在输给它们！\p不过就算我会输给宝可梦，\n我也绝不会输给其他\l训练家，绝不！\p我们得再打一场！\n呜哇！$
+
+[MatchCall_PersonalizedText17] f1c98b8ecf
+是我，{STR_VAR_1}。\n你的旅行过得怎么样？\p……哇，是这样吗？\n听起来真刺激！\p我觉得我可以把你的\n某段经历写成一首歌。\p……哦，嘿，我有感觉了。\n我脑子里响起旋律了。\p我得把这首曲子好好写出来，\n所以先挂了！回见！$
+
+[MatchCall_PersonalizedText18] c19d898ce3
+我是{STR_VAR_1}……\n听听我的新歌。\p啦啦啦，{STR_VAR_2}，{STR_VAR_2}！\n你为什么是那个{STR_VAR_2}？\l为什么我不能是你，{STR_VAR_2}？\l啦啦，{STR_VAR_2}和{STR_VAR_1}，\l{STR_VAR_1}和{STR_VAR_2}……\p重复副歌，渐弱……$
+
+[MatchCall_PersonalizedText19] 5bcff7e3ea
+我是{STR_VAR_1}，\n你知道的，露营专家！\p我们对战时，\n我不由自主地输给了你。\p毕竟我的专长是\n露营。\p不过输赢都好，\n露营时我就喜欢对战。\p再来和我们打一场，好吗？\n哦，我们还可以一起露营！$
+
+[MatchCall_PersonalizedText20] 4b929472e1
+是我，是我，{STR_VAR_1}！\p说实话，我想爬爬\n这座山以外的山。\p但我不确定别处有没有\n像烟囱山这样的姑娘。\p如果你知道哪座山附近\n有姑娘，请告诉我！\p嘿嘿嘿，回头见！$
+
+[MatchCall_PersonalizedText21] 6966e8016e
+………………\n………………\l我是{STR_VAR_1}……\p………………\n………………\l今天就到这里……$
+
+[MatchCall_PersonalizedText22] ab9c8a770a
+我是{STR_VAR_1}。今天，\n我有种会和你聊天的预感。\p我想打败你的愿望\n日夜增长。\p你也有这样的劲敌吧？\n真希望那是我……\p谢谢你听我说。\n再见！$
+
+[MatchCall_PersonalizedText23] 5ec1339ee0
+我是{STR_VAR_1}。\p附近有强大的训练家时，\n我有时会有某种感觉。\p{PLAYER}{KUN}，你刚才是不是\n从附近经过？也许就是你。\p我等着你来看我。\n拜！$
+
+[MatchCall_PersonalizedText24] 68490295d7
+你好，我是{STR_VAR_1}。\n你的声音听起来很好，{PLAYER}{KUN}。\p我周游过世界，\n但不得不说我对\l这个地区特别喜欢。\p我打算在这里再待一阵子。\n也许我们还能再见？\p我没有忘记你\n耀眼的技术。\p我真的很想再打一场。$
+
+[MatchCall_PersonalizedText25] 9bf6335cc4
+呜呜……我是……{STR_VAR_1}……\n……呜……\p今天杜鹃在课上训了我一顿。\p不过我并不讨厌她。\p杜鹃会明确告诉我\n哪里做错了，让我学习。\p我明天肯定还会去\n训练家学校！\p回头见！$
+
+[MatchCall_PersonalizedText26] 44fdd8eb29
+我是{STR_VAR_1}！\p昨天杜鹃让我和她对战了。\p结果……\n不用问也知道，惨不忍睹。\p可杜鹃愿意让我挑战她，\n我就已经很开心了！\p你不知道我多崇拜她！\p我要认真专注地努力！\n我得挂了！$
+
+[MatchCall_PersonalizedText27] da961e0383
+嗨，我是安娜！今天又和我的\n后辈搭档梅格在一起。\p我真的很喜欢照顾梅格和\n宝可梦。它们太可爱了！\p真想像照顾弟弟妹妹一样\n照顾它们！\p哦，嗨，梅格！\n面包买回来了吗？\p咦？不，不，我不是把你\n当我的奴隶！\p你输了比赛，所以买面包\n算是惩罚！\p我不会把你当奴隶的，\n梅格！你对我来说太特别了！\p我得挂了。\n到吃点心的时间了！$
+
+[MatchCall_PersonalizedText28] c6f623870f
+我最爱宝可梦！\n我是粉丝俱乐部的{STR_VAR_1}！\p你一定要听听！\n我可爱的宝可梦……\p哼！哇哈哈！\n我说不下去了！这是秘密！\l它可爱得无法用语言形容！\p哦，我心爱的{STR_VAR_2}正在\n讨要{POKEBLOCK}！\p简直就是可爱的典范！\p抱歉，我现在不能说！\n下次再讲给你听！$
+
+[MatchCall_PersonalizedText29] d01b8ff425
+哦呵呵！\p我是{STR_VAR_1}！我迫不及待\n想说说我宝贝的宝可梦！\p请你一定听听。\n是关于我心爱的{STR_VAR_2}。\p每次有人把它抱起来，\n它就会直接跳进我怀里！\p哦……哦……还有比这\n更幸福的事吗？\p哦，感觉像在天堂！\p很高兴能和你分享\n我的幸福。\p好了，我得挂了。\n再见！$
+
+[MatchCall_PersonalizedText30] c96ae9e016
+我是……{STR_VAR_1}。\n人们叫我专家。\p但有一件事我明白。\n我靠自己的力量\l是成不了专家的。\p只有借助宝可梦的力量，\n训练家才能成为专家。\p哼！我觉得我刚才\n说了句很有深意的话！\p我会带着好心情告辞！$
+
+[MatchCall_PersonalizedText31] 1f8c81bf17
+我是{STR_VAR_1}。\n很高兴和你聊！\p泡在这温泉里，\n我感觉浑身舒坦。\p自从我们认识，我一直在和\n年轻训练家对战，\l但你依然是最强的一个。\p我猜你老了以后\n会成为专家！哦呵呵呵……$
+
+[MatchCall_PersonalizedText32] 7276f8eb64
+呀！我是{STR_VAR_1}！\n怎么样？\p也许是我错觉，但每次\n对战赢了，我的短裤\l似乎会变好。材质上。\p什么意思？\n有点难解释，不过……\l该怎么说呢……\l我的短裤感觉更光滑了！\p而和你对战时，{PLAYER}{KUN}，\n我的短裤感觉又黏又粗。\p………………\n你不会真信了吧？\l嘿嘿嘿，就这些！拜拜！$
+
+[MatchCall_PersonalizedText33] 87bf5b8c15
+哟！\n我是{STR_VAR_1}！\p我还是一样，\n尽情地钓鱼！\p除了大海和河流，\n还有别的地方能钓吗？\p我在哪儿都有一股\n强烈的钓鱼冲动！\p哦，糟糕！\n我的线缠住了！\p得挂了！\n帮我找找新的钓鱼点！$
+
+[MatchCall_PersonalizedText34] d7da413dbf
+嘿！我是{STR_VAR_1}。\n你过得轻松吗？\p你知道吗，我从小\n就一直很随和。\p我从来不太会紧张\n或者着急。\p可你猜怎么着，\n我现在是三铁选手。\p人生的去向\n真是说不准。\p你现在是训练家，\n可谁知道将来会怎样？\p想象一下自己当老师，\n或者当艺术家。很酷吧？\p不过，放松点。慢慢来。\n回头见。$
+
+[MatchCall_PersonalizedText35] 528328aeb4
+我是{STR_VAR_1}！\n我现在正在骑车。\p我喜欢游泳和跑步，\n但自行车是我的初恋！\p它让我全身感觉\n像和风融为一体。\p让我兴奋得像在飞！\p好！今天我要在自行车道\n创下新纪录！\p你也来挑战吧！\n再见！$
+
+[MatchCall_PersonalizedText36] c478eb34c2
+哟，我是{STR_VAR_1}！我正\n在三铁比赛中！\p不过，嘿，我随时\n都有空闲聊！\p和宝可梦一起锻炼\n感觉真好！\p不用说话，我们就像\n共用一颗心一样同步。\p真让人振奋！\p呼……一边跑一边聊……\n我快撑不住了……\l呼……得……挂了……$
+
+[MatchCall_PersonalizedText37] ac45eedd74
+嗨，我是{STR_VAR_1}。\n想提高耐力，\l高海拔训练最有效！\p试试在山顶上跑步。\n你马上就会喘不过气！\p我也缺氧了！\n再见！$
+
+[MatchCall_PersonalizedText38] 1e8d2fc440
+哦，我是{STR_VAR_1}，你好。\p我游了很久，可好像\n还是到不了彩幽市。\p也许我一直在原地打转。\p不，不，那不可能。\n哇哈哈哈。\l保重！$
+
+[MatchCall_PersonalizedText39] 14fa94b278
+嘿，我是{STR_VAR_1}……\n哎呀！\p哗啦！\p咕噜咕噜咕噜……\p哗——！\p呼呼！呼呼！\p嘿！抱歉！\n我刚抹了防晒油。\p结果我的领航员一滑手\n掉进水里了！\p不过，得文的领航员真结实。\n泡了水还能用！\p总之，我忙着晒太阳，\n下次再聊。$
+
+[MatchCall_PersonalizedText40] 28dd53f050
+你好，我是{STR_VAR_1}。\p三铁的三个项目里，\n我最喜欢游泳。\p不过在海水里待太久，\n会不会泡得皱巴巴的？\p哦，三铁真是考验\n人类耐力的苦差事！拜！$
+
+[MatchCall_PersonalizedText41] 6513ee498c
+你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p你的宝可梦怎么样？\p我的龙宝可梦似乎\n状态绝佳。先这样。$
+
+[MatchCall_PersonalizedText42] fc1fb09faf
+我是{STR_VAR_1}。\p我的{STR_VAR_2}比上次\n变得更强了。\p我不会再输给你。\n你等着下次吧！\p回头见！$
+
+[MatchCall_PersonalizedText43] e2a877ca5e
+我是{STR_VAR_1}。\p我一直在钻研\n隐身的技艺。\p但我太成功了。\n谁都没能找到我。\l成功让我很孤单……\p我像烟一样消失！\n告辞！$
+
+[MatchCall_PersonalizedText44] 714af175a1
+我是{STR_VAR_1}。\n自从我们认识，我一直没停止训练。\p我的{STR_VAR_2}变得\n相当强。\p在海滩上训练果然有效，\n和我预想的一样。再见！$
+
+[MatchCall_PersonalizedText45] 53cf913857
+你好吗？\n我是{STR_VAR_1}。\p这讨厌的火山灰\n什么时候才停？\p要是积得太厚，\n会盖住我阳伞上的花纹……\p我们说好再见吧！$
+
+[MatchCall_PersonalizedText46] 84a3fd1119
+嗨，我是{STR_VAR_1}。\p你知道在海里比在泳池里\n更容易浮起来吗？\p只要躺着不动，\n身体就会自己浮起来。\p不过浮太久，\n小心被冲得太远。\p……话说回来，我在哪儿？\n我得挂了！$
+
+[MatchCall_PersonalizedText47] e715047768
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}。\l我现在在山里。\p可地面太凹凸了。\n我在这里搭不了帐篷……\p哦，我想到个好主意！\p也许我可以让宝可梦\n把地面踏平！\p我去试试！\n拜拜！$
+
+[MatchCall_PersonalizedText48] d1a0fedc0e
+哦，嗨，嗨，我是{STR_VAR_1}！\p我和莉芙一起培养宝可梦！\n我们非常努力！\p如果更努力，我们能成为\n第一名吗？拜拜！$
+
+[MatchCall_PersonalizedText49] d1217f17e6
+我是{STR_VAR_1}！\p我是水手，但现在\n不在船上。\p这让我想——陆地上的水手\n该叫什么？\p我一边望着海浪\n一边想这个问题。\p好，下次再聊！$
+
+[MatchCall_PersonalizedText50] 6e75558672
+我是{STR_VAR_1}。\n怎么？又抓到宝可梦了？\p如果你抓到新的宝可梦，\n一定要来给我看。\p我保证不吵着要，\n真的。我等你。再见。$
+
+[MatchCall_PersonalizedText51] 1811788132
+我是{STR_VAR_1}。\p你在用最好的方式\n培养宝可梦吗？\p我这边空气很干净。\n是培养宝可梦的\l理想环境。\p如果你想专注培养宝可梦，\n就该来{STR_VAR_2}。\l保重。$
+
+[MatchCall_PersonalizedText52] 608e632a6b
+嗨，我是{STR_VAR_1}。\p我给了我的{STR_VAR_2}\n一个{POKEBLOCK}。\l它好像很喜欢。\p看来宝可梦对{POKEBLOCK}\n也有喜好。\p我觉得很有意思。\n请多保重。$
+
+[MatchCall_PersonalizedText53] 4d58ff7bc4
+我是{STR_VAR_1}。\p如果和宝可梦合作，\n在野外就能过得舒服。\p大家都该明白这一点，\n多和宝可梦合作。\p那样才理想。\n我真的这么想。\p我觉得你走对了路！\n回头见！$
+
+[MatchCall_PersonalizedText54] 989d732d67
+嗨，我是{STR_VAR_1}。\n你知道的，随时准备周全的训练家！\p{PLAYER}{KUN}，你的道具够吗？\n你的宝可梦能上场吗？\p让身边一切都保持完美，\n才是让旅程继续下去的秘诀。\p我该去检查自己的补给了！\n保持警惕！$
+
+[MatchCall_PersonalizedText55] e76507593a
+我是{STR_VAR_1}！\n我是{STR_VAR_1}！\p{STR_VAR_2}是条很热闹的\n大道，所以我每天都会\l被各种训练家挑战。\p今天，我赢了五场，\n只输了三场！\p你今天怎么样？\n下次告诉我，好吗？$
+
+[MatchCall_PersonalizedText56] 6f961bbea3
+是我，{STR_VAR_1}。\p我受欢迎，是因为我有很多\n虫宝可梦，对吧？\p今天我把一堆我最喜欢的虫子\n带去学校了。\p我喜欢的那个女孩哭了！\n你想笑就笑吧。\p我得试着让她明白\n虫宝可梦有多迷人。\p呜呜……\n再见！$
+
+[MatchCall_PersonalizedText57] 8f97da2342
+哈！哈！哈！哈！\p嗨！我是{STR_VAR_1}！哈！哈！\p一边爬山……\n一边聊天……\l真是苦差事……哈！哈！\p唔！呼……\n现在更陡了……\l下次……再聊……\l哈！哈！哈！$
+
+[MatchCall_PersonalizedText58] e416749cef
+哦，你好！\p我还在和基拉\n一起找宝藏！\p也许这里根本\n就没有宝藏……\p但重要的是我能和\n基拉一起寻找。\p哦，嘿，基拉！\n你、你为什么生气？\p我不是无视你，亲爱的！\n你是我的唯一！\p……{PLAYER}，我得挂了，拜！$
+
+[MatchCall_PersonalizedText59] 868421d6af
+我是{STR_VAR_1}！\p我又去武斗镇的道馆\n训练了。\p馆主藤树好像\n比以前更强了。\p大概是被狂野的浪潮\n磨炼出来的吧……\p不过他还是那么帅。\n姑娘们都很喜欢他！\l说实话，我有点羡慕。\p不知道……他的朋友布鲁诺\n是不是也和藤树一样？\p就是那种一身汗味、\n爱叫别人\l“大浪”的样子。\p可是，嘿，嫉妒可\n不太体面，对吧？\p就当这通电话没发生过，\n好吗？再见！$
+
+[MatchCall_PersonalizedText60] 650e35f206
+能和你这样年轻的训练家\n聊天很愉快。\p我想无论多大年纪，\n你都会继续享受宝可梦。\p要是你也有像我们这样的\n伙伴关系，那该多好。\p当然，{PLAYER}{KUN}，你现在\n已经拥有宝可梦的\l信任和陪伴。\p你已经具备建立长久\n关系的条件了！\p哈哈哈！\n别泄气！$
+
+[MatchCall_PersonalizedText61] 8fce88e003
+嗨，我是{STR_VAR_1}！\n我们刚赢了一场对战！\p我们不常赢，但对手是个\n很酷的游泳者。\p我姐姐气坏了！\p她想装弱来\n给人留印象！\p不管输赢，她总是\n骂我一顿！\p{PLAYER}{KUN}，下次你能\n帮我说说她吗？\p好，再见！$
+
+[MatchCall_PersonalizedText62] 8a890af6d7
+我是{STR_VAR_1}，是的。\n我昨天出海了。\p我一直希望找到\n新的遗迹探索。\p可潮水不知怎么\n又把我冲回了原地。\p我也还是很不会对战……\n你可以尽管笑我……\l但我不会放弃。\p总有一天我会发现\n新的遗迹！\p就这些！\n先告辞了！$
+
+[MatchCall_PersonalizedText63] da1174bee8
+哟！\n是我，{STR_VAR_1}！\l我现在在108号道路！\l换句话说，我一直在这里！\p今天，一位漂亮的游泳者\n从我身边游过！\p我就冲她大喊了一声！\p结果她狠狠瞪了我一眼！\p108号道路的报道到此结束！\n由{STR_VAR_1}为您带来！$
+
+[MatchCall_PersonalizedText64] bd475ad0be
+我是{STR_VAR_1}！\p我有点忙，但我想\n告诉你，今天我又\l打败了五个训练家。\p照这个速度，下次\n我大概能赢你。\p我觉得我们会成为\n好劲敌。先再见！$
+
+[MatchCall_BattleFrontierStreakText1] 619a3494fb
+嗨！我是{STR_VAR_1}。\n我听说消息了！\p听说你在{STR_VAR_2}\n表现得很出色。\p连胜{STR_VAR_3}场，太厉害了？\n再见！$
+
+[MatchCall_BattleFrontierStreakText2] 0b27bac391
+你好，我是{STR_VAR_1}！\n我听说了你的事！\p听说你在{STR_VAR_2}\n连胜{STR_VAR_3}场对战。\p真了不起！我也该\n更努力了！再见！$
+
+[MatchCall_BattleFrontierStreakText3] b4b58108e7
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n大杀四方！\p连胜{STR_VAR_3}场……\n那可是个大纪录吧？\p我也得振作起来！\n待会儿见！$
+
+[MatchCall_BattleFrontierStreakText4] 7ca9a06a41
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。怎么了？\p有传言说你在{STR_VAR_2}\l连胜{STR_VAR_3}场。\p我也得加把劲。\n再见！$
+
+[MatchCall_BattleFrontierStreakText5] af3b63ed55
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n连胜{STR_VAR_3}场？\l真了不起！\p我得更努力培养宝可梦。\n待会儿见！$
+
+[MatchCall_BattleFrontierStreakText6] 01fef9d3e8
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。你好吗？\p对了，我听说你在\n{STR_VAR_2}创下了\l连胜{STR_VAR_3}场的战绩。\p这让我想专注\n培养我的队伍。$
+
+[MatchCall_BattleFrontierStreakText7] fbd50b3a32
+……呃，{PLAYER}{KUN}？\n我是{STR_VAR_1}……\p哦，对了，你刚才在\n{STR_VAR_2}吧？\p而且连胜{STR_VAR_3}场。\p哦，有只稀有的宝可梦过去了！\n我得挂了！$
+
+[MatchCall_BattleFrontierStreakText8] 40d6332bde
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\l希望你一切顺利。\p哦，不过你确实顺利。我听说\n你在{STR_VAR_2}连胜\l{STR_VAR_3}场。\p真让人佩服！\n希望你再接再厉。$
+
+[MatchCall_BattleFrontierStreakText9] 2023494e4b
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p我听说了！你在\n{STR_VAR_2}连胜{STR_VAR_3}场！\p太酷了！\n我也得更努力！$
+
+[MatchCall_BattleFrontierStreakText10] 0e83756e39
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n连胜{STR_VAR_3}场？\p真是了不起的成就。\n我得更加努力。$
+
+[MatchCall_BattleFrontierStreakText11] 1f6b7b71f5
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p听说你是{STR_VAR_2}\n的霸主？\p你连胜了，\n叫什么来着，{STR_VAR_3}场？\p你行啊。\n不知道我能连胜几场？$
+
+[MatchCall_BattleFrontierStreakText12] d75abdaee5
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你一切安好吗？\p有人跟我说起你的事。\n说你在{STR_VAR_2}连胜\l{STR_VAR_3}场？\p这事真够传奇的。\n再见！$
+
+[MatchCall_BattleFrontierStreakText13] dd0f65c28b
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l希望你一切安好。\p听说你在{STR_VAR_2}\n连胜{STR_VAR_3}场。\p我佩服你的干劲！\n先这样。$
+
+[MatchCall_BattleFrontierStreakText14] 44a1a588d7
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p我听说了你的事！\n你不是在{STR_VAR_2}连胜\l{STR_VAR_3}场吗？\p你真鼓舞人心！\n拜拜！$
+
+[MatchCall_BattleFrontierRecordStreakText1] 255b62b14a
+嗨！我是{STR_VAR_1}。\n我听说消息了！\p听说你在{STR_VAR_2}\n表现得很出色。\p连胜{STR_VAR_3}场，太厉害了？\n再见！$
+
+[MatchCall_BattleFrontierRecordStreakText2] 0b27bac391
+你好，我是{STR_VAR_1}！\n我听说了你的事！\p听说你在{STR_VAR_2}\n连胜{STR_VAR_3}场对战。\p真了不起！我也该\n更努力了！再见！$
+
+[MatchCall_BattleFrontierRecordStreakText3] b4b58108e7
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n大杀四方！\p连胜{STR_VAR_3}场……\n那可是个大纪录吧？\p我也得振作起来！\n待会儿见！$
+
+[MatchCall_BattleFrontierRecordStreakText4] 7ca9a06a41
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。怎么了？\p有传言说你在{STR_VAR_2}\l连胜{STR_VAR_3}场。\p我也得加把劲。\n再见！$
+
+[MatchCall_BattleFrontierRecordStreakText5] 41af311f41
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n连胜{STR_VAR_3}场？\l真了不起！\p我？我觉得我也在进步。\n待会儿见！$
+
+[MatchCall_BattleFrontierRecordStreakText6] 8147fbadce
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。你好吗？\p对了，我听说你在\n{STR_VAR_2}连胜\l{STR_VAR_3}场。\p我自己也得加把劲！\n待会儿见！$
+
+[MatchCall_BattleFrontierRecordStreakText7] fbd50b3a32
+……呃，{PLAYER}{KUN}？\n我是{STR_VAR_1}……\p哦，对了，你刚才在\n{STR_VAR_2}吧？\p而且连胜{STR_VAR_3}场。\p哦，有只稀有的宝可梦过去了！\n我得挂了！$
+
+[MatchCall_BattleFrontierRecordStreakText8] 1d8fc4094c
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\l希望你一切顺利。\p哦，不过你确实顺利。我听说\n你在{STR_VAR_2}连胜\l{STR_VAR_3}场。\p真让人佩服！\n我也得好好培养宝可梦！$
+
+[MatchCall_BattleFrontierRecordStreakText9] 2023494e4b
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p我听说了！你在\n{STR_VAR_2}连胜{STR_VAR_3}场！\p太酷了！\n我也得更努力！$
+
+[MatchCall_BattleFrontierRecordStreakText10] 0e83756e39
+哦，{PLAYER}{KUN}，你好……\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n连胜{STR_VAR_3}场？\p真是了不起的成就。\n我得更加努力。$
+
+[MatchCall_BattleFrontierRecordStreakText11] 1f6b7b71f5
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p听说你是{STR_VAR_2}\n的霸主？\p你连胜了，\n叫什么来着，{STR_VAR_3}场？\p你行啊。\n不知道我能连胜几场？$
+
+[MatchCall_BattleFrontierRecordStreakText12] d75abdaee5
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你一切安好吗？\p有人跟我说起你的事。\n说你在{STR_VAR_2}连胜\l{STR_VAR_3}场？\p这事真够传奇的。\n再见！$
+
+[MatchCall_BattleFrontierRecordStreakText13] dd0f65c28b
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l希望你一切安好。\p听说你在{STR_VAR_2}\n连胜{STR_VAR_3}场。\p我佩服你的干劲！\n先这样。$
+
+[MatchCall_BattleFrontierRecordStreakText14] bc9f9c7054
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l我听说了你的事！\p你不是在{STR_VAR_2}连胜\n{STR_VAR_3}场吗？\p你真鼓舞人心！\n拜拜！$
+
+[MatchCall_BattleDomeText1] c2516b2e80
+嗨！{PLAYER}？\n你好，我是{STR_VAR_1}！\l我听说消息了！\p你在{STR_VAR_2}夺冠\n{STR_VAR_3}次？\p太厉害了！我也得更努力！\n再见！$
+
+[MatchCall_BattleDomeText2] 292adc3853
+你好，我是{STR_VAR_1}！\n我听说了你的事！\p听说你在{STR_VAR_2}\n拿下了{STR_VAR_3}次冠军。\p太棒了！不知道我能不能\n也当上冠军？$
+
+[MatchCall_BattleDomeText3] 7a66b5298c
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\l怎么样？\p我听说你在{STR_VAR_2}\n夺冠{STR_VAR_3}次！\p下次再多拿一次！\n待会儿见！$
+
+[MatchCall_BattleDomeText4] cbbef9d2e8
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n夺冠{STR_VAR_3}次。\p看来你很努力。\n我也要跟上！$
+
+[MatchCall_BattleDomeText5] 7b819932ac
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n夺冠{STR_VAR_3}次。\p我也得加把劲！\n待会儿见！$
+
+[MatchCall_BattleDomeText6] db7852b70e
+嘿，{PLAYER}{KUN}？\n我是{STR_VAR_1}。你好吗？\p对了，我听说你在\n{STR_VAR_2}夺冠{STR_VAR_3}次。\p在你拉开更远之前，\n我得更努力培养宝可梦。$
+
+[MatchCall_BattleDomeText7] 3b91288846
+{PLAYER}{KUN}？\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n夺冠{STR_VAR_3}次？\p真不错。对了，你最近\n有抓到稀有宝可梦吗？\p哦，是这样啊。\n好，拜。$
+
+[MatchCall_BattleDomeText8] aeb140e04e
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\l希望你一切顺利。\l哦，不过你确实顺利。\p我听说你在{STR_VAR_2}\n拿下了{STR_VAR_3}次冠军。\p我也要像你一样培养宝可梦。\n再见。$
+
+[MatchCall_BattleDomeText9] 1a20942cc2
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p我听说了！你在{STR_VAR_2}\n夺冠{STR_VAR_3}次！\p太酷了！\n我也得更努力！$
+
+[MatchCall_BattleDomeText10] 0b473b0605
+哦，{PLAYER}{KUN}，你好。\n我是{STR_VAR_1}。\p你在{STR_VAR_2}连胜\n{STR_VAR_3}次？\p真是了不起的成就。\n我得更加努力。$
+
+[MatchCall_BattleDomeText11] 0d95a20e44
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p听说你是{STR_VAR_2}\n的霸主？\p你连胜了，叫什么来着，\n{STR_VAR_3}次？\p不知道我能不能\n也当上冠军？\p……基本不可能吧？\n好吧，再见！$
+
+[MatchCall_BattleDomeText12] 3274c78c13
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你一切安好吗？\p你在{STR_VAR_2}那个地方\n赢了{STR_VAR_3}次？\p这事真够传奇的。\n再见！$
+
+[MatchCall_BattleDomeText13] cf5f22e5b7
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l希望你一切安好。\p听说你在{STR_VAR_2}\n赢了{STR_VAR_3}次？\p我佩服你的干劲！\n先这样。$
+
+[MatchCall_BattleDomeText14] eb0f0e592b
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l我听说了你的事！\p你不是在{STR_VAR_2}\n拿下{STR_VAR_3}次冠军吗？\p你真鼓舞人心！\n再见！$
+
+[MatchCall_BattlePikeText1] 589f541bab
+嗨！{PLAYER}？\n你好，我是{STR_VAR_1}！\l我听说消息了！\p你在{STR_VAR_2}\n穿过了{STR_VAR_3}个房间！\p太厉害了！\n再见！$
+
+[MatchCall_BattlePikeText2] 080ed62b90
+你好，我是{STR_VAR_1}！\n我听说了你的事！\p听说你在{STR_VAR_2}\n一路通过了{STR_VAR_3}个房间。\p我得更加努力！\n拜！$
+
+[MatchCall_BattlePikeText3] a73d6373e2
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\l怎么样？\p我听说你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间！\p下次再做得更好！\n待会儿见！$
+
+[MatchCall_BattlePikeText4] 36112b79ef
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n一口气通过了{STR_VAR_3}个房间。\p我得训练宝可梦\n努力跟上了！$
+
+[MatchCall_BattlePikeText5] 6cdd4fe528
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间。\p我也得加把劲！\n待会儿见！$
+
+[MatchCall_BattlePikeText6] af15b11cae
+嘿，{PLAYER}{KUN}？\n我是{STR_VAR_1}。你好吗？\p对了，我听说你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间。\p在你拉开更远之前，\n我得更努力培养宝可梦。$
+
+[MatchCall_BattlePikeText7] 3de9716b32
+{PLAYER}{KUN}？\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间？\p真厉害。\p哦，有只稀有的宝可梦过去了！\n好，拜。$
+
+[MatchCall_BattlePikeText8] 867473e19c
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\l希望你一切顺利。\l哦，不过你确实顺利。\p我听说你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间。\p真让人佩服！\n我也要像你一样培养宝可梦。\l再见。$
+
+[MatchCall_BattlePikeText9] 0ad5e5d414
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p我听说了！你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间！\p太酷了！\n我也得更努力！$
+
+[MatchCall_BattlePikeText10] c33782aacd
+哦，{PLAYER}{KUN}，你好。\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间？\p真是了不起的成就。\n我得更加努力。$
+
+[MatchCall_BattlePikeText11] d1d9870f3a
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p听说你是{STR_VAR_2}\n的霸主？\p你通过了，叫什么来着，\n{STR_VAR_3}个房间？\l那也算很了不起了。\p不知道我能不能\n也当上冠军？\p……基本不可能吧？\n好吧，再见！$
+
+[MatchCall_BattlePikeText12] d756c04675
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你一切安好吗？\p你在{STR_VAR_2}那个地方\n通过了{STR_VAR_3}个房间？\p这事真够传奇的。\n再见！$
+
+[MatchCall_BattlePikeText13] b9a64f7926
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l希望你一切安好。\p听说你在{STR_VAR_2}\n通过了{STR_VAR_3}个房间？\p我佩服你的干劲！\n先这样。$
+
+[MatchCall_BattlePikeText14] 99199d70ee
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l我听说了你的事！\p你不是在{STR_VAR_2}\n通过了{STR_VAR_3}个房间吗？\p你真鼓舞人心！\n再见！$
+
+[MatchCall_BattlePyramidText1] f1467f3ff0
+嗨！{PLAYER}？\n你好，我是{STR_VAR_1}！\l我听说消息了！\p你在{STR_VAR_2}里\n爬了{STR_VAR_3}层，对吧？\p太厉害了！\n我也该去挑战一下。$
+
+[MatchCall_BattlePyramidText2] e171a2a4cc
+你好，我是{STR_VAR_1}！\n我听说了你的事！\p听说你在{STR_VAR_2}里\n一路爬上了{STR_VAR_3}层。\p哇，太棒了！\n我也得培养宝可梦！$
+
+[MatchCall_BattlePyramidText3] 0f124e6de7
+嘿，{PLAYER}！\n是我，{STR_VAR_1}。\l怎么样？\p我听说你在{STR_VAR_2}里\n爬了{STR_VAR_3}层！\p下次再做得更好！\n待会儿见！$
+
+[MatchCall_BattlePyramidText4] 5e9a0fcd65
+嘿，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}里\n爬上了{STR_VAR_3}层。\p我得努力跟上了！$
+
+[MatchCall_BattlePyramidText5] da945a058c
+嗨，{PLAYER}{KUN}！\n我是{STR_VAR_1}。\p我听说你在{STR_VAR_2}里\n爬上了{STR_VAR_3}层。\p我也得加把劲！\n待会儿见！$
+
+[MatchCall_BattlePyramidText6] cbd1801f94
+嘿，{PLAYER}{KUN}？\n我是{STR_VAR_1}。你好吗？\p对了，我听说你在{STR_VAR_2}里\n通过了{STR_VAR_3}层。\p在你拉开更远之前，\n我得更努力培养宝可梦。$
+
+[MatchCall_BattlePyramidText7] 7dd9690a4f
+{PLAYER}{KUN}？\n我是{STR_VAR_1}。\p你在{STR_VAR_2}\n爬上了{STR_VAR_3}层？\p不错。那里有稀有的\n宝可梦吗？\p没有啊？\n好，拜。$
+
+[MatchCall_BattlePyramidText8] 6ff0a6e356
+哦，{PLAYER}{KUN}，你好吗？\n我是{STR_VAR_1}。\l希望你一切顺利。\l哦，不过你确实顺利。\p我听说你在{STR_VAR_2}\n通过了{STR_VAR_3}层。\p真让人佩服！\n我也要像你一样培养宝可梦。\l再见。$
+
+[MatchCall_BattlePyramidText9] 7bfc75cccf
+哦，{PLAYER}{KUN}，你好！\n我是{STR_VAR_1}！\p我听说了！你在{STR_VAR_2}\n通过了{STR_VAR_3}层！\p太酷了！\n我也得更努力！$
+
+[MatchCall_BattlePyramidText10] 3604f0bba8
+哦，{PLAYER}{KUN}，你好。\n我是{STR_VAR_1}。\p你在{STR_VAR_2}里\n爬了{STR_VAR_3}层？\p真是了不起的成就。\n我得更加努力。$
+
+[MatchCall_BattlePyramidText11] 49b260abcc
+啊，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\p听说你是{STR_VAR_2}\n的霸主？\p你爬了，叫什么来着，\n{STR_VAR_3}层？\l那也算很了不起了。\p不知道我能不能\n也当上冠军？\p……基本不可能吧？\n好吧，再见！$
+
+[MatchCall_BattlePyramidText12] 9e96c731bd
+你好，{PLAYER}{KUN}。\n是我，{STR_VAR_1}。\l你一切安好吗？\p你在{STR_VAR_2}那个地方\n通过了{STR_VAR_3}层？\p这事真够传奇的。\n再见！$
+
+[MatchCall_BattlePyramidText13] 8165a28385
+啊，你好，{PLAYER}{KUN}！\n我是{STR_VAR_1}！\l希望你一切安好。\p听说你在{STR_VAR_2}里\n爬了{STR_VAR_3}层？\p我佩服你的干劲！\n先这样。$
+
+[MatchCall_BattlePyramidText14] 626cbccfea
+哦，你好，{PLAYER}{KUN}。\n我是{STR_VAR_1}。\l我听说了你的事！\p你不是在{STR_VAR_2}里\n通过了{STR_VAR_3}层吗？\p你真鼓舞人心！\n再见！$
+
+[MatchCall_Text_Mom1] dea6666309
+妈妈：你爸爸和你……\n大家都被宝可梦迷住了。\p宝可梦的魅力到底是什么呢？\p我？\n我最喜欢能帮我\l做日常家务的宝可梦。$
+
+[MatchCall_Text_Mom2] c8eb918f6c
+妈妈：嗨，{PLAYER}！\n你爸爸把自己关在\l橙华道馆里。\p他偶尔会回家。\n但一吃完能吃的\l就又回道馆去了。\p我猜输给你\n对他的自尊心打击很大！$
+
+[MatchCall_Text_Mom3] ae252a6cdb
+妈妈：{PLAYER}……\n别担心我和家里。\p把那双跑步鞋穿到破，\n亲爱的！$
+
+[MatchCall_Text_Roxanne1] f5def52413
+杜鹃：哦，你好，{PLAYER}！\p自从我们认识，我一直在\n努力重新训练。\p我还需要一些时间\n才能重新开放道馆。\p等开放了，请来我的道馆\n再挑战一次！$
+
+[MatchCall_Text_Roxanne2] 0d2c878392
+杜鹃：是{PLAYER}吗？\n恭喜你！\l我一直在听人说起你！\p至于我，还需要一些时间\n才能重新开放道馆。\p等开放了，请来我的道馆\n再挑战一次！$
+
+[MatchCall_Text_Roxanne3] e23fa733dc
+杜鹃：{PLAYER}！\n我的道馆准备好了！\p有空请来卡那兹市！$
+
+[MatchCall_Text_Roxanne4] f725696728
+杜鹃：在卡那兹道馆，\n我们曾经对战过这件事，{PLAYER}，\l是我的骄傲。$
+
+[MatchCall_Text_Brawly1] e6ba9d6b4f
+藤树：嘿，{PLAYER}{KUN}！\p我从我们的那场对战里\n学到了很多。\p我打算重新训练，\n然后重开道馆。\p要重开道馆还需要一些时间。\p不过如果能重开，\n我希望你再来挑战我们。$
+
+[MatchCall_Text_Brawly2] af8fbe5e2a
+藤树：嘿，{PLAYER}{KUN}！\n恭喜你！\p你的战绩随着潮风\n传到了我这里！\p看来我的训练\n还得再加把劲。\p要重开道馆还需要一些时间。\p不过如果能重开，\n我希望你再来挑战我们。$
+
+[MatchCall_Text_Brawly3] f2efd0ded9
+藤树：嘿，{PLAYER}{KUN}！\n我的道馆准备好开战了！\p随时回武斗镇再挑战吧！$
+
+[MatchCall_Text_Brawly4] 37bef6ae6f
+藤树：{PLAYER}{KUN}，我觉得\n和你对战永远不会腻！$
+
+[MatchCall_Text_Wattson1] 8c4e09177f
+铁旋：哦，是你啊！\p你走了以后，我又从头\n重新训练了一场。\p要说重开道馆，\n还得再花点时间。\p在那之前你就等着吧！\n哇哈哈哈！$
+
+[MatchCall_Text_Wattson2] 8083cb237a
+铁旋：哇哈哈哈！\p你真做出来了啊？\n我一直在听人说起你！\p看来我还得再重新训练一阵。\p要说重开道馆，\n还得再花点时间。\p在那之前你就等着吧！\n哇哈哈哈！$
+
+[MatchCall_Text_Wattson3] 82ecfaf8f5
+铁旋：哦，是你啊！\n我的道馆准备好了！\p随时来紫堇市！\n哇哈哈哈！$
+
+[MatchCall_Text_Wattson4] c8d073321d
+铁旋：哇哈哈哈！\p和你对战总是充满\n电击般的力量！$
+
+[MatchCall_Text_Flannery1] d4414fee76
+亚莎：{PLAYER}……\p对战时，我完全明白了\n自己有多不成熟。\p但我还没完！\p我要重做训练，\n重开道馆。\p{PLAYER}，到时候\n请再来挑战我们。$
+
+[MatchCall_Text_Flannery2] 26e6d39fc3
+亚莎：你好，{PLAYER}？\n恭喜你！\p你成功的消息像火山的\n热气一样传到了这里！\p我们这边的训练\n进展得很好。\p等道馆准备好，\n联络名单里我的名字旁\l就会出现标记。$
+
+[MatchCall_Text_Flannery3] 0fb20e4e94
+亚莎：哦，{PLAYER}？\n我们的道馆准备好了！\p来釜炎镇泡泡温泉，\n顺便挑战一场吧！$
+
+[MatchCall_Text_Flannery4] a1cfbd6bdb
+亚莎：{PLAYER}……\n我敢肯定，你每次\l都在变得更强。$
+
+[MatchCall_Text_Winona1] beb28a2c89
+娜琪：你好，{PLAYER}！\p多亏那场对战，我明白了\n自己的弱点！\p等我重开道馆，\n我不会再输了！$
+
+[MatchCall_Text_Winona2] 7aff66f7bd
+娜琪：你做到了，{PLAYER}！\p新冠军的消息\n传到了茵郁市！\p不过……下次对战时，\n结局不会和这次一样。$
+
+[MatchCall_Text_Winona3] b8d516fc33
+娜琪：是{PLAYER}吗？\n我们的道馆重新开张了！\p我们在茵郁市等你！$
+
+[MatchCall_Text_Winona4] 15b4ca7e06
+娜琪：{PLAYER}……\n虽然我输了，但我的翅膀\l永远不会折断。\p是的，就像你从不\n放弃自己的梦想一样。$
+
+[MatchCall_Text_TateLiza1] fa2c5e0b30
+小南：哦！你是……\n小兰：{PLAYER}！\p小南：我们又去训练了……\n小兰：为了重开道馆！\p小南：等道馆准备好……\n小兰：等道馆准备好……\p小南：我们的名字旁就会出现标记……\n小兰：在联络名单里。$
+
+[MatchCall_Text_TateLiza2] e5215a7c85
+小南：{PLAYER}，恭喜！\n小兰：{PLAYER}，恭喜！\p小南：我们两个人……\n小兰：还在训练！\p小南：还需要一些时间，不过……\n小兰：等道馆准备好……\p小南：我们的名字旁就会出现标记……\n小兰：在联络名单里。$
+
+[MatchCall_Text_TateLiza3] f11693d494
+小南：{PLAYER}！\n小兰：{PLAYER}！\p小南：我们的道馆准备好了！\n小兰：我们的道馆准备好了！\p小南：请随时来……\n小兰：绿岭市！$
+
+[MatchCall_Text_TateLiza4] ec47d624f3
+小南：{PLAYER}，我们那场对战……\n小兰：是宝贵的经验。\p小南：如果能……\n小兰：再一起对战就好了！$
+
+[MatchCall_Text_Juan1] 711e66cf1d
+亚当：嗯……\n{PLAYER}{KUN}……是你吧？\p我们那场对战——它让我\n想起了初次\l遇见米可利的时候。\p也许你是位有可能\n超越米可利的天才！$
+
+[MatchCall_Text_Juan2] 0ad91a10f8
+亚当：呵呵……{PLAYER}{KUN}……\n你终于实现了目标。\p我识人的眼光\n没有错……\p希望还能再见到你，\n因为你已经登上了\l力量与声望的顶峰。$
+
+[MatchCall_Text_Juan3] 3d5d166848
+亚当：呵呵……{PLAYER}{KUN}……\p我们的琉璃道馆\n终于重新开放了。\p如果你想见我，\n随时欢迎来访。$
+
+[MatchCall_Text_Juan4] 0d7794f44e
+亚当：{PLAYER}{KUN}……\p就像最美的音乐，我们的对战\n在我心中激起\l灵感的和弦……\p我闭上眼，就能看到你\n乘着旋律飞翔……$
+
+[MatchCall_Text_Sidney] 76d3077907
+花月：哟，{PLAYER}！\p想再和我对战的话，\n随时回宝可梦联盟来。\p我一直在这儿！\n我等着你！$
+
+[MatchCall_Text_Phoebe] fbffbd4d49
+芙蓉：嗨，{PLAYER}！\p找个时间再回来一趟\n怎么样？\p我想看看你和宝可梦的\n羁绊又加深了多少。$
+
+[MatchCall_Text_Glacia] 954f159c04
+小枫：你好，{PLAYER}。\p我相信你没有因为\n自己的力量而自满吧？\p如果你想冷却一下\n火热的情绪，就来\l宝可梦联盟吧……$
+
+[MatchCall_Text_Drake] 0e8cb1697a
+源治：那个声音……{PLAYER}，是你？\n你听起来很好……\p我听说现在有个叫\n对战开拓区的设施，\l用来考验训练家的本领。\p不过，如果你想进行真正的\n对战，宝可梦联盟\l无可替代！\p你不觉得吗，{PLAYER}？$
+
+[MatchCall_Text_Wallace] 57d825e0e6
+米可利：你好，{PLAYER}{KUN}。\n你见过大吾了吗？\p他……\n其实强得惊人。\p不过，他是个很少对战的\n怪人。\p比起对战，他更喜欢\n寻找稀有的石头。\p我敢说他现在正在某个洞窟\n或险峻的山里挖石头。\p可什么是稀有石头呢？\n我能想到的只有陨石……$
+
+[MatchCall_Text_MayRayquazaCall] d3597db06e
+………………\n…………滴！\p小遥：嗨，{PLAYER}{KUN}！\p我刚才在比奇镇。\p我看到一只巨大的绿色宝可梦\n在高空飞过。\p我……\n我从没见过那样的东西。\p不知道那是什么。\n这算不算重大发现？\p………………\n…………咔嚓！$
+
+[MatchCall_Text_BrendanRayquazaCall] a7af07255a
+………………\n…………滴！\p祐树：嘿，{PLAYER}！\n我刚才在比奇镇。\p我看到一只巨大的绿色宝可梦\n飞过天空。\p我从没见过那么惊人\n的东西。\p{PLAYER}，真希望你也看到了。\p………………\n…………咔嚓！$
+
+[MatchCall_Text_May1] d12c24b8c5
+小遥：嗨，{PLAYER}{KUN}！\p布里尼先生已经不当水手了，\n但我还是时常看到他和\l他的小鸭嘴出海。\p他一定还是很爱大海。$
+
+[MatchCall_Text_May2] 00ee66ead2
+小遥：嗨，{PLAYER}{KUN}！\p你知道橙华市、武斗镇\n这种小城镇都有道馆吧？\p可凯那市这么大的港口\n却没有道馆，真奇怪。\p等他们终于建起道馆，\n我一定要去申请当馆主。$
+
+[MatchCall_Text_May3] 18246e3938
+小遥：嗨，{PLAYER}{KUN}！\p你还记得卡那兹市那位\n叫“居合斩之家”的人吗？\l他在那里有栋房子，记得吧？\p我发现他弟弟住在紫堇市。\p你猜他叫什么？\p………………\n………………\p碎岩之家的那位！$
+
+[MatchCall_Text_May4] 5287d83987
+小遥：{PLAYER}{KUN}？\p卡绿隧道……\n它叫这个名字，是因为\l它连接卡那兹市和绿荫镇。$
+
+[MatchCall_Text_May5] f81efb55a5
+小遥：{PLAYER}{KUN}，你好吗？\p我现在在111号道路。\p我要去一位老婆婆家\n休息一下。\p她就住在沙漠北边。$
+
+[MatchCall_Text_May6] 01505d7453
+小遥：嗨，{PLAYER}{KUN}！\p你知道沙漠里的幻影塔吗？\p据说它像幻影一样，\n神秘地时而出现时而消失。\p真希望我能见到它。$
+
+[MatchCall_Text_May7] d1112725d2
+小遥：{PLAYER}{KUN}，呀吼！\n我现在在119号道路。\p这里有条大河，\n而且经常下雨。\p我全身都湿透了！$
+
+[MatchCall_Text_May8] 46fc813b81
+小遥：{PLAYER}{KUN}，你好。\p送火山是安葬逝去\n宝可梦的墓地。\p也许正因如此，那里\n到处都是幽灵属性的宝可梦！$
+
+[MatchCall_Text_May9] ebfd0bf265
+小遥：嗨，{PLAYER}{KUN}！\p我本想去釜炎镇\n泡温泉。\p可在路上的凹凸山道附近，\n我碰到了一些看起来\l很凶的人。气氛很糟！$
+
+[MatchCall_Text_May10] e3afc4b060
+小遥：嗨，{PLAYER}{KUN}！\n你看新闻了吗？\p听说库斯诺吉馆长乘坐潜水艇\n探险时发现了\l海底洞窟。$
+
+[MatchCall_Text_May11] 09517da486
+小遥：嗨，{PLAYER}{KUN}！\n你不觉得很棒吗？\p就算没有船，\n也能用宝可梦的招式\l渡过大海。\p你知道还有更多吗？\p还有一种宝可梦招式\n能带你到海底。$
+
+[MatchCall_Text_May12] 4de03e73e3
+小遥：嗨，{PLAYER}{KUN}！\n希望你一切顺利！\p你在海上是不是遇到过\n去路被挡住的情况？\p试试潜到水下，\n沿着海沟前进。\p到了另一边，\n再浮上水面。很简单！$
+
+[MatchCall_Text_May13] 25d8536c58
+小遥：嗨，{PLAYER}{KUN}！\p最近怎么样？\n图鉴收集得顺利吗？\p我听说世上有超级远古的\n宝可梦。而且有三只！\p我真想见见，哪怕一只……$
+
+[MatchCall_Text_May14] 8c835093be
+小遥：{PLAYER}{KUN}！\n我听到传言了！\p你打败了琉璃道馆\n的馆主？\p那你离目标\n不远了吧？$
+
+[MatchCall_Text_May15] d5d49f5452
+小遥：丰缘已经没有哪个训练家\n不知道你是谁了，{PLAYER}{KUN}！\p我告诉别人我和你是朋友，\n{PLAYER}{KUN}，他们都很\l吃惊！$
+
+[MatchCall_Text_Brendan1] 0ea9d30cb7
+祐树：嘿，{PLAYER}！\p布里尼先生已经不当水手了，\n但我还是时常看到他和\l他的小鸭嘴出海。\p我猜他一定还是很爱大海。$
+
+[MatchCall_Text_Brendan2] 949f5c46d3
+祐树：嘿，{PLAYER}！\p我真不明白橙华市、武斗镇\n这种小城镇为什么都有道馆。\p我是说，凯那市这么大的港口\n却没有道馆。\p等他们终于建起道馆，\n我一定要去申请当馆主。$
+
+[MatchCall_Text_Brendan3] 522b855a6b
+祐树：哟，{PLAYER}！\p你还记得卡那兹市那位\n叫“居合斩之家”的人吗？\l他在那里有栋房子，对吧？\p结果我发现他弟弟\n住在紫堇市。\p你猜他叫什么？\p………………\n………………\p碎岩之家的那位！$
+
+[MatchCall_Text_Brendan4] 3197325887
+祐树：这个声音……{PLAYER}？\p卡绿隧道之所以叫这个名字，\n是因为它连接卡那兹市和\l绿荫镇。\p你知道吗？$
+
+[MatchCall_Text_Brendan5] 492d82d2f2
+祐树：{PLAYER}，怎么了？\p嘿，我现在在111号道路。\p我要去沙漠北边一位老婆婆家\n休息一下。\p如果你在附近，\n也该去看看她。$
+
+[MatchCall_Text_Brendan6] 6325ec3adc
+祐树：嘿，{PLAYER}！\p你知道沙漠里的幻影塔吗？\p据说它像幻影一样，\n只能偶尔看到。\p我真想见见！$
+
+[MatchCall_Text_Brendan7] dfa5bf4b09
+祐树：哪位？哦，{PLAYER}？\n你猜怎么着？我现在在119号道路。\p这里有条大河，\n而且一直在下雨。\p我全身都湿透了！$
+
+[MatchCall_Text_Brendan8] 2455c468c9
+祐树：{PLAYER}！\p送火山是安葬逝去\n宝可梦的墓地。\p大概正因如此，那里\n到处都是幽灵属性的宝可梦！$
+
+[MatchCall_Text_Brendan9] 0963666fbd
+祐树：嘿，{PLAYER}。\p我在回釜炎镇温泉的路上。\p可在凹凸山道附近，\n我碰到了一些很凶的人。\p那些家伙……\n我想他们是熔岩队。$
+
+[MatchCall_Text_Brendan10] a144dba0ca
+祐树：嗨，{PLAYER}！\n你看新闻了吗？\p听说库斯诺吉馆长乘坐潜水艇\n探险时发现了\l海底洞窟。$
+
+[MatchCall_Text_Brendan11] 990c663350
+祐树：嘿，{PLAYER}！\n你不觉得很棒吗？\p就算没有船，\n也能用宝可梦的招式\l渡过大海。\p而且还有一种招式能带你\n到海底。\p天啊，宝可梦真是无所不能！$
+
+[MatchCall_Text_Brendan12] 69bc26f428
+祐树：好啊，{PLAYER}！\n你最近怎么样？\p你在海上是不是遇到过\n去路被挡住的情况？\p试试潜到水下，\n沿着海底的海沟前进。\p到了另一边，\n再浮上水面。很简单！$
+
+[MatchCall_Text_Brendan13] 9603a4b9e2
+祐树：嘿，{PLAYER}！\p最近怎么样？图鉴\n收集得顺利吗？\p我听说世上有超级远古的\n宝可梦。而且不止一只——三只！\p我真想抓到一只……$
+
+[MatchCall_Text_Brendan14] 9e7f1cf914
+祐树：{PLAYER}！\n我听到传言了！\p你打败了琉璃道馆的馆主？\n太厉害了！\p你离目标已经很近了！$
+
+[MatchCall_Text_Brendan15] 44964362a7
+祐树：丰缘已经没有哪个训练家\n不知道你是谁了，{PLAYER}！\p我告诉别人我和你是朋友，\n{PLAYER}，他们都很\l羡慕！$
+
+[MatchCall_Text_Wally1] 1f0d1f2ba9
+小胜：哦，{PLAYER}！\p我变得健康了，\n身体也越来越结实。\p{PLAYER}，希望我也能\n很快成为像你这样的训练家！$
+
+[MatchCall_Text_Wally2] 11af9d591d
+小胜：{PLAYER}，你好！\p卡绿隧道打通之后，\n旺达一直非常开心！$
+
+[MatchCall_Text_Wally3] 502649ec31
+小胜：哦，{PLAYER}！\p我……我没告诉任何人就\n离开了绿荫镇叔叔家。\p不知道他会不会生我的气……\p{PLAYER}，你能明白\n我的心情吧？$
+
+[MatchCall_Text_Wally4] 1b74c1fbba
+小胜：{PLAYER}？\n是我，小胜！\p训练家的世界真了不起！\p只要我和宝可梦在一起，\n就会有很多人跟我打招呼！\p就好像大家通过宝可梦\n连接在一起！$
+
+[MatchCall_Text_Wally5] 98b6aad9dd
+小胜：{PLAYER}？太棒了！\n我们一起抓的那只拉鲁拉丝？\l它进化了，{PLAYER}！\p也许我很有天赋……\p哦，不过我不该\n这么得意！\p毕竟该受称赞的是\n宝可梦！$
+
+[MatchCall_Text_Wally6] 69f916151f
+………………\n………………\p小胜好像不在\n领航员的服务范围内……$
+
+[MatchCall_Text_Wally7] 805c26cb51
+小胜：哦，{PLAYER}！\p在遇见你之前，我几乎\n从不出家门……\p可现在，我正和我自己的\n宝可梦一起冒险……\p{PLAYER}……\n谢谢你……$
+
+[MatchCall_Text_Scott1] 70b204da5f
+斯科特：好啊，{PLAYER}{KUN}！\p你知道宝可梦到处都能\n找到吧？\p山里、海里、\n到处都是高草的地方？\p和宝可梦一样，训练家也是\n到处都能找到。\p所以我也得四处奔波。\n忙，忙！$
+
+[MatchCall_Text_Scott2] 95790e272c
+斯科特：我现在在119号道路。\n这里到处都是训练家！\p而且好像到处都长满了\n高草。\p穿着短裤在这里走，\n痒得我受不了！$
+
+[MatchCall_Text_Scott3] 7656c56868
+斯科特：嗨，嗨，{PLAYER}{KUN}！\p你有机会登上送火山\n了吗？\p那地方是安葬逝去宝可梦的\n墓地。\p是每个训练家都该\n登顶一次的地方。$
+
+[MatchCall_Text_Scott4] a8c654fb90
+斯科特：嗨，{PLAYER}{KUN}！\p我一直听说有些奇怪的\n团伙在惹麻烦。\p好像是叫熔岩队和水舰队。\p我倒是觉得里面\n应该有些本事不错的训练家。\p……可要是他们只是混混的话……$
+
+[MatchCall_Text_Scott5] 369105a5e1
+斯科特：哦，你好，{PLAYER}{KUN}。\p海底会不会有很强的\n训练家呢？\p我没法亲自去看。\n一来我不会游泳。\l二来我不养宝可梦……$
+
+[MatchCall_Text_Scott6] be48cdacd0
+斯科特：嗨，嗨，{PLAYER}{KUN}！\p你知道集齐所有道馆徽章，\n就能挑战宝可梦联盟吧？\p以你的才能，成为冠军\n不是空想。\p可你知道吗？\n还有更厉害的地方。\p不过，现在我只能说到这里。\p这是你可以期待的事。\p等你一路赢过宝可梦联盟，\n进入名人堂……！$
+
+[MatchCall_Text_Scott7] b438f2a31f
+………………\n………………\p斯科特好像不在\n领航员的服务范围内……$
+
+[MatchCall_Text_Norman1] 60efa16a83
+爸爸：在卡那兹市，有位名字\n很奇怪的先生，\l大家都叫他“居合斩之家”。\p如果你在那一带，\n该去拜访他一下。$
+
+[MatchCall_Text_Norman2] 07be8a920c
+爸爸：嗯……一点一点，但很扎实，\l你正在变强，{PLAYER}。\p你越强，就飞得离你妈妈和我\l越远越高……\p这种感觉很难说清。$
+
+[MatchCall_Text_Norman3] cf55fafbe8
+爸爸：原来如此……\n你已经集齐四枚道馆徽章了……\p现在避不开了。\n我会照约定和你对战。\p随时来吧。\n我们都在等你！$
+
+[MatchCall_Text_Norman4] e2de0012a6
+爸爸：{PLAYER}！你也该时不时\n回去看看你妈妈。\p我要留在这里，\n加倍训练。\p对战之道既深奥\n又无情！$
+
+[MatchCall_Text_Norman5] d341d20e5d
+爸爸：哦，你好，{PLAYER}！\p什么？熔岩徽章？\n我不知道那是什么。\p不过名字里带“熔岩”，\n大概和火山有什么关系吧！$
+
+[MatchCall_Text_Norman6] ea07cd623b
+爸爸：哈！哈！喝！\p……哦？{PLAYER}！\p你正好撞见我在\n进行宝可梦训练！$
+
+[MatchCall_Text_Norman7] 133efc3b4a
+爸爸：{PLAYER}！\p谁会想到你成了\n宝可梦联盟的冠军……\p好！\n我也不会落后的！$
+
+[MatchCall_Text_Norman8] 603378a848
+爸爸：嗯？{PLAYER}？\n来得正好！\p这次我要向你\n发起对战。\p我在橙华道馆等你。\n随时接受我的挑战！$
+
+[MatchCall_Text_Norman9] f2bca0c536
+爸爸：……你真让我惊讶，{PLAYER}。\n你还要飞得多高？$
+
+[MatchCall_Text_Steven1] 5da74eef66
+大吾：嗨，{PLAYER}{KUN}！\p你去过紫堇市\n了吗？\p你该去自行车店\n弄一辆音速自行车。\p然后，试着好好探索\n一下卡绿隧道。\p说不定会有新发现。$
+
+[MatchCall_Text_Steven2] 18bb935075
+大吾：嗨，{PLAYER}{KUN}！\p到目前为止我遇见过\n很多不同的训练家。\p但你是独一无二的。\n你和别人都不一样。$
+
+[MatchCall_Text_Steven3] ba0348b60a
+大吾：嗨，{PLAYER}{KUN}！\p和宝可梦一起冒险时，\n你会怎么想？\p你觉得它们是强大的\n伙伴吗？\p你觉得它们是有趣的\n同伴吗？\p你的想法不同，\n冒险的意义也会不同。$
+
+[MatchCall_Text_Steven4] fc434b7811
+大吾：你好？\n{PLAYER}{KUN}？\p我在宇宙中心\n遇到了点麻烦。\p抱歉，现在不能聊。\n拜！$
+
+[MatchCall_Text_Steven5] f467ca1796
+大吾：哦！\n{PLAYER}{KUN}！\p不用说了。\n现在不是说话的时候。\p你要相信自己，\n做正确的事。$
+
+[MatchCall_Text_Steven6] ab7d4174c3
+………………\p大吾好像\n没有接电话……$
+
+[MatchCall_Text_Steven7] dd2f02b4e6
+大吾：{PLAYER}{KUN}……恭喜你\n进入名人堂。\p………………\n………………\p希望我们能在某个地方\n再见面！$
+
+[MatchCall_Text_BirchRegisterCall] 5f174d0eb6
+小田卷博士：哦，{PLAYER}{KUN}！\n我已经听说你的事了！\p看来你的领航员升级了\n联络功能。\p那么，我也该登录一下！\p这样即使你在外面，\n我也能查看你的图鉴。\p………………$
+
+[MatchCall_Text_RegisteredBirch] 2510c06e13
+把小田卷博士\n登录到了领航员里。$
+
+[MatchCall_Text_UnusedProfBirch] 5a931778df
+小田卷博士：同时拥有图鉴和领航员，\n研究宝可梦就更有趣了，对吧？$
+
+[MatchCall_Text_MrStone1] 6bd7a98380
+兹伏奇：哦？{PLAYER}{KUN}！\p既然你打给我了，\n说明领航员运行正常！\p其他人也会被登录进去，\n你也试试给他们打电话！\p好！好！\n你看起来很开心！\p嗯……\n我怎么知道的？\p因为我正从办公室的窗户\n往下看着你！\p哇哈哈哈！\n再见！$
+
+[MatchCall_Text_MrStone2] 6409913130
+兹伏奇：哦？{PLAYER}{KUN}！\p怎么了？你把我那件\n小差事忘了吗？\p我要你把我的信送到\n武斗镇的大吾那里。\p之后，把我们的包裹送到\n凯那市的库斯诺吉馆长那里。\p你记得吧？\p好了，我是个忙碌的社长，\n得挂了！拜拜！$
+
+[MatchCall_Text_MrStone3] 8a7c64bb8c
+兹伏奇：哦！{PLAYER}{KUN}！\p啊，这么说你见过大吾了！\n那我得奖励你！\p你再来卡那兹市的时候，\n到办公室来找我。\p我等你！$
+
+[MatchCall_Text_MrStone4] 368a97e18d
+兹伏奇：哦！{PLAYER}{KUN}！\p你知道得文公司在挖\n卡绿隧道吗？\p但为了保护那一带的宝可梦，\n我们停止了工程。\p这道理很简单。\p让宝可梦安稳生活，\n比我们自己方便更重要。$
+
+[MatchCall_Text_MrStone5] c8cc4f1ae6
+兹伏奇：你好，你好，{PLAYER}{KUN}！\p我听橙华市的人说，\n你是千里的孩子！\p难怪你这么能干！$
+
+[MatchCall_Text_MrStone6] 589b752b90
+兹伏奇：什么？\p你和自己的父亲对战，\n还打败了他？\p太惊人了！\p没想到我结交了\n这么了不起的人！哇哈哈！$
+
+[MatchCall_Text_MrStone7] 59ccd8c052
+你好！\n这里是得文公司……\l哦，你好，{PLAYER}！\p我们社长刚才还在，\n但他出去了。\p我们社长很忙，\n不过你好像也一样忙，{PLAYER}。$
+
+[MatchCall_Text_MrStone8] 4f91574bf8
+……嗯？……什么？\p固拉……是的？……多？\p信号断了……\n……听不清……\p嗡——……$
+
+[MatchCall_Text_MrStone9] d84332fdce
+……嗯？……什么？\p海底……是的？……洞窟……？\p信号断了……\n……听不清……\p嗡——……$
+
+[MatchCall_Text_MrStone10] 28343be346
+兹伏奇：{PLAYER}{KUN}！是我！\p看来你卷进了各种各样的事，\n可我太忙，\l完全不知道具体发生了什么！\p不过，我劝你走自己相信的路，\n并且走下去。\p我永远站在你这边！\n保重！$
+
+[MatchCall_Text_MrStone11] b85f7b9d7a
+兹伏奇：…………\n是{PLAYER}{KUN}吗？\p你的声音充满自信，\n我一下子都没认出来！\p嗯！你有空一定要来\n得文公司看看！$

@@ -8,6 +8,9 @@
 #include <string.h>
 #include "global.h"
 #include "3ds_locale.h"
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#include "3ds_locale_text.h"
+#endif
 #include "3ds_extras.h"
 #include "3ds_platform.h"
 #include "3ds_nuzlocke.h"
@@ -69,6 +72,7 @@ static const char *const sLabelText[CTR_NUZ_LABEL_COUNT] = {
  * marks; an accented Latin letter as its plain one (the cells' own texts keep
  * the accents, these dynamic ones are drawn with the game's font).
  */
+#if !(defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN)
 /* U+00C0..U+00FF; a space: no plain letter, dropped. */
 static const char sLatin1Plain[] = "AAAAAAACEEEEIIIIDNOOOOO OUUUUY s" "aaaaaaaceeeeiiiidnooooo ouuuuy y";
 
@@ -92,10 +96,16 @@ static u8 GameChar(unsigned c)
     default: return CHAR_SPACE;
     }
 }
+#endif
 
 /* Appends `text` at `out` (`used` characters already), EOS-terminated. */
 static unsigned AppendText(u8 *out, unsigned used, const char *text)
 {
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (used >= TEXT_SIZE)
+        return TEXT_SIZE > 0 ? TEXT_SIZE - 1 : 0;
+    return used + (unsigned)CtrLocale_ToGame(out + used, TEXT_SIZE - used, text ? text : "");
+#else
     const unsigned char *s = (const unsigned char *)text;
 
     while (*s != '\0' && used + 1 < TEXT_SIZE)
@@ -123,6 +133,7 @@ static unsigned AppendText(u8 *out, unsigned used, const char *text)
     }
     out[used] = EOS;
     return used;
+#endif
 }
 
 static const u8 *SetText(u8 *out, const char *text)
@@ -452,7 +463,11 @@ const uint8_t *CtrNuzlockeUi_MarkFaintedText(void)
         return SetText(text, sNoneText[0]);
     if (sArm == ARM_FAINTED)
         return SetText(text, sConfirmText[0]);
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    snprintf(ascii, sizeof(ascii), CtrZh_TranslateUi(sToMarkFormat[0]), count);
+#else
     snprintf(ascii, sizeof(ascii), sToMarkFormat[0], count);
+#endif
     return SetText(text, ascii);
 }
 
@@ -465,10 +480,17 @@ const uint8_t *CtrNuzlockeUi_CapText(void)
     if (!Enabled() || !CtrGame_IsOverworld())
         return SetText(text, "--");
     cap = CtrNuz_NextCap(BadgeCount(), &leader);
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (leader > 8)
+        snprintf(ascii, sizeof(ascii), CtrZh_TranslateUi(sChampionFormat[0]), cap);
+    else
+        snprintf(ascii, sizeof(ascii), CtrZh_TranslateUi(sGymFormat[0]), leader, cap);
+#else
     if (leader > 8)
         snprintf(ascii, sizeof(ascii), sChampionFormat[0], cap);
     else
         snprintf(ascii, sizeof(ascii), sGymFormat[0], leader, cap);
+#endif
     return SetText(text, ascii);
 }
 

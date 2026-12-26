@@ -1,0 +1,44 @@
+[Route113_GlassWorkshop_Text_GoCollectAshWithThis] b569af88ac
+这一带被火山灰覆盖，\n呼—呼！\p我有特别的天赋，呼—呼。\p我用火山灰做玻璃，\n再做道具，呼—呼。\p拿上这个去收集灰吧，呼—呼。$
+
+[Route113_GlassWorkshop_Text_ExplainSootSack] ad6f874bec
+拿着那个煤灰袋走过\n成堆的灰，呼—呼。\p它就会装满火山灰，\n呼—呼。\p觉得收集得差不多了，\n就来找我，呼—呼。$
+
+[Route113_GlassWorkshop_Text_LetsSeeCollectedAshes] a76caadd8a
+你收集到灰了吗，呼—呼？\n让我看看，呼—呼。$
+
+[Route113_GlassWorkshop_Text_NotEnoughAshNeedX] bef7a33e8f
+嗯……\n这里的灰不够，呼—呼。\l这点灰做不了玻璃，呼—呼。\p让我算算……要做一支蓝色玻璃笛，\n你得走{STR_VAR_1}步，\l呼—呼。$
+
+[Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike] d26dd1385d
+哦！\n你收集了不少灰，呼—呼！\p我给你做个玻璃制品，呼—呼！\n你想要哪个，呼—呼？$
+
+[Route113_GlassWorkshop_Text_IsThatTheItemForYou] 3d897db32c
+要{STR_VAR_1}吗，呼—呼？\n就是它吗，呼—呼？$
+
+[Route113_GlassWorkshop_Text_WhichWouldYouLike] c922f6f1aa
+你想要哪个，呼—呼？$
+
+[Route113_GlassWorkshop_Text_IllMakeItemForYou] 021153d7f8
+那就做{STR_VAR_1}吧，呼—呼！\p好！我这就给你做，呼—呼。\n稍等一下，呼—呼。$
+
+[Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem] 9a732b0b38
+要{STR_VAR_1}吗，呼—呼？\p不过这里的灰不够做那个，\n呼—呼。\p让我算算……要做出那个道具，\n你得走过{STR_VAR_2}步的火山灰，\l呼—呼。\p那你要改成做哪个，呼—呼？$
+
+[Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything] 9c925524c4
+你收集了那么多灰，\n却什么都不要，呼—呼？$
+
+[Route113_GlassWorkshop_Text_IveFinishedGlassItem] 1ede563d08
+啊，你的{STR_VAR_1}做好了。\n拿去吧，呼—呼。$
+
+[Route113_GlassWorkshop_Text_NoRoomInBag] 97285c4caf
+哦？\n你的背包里没空间了，呼—呼。\p我先替你保管，\n以后再来吧，呼—呼。$
+
+[Route113_GlassWorkshop_Text_NoRoomInPC] 0da0d1cf4e
+哦？\n你的电脑里没空间了，呼—呼？\p我先替你保管，\n以后再来吧，呼—呼。$
+
+[Route113_GlassWorkshop_Text_HaventGotYourSootSack] 55b630d385
+哈？你没带着煤灰袋，\n呼—呼。\p要收集火山灰，\n就得一直带着它，呼—呼。$
+
+[Route113_GlassWorkshop_Text_FunToBlowGlassFlute] ca4af8ae09
+老板说话的时候，\n吹玻璃笛真好玩。\p呼—呼！呼—呼！$

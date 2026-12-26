@@ -1,0 +1,56 @@
+[RustboroCity_PokemonSchool_Text_BlackboardListsStatusChanges] 39e8827b0a
+黑板上写着战斗中可能\n影响宝可梦的状态变化。$
+
+[RustboroCity_PokemonSchool_Text_ReadWhichTopic] ade1e7ad79
+你想看哪一项？$
+
+[RustboroCity_PokemonSchool_Text_ExplainPoison] 35bc4f4044
+宝可梦中毒后，\n会不断损失HP。\p中毒的效果在对战结束后\n依然保留。\p中毒的宝可梦在行走时\nHP也会下降。\p用解毒药\n可以治好中毒。$
+
+[RustboroCity_PokemonSchool_Text_ExplainParalysis] 76b3a2d13a
+宝可梦麻痹后，\n速度会下降。\p战斗中有时还会\n无法行动。\p麻痹在对战结束后依然保留。\n用麻痹药可以治好。$
+
+[RustboroCity_PokemonSchool_Text_ExplainSleep] 4f38a3afda
+宝可梦睡着后，\n就无法攻击了。\p它有时会自己醒来，\n但如果一直睡到对战结束，\l它会继续保持睡着。\p用解眠药可以\n让它醒过来。$
+
+[RustboroCity_PokemonSchool_Text_ExplainBurn] 2f861d1171
+灼伤会降低攻击力，\n还会不断削减中招者的HP。\p灼伤在对战结束后也会持续。\n用灼伤药可以治好。$
+
+[RustboroCity_PokemonSchool_Text_ExplainFreeze] 6f8ba28ec9
+宝可梦被冰冻后，\n就完全动弹不得。\p对战结束后依然保持冰冻。\n用解冻药可以解冻。$
+
+[RustboroCity_PokemonSchool_Text_StudentsWhoDontStudyGetQuickClaw] 6c7e0db119
+不好好学习的学生，\n就尝尝我的先制之爪。\p你是不是好学生，\n从你怎么用这个道具\l就能看出来。$
+
+[RustboroCity_PokemonSchool_Text_ExplainQuickClaw] 1b2c7ec3be
+持有先制之爪的宝可梦，\n有时会加快速度，\l抢在对手之前行动。\p还有很多道具\n是给宝可梦携带的。\p光这些就够你学很久了！$
+
+[RustboroCity_PokemonSchool_Text_TradingRightNow] 9ab8a2371c
+我正在和朋友\n交换宝可梦。$
+
+[RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot] 6567461c88
+我一直想要一只橡实果，\n终于能拿到了！$
+
+[RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems] 54ba46ca7a
+宝可梦可以携带道具，\n但它们不知道怎么用\l伤药、解毒药这类\l人造的道具。$
+
+[RustboroCity_PokemonSchool_Text_ConfusedPokemonAttacksItself] 9747716cee
+你知道有些宝可梦的招式\n会让宝可梦混乱吧？\p混乱的宝可梦有时候\n会不由自主地攻击自己。\p不过只要离开战斗，\n它就会恢复正常。$
+
+[RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry] 9702118041
+携带树果的宝可梦\n会自己恢复……\p宝可梦能携带的道具\n有很多种……\p唉，做笔记\n真难啊……$
+
+[RustboroCity_PokemonSchool_Text_StudentsNotes] d7fe52ff0f
+这是这位学生的笔记本……\p捕捉宝可梦要用\n精灵球。\p训练家最多可以带\n六只宝可梦同行。\p所谓训练家，就是捕捉、培养\n宝可梦，并和它们对战的人。\p训练家的使命，就是打败\n在宝可梦道馆里\l等待挑战者的强大训练家。$
+
+[RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut] 0692f61ef4
+你好？我们是不是见过？\n我想是在橙华市吧。\p自我介绍一下。\n我叫斯科特。\p我一直在各地旅行，\n寻找出色的训练家。\p说得具体些，\n我在找宝可梦对战的高手。\p那么，你来这所学校\n有什么事？你也是训练家吗？\p你首先该做的，\n是让宝可梦学会居合斩。\p如果我没记错，\n这个镇上有人会居合斩。$
+
+[RustboroCity_PokemonSchool_Text_StudentTalentLevelUnknown] 97c7192058
+斯科特：嗯……\p这里学生的水平还不好说。\n不过潜力是有的。$
+
+[RustboroCity_PokemonSchool_Text_ScottStoneBadge] fb76ddf485
+斯科特：哦，那是什么？\p是岩石徽章吧？\n很了不起嘛。\p不过，我倒是很想\n看看你的对战。\p光看联盟徽章，\n还真看不出你是什么样的训练家。$
+
+[RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge] 451435b4d0
+你好？我们是不是见过？\n我想是在橙华市吧。\p自我介绍一下。\n我叫斯科特。\p我一直在各地旅行，\n寻找出色的训练家。\p说得具体些，\n我在找宝可梦对战的高手。\p哦，那是什么？\n是岩石徽章吧？\p对刚起步的你来说，\n已经相当了不起了。\p不过，我倒是很想\n看看你的对战。\p光看联盟徽章，\n还真看不出你是什么样的训练家。$

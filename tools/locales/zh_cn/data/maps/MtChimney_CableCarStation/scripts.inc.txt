@@ -1,0 +1,8 @@
+[MtChimney_CableCarStation_Text_CableCarReadyGetOn] 8949a171ed
+缆车已经准备好下山了。\n你想乘坐吗？$
+
+[MtChimney_CableCarStation_Text_StepThisWay] fb68724fa9
+请这边走。$
+
+[MtChimney_CableCarStation_Text_RideAnotherTime] af2b1bed7b
+请下次再与我们同乘。$

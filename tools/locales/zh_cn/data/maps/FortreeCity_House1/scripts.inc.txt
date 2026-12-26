@@ -1,0 +1,20 @@
+[FortreeCity_House1_Text_YouWillTradeWontYou] 3501911d2a
+哇哦哦哦！我需要它！\n我一定要得到{STR_VAR_1}！\l为了它我什么都肯做！\p……呃……你听到了吗？\n我发自心底的呼喊？\p既然听到了，你会用你的\n{STR_VAR_1}换我的{STR_VAR_2}，\l对吧？$
+
+[FortreeCity_House1_Text_MonYouTakeCare] cac76a0c06
+哦，太好了！\p{STR_VAR_1}，欢迎你！\n{STR_VAR_2}，保重！$
+
+[FortreeCity_House1_Text_ThisIsntAMon] a96fe71159
+呃，不，我想不行。\n那不是{STR_VAR_1}。$
+
+[FortreeCity_House1_Text_YouWontTradeMe] 1addf4d563
+不行？你不愿意和我交换？\n即使我已经掏心掏肺了？$
+
+[FortreeCity_House1_Text_GoingToMakeVolbeatStrong] 4978316ef6
+从现在起，我要把电萤虫\n培养得超级强！\p希望你也这样对待正电拍拍！$
+
+[FortreeCity_House1_Text_TradingMemoriesWithOthers] f3279e665e
+和别人交换宝可梦……\p就好像和别人交换自己的\n回忆一样。$
+
+[FortreeCity_House1_Text_Zigzagoon] ba574657fa
+蛇纹熊：咕莫？$

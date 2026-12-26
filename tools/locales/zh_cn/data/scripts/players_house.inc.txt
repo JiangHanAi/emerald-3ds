@@ -1,0 +1,11 @@
+[PlayersHouse_1F_Text_MomLetterArrived] b95bc61b2d
+哦，{PLAYER}{KUN}！\n你出门时有封你的信寄来了。\p上面没有写寄信人的名字……$
+
+[PlayersHouse_1F_Text_MomEonKnows] 70e862cf00
+哎呀！你的{STR_VAR_1}\n好像知道这封信的事！$
+
+[PlayersHouse_1F_Text_MomLetterContents] dbf33fceed
+我看看……“致与无限宝可梦\n一同翱翔的训练家：\p它的同伴正在南方孤岛等待。\n请在水静市港口出示这张船票。”\p信封里还附着一张船票。\n来，拿着吧，亲爱的。$
+
+[PlayersHouse_1F_Text_MomEonReminder] f00b53ea1e
+水静市的渡轮认得这张\n{STR_VAR_1}。\p出门在外要注意安全哦，亲爱的。$

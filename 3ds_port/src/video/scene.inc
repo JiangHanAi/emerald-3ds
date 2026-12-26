@@ -681,6 +681,11 @@ static uint32_t SceneCacheKey(int left, int top, int width, int height, unsigned
          * the scenery again, never keep it.
          */
         SCENE_TERM(SCENE_PART_VERSION, CtrBattleBg_SceneryVersion());
+        if (sGen5BgMask & drawn)
+        {
+            SCENE_TERM(SCENE_PART_DRAWABLE, 0x80u | (sGen5BgMask & drawn));
+            SCENE_TERM(SCENE_PART_VERSION, CtrGen5_BgAnimVersion());
+        }
     }
     /* BLDALPHA line by line (ComposeAlphaBands), as the register above. */
     SCENE_TERM(SCENE_PART_LINES, sLineAlphaOn);

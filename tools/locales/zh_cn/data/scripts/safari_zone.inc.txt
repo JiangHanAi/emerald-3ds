@@ -1,0 +1,131 @@
+[SafariZone_Text_WouldYouLikeToExit] c15e7ffa73
+你想现在离开\n狩猎区吗？$
+
+[SafariZone_Text_TimesUp] 8110370278
+叮咚！时间到！\n你的狩猎游戏结束了。$
+
+[SafariZone_Text_OutOfBalls] d148ab2a69
+你的狩猎球用完了。\n你的狩猎游戏结束了。$
+
+[SafariZone_Text_PlacePokeblockOnFeeder] d803973940
+要把一个{POKEBLOCK}放到\n{POKEBLOCK}喂食器上吗？$
+
+[SafariZone_Text_PokeblockStillHere] 9ec4ec8cf1
+你之前留下的{STR_VAR_1}\n还在这里。$
+
+[SafariZone_Text_PokeblockWasPlaced] 9a912609db
+{STR_VAR_1}被放到了\n{POKEBLOCK}喂食器上。$
+
+[Route121_SafariZoneEntrance_Text_WelcomeToSafariZone] 7a4aab9544
+欢迎来到狩猎区！\p在这里，你可以见到许多\n在丰缘难得一见的宝可梦。\p而且，你能在自然栖息地中看到\n它们野生、未经驯服的样子。\p更重要的是，我们向宝可梦\n训练家敞开了大门。\p我们鼓励你把宝可梦\n抓回去养！\p请进来尽情享受狩猎区吧！$
+
+[Route121_SafariZoneEntrance_Text_WelcomeFirstTime] f55bfe3d1f
+欢迎来到狩猎区！\n你是第一次来吗？$
+
+[Route121_SafariZoneEntrance_Text_ComeInAndEnjoy] a468b44201
+请进来尽情享受狩猎区吧！$
+
+[Route121_SafariZoneEntrance_Text_FirstTimeInfo] ec7f234636
+进入狩猎区时，你会得到30个\n用来捕捉宝可梦的\l狩猎球。\p当狩猎球用尽，或者你走了\n500步时，狩猎游戏就结束。\p请进来尽情享受狩猎区吧！$
+
+[Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay] a0e7001d28
+欢迎来到狩猎区！\p只要500元就能尽情捕捉！\n你想玩一局狩猎游戏吗？$
+
+[Route121_SafariZoneEntrance_Text_PlayAnotherTime] 2a09795736
+好的。\n请下次再来玩！$
+
+[Route121_SafariZoneEntrance_Text_NotEnoughMoney] 58b35deef9
+你的钱不够。\n抱歉。$
+
+[Route121_SafariZoneEntrance_Text_ThatWillBe500Please] 848a891677
+请付500元。$
+
+[Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls] ebe7821740
+这是你的狩猎球。$
+
+[Route121_SafariZoneEntrance_Text_Received30SafariBalls] ccf5b9ab50
+{PLAYER}得到了30个狩猎球。$
+
+[Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself] 51d98837cc
+游戏结束时我们会通知你。\p在那之前，请尽情享受！\n出发去你的野外探索吧！$
+
+[Route121_SafariZoneEntrance_Text_PCIsFull] b263689612
+抱歉！\n你的电脑盒子满了。$
+
+[Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase] 4126e5df8a
+抱歉！\n你似乎没有{POKEBLOCK}盒。\p如果使用{POKEBLOCK}，\n你的狩猎游戏会收获更多。\p请带着{POKEBLOCK}盒再来。\p你可以在水静市华丽大赛会场\n获得{POKEBLOCK}盒。$
+
+[SafariZone_South_Text_StillHaveTimeExit] 7687755868
+你还有剩余时间。\n你想现在离开狩猎区吗？$
+
+[SafariZone_South_Text_EnjoyTheRestOfYourAdventure] 34a6e102d2
+请尽情享受剩下的野外\n探险！$
+
+[SafariZone_South_Text_ExitEarlyThankYouForPlaying] ec5c1cf1f9
+好的。\p我会收回你剩下的\n狩猎球。\p感谢你的游玩。\n期待再次见到你。$
+
+[SafariZone_South_Text_GoodLuck] 9f31c7dfb7
+祝你好运！\p如果你需要什么，\n请尽管告诉我！$
+
+[SafariZone_South_Text_Boy] 594029ef0d
+你知道吗？\p如果你把{POKEBLOCK}放进那个方盒子，\n宝可梦就会聚集过来。$
+
+[SafariZone_South_Text_Man] 8de1cc5fb3
+我想继续往深处走，\n可我忘了带自行车。\p我总觉得稀有的宝可梦\n住在偏远的地方。$
+
+[SafariZone_Southwest_Text_Woman] f38e49f523
+有时我朝宝可梦扔{POKEBLOCK}，\n它们却理都不理。\p宝可梦对自己吃的东西\n也有喜好吗？$
+
+[SafariZone_Northwest_Text_Man] b48850e3f4
+呼……呼……\n我……终于走到这儿了……可是……\p我累坏了……没有力气\n抓宝可梦了……$
+
+[SafariZone_North_Text_Fisherman] ef43cf26a9
+我的任务是寻找丰缘见不到的\n水属性宝可梦。\p你知道湖在哪里吗？$
+
+[SafariZone_North_Text_Man] 6971f32094
+我要在这里抓很多稀有宝可梦，\n然后和朋友们交换！$
+
+[SafariZone_South_Text_Youngster] 8d74ad4c4a
+我在{POKEBLOCK}喂食器上\n放了一个{POKEBLOCK}。\n可它好像不见了。\p我猜是在我没注意的时候\n被宝可梦吃掉了。$
+
+[Route121_SafariZoneEntrance_Text_TrainerTip] 011ea13456
+狩猎区训练家提示！\p朝野生宝可梦扔{POKEBLOCK}，\n能让它们不那么容易逃走。$
+
+[SafariZone_Southwest_Text_RestHouseSign] 4a553ea09f
+“让疲惫的双脚歇一歇。”\n休息屋$
+
+[SafariZone_RestHouse_Text_Youngster] 3bdf38c162
+我没有{POKEBLOCK}，不过我抓到了\n相当多的宝可梦。\p在扔狩猎球之前先靠近宝可梦，\n能提高抓到的机会。$
+
+[SafariZone_RestHouse_Text_PsychicM] 912810c0e9
+如果你使用{POKEBLOCK}，\n野生宝可梦就不会那么快逃走。\p不过对比容易逃走的宝可梦\n使用{POKEBLOCK}没什么用。$
+
+[SafariZone_RestHouse_Text_FatMan] abe560ac3d
+如果你在喂食器上放{POKEBLOCK}，\n宝可梦就会被吸引过来。\p我想性格相同的宝可梦\n会被某种{POKEBLOCK}吸引。$
+
+[SafariZone_South_Text_AreaOffLimits1] a599356c24
+这一区域还在施工中。\n禁止进入，抱歉！$
+
+[SafariZone_Southeast_Text_ExpansionIsFinished] def91bd6f8
+狩猎区的扩建工程\n现在已经完成。\p希望你能喜欢新的区域。$
+
+[SafariZone_South_Text_AreaOffLimits2] a599356c24
+这一区域还在施工中。\n禁止进入，抱歉！$
+
+[SafariZone_Southeast_Text_LittleGirl] eb4543d065
+哇！耶！这些宝可梦\n我以前一只都没见过！$
+
+[SafariZone_Southeast_Text_FatMan] 8bcffce1a6
+这一区域的宝可梦\n对我来说都是新的。\p而且我还能抓这些稀有的\n宝可梦！太酷了！$
+
+[SafariZone_Southeast_Text_RichBoy] ef2e61ea99
+这附近的宝可梦似乎\n不是来自丰缘。$
+
+[SafariZone_Northeast_Text_Boy] 1db58b89ca
+我只剩下几个狩猎球了。\p我真难决定该抓\n哪一只。$
+
+[SafariZone_Northeast_Text_Woman] a4f3f6632d
+我听说这里能看到皮卡丘。\n会在哪里呢？$
+
+[SafariZone_Northeast_Text_Girl] 8e97defe20
+哦，讨厌！\n我好像什么都抓不到！\p要是抓不到东西，\n我岂不是白花了入场费！$

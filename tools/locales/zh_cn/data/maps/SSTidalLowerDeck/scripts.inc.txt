@@ -1,0 +1,17 @@
+[SSTidalLowerDeck_Text_PhillipIntro] b2f9427b36
+哎呀！我受够了，也累得不行，\n整天打扫这么大的地方！\p来场快速对战吧！$
+
+[SSTidalLowerDeck_Text_PhillipDefeat] 5a835ec76a
+小弟，我输了！$
+
+[SSTidalLowerDeck_Text_PhillipPostBattle] 4486ada6b6
+我们是清扫兄弟！\p哥哥倒洗涤剂，\n弟弟负责刷洗！$
+
+[SSTidalLowerDeck_Text_LeonardIntro] f5b951c951
+这是船体的最底部。\n空间很宽敞。\l用来进行宝可梦对战没问题。$
+
+[SSTidalLowerDeck_Text_LeonardDefeat] 5af8e97b1c
+大哥，我输了！$
+
+[SSTidalLowerDeck_Text_LeonardPostBattle] 4486ada6b6
+我们是清扫兄弟！\p哥哥倒洗涤剂，\n弟弟负责刷洗！$

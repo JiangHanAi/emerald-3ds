@@ -1,0 +1,8 @@
+[FallarborTown_Mart_Text_DecidingSkittyEvolve] 66db9dfbb4
+我正为难要不要让我的向尾喵\n进化。\p我只需要用这块月之石，\n可就是很难决定……\p如果让它进化，它会变得\n强大得多。\p可它的样子也会变得很不一样。$
+
+[FallarborTown_Mart_Text_Skitty] ff9bd9f5ad
+向尾喵：咪呀？$
+
+[FallarborTown_Mart_Text_SellNuggetIFound] 19589c88e3
+我在这里找到的这颗金珠……\n既然没有别的用处，\l我想我只好把它卖掉了。$

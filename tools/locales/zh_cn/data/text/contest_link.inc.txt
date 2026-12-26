@@ -1,0 +1,32 @@
+[gTest_MissedTurn] 8f73bf3161
+错过了回合$
+
+[gText_LinkStandby4] fce3f7dde8
+联机待机中！$
+
+[gText_WinnerIsPlayersMonCongrats] 5a7ab6eb10
+{STR_VAR_1}的{STR_VAR_2}获胜！\n恭喜！$
+
+[gText_WinnerIsPlayersMon] 19ada00cc4
+{STR_VAR_1}的{STR_VAR_2}获胜！{PAUSE_UNTIL_PRESS}$
+
+[gText_PrimaryJudgingNumX] 077414b5d1
+一次审查：第{STR_VAR_1}名{PAUSE_UNTIL_PRESS}$
+
+[gText_SecondaryJudgingNumX] cf53a5fcc9
+二次审查：第{STR_VAR_1}名{PAUSE_UNTIL_PRESS}$
+
+[gText_SetEventNumX] 6d63e5ed0a
+事件得分：第{STR_VAR_1}名{PAUSE_UNTIL_PRESS}$
+
+[gText_MoveUsedMostOften] cb8fb79e1b
+使用次数最多的招式：\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}$
+
+[gText_MostImpressiveMon] 4bd8cc02cf
+给人印象最深的宝可梦：\n{STR_VAR_1}的{STR_VAR_2}{PAUSE_UNTIL_PRESS}$
+
+[gText_SetEventNumX2] 6d63e5ed0a
+事件得分：第{STR_VAR_1}名{PAUSE_UNTIL_PRESS}$
+
+[gText_LinkTVProgramWillNotBeMadeTrainerLost] e7ada8b160
+因为训练家输了，\n联机电视节目将不会制作。{PAUSE_UNTIL_PRESS}$

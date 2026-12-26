@@ -9,10 +9,19 @@
 #include "constants/global.h"
 #endif
 
+#ifndef CTR_LANG_PT_BR
+#define CTR_LANG_PT_BR 0
+#endif
+
+#ifndef CTR_LANG_ZH_CN
+#define CTR_LANG_ZH_CN 0
+#endif
+
 /* Native UI literals are converted from UTF-8 into the game font encoding.
  * The port's own interface follows the game's language, or Brazilian
- * Portuguese over the English game when built with PORT_LANG=pt_br
- * (CTR_LANG_PT_BR); the game's own texts stay those of its ROM. */
+ * Portuguese / Simplified Chinese over the English game when built with
+ * PORT_LANG=pt_br (CTR_LANG_PT_BR) or PORT_LANG=zh_cn (CTR_LANG_ZH_CN);
+ * the game's own texts stay those of its ROM. */
 #if CTR_LANG_PT_BR
 #define CTR_TEXT(english, spanish, french, italian, portuguese, german, japanese) (portuguese)
 #elif GAME_LANGUAGE == LANGUAGE_SPANISH
@@ -37,5 +46,12 @@
 /* The same with French, Italian and German texts. */
 #define CTR_TEXT_FR_IT_PT_DE(english, french, italian, portuguese, german) \
     CTR_TEXT(english, english, french, italian, portuguese, german, english)
+
+/* 仅简体中文构建使用的文本选择宏；Phase 2 起接入原生底部/HUD 文案。 */
+#if CTR_LANG_ZH_CN
+#define CTR_TEXT_ZH(other, chinese) (chinese)
+#else
+#define CTR_TEXT_ZH(other, chinese) (other)
+#endif
 
 #endif

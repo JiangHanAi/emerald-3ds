@@ -1,0 +1,50 @@
+[Route110_TrickHouseEnd_Text_YouveMadeItToMe] e2ae6e4f6d
+啊！\n你竟然能到我这里？\l嗯……你眼力真好！$
+
+[Route110_TrickHouseEnd_Text_AllNightToPlantTrees] d78532daa0
+为了种下那些树，我熬了整整一夜……\p你的伟大程度几乎和我一样，\n只差一、二、三、四、五、六个档次！$
+
+[Route110_TrickHouseEnd_Text_AllNightToMakeMaze] b6bf12bbb4
+为了做出那个迷宫，我熬了整整一夜……\p你的伟大程度几乎和我一样，\n只差一、二、三、四、五个档次！$
+
+[Route110_TrickHouseEnd_Text_AllNightToPreparePanels] 5672f49bf2
+为了准备那些墙板，我熬了整整一夜……\p你的伟大程度几乎和我一样，\n只差一、二、三、四个档次！$
+
+[Route110_TrickHouseEnd_Text_AllNightToShoveBoulders] 131930ae41
+为了推动那些岩石，我熬了整整一夜……\p你的伟大程度几乎和我一样，\n只差一、二、三个档次！$
+
+[Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls] 5d1acedc5f
+我做机械人偶熬了一夜，\n想问题又熬了一夜……\p你的伟大程度几乎和我一样，\n只差一、二个档次！$
+
+[Route110_TrickHouseEnd_Text_AllNightToInstallDoors] 7cc9994185
+为了安装那些门，我熬了整整一夜……\p你的伟大程度\n几乎和我一样！$
+
+[Route110_TrickHouseEnd_Text_AllNightSettingUpArrows] d41f034b8a
+为了设置箭头，我熬了整整一夜……\p你的伟大程度\n和我一样！$
+
+[Route110_TrickHouseEnd_Text_AllNightPolishingFloors] fae47e58f0
+为了打磨地板，我熬了整整一夜……\p你的伟大程度\n超过我了！说不定……$
+
+[Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry] 271b2a7b7f
+我、我该怎么办？\n我机关的灵感\l枯竭了……\p也许我该去全国各地旅行，\n寻找新的机关创意……$
+
+[Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent] 73c0240500
+我不想认输，但你确实赢了我！\p不过，你会一次又一次地来找我，\n一定是被我的人格魅力\l吸引住了。没错，一定是这样！\p但这和我输掉可没关系！\p为了纪念你这位努力的人\n和我这位天才之间的友谊，\l我要求你收下这个纪念品！\p其实有两样——\n红色帐篷和蓝色帐篷。\l你更喜欢哪个？$
+
+[Route110_TrickHouseEnd_Text_NoRoomInPC] 9224ab0274
+什么？你的电脑里没空间了？\n这让我怎么想？\p我本想这么说，但我实在\n太善良太体贴了，所以下次再来吧！$
+
+[Route110_TrickHouseEnd_Text_LeavingOnJourney] 7598bfc4a3
+………………\p我要出发去旅行，\n寻找新发现的旅程。\l寻找新机关的旅程。\p希望有一天你会再来\n让我开心一下。\p那么，再见了！$
+
+[Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward] c8de37be72
+好！\n这是你应得的奖励！$
+
+[Route110_TrickHouseEnd_Text_NoRoomForThis] 3d67497f51
+什么？你没地方放这个？\n你都带些什么东西啊？\p算了，既然你能走到我这里，\n奖励就先存在我这儿吧。$
+
+[Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou] 041783ec9e
+把你那副得意的笑容擦掉！\n现在以为赢了还太早！\p我会做出新的机关让你解不开。\n等你做完再得意吧。\p下次精彩的内容，\n敬请期待！$
+
+[Route110_TrickHouseEnd_Text_YoureIgnoringMe] cca6b50ee6
+喂，喂！你现在不理我了？\n这我可真伤心！$

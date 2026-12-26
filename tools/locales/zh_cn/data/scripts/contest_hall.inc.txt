@@ -1,0 +1,227 @@
+[LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase] a338eb902f
+你好！\p这里是宝可梦华丽大赛的\n接待台。\p哦？看来你还没有\n{POKEBLOCK}盒。\p那样的话，我们需要把这个给你！$
+
+[LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp] 9ff19282ce
+好，既然这件事已经解决了……\p你好！\p这里是宝可梦华丽大赛的\n接待台。$
+
+[LilycoveCity_ContestLobby_Text_ContestReception] bd4b9798fe
+你好！\p这里是宝可梦华丽大赛的\n接待台。$
+
+[LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests] fa2646c894
+你好！\p这个接待台只办理\n4人宝可梦华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_EnterContest1] d285e3a5a2
+要让你的宝可梦参加\n我们的华丽大赛吗？$
+
+[LilycoveCity_ContestLobby_Text_WhichTopic1] fdd17a3500
+你想了解哪一项？$
+
+[LilycoveCity_ContestLobby_Text_ExplainContests] d6011ec068
+宝可梦华丽大赛由四位训练家\n各派一只宝可梦参赛，\l进行竞演评审。\p华丽大赛有两次评审，\n一次审查和二次审查。\p一次审查是观众参与的\n人气投票。\p二次审查是宝可梦使用招式\n进行的表演。\p请仔细设计表演，以赢得\n裁判最多的关注，\l让观众兴奋起来。\l努力脱颖而出吧。\p最后把一次审查和二次审查的\n分数相加。\p总分最高的宝可梦\n获胜。$
+
+[LilycoveCity_ContestLobby_Text_ExplainContestTypes] c680164413
+华丽大赛有五种。\p帅气、美丽、可爱、聪明，\n以及强壮，这五个类别。\p请为你要参赛的宝可梦\n选择适合的华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_ExplainContestRanks] ec7d61c9fc
+宝可梦华丽大赛有四个级别。\p普通、超级、高级，以及\n大师，这四个级别。\p普通级别中，任何宝可梦\n都可以参赛。\p在普通级别华丽大赛获胜的\n宝可梦，可以在同一类别\l晋升到超级级别。\p同样，超级级别的优胜者\n可以晋升到高级级别，\l高级级别的优胜者可以晋升到\l同一类别的大师级别。\p在大师级别获胜过的宝可梦，\n只要训练家愿意，\l就能反复参加大师级别。$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichRank] b6c1e20443
+你想参加哪个级别？$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichContest1] 2bdbbbadfd
+你想参加哪个华丽大赛？$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichPokemon1] 8f73d8e9d7
+你想让哪只宝可梦参赛？$
+
+[LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank] 48ab13575b
+非常抱歉，你的宝可梦\n还没有资格参加\l这个级别……$
+
+[LilycoveCity_ContestLobby_Text_EggCannotTakePart] df53d179fd
+抱歉，蛋不能参加\n宝可梦华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_MonInNoConditionForContest] 2bb6deed92
+你的宝可梦看起来状态不适合\n参加华丽大赛……$
+
+[LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway] 7aedc5e640
+哦，可是那枚奖章……\p你的宝可梦以前赢过\n这个华丽大赛吧？\p你还要让它参加\n这个华丽大赛吗？$
+
+[LilycoveCity_ContestLobby_Text_ConfirmContestMon] 00a8d4ec1e
+那是你要参赛的宝可梦吗？$
+
+[LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4] f4fd1f07ad
+好，你的宝可梦将参加\n这个华丽大赛。\p你的宝可梦是4号参赛者。\n华丽大赛即将开始。$
+
+[LilycoveCity_ContestLobby_Text_ComeThroughHere] 2e622b5e41
+请从这里进场。\n祝你好运！$
+
+[LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize] 35da732fd2
+恭喜！你的宝可梦是\n华丽大赛的优胜者！\p你的奖品就在这里。\n请这边走！$
+
+[LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater] 8b8c77daea
+请稍后再来领取\n你的奖品。$
+
+[ContestHall_Text_GettingStartedParticipantsAsFollows] dac73cbebf
+主持人：大家好！我们马上就要\n开始{STR_VAR_3}级别的宝可梦\l{STR_VAR_2}！\p参赛的训练家和他们的\n宝可梦如下：$
+
+[ContestHall_Text_GettingStartedParticipantsAsFollowsLink] e962f1c640
+主持人：大家好！我们马上就要\n开始4人联机宝可梦\l{STR_VAR_2}！\p参赛的训练家和他们的\n宝可梦如下：$
+
+[ContestHall_Text_EntryXTrainersMon] 9bc6a371ed
+主持人：{STR_VAR_2}号参赛者！\n{STR_VAR_1}的{STR_VAR_3}！$
+
+[ContestHall_Text_SeenContestantsAudienceWillVote] db12b61533
+主持人：我们刚刚看过了四只\n参赛宝可梦。\p现在开始一次审查！\p观众将投票选出他们最喜欢的\n参赛宝可梦。\p话不多说，投票开始！$
+
+[ContestHall_Text_VotingUnderWay] 7d8a017048
+投票进行中……$
+
+[ContestHall_Text_VotingCompleteLetsAppeal] ff39f8b6da
+投票结束！\p在统计票数的同时，\n我们进入二次审查！\p第二阶段评审就是大家期待的\n表演时间！\p让参赛者用华丽招式的精彩\n表演让我们大开眼界吧！\p来点热情！\n开始表演！$
+
+[ContestHall_Text_ThatsItForJudging] bfde13e2aa
+主持人：评审到此结束！$
+
+[ContestHall_Text_ThankYouForAppeals] e8a676f260
+感谢大家带来的这场精彩\n表演！\p全部评审就此结束！\n感谢各位的努力！$
+
+[ContestHall_Text_JudgeLooksReady] 28c87d9de0
+现在，只剩下激动人心的\n优胜者宣布了。\p裁判看起来已经准备好\n宣布了！$
+
+[ContestHall_Text_WeWillNowDeclareWinner] 72a1c350ab
+裁判：我们现在宣布优胜者！$
+
+[ContestHall_Text_CongratsTrainerXandMon] 160c231f5e
+主持人：{STR_VAR_2}号参赛者！\p{STR_VAR_3}和{STR_VAR_1}，\n恭喜你们！$
+
+[ContestHall_Text_CongratsPleaseCompeteAgain] 55cc82ef45
+主持人：恭喜！\n请再来参赛！$
+
+[ContestHall_Text_AcceptYourPrize] 080ad244f1
+主持人：给你！\n请收下你的奖品！$
+
+[ContestHall_Text_ConferRibbonAsPrize] 78a4558676
+我们把这枚奖章\n作为奖品授予你！$
+
+[ContestHall_Text_ReceivedRibbon] 4830b688e8
+{PLAYER}得到了一个奖章。$
+
+[ContestHall_Text_PutRibbonOnMon] 47de684e7a
+{PLAYER}把奖章\n给了{STR_VAR_1}。$
+
+[ContestHall_Text_PickUpPrizeAtCounterLater] 67e9df7a2b
+请稍后到接待台\n领取你的奖品。\l请再来参赛！$
+
+[ContestHall_Text_OnlyRegister4Players] a48a5febce
+我只为宝可梦华丽大赛\n登记四名玩家。\p如果另外三名玩家联机，\n四人就能参加同一场华丽大赛。\p你要参加吗？$
+
+[LilycoveCity_ContestLobby_Text_ProgressWillBeSaved] 810beb301e
+进入华丽大赛前，\n你的进度会被保存。$
+
+[LilycoveCity_ContestLobby_Text_ParticipateAnotherTime] a9f49cb56f
+希望你能在其他时候\n参加。$
+
+[LilycoveCity_ContestLobby_Text_EnterContest2] c97464f453
+你要参加华丽大赛吗？$
+
+[LilycoveCity_ContestLobby_Text_Explain4PlayerContest] 13ee8aff66
+四名玩家准备好后，请用对战线连接，\n并到我这里登记。\p请选择和同伴相同的\n华丽大赛。\p所有玩家完成登记后，\n华丽大赛就会开始。\p之后就按平常的\n华丽大赛规则进行。$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichContest2] 2bdbbbadfd
+你想参加哪个华丽大赛？$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichPokemon2] 8f73d8e9d7
+你想让哪只宝可梦参赛？$
+
+[LilycoveCity_ContestLobby_Text_Transmitting] 08da84a9e2
+传输中……$
+
+[LilycoveCity_ContestLobby_Text_TransmissionError] ccd5ab76f6
+传输错误……$
+
+[LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest] 6504ea462e
+你可能和其他玩家选择了\n不同的华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice] 54873abff5
+你可能和其他玩家做出了\n不同的选择。$
+
+[LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel] d7862dfbb3
+请稍等。\n…… B键：取消$
+
+[LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2] a9f49cb56f
+希望你能在其他时候\n参加。$
+
+[LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain] b11df48d29
+传输错误。\n请再试一次。$
+
+[LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX] 1a14819842
+你的宝可梦将参加\n华丽大赛。\p你的宝可梦是{STR_VAR_2}号参赛者。$
+
+[LilycoveCity_ContestLobby_Text_ContestBeginShortly] 12a7fd3608
+华丽大赛即将开始。$
+
+[LilycoveCity_ContestLobby_Text_LinkContestReception] 6781ed3c58
+欢迎！这里是宝可梦华丽大赛的\n联机接待台。\p你可以和一位或多位朋友\n一起参加华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_WhichTopic2] fdd17a3500
+你想了解哪一项？$
+
+[LilycoveCity_ContestLobby_Text_EnterContest3] c97464f453
+你要参加华丽大赛吗？$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichContest3] 2bdbbbadfd
+你想参加哪个华丽大赛？$
+
+[LilycoveCity_ContestLobby_Text_MonInNoCondition2] 2bb6deed92
+你的宝可梦看起来状态不适合\n参加华丽大赛……$
+
+[LilycoveCity_ContestLobby_Text_EggCannotTakePart2] df53d179fd
+抱歉，蛋不能参加\n宝可梦华丽大赛。$
+
+[LilycoveCity_ContestLobby_Text_EnterWhichPokemon3] 8f73d8e9d7
+你想让哪只宝可梦参赛？$
+
+[LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader] 8160cd76d1
+请你们决定\n谁当小组队长。\p其他玩家要选择\n“加入小组”。$
+
+[LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode] 265ed59941
+至少有一位玩家使用了\n4人接待台。\p必须用ＧＢＡ对战线连接\n四名玩家。\p四名玩家准备好后，\n请选择Ｇ模式（全球模式），\l然后重新登记参赛。$
+
+[LilycoveCity_ContestLobby_Text_ExplainLinkContest] 7ee0820d1b
+这是2到4名玩家使用无线适配器\n或ＧＢＡ对战线联机\l参加的华丽大赛。\p参赛者首先要选择他们\n想参加的模式。\p模式有两种。\pＥ模式（绿宝石模式）为2到4名\n玩家准备，每人各有一份\l宝可梦绿宝石游戏卡。\pＧ模式（全球模式）只限4名玩家，\n每人各有一份宝可梦\l绿宝石、红宝石或蓝宝石游戏卡。\p玩家应该商量好想用哪个模式，\n然后选择相同的模式。\p当所有玩家在同一模式下选择\n相同的华丽大赛后，\l参赛登记就完成了。\p之后，华丽大赛就按\n平常的方式开始。$
+
+[LilycoveCity_ContestLobby_Text_ExplainEMode] 0357e05f90
+在Ｅ模式（绿宝石模式）中，\n2到4名玩家可以举行\l联机华丽大赛。每位玩家必须有\l一份宝可梦绿宝石游戏卡。\p玩家之间必须使用无线适配器或\nＧＢＡ对战线\l相互连接。\p如果玩家人数不足四人，\n会场里的训练家会加入，\l凑齐4人参赛阵容。\p请注意，Ｅ模式在宝可梦\n红宝石和蓝宝石中不可用。$
+
+[LilycoveCity_ContestLobby_Text_ExplainGMode] cc8ea04fd9
+Ｇ模式（全球模式）专门为\n使用ＧＢＡ对战线联机的\l四名玩家准备。\p每位玩家必须有一份宝可梦\n绿宝石、红宝石或蓝宝石游戏卡。\p所有玩家选择Ｇ模式（宝可梦绿宝石）\n或通过4人接待台进入\l（宝可梦红宝石／蓝宝石）后，\l华丽大赛就会开始。$
+
+[LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode] 202b3ef398
+非常抱歉。\pＧ模式无法使用\n无线适配器。\p请选择Ｅ模式，或改用\nＧＢＡ对战线重试。$
+
+[LilycoveCity_ContestLobby_Text_WhichContestMode] c73ffe1b7c
+你想参加哪种\n华丽大赛模式？$
+
+[ContestHall_Text_GettingStartedWireless] 3926a8effb
+主持人：大家好！我们马上就要\n开始4人联机宝可梦\l{STR_VAR_2}！$
+
+[ContestHall_Text_ParticipantsAsFollows] 6577aadf8a
+参赛的训练家和他们的\n宝可梦如下：$
+
+[ContestHall_Text_WeveSeenContestants] 7499148cf7
+主持人：我们刚刚看过了四只\n参赛宝可梦。\p现在开始一次审查！$
+
+[ContestHall_Text_AudienceWillVote] 107a08b2d4
+观众将投票选出他们最喜欢的\n参赛宝可梦。$
+
+[ContestHall_Text_LetVotingBegin] 1887de6ee1
+话不多说，\n投票开始！$
+
+[ContestHall_Text_VotingComplete] a658e931fc
+投票结束！\p在统计票数的同时，\n我们进入二次审查！$
+
+[ContestHall_Text_SecondStageOfJudging] 664c69f4ba
+第二阶段评审就是大家期待的\n表演时间！\p让参赛者用华丽招式的精彩\n表演让我们大开眼界吧！$
+
+[ContestHall_Text_LetsAppeal] 79525143bf
+来点热情！\n开始表演！$

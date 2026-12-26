@@ -1,0 +1,14 @@
+[BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame] ddadeb2857
+人和宝可梦，其实\n是一样的……\p各自的性格让他们擅长\n某些事，而不擅长\l另一些事。$
+
+[BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes] 3647f6d2c1
+与其试着让宝可梦做它讨厌的事，\n不如让它做它喜欢、\l并且擅长的事。\p把自己放在宝可梦的立场上，\n想想它会喜欢哪些招式。$
+
+[BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered] 6aa3bab488
+宝可梦的性格是很\n奇妙的东西……\p有些宝可梦被逼到绝境时，\n行为会完全改变。$
+
+[BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature] 4390ee6cdb
+你开始明白宝可梦的性格\n是如何影响它的行为了吗？$
+
+[BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons] 8316e8a796
+啊……我看到你和你的宝可梦之间\n有着强烈而真挚的羁绊……$

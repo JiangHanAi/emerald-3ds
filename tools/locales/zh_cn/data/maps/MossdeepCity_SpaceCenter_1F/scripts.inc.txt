@@ -1,0 +1,95 @@
+[MossdeepCity_SpaceCenter_1F_Text_RocketLaunchImminent] 30809eee3c
+火箭马上就要发射了！$
+
+[MossdeepCity_SpaceCenter_1F_Text_SuccessfulLaunchNumber] e6b2a9a7a0
+火箭安全发射了！\n这是第{STR_VAR_1}次发射成功！$
+
+[MossdeepCity_SpaceCenter_1F_Text_HaywireButRocketLaunchImminent] 780aaf41d8
+我知道现在有点混乱，\n不过……\p火箭马上就要发射了！$
+
+[MossdeepCity_SpaceCenter_1F_Text_HaywireButSuccessfulLaunchNumber] 717202f773
+我知道现在有点混乱，\n不过……\p火箭安全发射了！\n这是第{STR_VAR_1}次发射成功！$
+
+[MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection] 6dd20db90e
+火箭发射容不得半点差错。\n连1%的误差都不允许。\p就算99%没问题，\n只要那1%出问题就全完了。\p即便如此，我们也从不放弃尝试。\n为什么？因为这是永不终结的梦想。$
+
+[MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter] f3135e6df1
+熔岩队那些家伙盯上了\n我们的宇宙中心。\p但我们不会让这种小事\n干扰火箭发射！$
+
+[MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt] 9a4691262f
+我在海滩上散步时\n发现了这个。\p我用不上，就给你吧。$
+
+[MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers] cf8602f77d
+丰缘地区很久以来就以\n流星雨闻名。$
+
+[MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis] a04a4814da
+绝不能让熔岩队\n偷走火箭燃料。\p哦，对了，我在海滩上捡到的\n这块石头就送给你吧。$
+
+[MossdeepCity_SpaceCenter_1F_Text_CantStrollOnBeachWithMagma] a6dd40a294
+有熔岩队在，\n在海滩上散步都不安全了。$
+
+[MossdeepCity_SpaceCenter_1F_Text_DidPokemonComeFromSpace] 13efc81a7f
+有人说宝可梦来自宇宙。\n会是真的吗？$
+
+[MossdeepCity_SpaceCenter_1F_Text_AquaShouldBeatMagma] 9228e07d1c
+水舰队应该去管管熔岩队！\p可要是他们真这么干，\n水舰队就会变得嚣张起来，对吧？$
+
+[MossdeepCity_SpaceCenter_1F_Text_RocketsBoggleMyMind] 6389766129
+一大块金属冲破天空，\n飞向宇宙……\p真让人脑子转不过来！$
+
+[MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream] 9e57677ca4
+一大块金属冲破天空，\n飞向宇宙……\p可熔岩队想毁掉\n我这个梦想！\p我可不允许！$
+
+[MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel] b68e83b725
+大吾：{PLAYER}{KUN}，你看过那份\n声明了吗？\p熔岩队要抢这座岛上的\n火箭燃料。\p我不知道他们要做什么，\n但绝不能让他们得手。\p我在这里再盯一会儿。\p这段时间，你去镇上\n转转怎么样？$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro] 77087093d6
+按照约定，\n我们来取火箭燃料了！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat] 9e68f11a40
+燃料用完了……$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle] 6d332038e0
+别以为赢了我\n你就顺风顺水了！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro] 66e7a74331
+我们可是先打过招呼了！\n我们从不偷偷摸摸！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat] 6f56bf5ca2
+唔……\n我们应该偷偷摸摸才对……$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle] 2656dcad10
+好，我知道了！下次\n我们会不打招呼就来的。$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro] 60140637b4
+宇宙中心储存的火箭燃料\n就是我们的目标。\p我们要把它全部拿走！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt4Defeat] 4efa841a1b
+拜托，能分我们一点燃料吗？\n就算一小杯也行！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle] fd2621dacb
+我们要火箭燃料做什么？\p我怎么知道？\n去问楼上我们的老大！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro] 27f8817bc7
+老大说了，任何人，\n任何一个人都不能从我这里过去！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat] c5634abbbf
+啊！啊！啊啊！$
+
+[MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle] affeb74b93
+拜托，请告诉我们的老大，\n我从没离开过岗位。\l我一直坚持到了最后……$
+
+[MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice] 2ed7712246
+这是……\n一份盗窃预告？\p“致宇宙中心的各位：\n你们好吗？我们很好。\p“我们不久将前来取走\n你们的火箭燃料。\p“请勿试图阻止我们。\n无论如何我们都会拿走燃料。\p“让陆地更多吧！\n                             熔岩队”$
+
+[MossdeepCity_SpaceCenter_1F_Text_UnusualSignalBriefing] aaf9cc18eb
+我们用火箭追寻宇宙的奥秘，\n可最近开口说话的却是石头。\p我们的仪器检测到了微弱信号，\n而且似乎源自地质深处。\l它正从流星瀑布底部传来。\p来自宇宙的岩石，\n埋藏在我们世界的岩石里……\p这超出了我们的专业范围。\p要是能请一位岩石专家就好了！\n比如大吾？他好像正前往瀑布\l考察那里的地层。$
+
+[MossdeepCity_SpaceCenter_1F_Text_JirachiResonance] ab900de75e
+你……你竟然收服了它！\n就是从流星瀑布来的宝可梦！\p看仪器！基拉祈一走进房间，\n信号的读数瞬间飙升！\p基拉祈本身就是宇宙诞生的愿望。\n难怪它能听见虚空传来的声音。$
+
+[MossdeepCity_SpaceCenter_1F_Text_SecondSignal] 63758ab812
+还有第二个信号，\n比第一个强烈得多。\p它不是从流星瀑布传来的，\n而是来自遥远的海面——\l一座海图上没有记载的岛屿。\p请收下这张{STR_VAR_1}，\n水静港的渡轮会认可它。\p发出那道信号的某物……\n正在等待人们前去探寻。$
+
+[MossdeepCity_SpaceCenter_1F_Text_SecondSignalReminder] 0aada21ffd
+第二个信号依然在\n遥远的海面上脉动着。\p水静港的渡轮会认可你的\n{STR_VAR_1}。\p海图未载之岛……\n以及来自虚空的声音。$

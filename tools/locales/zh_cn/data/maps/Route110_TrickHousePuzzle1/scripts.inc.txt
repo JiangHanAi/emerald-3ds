@@ -1,0 +1,29 @@
+[Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened] 6667338968
+{PLAYER}在门上写下了密码。\p“魔术大师真是绝妙。”\n……………………\p锁咔嗒一声开了！$
+
+[Route110_TrickHousePuzzle1_Text_SallyIntro] f0e9210290
+我要用刚学会的居合斩\n一路劈到胜利！$
+
+[Route110_TrickHousePuzzle1_Text_SallyDefeat] d4558efb39
+你为什么这么认真？$
+
+[Route110_TrickHousePuzzle1_Text_SallyPostBattle] 9be2fe3d3c
+劈来劈去我从来不会腻！$
+
+[Route110_TrickHousePuzzle1_Text_EddieIntro] 6ecc5db7b7
+我稀里糊涂走进了\n这栋奇怪的房子……$
+
+[Route110_TrickHousePuzzle1_Text_EddieDefeat] 32b048f995
+结果现在输了……$
+
+[Route110_TrickHousePuzzle1_Text_EddiePostBattle] 8478f222fa
+我迷了路，输了对战，\n现在更迷路了……我出不去了……$
+
+[Route110_TrickHousePuzzle1_Text_RobinIntro] 19cf42db00
+魔术大师到底是什么人？$
+
+[Route110_TrickHousePuzzle1_Text_RobinDefeat] 18bf2a55d5
+我一边想事情一边就输了！$
+
+[Route110_TrickHousePuzzle1_Text_RobinPostBattle] b640037ae9
+你很强！\n你到底是什么人？$

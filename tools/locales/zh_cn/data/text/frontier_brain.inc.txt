@@ -1,0 +1,83 @@
+[gText_AnabelWonSilver] da391dfa88
+真让人失望……$
+
+[gText_AnabelDefeatSilver] 173380b529
+好，我明白了……$
+
+[gText_AnabelWonGold] 615dc77dfc
+非常抱歉……$
+
+[gText_AnabelDefeatGold] d0c859a075
+谢谢你……$
+
+[gText_TuckerWonSilver] a05b924250
+啊哈哈哈！你不觉得丢脸吗？\n大家都在看着呢！$
+
+[gText_TuckerDefeatSilver] cb1e2f0648
+呜……\n搞什么……$
+
+[gText_TuckerWonGold] 2639e0f5cf
+我这巨蛋之星的名号可不是摆设！$
+
+[gText_TuckerDefeatGold] 5b1ab1c182
+啊哈哈哈！\n你真是让人振奋！$
+
+[gText_NolandWonSilver] 71e4e91893
+干得好！\n这堂课不错吧？$
+
+[gText_NolandDefeatSilver] a3bfd5e82f
+干得好！\n你很懂行嘛！$
+
+[gText_NolandWonGold] c1e4f5b9fe
+嘿，嘿，嘿！\n你已经完事了？$
+
+[gText_NolandDefeatGold] 389f061693
+这里发生了什么？$
+
+[gText_LucyWonSilver] 4ec03c9a06
+哼……$
+
+[gText_LucyDefeatSilver] 7566a51311
+呃……$
+
+[gText_LucyWonGold] b8021454a1
+哈！$
+
+[gText_LucyDefeatGold] 7060719c67
+可恶！$
+
+[gText_GretaWonSilver] 125abc1767
+哦，别这样！\n你得再努力点才行！$
+
+[gText_GretaDefeatSilver] 077cdebdfe
+不会吧！\n干得好！$
+
+[gText_GretaWonGold] 85da0997d7
+嘿嘿！\n你还指望什么？$
+
+[gText_GretaDefeatGold] dcbfcadb84
+嗯？\n你是认真的吗？！$
+
+[gText_SpenserWonSilver] 9962251a88
+你的宝可梦这么弱，\n是因为你作为训练家太弱了！$
+
+[gText_SpenserDefeatSilver] 9e283cc126
+啊……\n这下可不简单……$
+
+[gText_SpenserWonGold] ee5f30fa60
+哇哈哈哈！\n我的伙伴们，我们没什么可怕的！$
+
+[gText_SpenserDefeatGold] 7b0aba1428
+哇！\n哈哈哈！$
+
+[gText_BrandonWonSilver] 3bbe6ddde0
+喂！你怎么回事！\n给我点干劲！站起来！$
+
+[gText_BrandonDefeatSilver] 17065994ea
+就是这样！你做得很好！\n你为此努力过了！$
+
+[gText_BrandonWonGold] b82f8f5a69
+喂！你现在可别放弃！\n站起来！别对自己失去信心！$
+
+[gText_BrandonDefeatGold] 8ecd57e7c0
+就是这样！你成功了！\n你一直为此坚持！$

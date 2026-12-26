@@ -1,0 +1,137 @@
+[gGiftRibbonDescriptionPart1_2003RegionalTourney] 5ed379831b width=126
+2003年地区大赛
+
+[gGiftRibbonDescriptionPart2_Champion] 2fe5cc123c width=126
+冠军奖章
+
+[gGiftRibbonDescriptionPart1_2003NationalTourney] 98388beeb5 width=126
+2003年全国大赛
+
+[gGiftRibbonDescriptionPart1_2003GlobalCup] 1488442a45 width=126
+2003年世界杯
+
+[gGiftRibbonDescriptionPart2_RunnerUp] 8312b239c1 width=126
+亚军奖章
+
+[gGiftRibbonDescriptionPart2_Semifinalist] 594b66aa0c width=126
+四强奖章
+
+[gGiftRibbonDescriptionPart1_2004RegionalTourney] dded386365 width=126
+2004年地区大赛
+
+[gGiftRibbonDescriptionPart1_2004NationalTourney] f640d5b29a width=126
+2004年全国大赛
+
+[gGiftRibbonDescriptionPart1_2004GlobalCup] 6c382d02df width=126
+2004年世界杯
+
+[gGiftRibbonDescriptionPart1_2005RegionalTourney] e6f220edfe width=126
+2005年地区大赛
+
+[gGiftRibbonDescriptionPart1_2005NationalTourney] c11251456d width=126
+2005年全国大赛
+
+[gGiftRibbonDescriptionPart1_2005GlobalCup] 1181b1338f width=126
+2005年世界杯
+
+[gGiftRibbonDescriptionPart1_PokemonBattleCup] 77cf25e4d2 width=126
+宝可梦对战杯
+
+[gGiftRibbonDescriptionPart2_Participation] ccc7901128 width=126
+参赛奖章
+
+[gGiftRibbonDescriptionPart1_PokemonLeague] 1a11998b67 width=126
+宝可梦联盟
+
+[gGiftRibbonDescriptionPart1_AdvanceCup] 700ce8fcac width=126
+前进杯
+
+[gGiftRibbonDescriptionPart1_PokemonTournament] 65c10b3af3 width=126
+宝可梦锦标赛
+
+[gGiftRibbonDescriptionPart2_Participation2] ccc7901128 width=126
+参赛奖章
+
+[gGiftRibbonDescriptionPart1_PokemonEvent] eae0c5a24b width=126
+宝可梦活动
+
+[gGiftRibbonDescriptionPart1_PokemonFestival] 87b8044aa0 width=126
+宝可梦庆典
+
+[gGiftRibbonDescriptionPart1_DifficultyClearing] a36a459b5c width=126
+难度通关
+
+[gGiftRibbonDescriptionPart2_Commemorative] d59512af6f width=126
+纪念奖章
+
+[gGiftRibbonDescriptionPart1_ClearingAllChallenges] 919cba1572 width=126
+授予通关全部
+
+[gGiftRibbonDescriptionPart2_ClearingAllChallenges] 07ece207eb width=126
+挑战的奖章。
+
+[gGiftRibbonDescriptionPart1_100StraightWin] 65d04ee7bc width=126
+连胜100场
+
+[gGiftRibbonDescriptionPart1_DarknessTower] 00affa520d width=126
+暗黑塔通关
+
+[gGiftRibbonDescriptionPart1_RedTower] c3f9c9c378 width=126
+赤红塔通关
+
+[gGiftRibbonDescriptionPart1_BlackironTower] 30c3bc0ef6 width=126
+黑铁塔通关
+
+[gGiftRibbonDescriptionPart1_FinalTower] dd88f838b6 width=126
+最终塔通关
+
+[gGiftRibbonDescriptionPart1_LegendMaking] 56d10f5c46 width=126
+造就传说
+
+[gGiftRibbonDescriptionPart1_PokemonCenterTokyo] 9e1849f936 width=126
+宝可梦中心东京
+
+[gGiftRibbonDescriptionPart1_PokemonCenterOsaka] fe0bf1d95b width=126
+宝可梦中心大阪
+
+[gGiftRibbonDescriptionPart1_PokemonCenterNagoya] 7629671565 width=126
+宝可梦中心名古屋
+
+[gGiftRibbonDescriptionPart1_PokemonCenterNY] 6062cab439 width=126
+宝可梦中心纽约
+
+[gGiftRibbonDescriptionPart1_SummerHolidays] 411c2d1772 width=126
+暑假奖章
+
+[gGiftRibbonDescriptionPart1_WinterHolidays] b44f4a2f41 width=126
+寒假奖章
+
+[gGiftRibbonDescriptionPart1_SpringHolidays] 4bb8d8f362 width=126
+春假奖章
+
+[gGiftRibbonDescriptionPart1_Evergreen] 5924de909c width=126
+常青奖章
+
+[gGiftRibbonDescriptionPart1_SpecialHoliday] 5523619719 width=126
+特别假日奖章
+
+[gGiftRibbonDescriptionPart1_HardWorker] 12d05a6787 width=126
+努力奖章
+
+[gGiftRibbonDescriptionPart1_LotsOfFriends] d099b043a1 width=126
+朋友众多奖章
+
+[gGiftRibbonDescriptionPart1_FullOfEnergy] c8172753ed width=126
+精力充沛奖章
+
+[gGiftRibbonDescriptionPart1_LovedPokemon] bdcff8bf54 width=126
+送给心爱宝可梦的
+
+[gGiftRibbonDescriptionPart2_LovedPokemon] da10b8f457 width=126
+纪念奖章。
+
+[gGiftRibbonDescriptionPart1_LoveForPokemon] bd5fa6fea3 width=126
+表达对宝可梦
+
+[gGiftRibbonDescriptionPart2_LoveForPokemon] 9c3bcbfec8 width=126
+爱意的奖章。

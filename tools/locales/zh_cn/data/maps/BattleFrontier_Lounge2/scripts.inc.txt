@@ -1,0 +1,104 @@
+[BattleFrontier_Lounge2_Text_FrontierManiacIntro] d8d9e93c9c
+你好！要说对战开拓区的\n消息，我可是第一。\p你可以把我看作\n开拓区狂。\p先确认一下，你是训练家，\n对吧？\p我很乐意分享我收集到的\n关于对战开拓区的最新消息。$
+
+[BattleFrontier_Lounge2_Text_SwingByForTheLatestWord] a8499dabc7
+你好！你是来打听\n最新消息的吗？哦，好吧！$
+
+[BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight] 855383dec2
+怎么样？怎么样？怎么样？\p我相信我的情报对你\n非常有用，对吧？$
+
+[BattleFrontier_Lounge2_Text_FacilityIsHottest] 561004c10a
+让我想想……\p听说{STR_VAR_1}\n是眼下最热门的地方。$
+
+[BattleFrontier_Lounge2_Text_BattleTowerIsHottest] 9cd21aa204
+让我想想……\p听说是对战塔的\n{STR_VAR_1}最热门。$
+
+[BattleFrontier_Lounge2_Text_SalonMaidenIsThere] 4f50e16a09
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n沙龙少女的神秘训练家。$
+
+[BattleFrontier_Lounge2_Text_SalonMaidenSilverMons] 04451db5b4
+你和沙龙少女对战过吗？\p据说在试探对手实力时，\n她会用这些宝可梦：\p一只超能力属性的精神宝可梦、\n一只火属性的火山宝可梦，\l还有一只一般属性的睡觉宝可梦。$
+
+[BattleFrontier_Lounge2_Text_SalonMaidenGoldMons] cadcb94927
+你和认真的沙龙少女\n对战过吗？\p据说她全力出战时，\n会用这些宝可梦：\p一只龙与超能力属性的永恒宝可梦、\n一只电属性的雷电宝可梦，\l还有一只一般属性的睡觉宝可梦。$
+
+[BattleFrontier_Lounge2_Text_DomeAceIsThere] 240fced11b
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n巨蛋之星的华丽训练家。$
+
+[BattleFrontier_Lounge2_Text_DomeAceSilverMons] 60835b50f6
+你和巨蛋之星对战过吗？\p在轻视对手时，\n他会用这三只宝可梦：\p一只龙与飞行属性的龙宝可梦、\n一只水与地面属性的沼鱼宝可梦，\l还有一只火与飞行属性的火焰宝可梦。$
+
+[BattleFrontier_Lounge2_Text_DomeAceGoldMons] 2adc0c64a2
+你和认真的巨蛋之星\n对战过吗？\p在展现自己的策略时，\n他会用这三只宝可梦：\p一只龙与飞行属性的永恒宝可梦、\n一只水与地面属性的沼鱼宝可梦，\l还有一只钢与超能力属性的铁足宝可梦。$
+
+[BattleFrontier_Lounge2_Text_FactoryHeadIsThere] e5c4e21ff5
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n工厂头目的古怪训练家。$
+
+[BattleFrontier_Lounge2_Text_FactoryHeadSilverMons] 39b02edc37
+你和工厂头目\n对战过了吗？\p让我想想……他去对战时，\n也只是拿三只租借的宝可梦。\p他的对战条件几乎\n和你一样。$
+
+[BattleFrontier_Lounge2_Text_FactoryHeadGoldMons] 03eafa9bf7
+你和认真的工厂头目\n对战过吗？\p他认真去对战时，\n仍然只是拿三只租借的宝可梦。\p他的对战条件实际上\n和你一样。$
+
+[BattleFrontier_Lounge2_Text_PikeQueenIsThere] e8776687dd
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n管道女王的可怕训练家。$
+
+[BattleFrontier_Lounge2_Text_PikeQueenSilverMons] 28ec74363d
+你和管道女王\n对战过吗？\p据说她心情好的时候，\n会用这三只宝可梦：\p一只毒属性的毒牙蛇宝可梦、\n一只虫与岩石属性的霉菌宝可梦，\l还有一只水属性的温柔宝可梦。$
+
+[BattleFrontier_Lounge2_Text_PikeQueenGoldMons] e9a028698b
+你和认真的管道女王\n对战过吗？\p据说她真的生气时，\n会用这三只宝可梦：\p一只毒属性的毒牙蛇宝可梦、\n一只钢与地面属性的铁蛇宝可梦，\l还有一只水与飞行属性的凶恶宝可梦。$
+
+[BattleFrontier_Lounge2_Text_ArenaTycoonIsThere] c3eee884a6
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n竞技场大亨的可爱训练家。$
+
+[BattleFrontier_Lounge2_Text_ArenaTycoonSilverMons] 95bb7c4b80
+你和竞技场大亨\n对战过吗？\p据说在评估对手实力时，\n她会用这些宝可梦：\p一只虫与格斗属性的独角宝可梦、\n一只恶属性的月光宝可梦，\l还有一只虫与幽灵属性的脱壳宝可梦。$
+
+[BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons] ad551e7771
+你和认真的竞技场大亨\n对战过吗？\p据说她认真对战时，\n会用这些宝可梦：\p一只恶属性的月光宝可梦、\n一只幽灵与毒属性的影子宝可梦，\l还有一只草与格斗属性的蘑菇宝可梦。$
+
+[BattleFrontier_Lounge2_Text_PalaceMavenIsThere] 240219f8a5
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n宫殿达人的不祥训练家。$
+
+[BattleFrontier_Lounge2_Text_PalaceMavenSilverMons] cc56ce4063
+你和宫殿达人\n对战过吗？\p据说在试探对手的意志时，\n他会用这些宝可梦：\p一只毒与飞行属性的蝙蝠宝可梦、\n一只一般属性的懒惰宝可梦，\l还有一只水与冰属性的乘载宝可梦。$
+
+[BattleFrontier_Lounge2_Text_PalaceMavenGoldMons] 94aa18721a
+你和认真的宫殿达人\n对战过吗？\p据说他全力出战时，\n会用这些宝可梦：\p一只火属性的传说宝可梦、\n一只一般属性的懒惰宝可梦，\l还有一只水属性的极光宝可梦。$
+
+[BattleFrontier_Lounge2_Text_PyramidKingIsThere] 3de4b176e7
+我打赌你不知道！\p斯科特称为开拓区首脑的那些\n顶尖训练家里，有一位就在那里。\p那就是掌管那里的、被称为\n金字塔之王的热情训练家。$
+
+[BattleFrontier_Lounge2_Text_PyramidKingSilverMons] 26829cc863
+你和金字塔之王\n对战过吗？\p据说在检查对手的力量时，\n他会用这些宝可梦：\p一只岩石属性的岩峰宝可梦、\n一只冰属性的冰山宝可梦，\l还有一只钢属性的钢铁宝可梦。$
+
+[BattleFrontier_Lounge2_Text_PyramidKingGoldMons] 5204a14400
+你和认真的金字塔之王\n对战过吗？\p据说他满腔热血时，\n会用这些宝可梦：\p一只冰与飞行属性的冰冻宝可梦、\n一只电与飞行属性的电气宝可梦，\l还有一只火与飞行属性的火焰宝可梦。$
+
+[BattleFrontier_Lounge2_Text_DoubleBattleAdvice1] 21881e3627
+当然，有好几个地方\n可以参加双打对战。\p但对战塔的双打对战房间\n算是基础中的基础！\p那里正是你学习在对战开拓区\n如何进行双打对战的地方。$
+
+[BattleFrontier_Lounge2_Text_DoubleBattleAdvice2] b89c3dbe76
+在这里对战时小心点。\p我听说有些训练家\n专门为双打对战\l开发了战术。$
+
+[BattleFrontier_Lounge2_Text_DoubleBattleAdvice3] 8edc76aa32
+等你在双打对战中变得自信\n而熟练之后，就该考虑去\l挑战其他提供双打对战的\l地方了。$
+
+[BattleFrontier_Lounge2_Text_MultiBattleAdvice] 14ceba7156
+各种训练家都会聚集在\n对战沙龙。\p想一想——你可能会遇到\n你的朋友或追随者！\l你该仔细看看！$
+
+[BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice] 27fa9a163c
+如果你和朋友一起，\n就去联机多人对战房间。\p如果你和一位强力的朋友一起玩，\n就能期待遇到强硬的对手！$
+
+[BattleFrontier_Lounge2_Text_NewsGatheringPower] 3482d13a94
+多么惊人的收集情报能力！\n我的师父真是独一无二！$
+
+[BattleFrontier_Lounge2_Text_AmazingPowersOfObservation] 6a83d3fdb0
+多么惊人的观察力！\n我的师父真是独一无二！$
+
+[BattleFrontier_Lounge2_Text_AmazingPowerOfPersuasion] e2ae2f7ae3
+多么惊人的说服力！\n我的师父真是独一无二！$
+
+[BattleFrontier_Lounge2_Text_ThisPlaceIsScaringMe] cd86e8db8f
+……这是什么地方？\n好吓人……$

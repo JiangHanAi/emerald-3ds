@@ -1,0 +1,5 @@
+[DewfordTown_PokemonCenter_1F_Text_StoneCavern] c9533d8f27
+镇子边上有一个\n石头洞窟。\p我听说那里能\n找到稀有的石头。$
+
+[DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM] f8d6ba1c47
+即使宝可梦濒死、无法对战，\n它仍然可以使用从秘传学习器\l学会的招式。$

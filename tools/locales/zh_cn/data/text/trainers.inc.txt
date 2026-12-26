@@ -1,0 +1,3425 @@
+[Route102_Text_CalvinIntro] 0d4f9503aa
+带着宝可梦，\n你就是正式的宝可梦训练家！\l不能拒绝我的挑战！$
+
+[Route102_Text_CalvinDefeated] 2eac79335c
+唔，我输了……\n我应该多练练我的宝可梦……$
+
+[Route102_Text_CalvinPostBattle] 0f3a2054be
+喂，你啊。\n既然这么强，早说啊！$
+
+[Route102_Text_CalvinRegister] c62115f99e
+自从上次见过你，\n我一直在拼命努力。\p我想再和你对战一次，\n能把我登录到你的领航员里吗？$
+
+[Route102_Text_CalvinRegisterShort] e6a0464ff2
+我想再和你对战一次，\n能把我登录到你的领航员里吗？$
+
+[Route102_Text_CalvinRematchIntro] 85bb0ee111
+自从输给你，我就拼命\n训练我的宝可梦。\l不能拒绝我的挑战！$
+
+[Route102_Text_CalvinRematchDefeated] 2e6b9b207c
+唔，我输了……\n是我的训练方法不对吗？$
+
+[Route102_Text_CalvinRematchPostBattle] d99c949a4d
+如果你要变强，\n我也要变强。$
+
+[Route102_Text_AllenIntro] c57c70d179
+你才刚当上训练家吧？\n我们都是新手！$
+
+[Route102_Text_AllenDefeated] a8a3bda0df
+我叫你出来，\n还以为能赢你呢……$
+
+[Route102_Text_AllenPostBattle] 939dd133f9
+我一次都没赢过……\n真希望快点赢一次……$
+
+[Route102_Text_RickIntro] 46edbd1554
+哈哈！我们对上眼了！\n我用虫宝可梦来跟你打！$
+
+[Route102_Text_RickDefeated] 70999d2096
+哎哟！彻底败了！$
+
+[Route102_Text_RickPostBattle] 48d880c4f6
+和训练家对上眼，\n就得挑战！这是规矩！$
+
+[Route102_Text_TianaIntro] 7e83cb5899
+我要一直赢下去，\n目标是最强的训练家。\p帮我把事业推进一步吧！$
+
+[Route102_Text_TianaDefeated] a780edf398
+结果倒是把你的事业\n推进了一步……$
+
+[Route102_Text_TianaPostBattle] e57d03c55d
+想一直赢上去，\n看来我得多抓些宝可梦。$
+
+[Route103_Text_DaisyIntro] 08828df874
+你感受到我们那\n抚慰心灵的香气了吗？$
+
+[Route103_Text_DaisyDefeated] 701190e9a7
+你没有被我们的香气\n迷惑……$
+
+[Route103_Text_DaisyPostBattle] 313ee8bf5a
+芳香疗法是一种\n用香气治愈心灵的方式。$
+
+[Route103_Text_AmyIntro] f5bf5663fe
+艾米：我是艾米。\n这是我妹妹小莉。\l我们一起对战！$
+
+[Route103_Text_AmyDefeated] 9f49808f27
+艾米：哎呀，我们输了。$
+
+[Route103_Text_AmyPostBattle] 7352021943
+艾米：和两个训练家对战时，\n要考虑的事情\l可多着呢。$
+
+[Route103_Text_AmyNotEnoughPokemon] 67e451edff
+艾米：哎呀，你只带了\n一只宝可梦。\l这样是不能和我们打的。$
+
+[Route103_Text_LivIntro] 236fc1ae38
+小莉：我们两个人\n是一支队伍。$
+
+[Route103_Text_LivDefeated] da1f34b08e
+小莉：哦，姐姐，我们输了……$
+
+[Route103_Text_LivPostBattle] 50b229692a
+小莉：我和姐姐\n配合得天衣无缝……\p可还是输了……$
+
+[Route103_Text_AmyLivRegister] bea6d6bf10
+小莉：其实我们厉害多了……\n真的！下次让你见识！$
+
+[Route103_Text_LivNotEnoughPokemon] 08c2f56c91
+小莉：想和我们打，\n就得带两只宝可梦！\l不然不公平！$
+
+[Route103_Text_AmyRematchIntro] f5bf5663fe
+艾米：我是艾米。\n这是我妹妹小莉。\l我们一起对战！$
+
+[Route103_Text_AmyRematchDefeated] 19a2563567
+艾米：哎呀，真讨厌！\n我们又没赢……$
+
+[Route103_Text_AmyRematchPostBattle] 7352021943
+艾米：和两个训练家对战时，\n要考虑的事情\l可多着呢。$
+
+[Route103_Text_AmyRematchNotEnoughPokemon] 67e451edff
+艾米：哎呀，你只带了\n一只宝可梦。\l这样是不能和我们打的。$
+
+[Route103_Text_LivRematchIntro] 236fc1ae38
+小莉：我们两个人\n是一支队伍。$
+
+[Route103_Text_LivRematchDefeated] 3a592e003a
+小莉：哎呀，我们又输了……\n姐姐……$
+
+[Route103_Text_LivRematchPostBattle] 992fe267ef
+小莉：我和姐姐\n配合得天衣无缝……\p可为什么又输了呢？$
+
+[Route103_Text_LivRematchNotEnoughPokemon] bca3f26785
+小莉：想和我们打，\n就得带两只宝可梦！\l不然不公平！$
+
+[Route103_Text_AndrewIntro] 4523d76e3d
+啊！我的钓线全缠住了！\n我正烦着呢！\l好，跟我打一场！$
+
+[Route103_Text_AndrewDefeated] 17e7476f76
+啊！跑掉了！\n这下更烦了！$
+
+[Route103_Text_AndrewPostBattle] 2dba651e0e
+啊，我还是一肚子火……\n唔唔唔……$
+
+[Route103_Text_MiguelIntro] e5d324f9d6
+我的宝可梦可爱极了！\n别害羞，我让你看看！$
+
+[Route103_Text_MiguelDefeated] c9fa369c85
+哎呀天哪！\n我心爱的宝可梦！$
+
+[Route103_Text_MiguelPostBattle] c723d2b942
+我的心爱宝可梦\n就算倒下了也很可爱！$
+
+[Route103_Text_MiguelRegister] b28928df63
+下次还要请你出来\n看看我心爱的宝可梦！$
+
+[Route103_Text_MiguelRematchIntro] 022c456dab
+你好呀！我的心爱宝可梦\n变得更可爱了！$
+
+[Route103_Text_MiguelRematchDefeated] 9adbdd79fd
+哎呀！\n我心爱的宝可梦！$
+
+[Route103_Text_MiguelRematchPostBattle] 6e50bc4d9f
+和它相处越久，\n我的宝可梦就越可爱。$
+
+[Route103_Text_PeteIntro] 93196a8eb7
+这点距离……\n直接游过去就行！$
+
+[Route103_Text_PeteDefeated] a4cdd5bcfe
+哦，游得不错！$
+
+[Route103_Text_PetePostBattle] 1a1a105893
+哦，我现在明白\n你的意思了。\p如果有那么可靠的宝可梦，\n我也想骑着它冲浪！$
+
+[Route103_Text_IsabelleIntro] 7a6476f56c
+看路啊！\n要撞上了！$
+
+[Route103_Text_IsabelleDefeated] c45054d69d
+哎……$
+
+[Route103_Text_IsabellePostBattle] 6e85851955
+我游泳不好，所以在练习……\n差点撞到你，抱歉。$
+
+[Route103_Text_RhettIntro] fb9faab761
+哇！\n你怎么进到这么小的地方的？$
+
+[Route103_Text_RhettDefeated] 28c6f4cf55
+哇！\n这孩子有两下子！$
+
+[Route103_Text_RhettPostBattle] 7296f0b6b4
+你喜欢这样\n狭窄的地方吗？$
+
+[Route103_Text_MarcosIntro] 1d5f13dfbe
+是我吉他的哀鸣\n把你引来的吗？$
+
+[Route103_Text_MarcosDefeated] 3c4f8c03b7
+我的个人演唱会毁了……$
+
+[Route103_Text_MarcosPostBattle] a04fd0d2ad
+我本来在人少的地方\n弹吉他，结果\l聚来了好多粉丝。\p嘿，也许我该出道了。$
+
+[Route104_Text_GinaIntro] 235cc19518
+吉娜：好，我们用宝可梦\n来打一场吧！$
+
+[Route104_Text_GinaDefeat] 01bfbcb981
+吉娜：输了真让人不甘心！$
+
+[Route104_Text_GinaPostBattle] d04262c47b
+吉娜：你真强！\n我们得加倍训练！$
+
+[Route104_Text_GinaNotEnoughMons] 7bcfcd7c5b
+吉娜：哦？只有一只宝可梦？\n那我们不和你打。\p只有一只的话，它会很孤单，\n那样不好。$
+
+[Route104_Text_MiaIntro] 6a3581c7a7
+米娅：我们是双胞胎，\n所以一起对战。$
+
+[Route104_Text_MiaDefeat] e0a595f0d2
+米娅：我们一起打了，\n可是都输了……$
+
+[Route104_Text_MiaPostBattle] f180c773cc
+米娅：我们会好好训练宝可梦，\n变得像你一样强。$
+
+[Route104_Text_MiaNotEnoughMons] aa60580991
+米娅：想和我们打？\p没带两只宝可梦\n可绝对不行哦。\l我们对你来说太强了！$
+
+[Route104_Text_IvanIntro] f9be070a34
+为什么要保密？\n我可是水属性宝可梦专家！\p嗯？\n你不认识我？$
+
+[Route104_Text_IvanDefeat] 533e5be1de
+我自认为还不错，\n看来不是这样……呸……$
+
+[Route104_Text_IvanPostBattle] ea1cf166b2
+我太沉迷钓鱼了。\n忘了还得培养宝可梦……$
+
+[Route104_Text_BillyIntro] 8104a36619
+在沙滩上留下脚印\n真好玩！$
+
+[Route104_Text_BillyDefeat] 268da25db2
+哇！鞋里进沙子了！\n硌得慌！$
+
+[Route104_Text_BillyPostBattle] 7d4b9c4195
+我想到处都留下\n沙滩上的脚印，\l可它们很快就消失了……$
+
+[Route104_Text_HaleyIntro] 523973fd01
+要不要……\n还是不要？\p好，来吧，我打！$
+
+[Route104_Text_HaleyDefeat] 1f233dad05
+真不该打这一场……$
+
+[Route104_Text_HaleyPostBattle] 8e79fbe318
+面对抉择时让别人替你决定，\n不管结果如何\l你都会后悔的。$
+
+[Route104_Text_HaleyRegister1] 8b9db27f35
+你很强，要我把你登录到\n领航员里吗？\l也许不该……\p好吧，我登录你！$
+
+[Route104_Text_HaleyRegister2] 8b9db27f35
+你很强，要我把你登录到\n领航员里吗？\l也许不该……\p好吧，我登录你！$
+
+[Route104_Text_HaleyRematchIntro] 2c1e6164d0
+来吧，和我打一场！$
+
+[Route104_Text_HaleyRematchDefeat] 3d5696588c
+哦……\n我还以为能赢……$
+
+[Route104_Text_HaleyPostRematch] a31d3dff42
+既然是我自己决定要打的，\n这个败仗我能坦然接受。\p不过我还是很不甘心！$
+
+[Route104_Text_WinstonIntro] 5d80d4eeac
+哦，当然，我接受你的挑战。\n我有的是钱。$
+
+[Route104_Text_WinstonDefeat] ff42e4b798
+我为什么赢不了呢？$
+
+[Route104_Text_WinstonPostBattle] 2e1557584a
+有些东西是钱买不到的。\n那就是宝可梦……$
+
+[Route104_Text_WinstonRegister1] 46a84cdf43
+嗯？\n啊，你拿到领航员了。\p我很乐意登录你。\n毕竟我有的是钱。$
+
+[Route104_Text_WinstonRegister2] 46a84cdf43
+嗯？\n啊，你拿到领航员了。\p我很乐意登录你。\n毕竟我有的是钱。$
+
+[Route104_Text_WinstonRematchIntro] 093ad185ea
+输给你之后，\n我学到了很多关于宝可梦的事。$
+
+[Route104_Text_WinstonRematchDefeat] f1b0596922
+我又输了？\n我为什么赢不了呢？$
+
+[Route104_Text_WinstonPostRematch] db6181667e
+我富得流油，\n可是宝可梦对战总是赢不了……\p宝可梦的世界真是深奥……$
+
+[Route104_Text_CindyIntro] a80c527bbc
+我们能相遇一定是命中注定。\n可以和我对战一场吗？$
+
+[Route104_Text_CindyDefeat] 1c08c65e38
+哎呀！$
+
+[Route104_Text_CindyPostBattle] ffb4afc2af
+“你好”是“再见”的开始。\n希望我们还能再见面。$
+
+[Route104_Text_CindyRegister1] bec6e070a7
+你好，我们又见面了。\p我们好像被彼此吸引着。\n互相登录到领航员里吧。$
+
+[Route104_Text_CindyRegister2] f4ae9f7ddc
+为了纪念我们这样的缘分。\p互相登录到领航员里吧。$
+
+[Route104_Text_CindyRematchIntro] faed1a96d1
+你好，我们又见面了。\n可以和我对战一场吗？$
+
+[Route104_Text_CindyRematchDefeat] c59e30a5eb
+哎呀……\n我已经尽力了……$
+
+[Route104_Text_CindyPostRematch] ffb4afc2af
+“你好”是“再见”的开始。\n希望我们还能再见面。$
+
+[Route104_Text_DarianIntro] 95cb851f66
+我钓上来一只看起来很厉害的宝可梦！\p它身上有股神秘的气质！\n看起来确实很厉害，真的！$
+
+[Route104_Text_DarianDefeat] ea5b272a7a
+什么鬼……$
+
+[Route104_Text_DarianPostBattle] 5fb368d54c
+喂，鲤鱼王，\n你可真是名不副实啊？$
+
+[Route105_Text_FosterIntro] 307a006fd8
+这附近好像有一块\n神秘的岩石。\l你听说过什么吗？$
+
+[Route105_Text_FosterDefeated] b7be937dd8
+我光顾着想那块岩石，\n结果宝可梦还是那么弱……$
+
+[Route105_Text_FosterPostBattle] 833ef44363
+盯着一块好岩石看，\n我能看上好几个小时都不腻。$
+
+[Route105_Text_LuisIntro] cda096c18b
+呼！看到你的时候，\n我还以为有孩子溺水了。\p看样子你没事，\n那要不要来一场对战？$
+
+[Route105_Text_LuisDefeated] 17486435a7
+咕噜……咕噜……$
+
+[Route105_Text_LuisPostBattle] 1c3c42a375
+如果溺水了，\n就该朝岸边挥手求救。$
+
+[Route105_Text_DominikIntro] ef32ed7fd2
+在深蓝色的大海里游泳……\n感觉太棒了！$
+
+[Route105_Text_DominikDefeated] 57fae5db60
+我输了……\n现在我心情有点低落……$
+
+[Route105_Text_DominikPostBattle] 1882009745
+大海为什么是蓝色的？\p我在凯那市的博物馆\n学过，可是忘了。$
+
+[Route105_Text_BeverlyIntro] a2b7a8423e
+在水里身体会变轻。\n就像变瘦了一样！$
+
+[Route105_Text_BeverlyDefeated] 28e546be7b
+我飘着呢……$
+
+[Route105_Text_PostBattle] 25d4424c5d
+在水里，体重会\n变成原来的十分之一。\p那我不就……\n哎呀！我才不告诉你我的体重！$
+
+[Route105_Text_ImaniIntro] d52b19e1d1
+蓝蓝的天空……\n辽阔的大海……\l真平静啊……$
+
+[Route105_Text_ImaniDefeated] 6b16282d51
+我躺着躺着就输了！$
+
+[Route105_Text_ImaniPostBattle] bb9ac02aae
+真希望有人说\n和我在一起很放松。嘻嘻。$
+
+[Route105_Text_AndresIntro] 7e3488ac8d
+我相信大海\n藏着许多秘密。$
+
+[Route105_Text_AndresDefeated] 3f9a6107e8
+是啊……\n我不擅长对战……$
+
+[Route105_Text_AndresPostBattle] b28ce71cec
+世界的大海里\n一定还藏着许多秘密。\p我要把它们全找出来！$
+
+[Route105_Text_AndresRegister] e26a5395f2
+嗯？我这么弱，\n你也愿意把我登录到领航员里？$
+
+[Route105_Text_AndresRematchIntro] 7e675e9cc9
+我告诉过你我很弱……\n你确定要这么做吗？$
+
+[Route105_Text_AndresRematchDefeated] 02f3ee4c93
+是啊……\n我没想过能赢。$
+
+[Route105_Text_AndresRematchPostBattle] ecfef5e8cb
+对战我可能很弱，\n但探索的热情谁也比不上。\p我要走遍全世界的海！$
+
+[Route105_Text_JosueIntro] 7a89024553
+游泳游得我筋疲力尽。\n我就是不习惯。\p打一场换个心情吧！$
+
+[Route105_Text_JosueDefeated] 9ee9aca47b
+因为在海里打，所以我输了。$
+
+[Route105_Text_JosuePostBattle] 18f240c988
+是啊，对我来说，\n天空比大海合适多了。$
+
+[Route106_Text_ElliotIntro] f5dbabab1a
+你更喜欢哪个？\n在海里钓鱼还是在小溪里？$
+
+[Route106_Text_ElliotDefeated] 8c55f3b0cf
+就像深海垂钓一样，\n我输得一塌糊涂！$
+
+[Route106_Text_ElliotPostBattle] 7d9ef667c9
+不管在海里还是小溪，\n钓鱼都是最棒的。\l你同意吧？$
+
+[Route106_Text_ElliotRegister] eb5275232d
+钓鱼很棒，对战也很棒。\n不介意的话，我们再见一面吧？$
+
+[Route106_Text_ElliotRematchIntro] f803068ad1
+我钓鱼抓了一堆宝可梦。\n让你见识一场精彩的对战！$
+
+[Route106_Text_ElliotRematchDefeated] 881c149ec9
+我又输得一塌糊涂！$
+
+[Route106_Text_ElliotRematchPostBattle] df8c85d69f
+不管输赢，宝可梦都是最棒的！\n你同意吧？$
+
+[Route106_Text_NedIntro] 2a7b80fa08
+要是想上洗手间\n该怎么办呢？\p万一我上厕所的时候\n钓竿钓上大家伙呢？所以我不能去……$
+
+[Route106_Text_NedDefeated] 09de9108cb
+我输了，因为我一直憋着\n没去洗手间……$
+
+[Route106_Text_NedPostBattle] 7da752035c
+哦，不好！我有预感，\n要钓上大家伙了！$
+
+[Route106_Text_DouglasIntro] ae51646099
+哈哈哈！我跑步不行，\n但在水里你追不上我！$
+
+[Route106_Text_DouglasDefeated] d99226291c
+我认输！$
+
+[Route106_Text_DouglasPostBattle] 4368973fa6
+要是比游泳，我可不会输……$
+
+[Route106_Text_KylaIntro] 3d32755a49
+大海就是我的后院。\n就算你是小孩，我也不会放水！$
+
+[Route106_Text_KylaDefeated] 0c81b5a8f9
+你该不会是\n对我手下留情了吧？$
+
+[Route106_Text_KylaPostBattle] bec2aedcf2
+随着海浪漂啊漂……\n太舒服了！你也试试吧？$
+
+[Route107_Text_DarrinIntro] c4b771bec3
+哈欠……\p我在海浪里漂着漂着，\n一定是睡着了。$
+
+[Route107_Text_DarrinDefeated] a9a24994aa
+啊哈哈，我输了……\n那我就打个盹吧……$
+
+[Route107_Text_DarrinPostBattle] 781527bb52
+漂浮着被海浪摇来摇去——\n就像睡在\l松软舒服的床上。$
+
+[Route107_Text_TonyIntro] ad99ebd57c
+大海就像我的后院。\n来对战吧！$
+
+[Route107_Text_TonyDefeated] a194602a01
+我在自己的地盘上输了……\n太震惊了！$
+
+[Route107_Text_TonyPostBattle] eb72a661f3
+我怀着满心梦想\n在海上游泳……\p这是一首歌！\n总之，我再去游一会儿。$
+
+[Route107_Text_TonyRegister] 444598ccb3
+你把我彻底震住了！\n那么，为了让你记住我……$
+
+[Route107_Text_TonyRematchIntro] 6399d4ed31
+在广阔的大海里游泳，\n我的宝可梦变强了！$
+
+[Route107_Text_TonyRematchDefeated] 49e1773c99
+太震惊了！\p我的宝可梦变强了，\n可我这个训练家还是那么弱！$
+
+[Route107_Text_TonyRematchPostBattle] f690cc3d0b
+在对战中学到的东西\n会让训练家变强。\l这是海浪教我的。$
+
+[Route107_Text_DeniseIntro] fa47d1f38c
+你知道一个叫武斗镇的小镇吗？$
+
+[Route107_Text_DeniseDefeated] f18c550a05
+我讨厌这样！$
+
+[Route107_Text_DenisePostBattle] a42fe3aadb
+武斗会馆里\n有一种奇怪的说法很流行。$
+
+[Route107_Text_BethIntro] f36cbb478d
+你想和我对战？\n好啊，我陪你！$
+
+[Route107_Text_BethDefeated] 2b59e3acf0
+我还不够格做你的对手。$
+
+[Route107_Text_BethPostBattle] 6f05bbfcf9
+我觉得你会一直变强。\n我也要加油！$
+
+[Route107_Text_LisaIntro] 504f4b0159
+丽莎：我们姐弟俩\n一起挑战你！$
+
+[Route107_Text_LisaDefeated] 7e792986a4
+丽莎：厉害。\n你跟我们的层次不一样。$
+
+[Route107_Text_LisaPostBattle] 4d85a5bf2d
+丽莎：你有能一起去海边的\n朋友吗？$
+
+[Route107_Text_LisaNotEnoughPokemon] 507c4f3d8d
+丽莎：想和我们打，\n就多带几只宝可梦来。$
+
+[Route107_Text_RayIntro] 3f0ab3f6cd
+雷：我和姐姐\n总是用宝可梦对战。\p我总是输，但二对二\n我们能赢你！$
+
+[Route107_Text_RayDefeated] dd1beb2c9b
+雷：哇，你的水平比我们高多了！$
+
+[Route107_Text_RayPostBattle] e751cee919
+雷：我的宝可梦是姐姐给我的。\n我把它养大，现在是我重要的伙伴！$
+
+[Route107_Text_RayNotEnoughPokemon] 4e80ee591b
+雷：想和我们打，\n就多带几只宝可梦来！$
+
+[Route107_Text_CamronIntro] efb76a3e11
+我正在参加铁人三项，\n可一点也不累！$
+
+[Route107_Text_CamronDefeated] 4736c6dec2
+累死我了……$
+
+[Route107_Text_CamronPostBattle] 8a2b8ec00e
+这之后我还要游泳和跑步。\p我能撑住吗？$
+
+[Route108_Text_JeromeIntro] 4d0886444f
+我的梦想是游遍\n世界七大洋！$
+
+[Route108_Text_JeromeDefeated] a33e0309a4
+这样下去可游不遍七大洋……$
+
+[Route108_Text_JeromePostBattle] 51950b45ee
+和海里的宝可梦玩耍，\n是游泳的一大乐趣！$
+
+[Route108_Text_MatthewIntro] 15f8f0bf24
+哟！你也要去\n那艘废弃船吗？$
+
+[Route108_Text_MatthewDefeated] d41f2a7ad9
+我要沉下去了！\n咕噜……咕噜……$
+
+[Route108_Text_MatthewPostBattle] 05bc7a6d47
+有些人还会进到\n那艘废弃船里面。$
+
+[Route108_Text_TaraIntro] 8e89bb388d
+我那个骗子男朋友说\n我穿比基尼很好看……$
+
+[Route108_Text_TaraDefeated] 715f3af60d
+哼，讨厌！$
+
+[Route108_Text_TaraPostBattle] 99c11310df
+就算是谎话，\n我也爱听人夸我好看……\l女孩子真是复杂……$
+
+[Route108_Text_MissyIntro] 23fc906225
+我爱大海！\n一游泳就忘掉所有烦恼！$
+
+[Route108_Text_MissyDefeated] b701d190a1
+一输掉对战，\n我就压力山大！$
+
+[Route108_Text_MissyPostBattle] 8f5ce7dce6
+用游泳来排解压力吧！\n很健康的！$
+
+[Route108_Text_CoryIntro] d7e51a88fb
+我最喜欢水属性的宝可梦。\n其他宝可梦我也喜欢！$
+
+[Route108_Text_CoryDefeated] 97574d3252
+哇啊！我输了！\n哇啊！哇啊！$
+
+[Route108_Text_CoryPostBattle] 82b4d92632
+大喊大叫对我有好处！\n能让我精神振奋！$
+
+[Route108_Text_CoryRegister] 9cf0ac388a
+我也喜欢强悍的训练家！\n把我登录到你的领航员里吧！$
+
+[Route108_Text_CoryRematchIntro] 366974b6a2
+不管输赢，我都爱在海里对战！$
+
+[Route108_Text_CoryRematchDefeated] 661f99b835
+哇啊！我又输了！\n哇啊！哇啊！$
+
+[Route108_Text_CoryRematchPostBattle] d4c67d1874
+遇到挑战的话，\n就朝大海大喊吧！$
+
+[Route108_Text_CarolinaIntro] d168974978
+我对我的宝可梦非常自豪。\n让你看看什么叫速度！$
+
+[Route108_Text_CarolinaDefeated] 32ed8c5527
+一点都不帅气。$
+
+[Route108_Text_CarolinaPostBattle] 0d21722343
+既然在海边，\n我倒是想穿条粉色的花边泳裤……$
+
+[Route109_Text_DavidIntro] 312454372b
+哈！看看我这结实的腹肌！\n这才叫“有型”！$
+
+[Route109_Text_DavidDefeated] 3d6d817006
+哎呀！\n搞砸了！$
+
+[Route109_Text_DavidPostBattle] da3027845d
+哈！\p我这身肌肉跟\n宝可梦对战可没关系！$
+
+[Route109_Text_AliceIntro] a724d9e357
+你做好防晒了吗？$
+
+[Route109_Text_AliceDefeated] afcfdfb515
+疼疼疼！$
+
+[Route109_Text_AlicePostBattle] 957875b10d
+脸颊最容易晒伤！$
+
+[Route109_Text_HueyIntro] 004aa3c855
+我在世界各地的港口停过船，\n但凯那市是最好的。$
+
+[Route109_Text_HueyDefeated] 74663b6097
+你最棒了！$
+
+[Route109_Text_HueyPostBattle] 56d2f8f4a8
+最好的港口里\n有最好的训练家……$
+
+[Route109_Text_EdmondIntro] f06687c199
+呃呃……\n对战？和我？$
+
+[Route109_Text_EdmondDefeated] fa112b293a
+呃……哦哦哦……\n呃呃呃……$
+
+[Route109_Text_EdmondPostBattle] 870ae3afaf
+我平时比这强多了！\n只是晕船晕得厉害！\p我明明是水手……$
+
+[Route109_Text_RickyIntro] 98f6539437
+我渴了……想去海边小屋\n喝杯汽水……$
+
+[Route109_Text_RickyDefeated] c45054d69d
+哎……$
+
+[Route109_Text_RickyPostBattle] ce59330579
+我饿得不行了……我的泳圈\n看起来像个巨大的甜甜圈……$
+
+[Route109_Text_RickyRegister] 93c385c46e
+等我不渴了，\n你能再和我打一场吗？$
+
+[Route109_Text_RickyRematchIntro] aa69148761
+我很饿，但打一场的\n劲头还是有的！$
+
+[Route109_Text_RickyRematchDefeated] 6d0f0047f6
+我输了……\n都是因为我饿……$
+
+[Route109_Text_RickyRematchPostBattle] 20e78884ff
+在海边吃东西，\n什么都好像更好吃一点。$
+
+[Route109_Text_LolaIntro] 38fe3db676
+沙滩伞是不是看起来\n像一朵巨大的花？$
+
+[Route109_Text_LolaDefeated] c442a6213c
+妈妈！$
+
+[Route109_Text_LolaPostBattle] 368c023a1e
+从天上往下看，沙滩\n就像一个巨大的花园！$
+
+[Route109_Text_LolaRegister] 224a0b791a
+我？\n我每天都来！$
+
+[Route109_Text_LolaRematchIntro] 3bae95999f
+我不会再输给你了！\n所以我才带着泳圈！$
+
+[Route109_Text_LolaRematchDefeated] c442a6213c
+妈妈！$
+
+[Route109_Text_LolaRematchPostBattle] a85b9fa92a
+有了泳圈，我和宝可梦的\n可爱度就大大提升！$
+
+[Route109_Text_AustinaIntro] a1bde247e4
+没有泳圈我就不会游泳，\n但宝可梦对战我不会输！$
+
+[Route109_Text_AustinaDefeated] ecd613082a
+我输了是因为\n带了泳圈吗？$
+
+[Route109_Text_AustinaPostBattle] 64ce49a046
+泳圈是我的时尚单品。\n不带着它就没法见人。$
+
+[Route109_Text_GwenIntro] 3fdf430e1a
+你好，大训练家。\n能和我打一场吗？$
+
+[Route109_Text_GwenDefeated] d06782e59e
+哦，你好强。$
+
+[Route109_Text_GwenPostBattle] 746a057222
+你是怎么变得这么强的？$
+
+[Route109_Text_CarterIntro] 9f3596bb50
+哇哈哈！这家伙\n要钓上大家伙了！$
+
+[Route109_Text_CarterDefeated] 6e3aafa21c
+这家伙刚跑掉一条……$
+
+[Route109_Text_CarterPostBattle] 62104fc28e
+这家伙觉得你是条大家伙。\n不，你是未来的大家伙！$
+
+[Route109_Text_PaulIntro] 0428aa78d2
+保罗：唉，真扫兴。\p希望你不要打扰\n我们宝贵的二人时光。$
+
+[Route109_Text_PaulDefeated] ef05e25076
+保罗：好吧，我认输。$
+
+[Route109_Text_PaulPostBattle] b705e68370
+保罗：别告诉别人\n我们在这里。\l这是我们两人的私密世界！$
+
+[Route109_Text_PaulNotEnoughPokemon] b92e2b8cf2
+保罗：我们深深相爱。\n所以我们让宝可梦\l一起对战。$
+
+[Route109_Text_MelIntro] 781e779861
+梅尔：我们超级相爱。\n我们的恋情让整个丰缘都升温了！$
+
+[Route109_Text_MelDefeated] 9634b3851e
+梅尔：我们输了，都是我的错！\n保罗会讨厌我的！$
+
+[Route109_Text_MelPostBattle] e6337ddb75
+梅尔：那个，保罗，你生我气了吗？\n请不要生气。$
+
+[Route109_Text_MelNotEnoughPokemon] aabd401ce5
+梅尔：我们真心深深相爱。\n所以我们让宝可梦\l一起对战。$
+
+[Route109_Text_ChandlerIntro] de9c6e941f
+看！\n我的泳圈是圆的！$
+
+[Route109_Text_ChandlerDefeated] f26c66e002
+哦哦！\n真可惜！$
+
+[Route109_Text_ChandlerPostBattle] fe5fde608e
+我还特意给你看了\n圆圆的泳圈呢……$
+
+[Route109_Text_HaileyIntro] 3197588821
+我不会游泳，\n所以只是在装样子。$
+
+[Route109_Text_HaileyDefeated] 369ffe3585
+我就知道！\n我本来就没觉得能赢。$
+
+[Route109_Text_HaileyPostBattle] a44169d9e5
+等我学会游泳，\n我的宝可梦应该也会变强吧。$
+
+[Route109_Text_ElijahIntro] 933f0758e6
+像我这么有男子气概的人，\n就该配这种宝可梦！$
+
+[Route109_Text_ElijahDefeated] 772adcf717
+就算是输了，\n我也很酷，对吧？$
+
+[Route109_Text_ElijahPostBattle] 50668267b9
+像我这么有男子气概的人，\n港口最合适了！\p我决定去凯那市。$
+
+[Route110_Text_JacobIntro] 10a0b77bc8
+哇！小心点！\n你还不习惯自行车竞速吧。$
+
+[Route110_Text_JacobDefeated] 91e5c5924c
+哇！\n我的刹车失灵了！$
+
+[Route110_Text_JacobPostBattle] 37425f9ecd
+爆胎和刹车故障\n可能造成重伤！\l要定期检查自行车！$
+
+[Route110_Text_AnthonyIntro] 57d503dbd5
+哟，你！\n能跟上我的速度吗？$
+
+[Route110_Text_AnthonyDefeated] 982abc890a
+摔得人仰马翻！$
+
+[Route110_Text_AnthonyPostBattle] c9cf8ba7b2
+光靠速度赢不了宝可梦对战。\n我得重新想想……$
+
+[Route110_Text_BenjaminIntro] c5b961fd75
+自行车骑得快也别慌！$
+
+[Route110_Text_BenjaminDefeated] 46d5a1ab9b
+宝可梦对战时\n我也不该慌……$
+
+[Route110_Text_BenjaminPostBattle] a018ee2d7a
+不用慌也不用紧张。\n慢慢来，时间多的是。$
+
+[Route110_Text_BenjaminRegister] d5d7819edd
+我会不慌不忙地骑下去。\n有兴趣的话就叫我一声。$
+
+[Route110_Text_BenjaminRematchIntro] c2cfab6b67
+你是不是骑得太快了？\n放松点，来对战吧。$
+
+[Route110_Text_BenjaminRematchDefeated] b22f2649b7
+我没慌，可还是输了……$
+
+[Route110_Text_BenjaminRematchPostBattle] a018ee2d7a
+不用慌也不用紧张。\n慢慢来，时间多的是。$
+
+[Route110_Text_AbigailIntro] 4da8e3d343
+铁人三项极其艰苦。\p要完成游泳、自行车、跑步\n这三个项目。$
+
+[Route110_Text_AbigailDefeated] 3899a690b0
+宝可梦对战也很艰苦！$
+
+[Route110_Text_AbigailPostBattle] 23e1ab58f2
+我累坏了，得休息一下。\n好好休息很重要。$
+
+[Route110_Text_AbigailRegister] 491f6a1931
+我说，我很喜欢你！\n我们在自行车道上再打一场吧。$
+
+[Route110_Text_AbigailRematchIntro] af495acad1
+一边骑自行车一边对战，\n是不是很棒？$
+
+[Route110_Text_AbigailRematchDefeated] 9b1db90c44
+哇……\n你怎么能这么强？$
+
+[Route110_Text_AbigailRematchPostBattle] 3d169ec3f2
+你是在刷纪录吗？\p如果耽误了你，抱歉！$
+
+[Route110_Text_JasmineIntro] 5e5160a65f
+我一直在不停地骑。\n大腿硬得像石头！$
+
+[Route110_Text_JasmineDefeated] 4ff21acfb9
+我担心会抽筋……$
+
+[Route110_Text_JasminePostBattle] ab282b908f
+哦，你有道馆徽章？\n怪不得这么强！$
+
+[Route110_Text_EdwardIntro] f04c4ee708
+我已经预见到你的意图！\n我不可能输！$
+
+[Route110_Text_EdwardDefeated] c1025004a4
+我没能预言到自己的败北！$
+
+[Route110_Text_EdwardPostBattle] 5e6dceb5a6
+我看到了你的未来……\p嗯……\n我看到一道闪耀的光芒……$
+
+[Route110_Text_JaclynIntro] b546819c0b
+啊哈哈哈！\n我用奇迹让你眼花缭乱！$
+
+[Route110_Text_JaclynDefeated] 3346775bb4
+我奇迹般地输了！$
+
+[Route110_Text_JaclynPostBattle] 36a66d7a6a
+你能赢不过是\n因为这是奇迹！是的，奇迹！\l别以为你能一直赢！$
+
+[Route110_Text_EdwinIntro] 51f70b3366
+能让我看看你的宝可梦吗？\n就看一眼，求你了？$
+
+[Route110_Text_EdwinDefeated] f0f0a64e32
+我本想凑齐\n我的收藏……$
+
+[Route110_Text_EdwinPostBattle] e9bd40a97a
+看到不认识的宝可梦，\n我收藏家的热情就燃起来了！$
+
+[Route110_Text_EdwinRegister] f034205e35
+我也喜欢收集\n领航员通话登录……$
+
+[Route110_Text_EdwinRematchIntro] a248cf8299
+你好，抓到新宝可梦了吗？\p能让我看看你的宝可梦吗？\n就看一眼，求你了？$
+
+[Route110_Text_EdwinRematchDefeated] 37dfa1f056
+你的宝可梦……\n真让我羡慕。$
+
+[Route110_Text_EdwinRematchPostBattle] 4fa3a1b7b5
+哦，我多想把所有稀有宝可梦\n都据为己有！$
+
+[Route110_Text_DaleIntro] 68b7901ac1
+喂！\n别那样从背后悄悄靠近我！$
+
+[Route110_Text_DaleDefeated] 0542697a29
+我输了！\n可恶！$
+
+[Route110_Text_DalePostBattle] b101a91d7e
+钓鱼全靠专注。\n必须盯着浮漂。$
+
+[Route110_Text_IsabelIntro] f25319ea8d
+啊哈哈哈！为了炫耀我心爱的宝可梦，\n我去哪儿都愿意。$
+
+[Route110_Text_IsabelDefeated] e5f71e8211
+哎呀，这可不行。$
+
+[Route110_Text_IsabelPostBattle] f63c30ef07
+与其对战，\n不如去粉丝俱乐部炫耀我的宝可梦。$
+
+[Route110_Text_IsabelRegister] 7ce6966d53
+这还远不足以\n展示我的宝可梦。\p我会尽可能多地\n让你成为我的观众！$
+
+[Route110_Text_IsabelRematchIntro] 9c4b87f2fc
+啊哈哈哈！你想看多少次，\n我就乐意炫耀多少次！$
+
+[Route110_Text_IsabelRematchDefeated] e5f71e8211
+哎呀，这可不行。$
+
+[Route110_Text_IsabelRematchPostBattle] 0bee7444ed
+我想我永远停不下\n炫耀我的宝可梦。\p不过我也喜欢对战！$
+
+[Route110_Text_TimmyIntro] f3f6561bfd
+我在这附近的草丛里\n发现了很酷的宝可梦！$
+
+[Route110_Text_TimmyDefeated] 195888dc16
+光靠酷是赢不了的……$
+
+[Route110_Text_TimmyPostBattle] 6e46c98b90
+用刚抓到的宝可梦\n很难打好。$
+
+[Route110_Text_AlyssaIntro] 3c0974b5ad
+我从自行车道上摔下去了……\p我就和你打一场，\n把这丢脸的事忘掉！$
+
+[Route110_Text_AlyssaDefeated] d22ac1b4d4
+哎呀！\n结果我输了！$
+
+[Route110_Text_AlyssaPostBattle] 293e2d85e7
+摔倒……输掉……\n我太丢脸了！$
+
+[Route110_Text_JosephIntro] c6ab1e6ea7
+好！全速前进！跟不上节奏\n就会被甩在后面！$
+
+[Route110_Text_JosephDefeated] 6dc187eb47
+你倒是完全跟上节奏了……$
+
+[Route110_Text_JosephPostBattle] cdf09db7c1
+这打击不了我！\n失败让我变得更强！$
+
+[Route110_Text_KalebIntro] 10ef7df752
+可爱的宝可梦互相帮助……\n没有比这更可爱的画面了！$
+
+[Route110_Text_KalebDefeated] 7fd9efc4ea
+你就没有一点同情心吗？$
+
+[Route110_Text_KalebPostBattle] 38a1ac7b7b
+好啦好啦，你们已经\n尽力了，我的小可爱们。$
+
+[Route111_Text_DrewIntro] 0b85fe3493
+哦，嘿！那副护目镜很适合你。\n不过我觉得我戴着更好看。\p就用一场对战来决定\n谁戴更好看吧！$
+
+[Route111_Text_DrewDefeat] 1dbeb9fec9
+因为戴着护目镜，\n我看不到两侧发生了什么。$
+
+[Route111_Text_DrewPostBattle] 272ed4a162
+有了护目镜就能穿过沙暴。\l这让我很高兴！$
+
+[Route111_Text_HeidiIntro] e44b2b9688
+我在沙漠里野餐。\p哪里都能遇到训练家，\n所以我在这里也能享受对战！$
+
+[Route111_Text_HeidiDefeat] 9838530cc4
+哦哦！你好过分！$
+
+[Route111_Text_HeidiPostBattle] 1dc1855510
+在沙暴中对战时，\n要留意宝可梦的HP。\p不注意的话，\n它可能会倒下！$
+
+[Route111_Text_BeauIntro] 7282a61e45
+戴上这副护目镜，\n我就像超级英雄。\l现在没人能打败我！$
+
+[Route111_Text_BeauDefeat] 709cbb434c
+光靠精神是赢不了的……$
+
+[Route111_Text_BeauPostBattle] 00f2613fc4
+总有一天我会成为真正的英雄。\n我要更努力，让我和\l我的宝可梦都变强。$
+
+[Route111_Text_BeckyIntro] 2942ea29bf
+听说沙漠里能找到化石。\n它们会在哪儿呢？$
+
+[Route111_Text_BeckyDefeat] 5152062eb0
+我还是差了点……$
+
+[Route111_Text_BeckyPostBattle] f761fb4220
+如果沙漠里能找到化石，\n那它以前一定是海。$
+
+[Route111_Text_DustyIntro] 761af39827
+我寻找古代遗迹\n已经三十年了！\l你要挑战我？$
+
+[Route111_Text_DustyDefeat] d897bca60b
+我一直在寻找遗迹，\n却没有去寻找强大的宝可梦。$
+
+[Route111_Text_DustyPostBattle] ae41507c1e
+我寻找古代遗迹\n已经三十年了！\p不对，是四十年吗？\n到底是几年呢？$
+
+[Route111_Text_DustyRegister] 1c0770bb61
+我从没找过\n强悍的宝可梦。\p但不知为何，\n我特别喜欢领航员。$
+
+[Route111_Text_DustyRematchIntro] fdc67d430b
+我寻找古代遗迹\n已经三十年了！\p不对，是四十年吗？\n总之，你要挑战我？$
+
+[Route111_Text_DustyRematchDefeat] 46930a537f
+我没找到遗迹，\n也没找到强大的宝可梦……$
+
+[Route111_Text_DustyPostRematch] 98a845a6ba
+我寻找古代遗迹\n已经三十年了！\p不对，我找的是\n四十年吗？\p嗯……说不定是五十年……\n我到底找了多久？$
+
+[Route111_Text_TravisIntro] 6fd5b313fb
+我干劲十足！\n我的宝可梦也很有干劲！$
+
+[Route111_Text_TravisDefeat] 42b974aa35
+我的宝可梦没劲了……$
+
+[Route111_Text_TravisPostBattle] e374003eb4
+看到干劲十足的训练家，\n我就忍不住多看两眼。$
+
+[Route111_Text_IreneIntro] d095bfe6eb
+我不知道你要去哪里，\n不过要不要打一场？$
+
+[Route111_Text_IreneDefeat] a7873e3641
+哦，你强得让人讨厌！$
+
+[Route111_Text_IrenePostBattle] 4fd288b7db
+我在想要不要去烟囱山，\n不过这周围的\l景色也很不错。$
+
+[Route111_Text_DaisukeIntro] 948845b1cc
+为了锻炼自己，\n我见人就挑战！$
+
+[Route111_Text_DaisukeDefeat] 898ca3c03a
+大叔！我认输！$
+
+[Route111_Text_DaisukePostBattle] 326dc5e3c5
+我能做的只有不断训练，\n直到能打败\l你这样的强训练家。$
+
+[Route111_Text_WiltonIntro] 631e05ebe9
+让我看看你把宝可梦\n练得有多强了。$
+
+[Route111_Text_WiltonDefeat] baf8817717
+我明白了，你确实\n把它们练强了不少。$
+
+[Route111_Text_WiltonPostBattle] c3728eaf61
+宝可梦和训练家\n都能从对战中学习。\p重要的是，就算输了\n也绝不放弃。$
+
+[Route111_Text_WiltonRegister] 6fcea394c7
+你的训练方式\n有很多值得学习的地方。\p如果有机会，\n我请求再战一场。$
+
+[Route111_Text_WiltonRematchIntro] d310af41cd
+我们在这里训练，\n想把水平提升一个层次。\l留下来和我们一起练吧！$
+
+[Route111_Text_WiltonRematchDefeat] 1c43490be5
+哦，你挺有一手！$
+
+[Route111_Text_WiltonPostRematch] dcabb486fa
+既然你这么强，\n就该以宝可梦联盟为目标。$
+
+[Route111_Text_BrookeIntro] 9ab9ac80ee
+哦，你的宝可梦\n看起来像专业演员。\l我得请你安排一场演出。$
+
+[Route111_Text_BrookeDefeat] 5759769798
+它们不只是看起来强，\n是真的很强！$
+
+[Route111_Text_BrookePostBattle] 161d1432ad
+我以为自己训练宝可梦\n很勤奋，可是天哪，\l还有太多要做的。$
+
+[Route111_Text_BrookeRegister] 13dfdbe015
+真希望能和更多\n像你这样的强者交朋友！$
+
+[Route111_Text_BrookeRematchIntro] 49795039aa
+教什么招式，\n会让宝可梦变强或变弱。\p你的宝可梦\n会哪些招式？$
+
+[Route111_Text_BrookeRematchDefeat] 9218f5ac68
+你教了它们好招式！$
+
+[Route111_Text_BrookePostRematch] 744dd7a2a0
+也许我该让宝可梦\n先学会更好的招式\l再进化……$
+
+[Route111_Text_CeliaIntro] 0442db53ad
+我真不该来这种地方\n野餐！$
+
+[Route111_Text_CeliaDefeat] ad04b35cff
+哎呀！\n我真不该来！$
+
+[Route111_Text_CeliaPostBattle] 45e9754ad7
+这样的沙暴里，就算戴着\n护目镜也没法\l摆好野餐的位置……$
+
+[Route111_Text_BryanIntro] 614c5554a3
+你有多强？\n我们来揭开这个秘密！$
+
+[Route111_Text_BryanDefeat] 8910ff33a0
+哦！你的实力！\n笼罩在谜团之中！$
+
+[Route111_Text_BryanPostBattle] ff75133fce
+这片沙漠把谜团\n藏在流沙之中！$
+
+[Route111_Text_BrandenIntro] 69729270c6
+如果你输给我，\n我就分你三明治。$
+
+[Route111_Text_BrandenDefeat] 7279e80fef
+切！我还以为一个三明治\n就够收买了……$
+
+[Route111_Text_BrandenPostBattle] eba4bdd97f
+我的穿山鼠\n特别爱吃我的三明治。$
+
+[Route111_Text_TyronIntro] e52f975acc
+这是我最喜欢的宝可梦！$
+
+[Route111_Text_TyronDefeat] 1adcdd17af
+等等！\n你好好看过我的宝可梦了吗？$
+
+[Route111_Text_TyronPostBattle] 9b726a707c
+对战时，我最喜欢\n炫耀我的宝可梦。\p我敢说每个训练家\n上场时都是这种心情！$
+
+[Route111_Text_CelinaIntro] 5e1895871c
+教我怎么给生活\n添点刺激吧。$
+
+[Route111_Text_CelinaDefeat] 6feb75f8c1
+哦……天啊……\n这刺激过头了。$
+
+[Route111_Text_CelinaPostBattle] 3a8f5f519a
+我心跳还在加速。\n你真是个了不起的训练家。$
+
+[Route111_Text_HaydenIntro] 461d4ed62c
+饿成我这样，\n可没心思同情别人！$
+
+[Route111_Text_HaydenDefeat] c45054d69d
+哎……$
+
+[Route111_Text_HaydenPostBattle] 0c39f3a701
+我肚子咕咕叫！\n也许可以烤点树果吃……$
+
+[Route111_Text_BiancaIntro] cf669c0f33
+你是从紫堇市来的？\n那你一定精力充沛！$
+
+[Route111_Text_BiancaDefeat] 0294643825
+哇哦！\n这也太猛了！$
+
+[Route111_Text_BiancaPostBattle] 25ab645d0f
+这条路……\n你还有很长的路要走。$
+
+[Route112_Text_BriceIntro] 5fb6825490
+啊哈哈哈！\n我们来打一场怎么样？\l你和我！\l啊哈哈哈！$
+
+[Route112_Text_BriceDefeat] c6e6732ece
+我输了！\n啊哈哈哈！$
+
+[Route112_Text_BricePostBattle] 3399a78b4b
+啊哈哈哈哈哈！有东西飞进我鼻子了！\n啊哈哈哈——阿嚏！$
+
+[Route112_Text_TrentIntro] 5751271a2f
+我的腿在山上\n上上下下练得很结实。\p可不会轻易软下来，朋友！$
+
+[Route112_Text_TrentDefeat] 38c186c8ec
+哎哟！我的腿抽筋了！$
+
+[Route112_Text_TrentPostBattle] 44e16d8436
+背着几十斤的包在\n这些山路上徒步，\l是真真正正地磨练。\p朋友，这样你的身体\n才会变得结实。$
+
+[Route112_Text_TrentRegister] bfe7dd9927
+哎，我腿抽筋了。\n你能从我背包里\l拿点绷带吗？\p不，那是我的领航员！\n哦，好吧，我登录你。$
+
+[Route112_Text_TrentRematchIntro] 6f22325c09
+我一直靠徒步保持健康。\n力量我有的是！$
+
+[Route112_Text_TrentRematchDefeat] 9a0d5ab05a
+我在力量上输了？$
+
+[Route112_Text_TrentRematchPostBattle] 8012019e03
+听说烟囱山顶上\n有非常强的训练家。\p我打算上山\n去挑战他们！$
+
+[Route112_Text_LarryIntro] 51d8ee5571
+我很强。\n就算输了也不哭。$
+
+[Route112_Text_LarryDefeat] 8a173e213f
+哇啊啊！$
+
+[Route112_Text_LarryPostBattle] f2ce54b41a
+我不是因为想妈妈才哭的！\n抽泣……$
+
+[Route112_Text_CarolIntro] 777c434413
+出来野餐，\n当然要唱歌！\l来，和我一起唱！$
+
+[Route112_Text_CarolDefeat] 0a0c36ecb4
+哦，你好强！$
+
+[Route112_Text_CarolPostBattle] a795b18fb8
+唱得好不好、宝可梦强不强，\n都不重要。\p最开心的人才是赢家！$
+
+[Route112_Text_BryantIntro] 1c4b79100b
+我在火焰小径抓到了\n火热的宝可梦！看看！$
+
+[Route112_Text_BryantDefeat] b8befcd572
+这一路可真颠簸！$
+
+[Route112_Text_BryantPostBattle] 5cf7669543
+我喜欢你的对战方式。\n很有风度。$
+
+[Route112_Text_ShaylaIntro] 034f7cfae1
+哦，你真是个可爱的训练家！\n拜托，我要一场浪漫的对战！\l我还算有两下子！$
+
+[Route112_Text_ShaylaDefeat] 6d3122f6dd
+哦，你好强！\n真是吓了我一跳！$
+
+[Route112_Text_ShaylaPostBattle] f4b369d1b1
+你现在忙吗？\n我在想也许可以\l现在就再打一场……\l不过你忙也没关系。$
+
+[Route113_Text_JaylenIntro] b89fdc549a
+你能猜到这一带\n为什么这么凉爽吗？$
+
+[Route113_Text_JaylenDefeat] c42fd0da92
+噗呃！\n好臭！$
+
+[Route113_Text_JaylenPostBattle] 6a7d785417
+火山灰挡住了阳光，\n所以不太热。\p这对我正合适——\n我可受不了热！$
+
+[Route113_Text_DillonIntro] 3cb4617504
+火山喷发证明\n大地是活的。$
+
+[Route113_Text_DillonDefeat] eaea4e7b86
+你可真不是一般的强！$
+
+[Route113_Text_DillonPostBattle] b7b6964d9b
+哎哟！疼！我看不见了！\n火山灰进到睫毛里了！\p听懂了吗？灰和睫毛？\p好吧，这笑话太烂了，抱歉……$
+
+[Route113_Text_MadelineIntro] 11265aeedd
+我用这把阳伞\n替我亲爱的呆火驼\l挡住这脏兮兮的火山灰。$
+
+[Route113_Text_MadelineDefeat] c03a73f6fe
+呼，呼……\n我累坏了……$
+
+[Route113_Text_MadelinePostBattle] 43e36bbb8a
+你真的很厉害。\n我不得不说我很佩服！$
+
+[Route113_Text_MadelineRegister] fda9191035
+来，到我的伞下躲躲。\n让我把你登录到领航员里。$
+
+[Route113_Text_MadelineRematchIntro] 58a6350a2b
+哦，你好，好久不见？\n可以请你来一场对战吗？$
+
+[Route113_Text_MadelineRematchDefeat] 50a3785044
+哦，太棒了！$
+
+[Route113_Text_MadelinePostRematch] d06d8f5d53
+你还是这么厉害。\n我不得不说我很佩服！$
+
+[Route113_Text_LaoIntro] 062aff797a
+我从灰烬中跃出！哈！\n我来挑战你！$
+
+[Route113_Text_LaoDefeat] f9035aca68
+我光荣地承认失败！$
+
+[Route113_Text_LaoPostBattle] 9e2f7e1b88
+我必须磨练隐身之术。\n告辞了。$
+
+[Route113_Text_LaoRegister] ff2c3a25d5
+呀啊！见识古代忍者的\n领航员登录之术！$
+
+[Route113_Text_LaoRematchIntro] 062aff797a
+我从灰烬中跃出！哈！\n我来挑战你！$
+
+[Route113_Text_LaoRematchDefeat] f9035aca68
+我光荣地承认失败！$
+
+[Route113_Text_LaoPostRematch] dcc5d6cd77
+我完美的隐身术\n被我不成熟的对战技巧拖累了……\p告辞了。$
+
+[Route113_Text_LungIntro] b8ae240176
+谢谢找到我！\n不过我们还是得打一场！$
+
+[Route113_Text_LungDefeat] 8e32f13068
+我要对你用忍术……\n“火山灰旋涡斗篷”！\p……什么？\n已经结束了？$
+
+[Route113_Text_LungPostBattle] 0edd0165c1
+你知道躲起来有什么不好吗？\n没人来找就很孤单。$
+
+[Route113_Text_ToriIntro] bdb207bdf5
+多莉：我们两个都收集火山灰。\n也会用宝可梦对战。$
+
+[Route113_Text_ToriDefeat] 3eb8f8bc2b
+多莉：我们输了……好无聊，\n我去再收集点火山灰。$
+
+[Route113_Text_ToriPostBattle] 54cbe2aea7
+多莉：我们有多少火山灰？\n希望够换一支白色笛子。$
+
+[Route113_Text_ToriNotEnoughMons] b99139e381
+多莉：我们要二对二。\n不然会输的！$
+
+[Route113_Text_TiaIntro] 2ffa41a223
+蒂雅：我们两个都收集火山灰。\n也会用宝可梦对战。$
+
+[Route113_Text_TiaDefeat] 3ff430d9dc
+蒂雅：我们赢不了……好无聊，\n我去再收集点火山灰。$
+
+[Route113_Text_TiaPostBattle] e36d1f5a58
+蒂雅：我们有很多火山灰！\n应该够换一支白色笛子！$
+
+[Route113_Text_TiaNotEnoughMons] 6a40d0b6fb
+蒂雅：我们要二对二。\n不然赢不了！$
+
+[Route113_Text_CobyIntro] 71c851c1a1
+哼，凭这双翅膀，\n我一下就把你弹飞！$
+
+[Route113_Text_CobyDefeat] f08c5cfffb
+啊……什么？$
+
+[Route113_Text_CobyPostBattle] 95509938d9
+这么轻易就被打败，\n我都不知道该说什么了……$
+
+[Route113_Text_SophieIntro] 3a26ca9f01
+这里的温暖让我犯困。\n和我对战吧，免得我睡着。$
+
+[Route113_Text_SophieDefeat] 6e0ddab1c3
+这是在做梦。\n一定是……$
+
+[Route113_Text_SophiePostBattle] fe357e57f9
+输了真让我上火……\n我就在这里睡了！\l呼……$
+
+[Route113_Text_LawrenceIntro] 99073c73e2
+你该不会是在\n收集火山灰吧？$
+
+[Route113_Text_LawrenceDefeat] c4a86ce791
+嘿嘿。\n我们输得很彻底。$
+
+[Route113_Text_LawrencePostBattle] c4aff1193c
+我也该躲到火山灰下面去。$
+
+[Route113_Text_WyattIntro] adc75c682d
+你、你要和我对战？\n我才刚抓到宝可梦啊？$
+
+[Route113_Text_WyattDefeat] d141abaa13
+你、你赢了这么高兴？\n对手只是我而已啊？$
+
+[Route113_Text_WyattPostBattle] 6a442d2511
+哦，现在你想起\n要对败者说句话了？\p你可真够酷的！\n哼！$
+
+[Route114_Text_LennyIntro] 408ec30704
+约德尔嗨呼！\p……\p这里没有回声，\n所以得自己喊\l“约德尔嗨呼”！$
+
+[Route114_Text_LennyDefeat] 8e68cb8766
+约德尔嗨呼！$
+
+[Route114_Text_LennyPostBattle] e424794fc9
+我小时候以为\n有人在学我，\l跟着喊“约德尔嗨呼”。$
+
+[Route114_Text_LucasIntro] 9c37ce7fe4
+没做好准备，\n就不该上山！$
+
+[Route114_Text_LucasDefeat] 3393a8fb43
+大山是无情的……$
+
+[Route114_Text_LucasPostBattle] b665eed3b9
+到了冬天，暴风雪和雪崩\n会让大山变得致命。$
+
+[Route114_Text_ShaneIntro] 295e1ed850
+露营很好玩！可以钓鱼、\n烤棉花糖、讲鬼故事！\p不过最棒的还是\n宝可梦对战！$
+
+[Route114_Text_ShaneDefeat] 3ac8dadc6a
+强得离谱！$
+
+[Route114_Text_ShanePostBattle] eed8464236
+能和宝可梦一起露营，\n我觉得真好。$
+
+[Route114_Text_NancyIntro] dcc02105b6
+饭后要运动。\n来打一场吧！$
+
+[Route114_Text_NancyDefeat] e31e834c1b
+哦，不！$
+
+[Route114_Text_NancyPostBattle] 59b0331075
+刚吃了一顿好饭。\n我犯困了……$
+
+[Route114_Text_SteveIntro] c9089fe377
+呵呵呵呵……\n想和我的宝可梦打一场吗？$
+
+[Route114_Text_SteveDefeat] 186e3714a7
+我、我的宝可梦……$
+
+[Route114_Text_StevePostBattle] 239f07f196
+又大又硬的身体、\n巨大的角、凶狠的獠牙……\p呵呵呵呵……\n真希望我也有一只那样的宝可梦……$
+
+[Route114_Text_SteveRegister] 5647019459
+别忘了你对我做了什么！\n我会让你想忘也忘不掉！$
+
+[Route114_Text_SteveRematchIntro] b213bc63a5
+呵呵呵呵……\n来吧，和我的宝可梦打一场……$
+
+[Route114_Text_SteveRematchDefeat] a231376c1f
+能看到你的宝可梦，\n我真是太幸运了……$
+
+[Route114_Text_StevePostRematch] 7bd9bf48dd
+呵呵呵呵……\p看到宝可梦对战，\n我就浑身发抖……$
+
+[Route114_Text_BernieIntro] 4897f0f3bf
+点篝火的时候，\n一定要备好水。$
+
+[Route114_Text_BernieDefeat] ee8fb19e60
+谢谢你帮我把火扑灭！$
+
+[Route114_Text_BerniePostBattle] a94aeb5462
+在森林里用火\n一定要小心。\p永远不要低估\n火的力量。$
+
+[Route114_Text_BernieRegister] 4666f7b6f6
+你点燃了我的斗志。\n互相登录一下吧！$
+
+[Route114_Text_BernieRematchIntro] 32221078d9
+你学会给篝火\n备好水了吗？$
+
+[Route114_Text_BernieRematchDefeat] 7cbcc8f134
+我还没燃起来，\n就被浇灭了。$
+
+[Route114_Text_BerniePostRematch] a94aeb5462
+在森林里用火\n一定要小心。\p永远不要低估\n火的力量。$
+
+[Route114_Text_ClaudeIntro] d8156a762c
+要是比钓鱼，\n你根本不是我的对手。\l所以，放马过来吧！$
+
+[Route114_Text_ClaudeDefeat] e71f6ac1fd
+要是比钓鱼，我就赢了……$
+
+[Route114_Text_ClaudePostBattle] d1967b7d02
+我打算去流星瀑布\n碰碰运气钓大家伙。\p那里面一定有东西。\n我就是知道。$
+
+[Route114_Text_NolanIntro] fa64d3a31e
+我喜欢钓鱼。\n不过我也喜欢对战！\p有人挑战我，我一定奉陪，\n哪怕正在钓鱼。$
+
+[Route114_Text_NolanDefeat] 9be196b4b8
+我喜欢对战，\n可这不代表我打得好……$
+
+[Route114_Text_NolanPostBattle] ac0bdaa6a3
+这次我一定行！\p我总这么想，\n所以钓鱼和宝可梦我都放不下。$
+
+[Route114_Text_TyraIntro] adf2bc2d7f
+泰拉：当然可以。\n我正好有兴致。\l就教你一点宝可梦的知识。$
+
+[Route114_Text_TyraDefeat] d3adc0a659
+泰拉：多么精彩的对战风格！$
+
+[Route114_Text_TyraPostBattle] 5d09fbd59f
+泰拉：我刚才在教\n后辈艾薇宝可梦的知识。$
+
+[Route114_Text_TyraNotEnoughMons] 4e82482285
+泰拉：嘻嘻……\n想和我们打，\l只有一只宝可梦可不够！$
+
+[Route114_Text_IvyIntro] 88b535b373
+艾薇：谁教你宝可梦的事？$
+
+[Route114_Text_IvyDefeat] 03f1d3d544
+艾薇：多么精彩的对战风格！$
+
+[Route114_Text_IvyPostBattle] b804100d82
+艾薇：我开始训练宝可梦，\n是因为我的前辈泰拉\l教了我！$
+
+[Route114_Text_IvyNotEnoughMons] 6ae336f576
+艾薇：你只有一只宝可梦？\n它一定会觉得孤单吧。$
+
+[Route114_Text_KaiIntro] 8174d3dee2
+我钓上大家伙了！\n真的是个大块头！$
+
+[Route114_Text_KaiDefeat] 7192a10cd7
+怎么回事？\n我的是比大小输了吗？$
+
+[Route114_Text_KaiPostBattle] be1f50cfe9
+好！\n那我就去钓个更大的！$
+
+[Route114_Text_CharlotteIntro] 349bcf1596
+我！\n可不只是长得好看！$
+
+[Route114_Text_CharlotteDefeat] 80eed2f5d6
+那一点都不可爱！$
+
+[Route114_Text_CharlottePostBattle] b5dccaac63
+我不喜欢光是可爱的宝可梦。\p我喜欢那种\n有点小毛病的可爱宝可梦！$
+
+[Route114_Text_AngelinaIntro] 545fb10dd8
+你让宝可梦进化\n很多次了吗？$
+
+[Route114_Text_AngelinaDefeat] 3fee8942af
+哦，原来如此。\n这倒值得记下。$
+
+[Route114_Text_AngelinaPostBattle] cb4364c0ad
+有些宝可梦进化后\n变化大得惊人！$
+
+[Route115_Text_TimothyIntro] fd3f1111f0
+嗯……\n你好像挺有本事……\l我来陪你过过招！$
+
+[Route115_Text_TimothyDefeat] e67652ee03
+你比我预想的\n强多了！$
+
+[Route115_Text_TimothyPostBattle] 955162aa8c
+没有天生的天才。\n一切都取决于努力！\l我一直这么认为……$
+
+[Route115_Text_TimothyRegister] ec034c04ab
+嗯……输得这么彻底\n已是许久未有的事。\p如果可以，\n我希望能再打一场。$
+
+[Route115_Text_TimothyRematchIntro] cce2a74d3d
+嗯……你的身手\n还是那么利落。\l来，陪我练练！$
+
+[Route115_Text_TimothyRematchDefeat] dc1d24637f
+还是一样强！$
+
+[Route115_Text_TimothyPostRematch] 604c0e99f1
+只要努力就行！\p我输了，是因为\n我还不够努力！$
+
+[Route115_Text_KoichiIntro] 540b36b82b
+你！\p我的腕力！\p要求对战！$
+
+[Route115_Text_KoichiDefeat] afcfdfb515
+疼疼疼！$
+
+[Route115_Text_KoichiPostBattle] 262fd13524
+我的腕力队！\p只要它们追求力量，\n我就会和它们一起变强！$
+
+[Route115_Text_NobIntro] 633fc8ebf3
+我最拿手的本领\n是用额头砸砖头！$
+
+[Route115_Text_NobDefeat] c537d46c20
+呜哇啊啊！\n我的头破了！$
+
+[Route115_Text_NobPostBattle] 665062175b
+我一直在教我的宝可梦空手道。\p看来它们会比我强得多。\n我为此很兴奋。$
+
+[Route115_Text_NobRegister] 1ec5c0f884
+你真让我佩服！\n等我重新训练过，再来一场！$
+
+[Route115_Text_NobRematchIntro] 34724c70cf
+输给你之后，我们拼命\n训练提升自己。\l来吧，再打一场！$
+
+[Route115_Text_NobRematchDefeat] 3e71731fe9
+呜哇啊！\n我们又输了！$
+
+[Route115_Text_NobPostRematch] 750a58a18b
+我的宝可梦会变强！\n我要加倍训练！$
+
+[Route115_Text_CyndyIntro] b8f99cf5c5
+这片沙滩是我秘密的训练场！\n别来打扰！$
+
+[Route115_Text_CyndyDefeat] 9128b01057
+我训练得还不够！$
+
+[Route115_Text_CyndyPostBattle] 4882eb09e9
+沙子能起到缓冲作用，\n减少冲击、防止受伤。\l这里是最适合训练的地方。$
+
+[Route115_Text_CyndyRegister] 6fb872803c
+好吧，你随便来。\n作为交换，我想再和你打一场。$
+
+[Route115_Text_CyndyRematchIntro] a78ea41839
+好，那就开打吧！$
+
+[Route115_Text_CyndyRematchDefeat] c8eee221b1
+我能打，可我的宝可梦……$
+
+[Route115_Text_CyndyPostRematch] aaaebedccc
+就算输了，我也能\n得到一些快乐。\l看来我真的很喜欢宝可梦。$
+
+[Route115_Text_HectorIntro] 73a957ee8c
+我有一只稀有宝可梦！\n要不要给你看看？$
+
+[Route115_Text_HectorDefeat] 6787a4fe14
+你……\n你想要我的宝可梦，对吧？$
+
+[Route115_Text_HectorPostBattle] 8208db2b6c
+我有这只稀有宝可梦。\n这就让我很满足了。$
+
+[Route115_Text_KyraIntro] e3e66899ed
+我一边跑一边和你打！\n跟上来试试！$
+
+[Route115_Text_KyraDefeat] a3f15e6b77
+呼，呼……$
+
+[Route115_Text_KyraPostBattle] a52533a495
+我犯了个错，\n边跑边对战！\p我还是跑一跑冷静一下……$
+
+[Route115_Text_JaidenIntro] 99ba64cb81
+接招！\n究极宝可梦忍者攻击！$
+
+[Route115_Text_JaidenDefeat] fbcd135702
+哇啊！\n我们的战术失败了！$
+
+[Route115_Text_JaidenPostBattle] bd5d5df159
+不过我的宝可梦\n很究极，对吧？$
+
+[Route115_Text_HeleneIntro] f6ebcf1442
+我的宝可梦有\n黑带级的实力！$
+
+[Route115_Text_HeleneDefeat] 2a054d88b7
+太丢脸了！$
+
+[Route115_Text_HelenePostBattle] 0d5b46f0a2
+我很少遇到\n比我强的人……\p我明白了！\n你是道馆馆主吧？$
+
+[Route115_Text_AlixIntro] ffd8766274
+我们对上眼了！\n现在跑不掉了！$
+
+[Route115_Text_AlixDefeat] 29211a23f3
+啊！\n不错嘛！$
+
+[Route115_Text_AlixPostBattle] 262c7f60da
+哎呀。\n我还是瞬间移动回家吧。$
+
+[Route115_Text_MarleneIntro] be520efb4d
+你打扰了我的冥想……\n你会受到惩罚。$
+
+[Route115_Text_MarleneDefeat] c664f7eb21
+你打断了我的专注！$
+
+[Route115_Text_MarlenePostBattle] d681e7d95a
+我在和宝可梦一起冥想。\n不过这里不太安静……$
+
+[Route116_Text_ClarkIntro] a2f875224c
+隧道打不通，\n那就翻过去。$
+
+[Route116_Text_ClarkDefeat] 424cf9bda2
+呼……呼……\n输一场让我累坏了……$
+
+[Route116_Text_ClarkPostBattle] e002d096b0
+没有隧道也没什么。\n对登山者来说，山就是路！$
+
+[Route116_Text_JoeyIntro] fd0759d6a4
+我的宝可梦最棒！\n来看看吧！$
+
+[Route116_Text_JoeyDefeat] f55bf0744f
+哎哟！擦伤了！\n得贴个创可贴！$
+
+[Route116_Text_JoeyPostBattle] 5795b804c2
+创可贴是坚强的勋章！\n我又多了一个！$
+
+[Route116_Text_JoseIntro] 6ad7b4d718
+我的虫宝可梦很硬！\n来对战吧！$
+
+[Route116_Text_JoseDefeat] 697ccf7180
+我输了！\n我还以为赢定了！$
+
+[Route116_Text_JosePostBattle] 74fa5e774f
+虫宝可梦进化得快。\n所以也很快就变强。$
+
+[Route116_Text_JaniceIntro] 520cf2f34b
+让你见识一下\n我可爱的宝可梦有多强！$
+
+[Route116_Text_JaniceDefeat] f8e71f15e8
+你比我高一个档次……$
+
+[Route116_Text_JanicePostBattle] 133b896fc7
+既可爱又有实力的宝可梦，\n我觉得那才是理想。$
+
+[Route116_Text_JerryIntro] f20ce83fca
+我们在训练家学校\n学到各种东西。\p我想实际验证一下！$
+
+[Route116_Text_JerryDefeat] 0eef80b949
+我在学校偷懒了……\n所以才输了。$
+
+[Route116_Text_JerryPostBattle] 2cb18560e3
+我得在训练家学校\n重修几门课。\l不然杜鹃会生气的。$
+
+[Route116_Text_JerryRegister1] 9e74e3609f
+我在训练家学校学到，\n领航员可以登录训练家。\p我不太懂那是什么意思，\n能试试看吗？$
+
+[Route116_Text_JerryRegister2] 9e74e3609f
+我在训练家学校学到，\n领航员可以登录训练家。\p我不太懂那是什么意思，\n能试试看吗？$
+
+[Route116_Text_JerryRematchIntro] ab57dd216f
+我一直在训练家学校\n认真学习。\l不会再像上次那样输掉。$
+
+[Route116_Text_JerryRematchDefeat] b976c81758
+嗯？\n我明明认真学习过。$
+
+[Route116_Text_JerryPostRematch] 2cb18560e3
+我得在训练家学校\n重修几门课。\l不然杜鹃会生气的。$
+
+[Route116_Text_KarenIntro] e0c261d7b0
+我在学校学习，\n回家的路上也学习！$
+
+[Route116_Text_KarenDefeat] 6bab127a08
+我震惊了——我输了？$
+
+[Route116_Text_KarenPostBattle] 020ddb8dd0
+哎呀，这样下去我永远成不了\n杜鹃那样优雅的训练家！$
+
+[Route116_Text_KarenRegister1] f9d6df1d57
+哦，哇！那不是领航员吗？\n我也有！请把我登录进去！$
+
+[Route116_Text_KarenRegister2] f9d6df1d57
+哦，哇！那不是领航员吗？\n我也有！请把我登录进去！$
+
+[Route116_Text_KarenRematchIntro] 282d947020
+上次见过你之后，我学了好多。\n你一定要看看我的成果！$
+
+[Route116_Text_KarenRematchDefeat] 39ed71fe96
+我震惊了。\n我又输了？$
+
+[Route116_Text_KarenPostRematch] d016a65335
+你打败了杜鹃？\n那我赢不了你。至少现在还不行。$
+
+[Route116_Text_SarahIntro] b1b4f02957
+告诉你，我从来没在\n任何事上输给过任何人。$
+
+[Route116_Text_SarahDefeat] 1bffff22cd
+哦，我的天。\n这对我来说是全新的体验。$
+
+[Route116_Text_SarahPostBattle] 3cf3b64b09
+奢华的生活让我\n想要什么就有什么。\p然而，在宝可梦面前，\n我的财富毫无意义。$
+
+[Route116_Text_DawsonIntro] 47ef380bc7
+当你看到我的宝可梦\n华丽的毛发，\l它的美会让你动弹不得！$
+
+[Route116_Text_DawsonDefeat] 2727535435
+哦，宝贝，别这样！$
+
+[Route116_Text_DawsonPostBattle] d1cff0eed1
+哦，不不不！\n你把我的宝可梦的毛弄乱了！\l也弄坏了我的发型！\l我得马上叫我的造型师来！$
+
+[Route116_Text_DevanIntro] 3a1cb78171
+我们要把你震得头昏眼花！$
+
+[Route116_Text_DevanDefeat] c8febf0fca
+哎呀呀！\n完全不是对手！$
+
+[Route116_Text_DevanPostBattle] b1105a8d37
+我该试试别的属性\n的宝可梦，对，就该这么做。$
+
+[Route116_Text_JohnsonIntro] 2614b15eae
+上面是死路。\n我无聊得很，来打一场吧？$
+
+[Route116_Text_JohnsonDefeat] b6aaa39ec2
+虽然输了，但很开心。$
+
+[Route116_Text_JohnsonPostBattle] aa619083e2
+要不要留在这里\n陪陪我？$
+
+[Route117_Text_IsaacIntro] fdf162e497
+听我说，能和我养的\n宝可梦打一场吗？$
+
+[Route117_Text_IsaacDefeat] 43049986b4
+你养得真好……$
+
+[Route117_Text_IsaacPostBattle] 425106120c
+宝可梦不只有力量。\p打磨宝可梦独特的个性，\n也是一种\l享受宝可梦的方式。$
+
+[Route117_Text_IsaacRegister] a3e588db8e
+我要加倍训练。\n你来看看我们吧？$
+
+[Route117_Text_IsaacRematchIntro] 850c65f0ce
+我养的宝可梦\n还是和以前一样出色。$
+
+[Route117_Text_IsaacRematchDefeat] 3c4385778e
+你很懂怎么养好宝可梦。\n说不定你有培育屋的天赋……$
+
+[Route117_Text_IsaacPostRematch] 7f7aa0c4a5
+你的宝可梦养得真好！\n该带它们去参加华丽大赛。$
+
+[Route117_Text_LydiaIntro] 9963f15896
+请让我评估一下\n你有没有好好培养宝可梦。$
+
+[Route117_Text_LydiaDefeat] 3fe76f6b93
+是的，它们成长得很好。$
+
+[Route117_Text_LydiaPostBattle] 1436fd9b1e
+试着更注意宝可梦的\n个性来培养它们。$
+
+[Route117_Text_LydiaRegister] dddcefab28
+很高兴遇到你这样出色的训练家。\n希望还能再见到你。$
+
+[Route117_Text_LydiaRematchIntro] 564708724a
+让我再评估一次\n你有没有好好培养宝可梦。$
+
+[Route117_Text_LydiaRematchDefeat] 909260ebc5
+它们成长得令人赞叹。$
+
+[Route117_Text_LydiaPostRematch] fc9632ab0e
+根据性格不同，宝可梦\n喜欢不同种类的{POKEBLOCK}。$
+
+[Route117_Text_DylanIntro] e5aad7e13f
+我正在参加铁人三项，\n不过算了，来打一场吧！$
+
+[Route117_Text_DylanDefeat] 9036878232
+我没力气了！$
+
+[Route117_Text_DylanPostBattle] ab9cb8fbf0
+我可能搞砸了……\p刚才那一场\n我说不定掉到最后了……$
+
+[Route117_Text_DylanRegister] c8a3888f38
+宝可梦也必须很强吗？\n真希望你也训练我！$
+
+[Route117_Text_DylanRematchIntro] 0af9cd6129
+我正在铁人三项中，\n不过领先得很轻松。\l快点打一场吧！$
+
+[Route117_Text_DylanRematchDefeat] 39e51f6340
+我又没力气了！$
+
+[Route117_Text_DylanPostRematch] e03f8bf115
+游泳和自行车我都是顶尖，\n但对宝可梦我\l还没那么有自信。$
+
+[Route117_Text_MariaIntro] 5a62836473
+我用宝可梦一起做铁人三项训练，\n所以对速度很有自信。$
+
+[Route117_Text_MariaDefeat] 8120ea10d6
+看来我还得多练习。$
+
+[Route117_Text_MariaPostBattle] 904e479e81
+训练只有坚持才有意义。\p好！我明天\n就恢复训练！$
+
+[Route117_Text_MariaRegister] 9222dd4292
+你看起来训练得很认真……\n愿意的话，我改天再和你打！$
+
+[Route117_Text_MariaRematchIntro] 553cc50e98
+你有坚持训练吗？\n我可一直在练！\l让你看看成果！$
+
+[Route117_Text_MariaRematchDefeat] 8120ea10d6
+看来我还得多练习。$
+
+[Route117_Text_MariaPostRematch] 753ab42468
+我明天恢复训练。\n以后再见一次吧！$
+
+[Route117_Text_DerekIntro] 877da65939
+以前是捕虫少年！\n现在是虫子迷！\p但我对宝可梦的爱\n从未改变！$
+
+[Route117_Text_DerekDefeat] 291e56e05e
+我的笨拙\n也没变……$
+
+[Route117_Text_DerekPostBattle] 920a75a460
+我只是随心而行，\n结果大家叫我虫子迷……\p不过我确实是虫宝可梦专家，\n所以被叫做\l虫子迷也很自然。$
+
+[Route117_Text_AnnaIntro] 5438d34e5e
+安娜：我和可爱的后辈\n组队。我得好好表现！$
+
+[Route117_Text_AnnaDefeat] 6dfc3fad85
+安娜：我和可爱的后辈\n组队！让我赢吧！$
+
+[Route117_Text_AnnaPostBattle] 220c3f04f7
+安娜：你的宝可梦\n配合得不错。\p可以说仅次于我们！$
+
+[Route117_Text_AnnaAndMegRegister] 65ab5b37d7
+安娜：我们可不能就这么认怂！\n你还会再来的，对吧？$
+
+[Route117_Text_AnnaNotEnoughMons] a2fcb52031
+安娜：想和我们打，\n就带两只宝可梦来。$
+
+[Route117_Text_MegIntro] e09d60a200
+梅格：我要和超厉害的前辈\n组队打败你！$
+
+[Route117_Text_MegDefeat] b7d9f7aac1
+梅格：哦，不！\n对不起，安娜！我拖累你了……$
+
+[Route117_Text_MegPostBattle] ab930168ed
+梅格：是我拖累了安娜……\n不然她就赢了！$
+
+[Route117_Text_MegNotEnoughMons] 965569ebe5
+梅格：你只有一只宝可梦？\n那不能和你打。\p我们要二对二。$
+
+[Route117_Text_AnnaRematchIntro] 87d2c2a5f9
+安娜：我可不能总在\n后辈面前输，对吧？$
+
+[Route117_Text_AnnaRematchDefeat] 40a6db5672
+安娜：我怎么都找不到状态。$
+
+[Route117_Text_AnnaPostRematch] 220c3f04f7
+安娜：你的宝可梦\n配合得不错。\p可以说仅次于我们！$
+
+[Route117_Text_AnnaRematchNotEnoughMons] a2fcb52031
+安娜：想和我们打，\n就带两只宝可梦来。$
+
+[Route117_Text_MegRematchIntro] 0435e764c3
+梅格：这次我要和前辈\n组队赢下来！$
+
+[Route117_Text_MegRematchDefeat] 4f149a8188
+梅格：太强了！$
+
+[Route117_Text_MegPostRematch] 6121f55da5
+梅格：我和前辈一起打了，\n可是输了……\p真让人泄气……$
+
+[Route117_Text_MegRematchNotEnoughMons] 965569ebe5
+梅格：你只有一只宝可梦？\n那不能和你打。\p我们要二对二。$
+
+[Route117_Text_MelinaIntro] dec30176b8
+边看美丽的花边对战，\n是不是很棒？$
+
+[Route117_Text_MelinaDefeat] 2b769b0b85
+哦，真让人佩服！$
+
+[Route117_Text_MelinaPostBattle] ad743a3c4d
+边赏花边慢跑，\n感觉真好。$
+
+[Route117_Text_BrandiIntro] c84888df13
+让我展示一下\n超能力宝可梦隐藏的力量！$
+
+[Route117_Text_BrandiDefeat] be800bd40b
+太惊人了！$
+
+[Route117_Text_BrandiPostBattle] 49ca161788
+超能力宝可梦很复杂。\n你也试着抓几只吧。$
+
+[Route117_Text_AishaIntro] fbf3fc0a93
+一心想着赢。\n我就是这样对战的！$
+
+[Route117_Text_AishaDefeat] 21d6b56501
+我不会把时间浪费在\n为败仗生气上——我宁可去训练。$
+
+[Route117_Text_AishaPostBattle] 04f9e9c71f
+我觉得担心输的话，\n反而更容易输。$
+
+[Route118_Text_RoseIntro] f4e215b53f
+花香有神奇的力量。\n它能净化我们的身心。$
+
+[Route118_Text_RoseDefeat] 16719de9cc
+哦，天哪。\n我好像输了。$
+
+[Route118_Text_RosePostBattle] 5a311bbe1d
+花也好，宝可梦也好……\n我喜欢一切好闻的东西。\p臭的东西……\n我就不奉陪了。$
+
+[Route118_Text_RoseRegister] 4e08990896
+嗅……这股味道——是领航员！\n我们一定要互相登录！$
+
+[Route118_Text_RoseRematchIntro] 45f3f17109
+你是被这甜美的香气\n吸引过来的吗？$
+
+[Route118_Text_RoseRematchDefeat] 39b175638c
+香气的力量……\n好像没起什么作用。$
+
+[Route118_Text_RosePostRematch] 9573cfa7bc
+好好使用甜美香气，\n宝可梦就会被吸引过来。$
+
+[Route118_Text_PerryIntro] 81cf4c686f
+在天上优雅飞行的鸟宝可梦……\n它们是最棒的！$
+
+[Route118_Text_PerryDefeat] 784d8e88ef
+呃……\n我坠落了……$
+
+[Route118_Text_PerryPostBattle] e4139d1a6d
+你的宝可梦很棒。\n我得把它们的训练做得更好。$
+
+[Route118_Text_ChesterIntro] 0cf95b0619
+起飞吧！\n我的鸟宝可梦！$
+
+[Route118_Text_ChesterDefeat] 7fd5cce4d6
+它们确实起飞了……$
+
+[Route118_Text_ChesterPostBattle] a8a50a9e59
+如果它们更强，\n就能飞得更自如……$
+
+[Route118_Text_BarnyIntro] 6bd00b3c94
+我是渔夫，也是训练家。\n我在养我抓到的宝可梦。$
+
+[Route118_Text_BarnyDefeat] bba71b13b4
+我还以为\n训练得不错……$
+
+[Route118_Text_BarnyPostBattle] 755f7ee861
+边钓鱼边训练宝可梦\n还是赢不了……\p是不是我做什么都半吊子？$
+
+[Route118_Text_WadeIntro] b13a7e1308
+对渔夫来说，装备最关键。\p但对训练家来说，\n关键当然是宝可梦和心意！$
+
+[Route118_Text_WadeDefeat] 9519f0f6fd
+我在心意上输了？$
+
+[Route118_Text_WadePostBattle] f9eb5714a5
+说起来，钓鱼就是\n渔夫和宝可梦的较量。$
+
+[Route118_Text_DaltonIntro] c39d5987a7
+让我的旋律震撼你的灵魂！$
+
+[Route118_Text_DaltonDefeat] e64e937773
+啦啦啦啦……$
+
+[Route118_Text_DaltonPostBattle] e14a556a44
+电吉他并不总是\n吵闹的……\p轻轻拨弦，也能挤出\n这样打动人心的旋律……$
+
+[Route118_Text_DaltonRegister] 5575fc956c
+等我作出更好的曲子，\n你一定要来听，好吗？$
+
+[Route118_Text_DaltonRematchIntro] c9230ecd27
+我和宝可梦的旋律……\n让它传达到你的灵魂。$
+
+[Route118_Text_DaltonRematchDefeat] e64e937773
+啦啦啦啦……$
+
+[Route118_Text_DaltonPostRematch] 41d9911b96
+我弹奏的时候，\n情感应该通过电吉他\l传达到你那里……$
+
+[Route118_Text_DeandreIntro] 6a1098ff5c
+上，上，上！\n宝可梦1号、2号、3号！$
+
+[Route118_Text_DeandreDefeat] a64b79f2fa
+回话，宝可梦！你们还好吗？\n1号、2号、3号？！$
+
+[Route118_Text_DeandrePostBattle] ee6b9e67a0
+我有一支宝可梦战斗小队，\n是不是很酷？\p你模仿我也没关系！$
+
+[Route119_Text_BrentIntro] f73b185c8b
+我们是模仿团！\n我们模仿你的一举一动！$
+
+[Route119_Text_BrentDefeat] 98a481747d
+哎呀！\n我输了！$
+
+[Route119_Text_BrentPostBattle] d49d10bf42
+模仿有什么好的？\p呵呵……\n你永远不会懂的……$
+
+[Route119_Text_DonaldIntro] ce3045a586
+我们终于见面了！\n让我的虫宝可梦来陪你！$
+
+[Route119_Text_DonaldDefeat] 51c74423ff
+真希望我们从没遇见过……$
+
+[Route119_Text_DonaldPostBattle] 5bcf2fa8b8
+我还想再模仿你一会儿。\n你能快点动起来吗？$
+
+[Route119_Text_TaylorIntro] 9c0cc89b66
+你往前，我们就往前。\p你往右转，我们也转……$
+
+[Route119_Text_TaylorDefeat] 5dfaa2a8f7
+可你要是赢了，我就输了……$
+
+[Route119_Text_TaylorPostBattle] b6258b6579
+我没法模仿你赢下比赛。\n那根本做不到……\l真让我上火……$
+
+[Route119_Text_DougIntro] c15ff7a48e
+是啊，你终于抓到我了！\n还是在躲着我？$
+
+[Route119_Text_DougDefeat] a760d41def
+哇，真是一场好比赛！$
+
+[Route119_Text_DougPostBattle] b570ec6ba9
+我们是模仿团！\n希望你喜欢我们的表演。$
+
+[Route119_Text_GregIntro] 550f4aa63d
+你不知道我是谁吧？\p我也不认识你。\n那就打一场吧！$
+
+[Route119_Text_GregDefeat] ca3399f683
+你挺强的！$
+
+[Route119_Text_GregPostBattle] de15c8ab8d
+在你离开之前，\n我们会一直模仿你的一举一动。$
+
+[Route119_Text_KentIntro] 9b6ad0de0b
+模仿团是由喜欢模仿的人\n组成的。\p一见面就开打！$
+
+[Route119_Text_KentDefeat] d99226291c
+我认输！$
+
+[Route119_Text_KentPostBattle] a765dd63f7
+要不要加入我们的模仿团？$
+
+[Route119_Text_JacksonIntro] 7587b6984e
+谁拥有生存的知识\n和技巧？\p当然是宝可梦护林员！$
+
+[Route119_Text_JacksonDefeat] add943bc7d
+我的宝可梦知识\n还不够……$
+
+[Route119_Text_JacksonPostBattle] f708fe99ad
+脱离文明，唤醒内心的\n野性！\p这就是我们的信念。$
+
+[Route119_Text_JacksonRegister] dacdc8fbc3
+希望你再和我打一场，\n别嘲笑我知识不够。$
+
+[Route119_Text_JacksonRematchIntro] 84a43ca9a9
+我要和宝可梦在一起，\n找回我的野性。$
+
+[Route119_Text_JacksonRematchDefeat] 28dd95856c
+你还是一样强！$
+
+[Route119_Text_JacksonPostRematch] ec5b1fba30
+相信你的宝可梦。\n相信你自己。\p道路自然会显现。$
+
+[Route119_Text_CatherineIntro] 402201bbe0
+哦？看看你。\p作为一个冒险者，\n你的行李也太轻了。$
+
+[Route119_Text_CatherineDefeat] 32f44b37aa
+没做好准备，\n就会出事！$
+
+[Route119_Text_CatherinePostBattle] 71a51a0752
+你的行李很轻，\n但该有的都有。\p身心也都准备得很充分。$
+
+[Route119_Text_CatherineRegister] c385d0881e
+你有领航员吗？\n对训练家来说它必不可少。\p哦，你还真有！\n那我们互相登录吧！$
+
+[Route119_Text_CatherineRematchIntro] 572e25ab66
+和宝可梦的旅程\n还顺利吗？$
+
+[Route119_Text_CatherineRematchDefeat] 1e38bd2bb6
+我总觉得还差点什么……$
+
+[Route119_Text_CatherinePostRematch] b2d0cd3afe
+就像训练家依靠宝可梦，\n宝可梦也\l依靠着你。$
+
+[Route119_Text_HughIntro] 3702dcc6f6
+辽阔的天空充满可能！\p没有什么能比得上\n飞行的畅快！$
+
+[Route119_Text_HughDefeat] b89535e5da
+彻底败了！$
+
+[Route119_Text_HughPostBattle] c6fbaf683f
+我的鸟宝可梦让我\n飞翔的梦想成真了！$
+
+[Route119_Text_PhilIntro] 140836e670
+让你看看我和鸟宝可梦\n真正的潜力！$
+
+[Route119_Text_PhilDefeat] 27aa34ed91
+我们缺少潜力……$
+
+[Route119_Text_PhilPostBattle] 2b25b68f39
+从小我就一直\n憧憬鸟宝可梦……$
+
+[Route119_Text_YasuIntro] 5840bf0303
+潜伏在影子里，生活在\n黑暗中……这是我的命运。\p我现身来挑战你！$
+
+[Route119_Text_YasuDefeat] 59940bf639
+我认输！$
+
+[Route119_Text_YasuPostBattle] 7371c6c864
+战斗失败的人\n会悄悄退回影子里。\l这也是命运……$
+
+[Route119_Text_TakashiIntro] fdf7274f34
+不小心戒备，\n可是要吃苦头的！$
+
+[Route119_Text_TakashiDefeat] 7f3f6757d8
+你意外地厉害！$
+
+[Route119_Text_TakashiPostBattle] b8819e0ef1
+我的偷袭\n失败了……$
+
+[Route119_Text_HideoIntro] 5aaebb8f1d
+要藏一棵树，就用一片森林！$
+
+[Route119_Text_HideoDefeat] 215485efc5
+我佩服你的强大。$
+
+[Route119_Text_HideoPostBattle] aafaad1f82
+要藏一棵树，就用一片森林！\n要藏一只宝可梦，就用宝可梦！\p这里面没有什么\n深意。$
+
+[Route119_Text_ChrisIntro] 18242756c3
+你和我说话了……\n那就是想挑战我！\p好啊！我来试试冲浪时\n抓到的宝可梦！$
+
+[Route119_Text_ChrisDefeat] de1b84ba58
+我完全不知道\n怎样才能赢。$
+
+[Route119_Text_ChrisPostBattle] 1b47103a77
+骑着我的宝可梦冲浪……\p再从它背上钓鱼……\p那是难以形容的奢侈时光！$
+
+[Route119_Text_FabianIntro] 3226e70a9f
+给我来一段强力和弦！\n胜利属于我！\l轮到我们闪耀了，哇耶！$
+
+[Route119_Text_FabianDefeat] bd118fb3e6
+你让我见识了谁才是老大！\n我们只能认输了，哦不！$
+
+[Route119_Text_FabianPostBattle] 68a9a720e2
+再来一段强力和弦！\n别管我！\l你的胜利可得付出代价！$
+
+[Route119_Text_DaytonIntro] 7e17ecb22d
+呵呵呵！\n我喜欢小孩训练家！\l来场痛快的吧！$
+
+[Route119_Text_DaytonDefeat] 2561f2c8cc
+你真了不起！\n呵呵呵！$
+
+[Route119_Text_DaytonPostBattle] 5a084095f4
+呵呵呵！\n我要学学你们这些\l小孩训练家的干劲！$
+
+[Route119_Text_RachelIntro] 566db61ddf
+不管何时何地，\n我总是手握着阳伞。$
+
+[Route119_Text_RachelDefeat] b3937658d9
+哦，可是……\n这不公平。$
+
+[Route119_Text_RachelPostBattle] 039864d56f
+你问我的阳伞重不重？\n你的背包里装的破烂\l比我还多呢。$
+
+[Route120_Text_ColinIntro] 49ce2f514d
+你有能打中\n飞行中宝可梦的招式吗？$
+
+[Route120_Text_ColinDefeat] 69c74b37a9
+你飞到我上面去了！$
+
+[Route120_Text_ColinPostBattle] d5fbb375a3
+飞翔这个招式很方便，\n你不觉得吗？\p宝可梦飞在空中的时候，\n几乎没有什么招式能打中它。$
+
+[Route120_Text_RobertIntro] b1a25b7ff0
+我的宝可梦很强！\n你的怎么样？$
+
+[Route120_Text_RobertDefeat] ee52a922f8
+你的宝可梦更强……$
+
+[Route120_Text_RobertPostBattle] 0db72f3ffe
+稳步成长的宝可梦\n才靠得住。$
+
+[Route120_Text_RobertRegister] a9dc08764a
+你一定会越来越强。\n我想把你登录到领航员里！$
+
+[Route120_Text_RobertRematchIntro] 0db72f3ffe
+稳步成长的宝可梦\n才靠得住。$
+
+[Route120_Text_RobertRematchDefeat] ef9e974b16
+你的宝可梦真强。$
+
+[Route120_Text_RobertPostRematch] 8a83efaf0b
+我的宝可梦在变强。\n我也必须变强。$
+
+[Route120_Text_LorenzoIntro] c915fad7c8
+我来检查你的宝可梦\n是否适合野外活动。$
+
+[Route120_Text_LorenzoDefeat] fd1ae10d68
+有那么强的宝可梦，\n你根本不需要救援！$
+
+[Route120_Text_LorenzoPostBattle] 8b90af5470
+和宝可梦一起去\n心里想去的地方……\l这就是当训练家的快乐。$
+
+[Route120_Text_JennaIntro] 134b15ed59
+你的体能怎么样？\n体能不好的话，\l关键时刻会很难受。$
+
+[Route120_Text_JennaDefeat] 59d31f8626
+我体能很好，可是……$
+
+[Route120_Text_JennaPostBattle] 32b7379a02
+体能训练是我的日常。\n我总是和宝可梦一起跑。$
+
+[Route120_Text_JeffreyIntro] ebc6ead2ae
+………………\n………………\l要打一场吗？$
+
+[Route120_Text_JeffreyDefeat] 8aa34973ae
+搞砸了……$
+
+[Route120_Text_JeffreyPostBattle] 8785b80466
+………………\n………………\l我会更努力的……$
+
+[Route120_Text_JeffreyRegister] ce98067163
+………………\n………………\l你有领航员吗……？$
+
+[Route120_Text_JeffreyRematchIntro] 2a261bffc6
+………………\n………………\l要再打一场吗？$
+
+[Route120_Text_JeffreyRematchDefeat] 2a9f87b02c
+………………\n我又输了……$
+
+[Route120_Text_JeffreyPostRematch] 3cfa6be1b1
+………………\n………………\l我会更努力的……\l为了我心爱的虫宝可梦……$
+
+[Route120_Text_JenniferIntro] 6bbbcaa7e8
+宝可梦有很多特殊能力。\n想成为一流训练家，\l就该好好了解它们。$
+
+[Route120_Text_JenniferDefeat] c6cbb74135
+你显然在思考。$
+
+[Route120_Text_JenniferPostBattle] 367eb1103a
+宝可梦的特殊能力\n会改变对战的方式。$
+
+[Route120_Text_ChipIntro] 2a37969e10
+你是哪位？\p你难道也在寻找\n传说中可能存在\l的古代遗迹吗？$
+
+[Route120_Text_ChipDefeat] 692c785eb5
+真是可耻的挫折……$
+
+[Route120_Text_ChipPostBattle] 96bbfdb944
+那块巨石……我愿意相信\n里面真的有古代\l遗迹。可是找不到入口。$
+
+[Route120_Text_ClarissaIntro] e09f292af2
+我为什么拿着这把阳伞？\p你要是能赢我，我就告诉你。$
+
+[Route120_Text_ClarissaDefeat] ccb5d9b948
+阳伞可挡不住\n宝可梦的攻击……$
+
+[Route120_Text_ClarissaPostBattle] 32d0109523
+我觉得强烈的阳光\n对宝可梦不好。\l所以用阳伞给它们遮阳。$
+
+[Route120_Text_AngelicaIntro] 4fe8dcb860
+我、宝可梦，还有阳伞……\p少了一样，\n这幅美丽的画面就毁了。$
+
+[Route120_Text_AngelicaDefeat] f456f22f00
+你把我的美彻底毁了……$
+
+[Route120_Text_AngelicaPostBattle] 75b026808c
+阳伞一点也不适合你。\p这种东西只会\n碍你的事。$
+
+[Route120_Text_KeigoIntro] f44008c1ca
+我要借鉴宝可梦的动作\n创造新的忍术。$
+
+[Route120_Text_KeigoDefeat] 33307eb39f
+创造新忍术\n还是个遥远的梦……$
+
+[Route120_Text_KeigoPostBattle] c121ca6616
+也许我该去拜一位\n忍者师父。$
+
+[Route120_Text_RileyIntro] 1cc8150e57
+我们忍者靠迷彩斗篷\n隐藏自己。\l你肯定不知道我在哪儿！$
+
+[Route120_Text_RileyDefeat] 68554ee6e7
+我输了！\n我该把这份耻辱藏起来！$
+
+[Route120_Text_RileyPostBattle] 0cd8acfb60
+我们的迷彩斗篷\n全是手工做的。$
+
+[Route120_Text_CallieIntro] eb164d9507
+不小心的话，\n可是会受伤的！$
+
+[Route120_Text_CallieDefeat] b24d59a208
+哎哟！\n受伤的是我。$
+
+[Route120_Text_CalliePostBattle] 81f584ff47
+我在想……要不要让宝可梦进化？\n不过它们现在的样子很可爱。$
+
+[Route120_Text_LeonelIntro] 8cc7d16d63
+你队伍里的宝可梦……\n属性都不一样吗？$
+
+[Route120_Text_LeonelDefeat] d17588bdbe
+我见识到你的做法了！$
+
+[Route120_Text_LeonelPostBattle] 04a680e448
+用自己喜欢的宝可梦\n还能这么强，真了不起。$
+
+[Route121_Text_VanessaIntro] 52994fccc3
+要和我可爱的宝可梦\n玩一玩吗？$
+
+[Route121_Text_VanessaDefeat] c0b5e189d8
+我不是这个意思！$
+
+[Route121_Text_VanessaPostBattle] 24ba1e8dec
+我要去水静市参加华丽大赛。\p我的宝可梦拿下大师级\n应该不成问题。$
+
+[Route121_Text_WalterIntro] fdaf718c79
+我带着宝可梦走遍了\n世界各地。\p可以说，我对自己的实力\n相当有自信。$
+
+[Route121_Text_WalterDefeat] 457c3be46f
+啊，打得好。$
+
+[Route121_Text_WalterPostBattle] 01a631ac34
+我想再和宝可梦一起\n绕地球一圈。$
+
+[Route121_Text_WalterRegister] 25c2368109
+你的宝可梦身手不凡。\n请让我把你登录下来做纪念。$
+
+[Route121_Text_WalterRematchIntro] fdaf718c79
+我带着宝可梦走遍了\n世界各地。\p可以说，我对自己的实力\n相当有自信。$
+
+[Route121_Text_WalterRematchDefeat] 457c3be46f
+啊，打得好。$
+
+[Route121_Text_WalterPostRematch] 2e37bcf7e9
+你和你的宝可梦……\p你们的实力\n就算在海外也算强。$
+
+[Route121_Text_TammyIntro] adbbbc45cc
+世上存在着\n我们无法理解的力量……$
+
+[Route121_Text_TammyDefeat] 11069441ed
+我输了……$
+
+[Route121_Text_TammyPostBattle] 087a58a136
+送神山……\n那里有一股\l神秘的力量……$
+
+[Route121_Text_KateIntro] 9a1f49d7e2
+凯特：我们在一起就无所畏惧！\n让你看看我们有多强！$
+
+[Route121_Text_KateDefeat] 487b58fb95
+凯特：我在后辈面前\n出丑了……$
+
+[Route121_Text_KatePostBattle] 77ea1412cb
+凯特：有人依靠我的时候，\n我就特别想在\l他面前表现得很酷……$
+
+[Route121_Text_KateNotEnoughMons] a93aadbb05
+凯特：你只有一只宝可梦，\n我们不能和你打。\p那算是欺负人。$
+
+[Route121_Text_JoyIntro] 669b3a0b8f
+乔伊：我们在一起就无所畏惧！\n让你看看我们有多强！$
+
+[Route121_Text_JoyDefeat] e4e937304e
+乔伊：对不起，凯特！$
+
+[Route121_Text_JoyPostBattle] c62ec12bda
+乔伊：嘿嘿，我又得和\n前辈凯特一起训练了。$
+
+[Route121_Text_JoyNotEnoughMons] c7b2871669
+乔伊：想挑战我们，\n至少得带两只宝可梦！$
+
+[Route121_Text_JessicaIntro] 1f503d85aa
+站住！好好看看\n我心爱的宝可梦！$
+
+[Route121_Text_JessicaDefeat] e87549a38b
+哦，你好大的胆子！\n别这么认真嘛！$
+
+[Route121_Text_JessicaPostBattle] 6fd98e2d44
+也许我该去狩猎区\n再抓些宝可梦。$
+
+[Route121_Text_JessicaRegister] 512f45f931
+这次我手下留情了！\n下次可不会！$
+
+[Route121_Text_JessicaRematchIntro] 4dad49ae8d
+我心爱的宝可梦长大了！\n好好看看！$
+
+[Route121_Text_JessicaRematchDefeat] 795a6e79ce
+哦，你好大的胆子！\n你还是不留情！$
+
+[Route121_Text_JessicaPostRematch] 6fd98e2d44
+也许我该去狩猎区\n再抓些宝可梦。$
+
+[Route121_Text_CristinIntro] 7610142136
+我有个习惯。\n每天打败五个训练家。\l你猜怎么着？你就是第五个！$
+
+[Route121_Text_CristinDefeat] 090a0987a8
+不！\n你太可恶了！$
+
+[Route121_Text_CristinPostBattle] b2282f4031
+没想到会输得这么轻松……\n下次我要赢！$
+
+[Route121_Text_CristinRegister] ba9f56c477
+太丢脸了！\n我不会忘记你……\l把领航员交出来！$
+
+[Route121_Text_CristinRematchIntro] d8f6ef7a3e
+我换了新习惯。\n每天打败十个训练家。\l你猜怎么着？你就是第十个！$
+
+[Route121_Text_CristinRematchDefeat] 05e0a348c8
+等等！太卑鄙了！\n我要求再打一场！$
+
+[Route121_Text_CristinPostRematch] 7639cd1a1f
+一个我怎么也打不过的对手……\n抽泣……\l真不敢相信会这样……$
+
+[Route121_Text_CaleIntro] b65db4eacf
+你看不出我手上\n全是东西吗？\p就算这样，\n你还非要和我打？$
+
+[Route121_Text_CaleDefeat] 396838a0b0
+我当然会输！\n我两只手都拿着东西！$
+
+[Route121_Text_CalePostBattle] c5de3df890
+我在水静市百货店\n买太多了。\p就在前面那条路上。\n真希望我也有你那样的背包。$
+
+[Route121_Text_MylesIntro] 619c97811b
+我最喜欢看\n别人的宝可梦了！$
+
+[Route121_Text_MylesDefeat] 43ed346ddb
+超级棒！$
+
+[Route121_Text_MylesPostBattle] 716ece21bc
+你的宝可梦真棒！\n你是怎么养的？$
+
+[Route121_Text_PatIntro] 99f05ebf7e
+我想让所有人都看看\n我养的宝可梦！$
+
+[Route121_Text_PatDefeat] ed43e8d1c5
+哇！\n太壮观了！$
+
+[Route121_Text_PatPostBattle] 0bd80677ff
+我对每只宝可梦都同样\n用心爱护——从不偏心。$
+
+[Route121_Text_MarcelIntro] b4e2116801
+我的宝可梦从没尝过败绩！\n等它们再赢一场，\l我就带它们去参加华丽大赛。$
+
+[Route121_Text_MarcelDefeat] fd6316b3c5
+哦，这是怎么回事？$
+
+[Route121_Text_MarcelPostBattle] 9fe55ace0a
+参加华丽大赛之前，\n我可能得再多练练它们。$
+
+[Route123_Text_WendyIntro] 010e9ac476
+想知道自己有多强吗？\n我来当考卷！$
+
+[Route123_Text_WendyDefeat] 1db324f755
+你满分通过！$
+
+[Route123_Text_WendyPostBattle] 5dba748e1c
+竟然连我都赢了……\n你的实力真了不起！$
+
+[Route123_Text_BraxtonIntro] 0de3e11b9d
+你收集了不少\n道馆徽章啊。\p让我看看你是不是真的\n配得上那些徽章！$
+
+[Route123_Text_BraxtonDefeat] fc27ae06d2
+哦，你确实配得上！$
+
+[Route123_Text_BraxtonPostBattle] f6750ecc36
+那场比赛你没辜负\n你的徽章！$
+
+[Route123_Text_VioletIntro] 235d3a26ca
+人们说，美好的时光\n总是伴着美好的香气。$
+
+[Route123_Text_VioletDefeat] a607309e51
+哦……\n我闻到了苦涩的失败气息……$
+
+[Route123_Text_VioletPostBattle] 95753b8a8b
+树果大师的花园里\n满是令人振奋的香气。$
+
+[Route123_Text_CameronIntro] 5d6fc45a69
+通灵靠的是意志力。\p我一直用意志命令自己\n绝不输给任何人。\l所以我才这么强！$
+
+[Route123_Text_CameronDefeat] 02fdb82f18
+我好难过……$
+
+[Route123_Text_CameronPostBattle] 8e808d0731
+通灵靠的是意志力。\n我以为不会输给你……$
+
+[Route123_Text_CameronRegister] bbd56e7ef8
+我感应到了！\n你和我会再打一场！\l不过我说不准会赢……\p让我看看你的领航员。$
+
+[Route123_Text_CameronRematchIntro] 22c663a607
+我说服自己再也不会输。\n所以我才这么强！$
+
+[Route123_Text_CameronRematchDefeat] 02fdb82f18
+我好难过……$
+
+[Route123_Text_CameronPostRematch] ca5751edf8
+我该去送神山修行……\n这样下去永远赢不了你……$
+
+[Route123_Text_JackiIntro] 0ef728b61f
+就算宝可梦觉醒了超能力，\n也别高兴太早。\p得把那些力量磨练出来，\n才能真正派上用场。$
+
+[Route123_Text_JackiDefeat] 55a3672cae
+完全被压制了！$
+
+[Route123_Text_JackiPostBattle] 4e856062b6
+我们都有超能力。\n只是忘了怎么用而已。$
+
+[Route123_Text_JackiRegister] a82e171489
+我想再和你交手一次。\n可以吗？$
+
+[Route123_Text_JackiRematchIntro] 38186776c8
+你唤醒体内的\n超能力了吗？$
+
+[Route123_Text_JackiRematchDefeat] cf40a68ac7
+太惊人了！$
+
+[Route123_Text_JackiPostRematch] 046ca06795
+你和宝可梦的力量……\n那说不定也是一种超能力。$
+
+[Route123_Text_MiuIntro] 4555a8db7c
+美羽：你好，训练家。\n希望你的宝可梦输了不会哭。$
+
+[Route123_Text_MiuDefeat] a04c5341c7
+美羽：哎呀，我们输了。$
+
+[Route123_Text_MiuPostBattle] 4532423fb8
+美羽：训练家，你的宝可梦很强，\n因为你们是朋友。$
+
+[Route123_Text_MiuNotEnoughMons] 290bc706f9
+美羽：只有一只宝可梦\n打起来没意思。$
+
+[Route123_Text_YukiIntro] 9408ebe803
+小雪：好！\n我们要打败训练家的宝可梦！$
+
+[Route123_Text_YukiDefeat] a6dc43669a
+小雪：哎呀，我们输了。$
+
+[Route123_Text_YukiPostBattle] b857238fd3
+小雪：你为什么这么强？\n我们从来没输过。$
+
+[Route123_Text_YukiNotEnoughMons] 0081c84e18
+小雪：只有一只宝可梦\n打起来没意思。$
+
+[Route123_Text_KindraIntro] c93dd93501
+送神山……\n宝可梦之魂长眠之地……\l你的宝可梦会在这里长眠吗？$
+
+[Route123_Text_KindraDefeat] c059e904b5
+充满着生命力……$
+
+[Route123_Text_KindraPostBattle] 35168748e6
+送神山……\n宝可梦之魂长眠之地……\p那里一定充满了\n安抚灵魂的力量……$
+
+[Route123_Text_FernandoIntro] 3cc8d30ec9
+我要在弹完这首歌之前\n让你彻底退场！$
+
+[Route123_Text_FernandoDefeat] ac16a1c15c
+喂，等等！\n我前奏还没弹完！$
+
+[Route123_Text_FernandoPostBattle] 7b5f30990a
+你稳如磐石。\n我想为你写一首歌。$
+
+[Route123_Text_FernandoRegister] cf563fcba9
+下次请把整首歌\n听完，好吗？$
+
+[Route123_Text_FernandoRematchIntro] 99d79ce7d0
+今天我一定做到！\n在唱完这首歌之前\l就让你退场！$
+
+[Route123_Text_FernandoRematchDefeat] ee6190339f
+喂，等等！\n我连副歌都没唱到！$
+
+[Route123_Text_FernandoPostRematch] 67690ca371
+我还以为你会被我的歌\n迷得输掉呢。$
+
+[Route123_Text_DavisIntro] aafcccc3c1
+这是我超棒的虫宝可梦！\n是我哥哥给我的。$
+
+[Route123_Text_DavisDefeat] 36e10a8872
+哇啊！\n你欺负人！$
+
+[Route123_Text_DavisPostBattle] 217906ed1d
+别告诉我哥哥我输了。\n你要保密！$
+
+[Route123_Text_JazmynIntro] 9aa09cf96e
+打败明显很强的人，\n就能让我更有自信！$
+
+[Route123_Text_JazmynDefeat] bb6da6e8fd
+我的自信没了……$
+
+[Route123_Text_JazmynPostBattle] ff65772699
+人们说不能\n以貌取人。\p但很多时候，\n外表并不会骗人……$
+
+[Route123_Text_FrederickIntro] cbbe21af9b
+你好，孩子！\n有空吗？$
+
+[Route123_Text_FrederickDefeat] 1cff6c2806
+啊，真是个能干的孩子！\n让老夫给你添点零花钱。$
+
+[Route123_Text_FrederickPostBattle] ff33344eaf
+给你添零花钱？\n奖金还不够吗？$
+
+[Route123_Text_AlbertoIntro] baf3c1b5ba
+告诉你说，我最迷\n鸟宝可梦了！\p鸟最酷！\n鸟最棒！$
+
+[Route123_Text_AlbertoDefeat] e50caccce2
+就算是输了，鸟宝可梦也很酷！$
+
+[Route123_Text_AlbertoPostBattle] 111edb331a
+我收集对战时\n散落的鸟宝可梦羽毛。\p我要用鸟宝可梦的羽毛\n做一顶帽子。$
+
+[Route123_Text_EdIntro] 318ba212f4
+没有训练家的时候，\n我就让宝可梦互相对战。\l我在旁边看着。$
+
+[Route123_Text_EdDefeat] a24ca285b2
+我还挺喜欢你的宝可梦的。$
+
+[Route123_Text_EdPostBattle] cc5d637d5c
+嘿嘿，我偷学了你的对战思路！\n我觉得那能让我变强。$
+
+[Route123_Text_JonasIntro] d0269d3f64
+我设下埋伏，\n有个训练家落进陷阱了！$
+
+[Route123_Text_JonasDefeat] 551c356226
+你不输的话，\n我玩忍者还有啥乐趣？$
+
+[Route123_Text_JonasPostBattle] f7ccd63c76
+下次我要埋伏一个\n看起来更弱的训练家。$
+
+[Route123_Text_KayleyIntro] ff6b7ceb34
+我刚买了这把阳伞。\n我的可爱度应该提升了三成！$
+
+[Route123_Text_KayleyDefeat] 1c6d540acb
+你比我强了\n大概五倍！$
+
+[Route123_Text_KayleyPostBattle] 691dfb332d
+善用配饰，\n才是时尚魅力的秘诀。$
+
+[Route124_Text_SpencerIntro] 9b80539f07
+嘿，你在海上迷路了吗？\p你要是能打赢我的宝可梦，\n我就给你当领航员。$
+
+[Route124_Text_SpencerDefeat] f268765fb4
+我在对战中迷失方向了！$
+
+[Route124_Text_SpencerPostBattle] 16ecef7f17
+很多人在海上会失去方向。\p你要是那种人，\n就该看看领航员的地图。$
+
+[Route124_Text_RolandIntro] 2a807a43f8
+嗯！你居然骑着宝可梦\n而不是自己游……\p真让我羡慕！$
+
+[Route124_Text_RolandDefeat] 28396d05d1
+哦！\n我不行了……$
+
+[Route124_Text_RolandPostBattle] 4016930a94
+我开始发冷了……\n在水里泡太久了……\p真希望能像你一样\n骑着宝可梦……$
+
+[Route124_Text_JennyIntro] 17a7834b17
+像这样漂在海里，\n宝可梦就会围过来玩。$
+
+[Route124_Text_JennyDefeat] ca4ac344c1
+哦，糟糕。\n我居然输了。$
+
+[Route124_Text_JennyPostBattle] 11adad168b
+游泳的时候我发现，\n有的宝可梦会攻击，\l有的只是看着。\p看来宝可梦\n也有各自的性格。$
+
+[Route124_Text_JennyRegister] d8d7f7b233
+一时兴起，\n也许我该让你把我\l登录到领航员里。$
+
+[Route124_Text_JennyRematchIntro] b1b9944027
+像这样漂在海里，\n训练家就会来挑战你！$
+
+[Route124_Text_JennyRematchDefeat] e00e1bbdfe
+奇怪……\n我又输了……$
+
+[Route124_Text_JennyPostRematch] 86dd6f718f
+这跟刚才的事无关，\n不过也许我该去机关屋看看。$
+
+[Route124_Text_GraceIntro] d2832a39d7
+游泳游腻了……\n来打一场怎么样？$
+
+[Route124_Text_GraceDefeat] d71cb7be6d
+没想到\n你这么强！$
+
+[Route124_Text_GracePostBattle] c3b2662de0
+你一定付出了很多努力\n才这么强。$
+
+[Route124_Text_ChadIntro] ad8ed0d04e
+呵呵呵……我潜到深水里\n去执行秘密任务。\l深潜可是我的拿手好戏！$
+
+[Route124_Text_ChadDefeat] 56cff228d1
+咕噜，咕噜……\n我在下沉……$
+
+[Route124_Text_ChadPostBattle] cdfd7e274a
+我听说这附近\n有可以潜水的地方。\p我又想去深海了……$
+
+[Route124_Text_LilaIntro] 7878bced11
+莉拉：唉……\p我在大海边，身边却是谁？\n是我弟弟！\p打一场吧，\n免得我老想着这事！$
+
+[Route124_Text_LilaDefeat] f0c51559af
+莉拉：罗伊！输了都怪你！\n回头有你好看的！$
+
+[Route124_Text_LilaPostBattle] 3ad41b1113
+莉拉：唉……\p要是身边不是弟弟，\n而是个帅气的男朋友就好了……$
+
+[Route124_Text_LilaNotEnoughMons] 77116b4f73
+莉拉：你要和我们打？\n没有两只宝可梦可不行。$
+
+[Route124_Text_RoyIntro] 2ef0344751
+罗伊：我姐姐宝可梦很厉害的！\p输了可别哭！$
+
+[Route124_Text_RoyDefeat] 98d1a40611
+罗伊：哎呀……\n姐姐会骂我的……$
+
+[Route124_Text_RoyPostBattle] e18f8dd27b
+罗伊：我姐姐生起气来\n特别可怕。\p所以她交不到男朋友。$
+
+[Route124_Text_LilaRoyRegister] d510868f81
+罗伊：你还会和我们打吗？\n下次手下留情，好吗？$
+
+[Route124_Text_RoyNotEnoughMons] b11269783e
+罗伊：想和我们打？\n那就带两只宝可梦来。$
+
+[Route124_Text_LilaRematchIntro] f6fd85d09b
+莉拉：唉……\p我在大海边，身边却是谁？\n是我弟弟！\p哦，你好，好久不见。打一场吧，\n免得我老想着这事！$
+
+[Route124_Text_LilaRematchDefeat] 5f81b1be05
+莉拉：罗伊！\n我们又输了，都怪你！\p等会儿我们加练！$
+
+[Route124_Text_LilaPostRematch] 794e3c170e
+莉拉：唉……\p要是有个帅气的男朋友，\n我们凭华丽的配合能打败任何人……$
+
+[Route124_Text_LilaRematchNotEnoughMons] 77116b4f73
+莉拉：你要和我们打？\n没有两只宝可梦可不行。$
+
+[Route124_Text_RoyRematchIntro] 27f919d013
+罗伊：输了我就惨了。\n我要全力以赴！$
+
+[Route124_Text_RoyRematchDefeat] 46a429fc7e
+罗伊：哎呀……\n姐姐又要骂我了。$
+
+[Route124_Text_RoyPostRematch] 03760b54bb
+罗伊：我姐姐生起气来\n特别可怕。\p等会儿她要逼我\n和宝可梦一起特训……$
+
+[Route124_Text_RoyRematchNotEnoughMons] b11269783e
+罗伊：想和我们打？\n那就带两只宝可梦来。$
+
+[Route124_Text_DeclanIntro] 7bab119e2e
+在这么辽阔美丽的大海里\n一个人游泳。\p没有别的词能形容。\n太可悲了！$
+
+[Route124_Text_DeclanDefeat] 68e8de5a3a
+我心情低落。\n像天空一样蓝……$
+
+[Route124_Text_DeclanPostBattle] 68a8b4a6d4
+我该去和游泳的女孩子搭话，\n约她们一起长游。$
+
+[Route124_Text_IsabellaIntro] 3e2cd6f70f
+我可不会输给\n冲浪的训练家。$
+
+[Route124_Text_IsabellaDefeat] 2b89604aea
+我眼里只是汗！\n我没哭！$
+
+[Route124_Text_IsabellaPostBattle] df8857c81b
+这附近能找到\n颜色漂亮的碎片。$
+
+[Route125_Text_NolenIntro] 8e905deacc
+我听到你过来了，\n就在这儿等你！$
+
+[Route125_Text_NolenDefeat] 4770c63c6e
+我投降！$
+
+[Route125_Text_NolenPostBattle] 6f2ac0a81a
+声音在水里\n比在空气里传得快。$
+
+[Route125_Text_StanIntro] 0d5f7cd0ec
+嘿！\n看看我可爱的宝可梦！$
+
+[Route125_Text_StanDefeat] dce1082e03
+我手忙脚乱了……$
+
+[Route125_Text_StanPostBattle] 2883d55893
+我被墨海马的魅力折服，\n于是也开始游泳了。$
+
+[Route125_Text_TanyaIntro] 69314ca93d
+游泳游厌了。\n要和我打一场吗？$
+
+[Route125_Text_TanyaDefeat] d314eaac7a
+你太厉害了！$
+
+[Route125_Text_TanyaPostBattle] e386f9b168
+呼……\n去绿岭市是哪个方向？$
+
+[Route125_Text_SharonIntro] 36106d86c7
+要不要和我养的\n水属性宝可梦过过招？$
+
+[Route125_Text_SharonDefeat] 8aa34973ae
+搞砸了……$
+
+[Route125_Text_SharonPostBattle] 409fc443a3
+你的实力……是货真价实的。\n真让我吃惊！$
+
+[Route125_Text_ErnestIntro] 76bd67d90d
+哟！我是又壮又硬的水手！\n我闯过世界的大海！$
+
+[Route125_Text_ErnestDefeat] ba21d7333e
+呜嗷嗷！\n我赢不了！$
+
+[Route125_Text_ErnestPostBattle] 4dfae1430d
+浅滩洞穴里\n潮水会涨落。\p顺便说，从满潮到干潮\n大约六小时。你知道吗？$
+
+[Route125_Text_ErnestRegister] 5d387816a2
+把我登录到你的领航员里，\n我就告诉你一件好事。$
+
+[Route125_Text_ErnestRematchIntro] 38c8e4e9a5
+我该向你报一箭之仇了！\n来吧，开打！$
+
+[Route125_Text_ErnestRematchDefeat] 4089346fb7
+我赢不了！\n完全赢不了！$
+
+[Route125_Text_ErnestRematchPostBattle] 7d176302a6
+浅滩洞穴……\p随着潮涨潮落，\n有些地方能去，\l有些地方去不了。\p顺便说，从满潮到干潮\n大约六小时。别忘了！$
+
+[Route125_Text_KimIntro] 5d9a9847e7
+小君：听说浅滩洞穴里\n住着个奇怪的老头。\l你也要去看他吗？$
+
+[Route125_Text_KimDefeat] d232d494e9
+小君：我还以为我们会赢。$
+
+[Route125_Text_KimPostBattle] e41a544b53
+小君：浅滩洞穴里住着\n奇怪的老头，对吧？\p我们去看他吧，艾莉丝！$
+
+[Route125_Text_KimNotEnoughMons] 80c36d875f
+小君：不行不行不行！\n得带两只宝可梦，\l不然可不行！$
+
+[Route125_Text_IrisIntro] 5ca5feca01
+艾莉丝：小君，你能告诉我\n我们在找什么吗？$
+
+[Route125_Text_IrisDefeat] 95621f02ab
+艾莉丝：哦，我们差一点就成功了。$
+
+[Route125_Text_IrisPostBattle] 9cab45a9d8
+艾莉丝：小君，我们真的\n要进浅滩洞穴吗？\l会全身湿透的。$
+
+[Route125_Text_IrisNotEnoughMons] a74337aafc
+艾莉丝：哦，我们绝对不能\n做二打一那种事。$
+
+[Route125_Text_PresleyIntro] 832776ec27
+像我这样的养鸟人\n为什么要跑到海上来？$
+
+[Route125_Text_PresleyDefeat] 6f7014f9cb
+好吧。\n我告诉你我为什么在这儿。$
+
+[Route125_Text_PresleyPostBattle] 1de4438f80
+我把信装进瓶子\n扔进了大海。\p我相信会有游泳的女孩\n捡到它！$
+
+[Route125_Text_AuronIntro] d0489e800b
+喂！是你在往海里\n扔垃圾吗？$
+
+[Route125_Text_AuronDefeat] 85ee3a695c
+哦，你没有往海里\n扔垃圾。$
+
+[Route125_Text_AuronPostBattle] ee2e8824ec
+刚才我在浪里\n看到一只难看的瓶子。\p有人污染大海，\n真让我生气！$
+
+[Route126_Text_BarryIntro] 59cb80c033
+游泳是全身运动！\n能让你变结实！$
+
+[Route126_Text_BarryDefeat] 9f422e0575
+我承认！\n你赢了！$
+
+[Route126_Text_BarryPostBattle] 1c09c6f677
+多亏了每天游泳……\n看！好好欣赏我这身肌肉！$
+
+[Route126_Text_DeanIntro] d7568ca540
+这座高耸的白色岩石山\n就是琉璃市。$
+
+[Route126_Text_DeanDefeat] 6abfe8c8d4
+我被干掉了？$
+
+[Route126_Text_DeanPostBattle] 355f09b5e8
+我找不到琉璃市的\n入口。会在哪儿呢？$
+
+[Route126_Text_NikkiIntro] 9bcf8602b3
+呵呵呵呵！\n我是美人鱼！$
+
+[Route126_Text_NikkiDefeat] 4a1e000cbd
+我的幻想像泡泡一样破灭了！\n咕噜，咕噜……$
+
+[Route126_Text_NikkiPostBattle] 54e247bfeb
+你把我打得落花流水……\n我真想消失在绝望的浪涛里……$
+
+[Route126_Text_BrendaIntro] c4d12903d8
+你好，小家伙！\n要和我打一场吗？$
+
+[Route126_Text_BrendaDefeat] ff0fc57c74
+哦，不——！$
+
+[Route126_Text_BrendaPostBattle] 7831bd473e
+我最喜欢这样\n和宝可梦一起在海里嬉戏！$
+
+[Route126_Text_PabloIntro] 8f4e296e5b
+看看我这雕塑般的身材！\n我比空手道王还结实！$
+
+[Route126_Text_PabloDefeat] 4a57bae7b2
+哎呀！太强了！\n不错！相当不错！$
+
+[Route126_Text_PabloPostBattle] 297741e693
+输给你刺激了我的感官！\n我要更努力地训练自己和宝可梦！$
+
+[Route126_Text_PabloRegister] 0cc6b7dd23
+是啊，你相当不错！\n我想多了解了解你！$
+
+[Route126_Text_PabloRematchIntro] 075c2b9428
+看看我这漂亮的身材！\n我比游泳选手还匀称！$
+
+[Route126_Text_PabloRematchDefeat] abbde0b912
+哎呀！真是太强了！\n不错！相当不错！$
+
+[Route126_Text_PabloPostRematch] cf226dbe92
+我要更加努力训练！\n你真是个好动力！\l你一定要再来！$
+
+[Route126_Text_LeonardoIntro] 2faa75cd99
+去年我还不会游泳，\n现在也算是个像样的游泳者了。\p我觉得现在我什么都能做到。$
+
+[Route126_Text_LeonardoDefeat] 50dd75b177
+唉，贪心一点\n根本没帮我什么忙。$
+
+[Route126_Text_LeonardoPostBattle] 53d5489bc3
+凡事多练习，\n就会越做越好。\p你还年轻——别怕\n尝试各种各样的事！$
+
+[Route126_Text_IsobelIntro] b82b0689cc
+海水呛进鼻子里的感觉\n是不是很难受？$
+
+[Route126_Text_IsobelDefeat] caffe0a26c
+啊！你这……\n咕噜！$
+
+[Route126_Text_IsobelPostBattle] bc37b88ac2
+哦，我呛水了！\n好苦！好咸！！$
+
+[Route126_Text_SiennaIntro] 08196a6764
+我要把全部心意\n都投入进去！$
+
+[Route126_Text_SiennaDefeat] c61e31e293
+你的心意更强！$
+
+[Route126_Text_SiennaPostBattle] 38ccc078cc
+我得冷静一下……\n还是去潜水吧。$
+
+[Route127_Text_CamdenIntro] 0da4657bde
+从你脸上就看得出来。\n你想挑战我。$
+
+[Route127_Text_CamdenDefeat] 5dc535e7e6
+啊啊啊啊啊……$
+
+[Route127_Text_CamdenPostBattle] 892ca17a1e
+一场好比赛让我\n神清气爽、心境平和。$
+
+[Route127_Text_DonnyIntro] f8705c92d5
+你有没有那种\n特别不想输给他的对手？$
+
+[Route127_Text_DonnyDefeat] 1409b3af94
+啊啊啊！\n我最讨厌输了！$
+
+[Route127_Text_DonnyPostBattle] a36f863969
+有对手的话，\n是不是就会觉得\l必须不断变强？$
+
+[Route127_Text_JonahIntro] 3aac111dca
+通过钓鱼，我达到了\n平静安宁的境界……\p请让我来演示一下……$
+
+[Route127_Text_JonahDefeat] bf360576fd
+虽然输了，\n我的心依然平静……$
+
+[Route127_Text_JonahPostBattle] dc2c7183e6
+一条也钓不到也无所谓。\n鱼线仍在水里……$
+
+[Route127_Text_HenryIntro] d88b12a161
+哎呀！我该不会\n钓到冲浪的宝可梦了吧？$
+
+[Route127_Text_HenryDefeat] 4902244f8c
+我跟不上了！$
+
+[Route127_Text_HenryPostBattle] 20b00f4d35
+要是钓上你那只强力的宝可梦，\n可就难办了！$
+
+[Route127_Text_RogerIntro] a9f2c3470e
+嘿！这可是宝可梦迷\n和钓鱼迷的较量！$
+
+[Route127_Text_RogerDefeat] d587f2b524
+不！我的线全缠住了！\n结束了！$
+
+[Route127_Text_RogerPostBattle] c719c43d63
+我的鱼线在跳舞！\n缠绕探戈！哈哈哈，缠死了！$
+
+[Route127_Text_AidanIntro] 614c4869d6
+鸟宝可梦视力极佳。\n能从高空发现猎物。$
+
+[Route127_Text_AidanDefeat] ca058168d4
+呼……我认输。$
+
+[Route127_Text_AidanPostBattle] f3275932e3
+这一带的海里\n有很多潜水点。\p从天上很容易看出来，\n因为那里的颜色更深。$
+
+[Route127_Text_KojiIntro] 79c028a126
+光脚跑步吧。\n那能让你的脚底变硬！$
+
+[Route127_Text_KojiDefeat] afe5d6607a
+哎哟！\n有小石子钻进脚趾甲里了！$
+
+[Route127_Text_KojiPostBattle] c0b1fa08c4
+光脚很舒服。\n不过你的跑步鞋也很帅。$
+
+[Route127_Text_KojiRegister] 4f25f54a5f
+这就是我对打败我的人做的事！\n希望我们还能再来一次。$
+
+[Route127_Text_KojiRematchIntro] 00f267b575
+我每天还是光脚跑。\n我的脚底很硬！$
+
+[Route127_Text_KojiRematchDefeat] 1c88e46799
+哎哟！\n小石子硌进脚心了！$
+
+[Route127_Text_KojiPostRematch] dc92512b2b
+要不要光脚走一会儿？\n这样我就能试试你的跑步鞋？$
+
+[Route127_Text_AthenaIntro] e8b6cce6a1
+我们应该来一场\n沉着有序的比赛。$
+
+[Route127_Text_AthenaDefeat] c828b1348e
+你连让我想战术的\n机会都没给。$
+
+[Route127_Text_AthenaPostBattle] e343c36cd9
+被蓝色的大海和天空包围，\n感觉时间都变慢了。$
+
+[Route128_Text_IsaiahIntro] 04a46bf9d5
+离彩幽市\n还有很远……$
+
+[Route128_Text_IsaiahDefeat] b2ef386383
+我的首胜\n好像也还很远……$
+
+[Route128_Text_IsaiahPostBattle] ef93e23e5a
+我这辈子一直在输，\n但我绝不放弃！$
+
+[Route128_Text_IsaiahRegister] 4ee9cf9376
+我知道现在自己不行，\n但我觉得总有一天能赢。\p请把我登录到你的领航员里。$
+
+[Route128_Text_IsaiahRematchIntro] e5d4a2164a
+我感觉还不错。\n我要一直游到彩幽市。$
+
+[Route128_Text_IsaiahRematchDefeat] ec884888a0
+我还没尝过首胜的滋味……$
+
+[Route128_Text_IsaiahPostRematch] 49624dd2e2
+总有一天我会到彩幽市，\n在那里总会赢一次……$
+
+[Route128_Text_KatelynIntro] 21fcb9a0de
+铁人三项要游泳、骑车，\n再跑一场马拉松。\p这是由三个项目组成的\n艰苦比赛。$
+
+[Route128_Text_KatelynDefeat] ac7c23ec84
+宝可梦对战也很艰苦……$
+
+[Route128_Text_KatelynPostBattle] a4a29a76eb
+接下来要骑自行车，可是……\n我快撑不住了……$
+
+[Route128_Text_KatelynRegister] 204869ac42
+唉，既然这样，\n我就尽力而为吧。改天再打一场。$
+
+[Route128_Text_KatelynRematchIntro] fbe8420caf
+铁人三项很漫长。\n不过成为宝可梦冠军的路\l大概也一样漫长艰苦。$
+
+[Route128_Text_KatelynRematchDefeat] a06afbbb68
+宝可梦对战真是\n残酷无情……$
+
+[Route128_Text_KatelynPostRematch] 7515371751
+你该认真考虑\n冠军之路上的挑战。$
+
+[Route128_Text_AlexaIntro] 4dacba4c28
+为了挑战宝可梦联盟，\n我们一直拼命努力……\p现在可不能输！$
+
+[Route128_Text_AlexaDefeat] 1a43a10447
+哦！\n怎么会这样？！$
+
+[Route128_Text_AlexaPostBattle] 7bd0c3336c
+为了走到这里我付出了那么多，\n不会因为一次挫折就放弃。$
+
+[Route128_Text_RubenIntro] 5d223491f3
+没有比我更强的训练家！$
+
+[Route128_Text_RubenDefeat] 1ac9d6d5f3
+这不可能！$
+
+[Route128_Text_RubenPostBattle] b0f27749d4
+大概没有比你更强的\n训练家了！$
+
+[Route128_Text_WayneIntro] af4a23a99c
+我想去彩幽市，\n所以抓了一只\l会攀瀑的宝可梦来翻越瀑布。$
+
+[Route128_Text_WayneDefeat] 57f7788fd2
+我沮丧极了！$
+
+[Route128_Text_WaynePostBattle] ed80b96765
+哎呀，真讨厌！\p我的宝可梦会攀瀑，\n可我没有琉璃道馆的徽章！$
+
+[Route128_Text_HarrisonIntro] 953c35dd67
+你看起来强得很。\n我能赢吗？$
+
+[Route128_Text_HarrisonDefeat] a71373c61a
+哎哟！\n看来是赢不了的。$
+
+[Route128_Text_HarrisonPostBattle] c405a48b4b
+彩幽市一带\n到处都是强训练家。\p你觉得我是不是\n不够格？$
+
+[Route128_Text_CarleeIntro] 44f5b43540
+这一带的阳光\n好像更毒。$
+
+[Route128_Text_CarleeDefeat] 929a3d52fe
+阳光太刺眼，\n我看不太清。$
+
+[Route128_Text_CarleePostBattle] 501d9c696d
+我该回去了。\n得重涂防晒霜。$
+
+[Route129_Text_ChaseIntro] 237b740f00
+这是我第一次参加铁人三项。\n我紧张又兴奋！$
+
+[Route129_Text_ChaseDefeat] d9e78ba090
+呜嗷嗷！\n我没能赢！$
+
+[Route129_Text_ChasePostBattle] 746c6f25c2
+太紧张的话，\n就没法全力以赴了。$
+
+[Route129_Text_AllisonIntro] 233480c76c
+我正在铁人三项中，\n不过行啊，来打一场吧？$
+
+[Route129_Text_AllisonDefeat] d095f55027
+我还以为一定赢！$
+
+[Route129_Text_AllisonPostBattle] 58939762c0
+你知道铁人三项\n最棒的地方是什么吗？\p就是和大自然较量，\n考验自己体能和耐力的极限！$
+
+[Route129_Text_ReedIntro] c61aa234d4
+喂喂！\n快点开始吧！$
+
+[Route129_Text_ReedDefeat] 23ac076a32
+败了，我被击败了。\n就这样，完了！$
+
+[Route129_Text_ReedPostBattle] 5b0726a245
+输了就什么都没有。\n我该回家了。$
+
+[Route129_Text_TishaIntro] abcdee1de2
+急什么？\n我们慢慢来。$
+
+[Route129_Text_TishaDefeat] 3c0d85aa21
+哎呀。\n我还想再放松一会儿……$
+
+[Route129_Text_TishaPostBattle] 13945d6019
+忙中出错是不是最烦？\p所以我才尽量\n慢慢来。$
+
+[Route129_Text_ClarenceIntro] f87f8585b9
+冲浪看起来容易，\n其实不简单，对吧？$
+
+[Route129_Text_ClarenceDefeat] 9041ce8fb7
+赢可真不容易。$
+
+[Route129_Text_ClarencePostBattle] 1551aec323
+你的目标是宝可梦联盟？\n坚持下去！$
+
+[Route130_Text_RodneyIntro] 5a7a2aa761
+真没想到！\n在海里居然会遇到训练家。\p我们该打一场！$
+
+[Route130_Text_RodneyDefeat] 7a5fcbf88f
+这孩子真厉害……$
+
+[Route130_Text_RodneyPostBattle] d471d6abaf
+你的眼神一看就是\n经历过严酷挑战\l并取得胜利的人。很适合你！$
+
+[Route130_Text_KatieIntro] 287d96772a
+在深蓝的大海里，\n我破碎的蓝色心灵\l在浪花间得到安慰。$
+
+[Route130_Text_KatieDefeat] 0414ac8309
+就像辽阔的蓝色大海，\n宝可梦的世界\l深得难以想象。$
+
+[Route130_Text_KatiePostBattle] 237a1d5688
+世界各地的孩子们\n都梦想有一天\l成为宝可梦冠军。$
+
+[Route130_Text_SantiagoIntro] 0db7df7390
+像这样漂在开阔的海上……\n很平静。$
+
+[Route130_Text_SantiagoDefeat] 0660fe65d1
+我该少平静一点！$
+
+[Route130_Text_SantiagoPostBattle] dae6998499
+像这样游泳、对战……\n我真是个幸福的家伙……$
+
+[Route131_Text_RichardIntro] 5ae3eb0f88
+海里到处都是宝可梦。\n老实说，游起来可不轻松。$
+
+[Route131_Text_RichardDefeat] 24ddb2b9d6
+训练家养的宝可梦\n真不是一般的强……$
+
+[Route131_Text_RichardPostBattle] 9464af3bf5
+呼……呼……\n我累垮了……\p来的时候轻松，\n回去才难。\p我还有力气回程吗？$
+
+[Route131_Text_HermanIntro] 82038d4b8f
+大海……大海……大海……\n目之所及全是大海！\l我受够大海了！$
+
+[Route131_Text_HermanDefeat] 39e32a18ae
+呸！$
+
+[Route131_Text_HermanPostBattle] 3986cacfea
+我对大海厌倦了，\n可我必须游泳。\p我天生就是游泳的！\n就是这样。$
+
+[Route131_Text_SusieIntro] 01ba8d02fa
+嗨，亲爱的，等等！\n我们该打一场，你和我！$
+
+[Route131_Text_SusieDefeat] ba10c810cf
+别看你这样，\n还挺强的！$
+
+[Route131_Text_SusiePostBattle] d539381dbb
+你看到那边那个\n抱怨厌倦大海的家伙了吗？\p那只是嘴上说说。\n他其实爱死大海了！$
+
+[Route131_Text_KaraIntro] d2e4ee70e4
+男人为什么这么爱看泳装？\p他们全都在盯着我看！$
+
+[Route131_Text_KaraDefeat] 32d12ad472
+我力不从心了！$
+
+[Route131_Text_KaraPostBattle] 6cc029e5f1
+也许男人看的不是我的泳装。\n一定是我太美了！$
+
+[Route131_Text_ReliIntro] bb677ff2dd
+蕾莉：我们姐弟俩\n一起上！$
+
+[Route131_Text_ReliDefeat] 85af29f16c
+蕾莉：我们配合了\n还是赢不了……$
+
+[Route131_Text_ReliPostBattle] 4d97a4b2e9
+蕾莉：浮木镇的人\n从出生起就和大海、\l宝可梦在一起。$
+
+[Route131_Text_ReliNotEnoughMons] b1253ebcca
+蕾莉：你没有两只宝可梦？\n那就没法开心对战了。$
+
+[Route131_Text_IanIntro] 52673687d2
+伊安：我和姐姐\n一起加油！$
+
+[Route131_Text_IanDefeat] f128c9e6a9
+伊安：我和姐姐都尽力了，\n可还是赢不了……$
+
+[Route131_Text_IanPostBattle] 927bcec178
+伊安：你知道浮木镇是\n漂在海上的小镇吧？\p所以，只要有海的地方，\n就是浮木镇的一部分！$
+
+[Route131_Text_IanNotEnoughMons] 3d58b6d1f3
+伊安：你有两只宝可梦的话，\n我们就来打！$
+
+[Route131_Text_TaliaIntro] 7b6bbde21b
+你要是能赢我，\n我就给你个绝佳情报！$
+
+[Route131_Text_TaliaDefeat] 1fa2a20e6b
+哦？\n我输了？$
+
+[Route131_Text_TaliaPostBattle] bff1635f7c
+这附近有个奇怪的地方。\n那里有一座巨大的塔。\l你去看看吧？$
+
+[Route131_Text_KevinIntro] 6eb3e520e5
+浮木镇的人\n性情平和。\p从不发火。\n我也是。$
+
+[Route131_Text_KevinDefeat] 17f8a1266b
+哎呀！$
+
+[Route131_Text_KevinPostBattle] 5374880638
+切！……哦，等等。\n我没生气。真的！\p不过，你可真强！\n哈哈哈！$
+
+[Route132_Text_GilbertIntro] e992bc9382
+我小时候老感冒，\n开始游泳之后\l身体就变得特别结实。$
+
+[Route132_Text_GilbertDefeat] 813de6cfd6
+我渴望更强的力量……$
+
+[Route132_Text_GilbertPostBattle] 71fdbfa241
+训练家要走遍田野和山林，\n所以身体也得结实。$
+
+[Route132_Text_DanaIntro] 5531dff244
+我尽量不在水流\n太急的地方游泳。$
+
+[Route132_Text_DanaDefeat] d397df512c
+哦，请不要！$
+
+[Route132_Text_DanaPostBattle] 8065bf9242
+要是被冲走，\n我就完全找不到方向了……$
+
+[Route132_Text_RonaldIntro] 8f0cea7c89
+不试试怎么知道\n是输是赢！$
+
+[Route132_Text_RonaldDefeat] 2bfc875471
+哇啊！\n我沉没在失败里了！$
+
+[Route132_Text_RonaldPostBattle] 7e514831bd
+我从不打稳赢的仗。\n我喜欢在胜负的\l刀刃上对决！$
+
+[Route132_Text_KiyoIntro] c0bd8d545f
+我每天24小时\n都在琢磨宝可梦。\l你怎么可能赢我？$
+
+[Route132_Text_KiyoDefeat] 4df2206227
+我输了。\n我认输。$
+
+[Route132_Text_KiyoPostBattle] 0840d92c1e
+呃……\n你是个宝可梦狂人吧？\p你肯定每天24小时\n都在琢磨宝可梦，对吧？$
+
+[Route132_Text_MakaylaIntro] 282e07e2f1
+我总和我丈夫在一起，\n但没他我也能赢。$
+
+[Route132_Text_MakaylaDefeat] 2922e741c7
+哦，看来我还不够强。$
+
+[Route132_Text_MakaylaPostBattle] 6d3a41e5ce
+那边那个年轻人\n跟我丈夫年轻时一模一样。\p让我脸都红了！$
+
+[Route132_Text_JonathanIntro] 880ace623c
+有人一直在盯着我看。\n是你吗？$
+
+[Route132_Text_JonathanDefeat] 2be0b744f9
+哇！\n确实挺强的！$
+
+[Route132_Text_JonathanPostBattle] ec8c804887
+总觉得有人在看我，\n挥之不去。\p我集中不了精神！$
+
+[Route132_Text_PaxtonIntro] 0b256ad4dd
+我妻子到哪儿去了？\n我总和她在一起。\l不知道我一个人能不能赢。$
+
+[Route132_Text_PaxtonDefeat] 80e7c315e1
+啊，看来我一个人\n终究还是赢不了。$
+
+[Route132_Text_PaxtonPostBattle] b2abe484ed
+我妻子一定在找我。\n我最好马上去找她。$
+
+[Route132_Text_DarcyIntro] e863a78545
+我本来喜欢一个人在这儿训练。\n来了这么多人，真讨厌！$
+
+[Route132_Text_DarcyDefeat] 516bb426c2
+好吧！我不抱怨\n别人也在这里了。$
+
+[Route132_Text_DarcyPostBattle] 9c0e0c8215
+我可以和那位老人组队，\n去挑战另一队。$
+
+[Route133_Text_FranklinIntro] 9212eef0f8
+你也是被水流冲到这儿来的？\n这一定是命运。\l来对战吧！$
+
+[Route133_Text_FranklinDefeat] b9328fcdbd
+强！\n太强了！$
+
+[Route133_Text_FranklinPostBattle] c7f8123c20
+偏偏是你这么强的训练家\n漂到这儿来……\l我一定是被诅咒了……$
+
+[Route133_Text_DebraIntro] 3708ee1fa8
+我这一生充满悲苦……\n被抛弃之后，\l就漂到了这里……$
+
+[Route133_Text_DebraDefeat] 2cf3b09bce
+又输了……$
+
+[Route133_Text_DebraPostBattle] 3b3a07aea2
+漂泊的人生……\n我不想再要了！$
+
+[Route133_Text_LindaIntro] 4021046c78
+欢迎！\n我一直在等你！$
+
+[Route133_Text_LindaDefeat] 8289c2bd83
+不！求你了！$
+
+[Route133_Text_LindaPostBattle] 1119313f44
+一个厉害的小孩训练家……\n真让人烦！$
+
+[Route133_Text_WarrenIntro] 9957acd47e
+我想像大家一样赢，\n但不会像大家那样养宝可梦。$
+
+[Route133_Text_WarrenDefeat] f10b8f376b
+可恶！\n我的方式还是太松懈了！$
+
+[Route133_Text_WarrenPostBattle] 090907b451
+照自己的想法做事，\n比随大流有意思多了。\l这不是明摆着的吗！$
+
+[Route133_Text_BeckIntro] 183e57b940
+我带着鸟宝可梦\n一路来到这里。$
+
+[Route133_Text_BeckDefeat] ed5e491122
+你……\n你酷得惊人！$
+
+[Route133_Text_BeckPostBattle] d6af0015eb
+我想回茵郁市，\n但我也喜欢上这里了。$
+
+[Route133_Text_MollieIntro] 28ccd9804b
+我大概对战过几千次。\n已经数不清了。$
+
+[Route133_Text_MollieDefeat] 8d61f2cb15
+就算输过几千次，\n一次失败还是让人难受。$
+
+[Route133_Text_MolliePostBattle] c7d0daab35
+坚持练下去，年轻人。\n这样你就能变得像我和我丈夫一样。$
+
+[Route133_Text_ConorIntro] 45cc21ed35
+年轻人太随波逐流了。\n没有方向。$
+
+[Route133_Text_ConorDefeat] 74259f08f5
+你很有主见。$
+
+[Route133_Text_ConorPostBattle] 5a2d57a265
+别被别人带偏。\n年纪大了也别失去方向。$
+
+[Route134_Text_JackIntro] 5d9f866907
+就算是会游泳的宝可梦，\n也会被急流冲走。$
+
+[Route134_Text_JackDefeat] 0783cd5c93
+哎呀呀！$
+
+[Route134_Text_JackPostBattle] 109f5459b0
+我觉得宝可梦很喜欢\n这一带的急流。$
+
+[Route134_Text_LaurelIntro] 58facebf97
+我的爱心鱼想找一场\n有趣的比赛。你也来吗？$
+
+[Route134_Text_LaurelDefeat] 7677af3ae0
+哎呀！$
+
+[Route134_Text_LaurelPostBattle] 315d14c4ae
+有个收藏家\n在收集爱心鱼的鳞片。$
+
+[Route134_Text_AlexIntro] 0855423de6
+好嘞！休息够了吧，伙计们！\n该比赛了！$
+
+[Route134_Text_AlexDefeat] 9b1c8bd04e
+又累坏了……$
+
+[Route134_Text_AlexPostBattle] a16bfdc458
+我的鸟宝可梦飞久了\n很快就累……$
+
+[Route134_Text_HitoshiIntro] a8cd73f76b
+你是宝可梦训练家。\n不用多说。现在开打。$
+
+[Route134_Text_HitoshiDefeat] e4bddd8be9
+………………\n………………$
+
+[Route134_Text_HitoshiPostBattle] f409ec1a4b
+明明是我挑战你，\n却输了。真是惭愧……$
+
+[Route134_Text_AaronIntro] 32a2da0318
+这一带凶猛的潮水\n让我们变得更强。$
+
+[Route134_Text_AaronDefeat] 8224636dc6
+我心服口服地认输。$
+
+[Route134_Text_AaronPostBattle] a83ee8b045
+我们要回流星瀑布\n继续修行。\p愿意的话，你也该去。\n一定能让你变强！$
+
+[Route134_Text_KelvinIntro] fb5e447234
+我、我们的船！\n被潮水冲走了！$
+
+[Route134_Text_KelvinDefeat] 7920ab3dc3
+啊啊啊啊啊！\n求你了，停下！求你了！$
+
+[Route134_Text_KelvinPostBattle] 8c8912bb4e
+不会冲浪的话，\n我们怎么回家？\p其实我知道倒下的宝可梦\n也能冲浪，但总觉得不对劲。$
+
+[Route134_Text_MarleyIntro] ea9f69318e
+你的宝可梦能躲开\n我们快如闪电的攻击吗？$
+
+[Route134_Text_MarleyDefeat] 5d61f989c0
+我从不知道还有这种手法！\n你把我们彻底打败了。$
+
+[Route134_Text_MarleyPostBattle] 959bd87962
+我对速度的热情还在。\n我会更努力。$
+
+[Route134_Text_ReynaIntro] 800a697bd2
+我的宝可梦\n可不会轻易倒下！$
+
+[Route134_Text_ReynaDefeat] af40e44c04
+开玩笑吧！\n解释一下我怎么输的！$
+
+[Route134_Text_ReynaPostBattle] 906b84b944
+哈哈！\n你确实赢了！\p我会靠挑战遇到的训练家\n重新往上爬！$
+
+[Route134_Text_HudsonIntro] eaaf2d5611
+喂，你在这附近\n见过别的水手吗？$
+
+[Route134_Text_HudsonDefeat] 6ca36969db
+哦，这可不得了！$
+
+[Route134_Text_HudsonPostBattle] dd7b7edece
+我们的船漂到海上去了。\p我伙伴胆子小，\n我很担心他。$

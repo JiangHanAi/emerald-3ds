@@ -1,0 +1,8 @@
+[MossdeepCity_Mart_Text_ReviveIsFantastic] da8d83697b
+活力碎片太棒了！\p把它给濒死的宝可梦，\n宝可梦就会站起来。\p不过小心，活力碎片不会回复\n已经用掉的招式PP。$
+
+[MossdeepCity_Mart_Text_MaxRepelLastsLongest] c282ed0985
+黄金喷雾能让所有弱小的\n宝可梦远离。\p在所有驱虫喷雾里，\n它持续的时间最长。$
+
+[MossdeepCity_Mart_Text_NetAndDiveBallsRare] 19c004834e
+捕网球和潜水球是只在绿岭市\n制作的稀有精灵球。\p捕网球对虫属性和水属性的\n宝可梦有效。\p潜水球对海底的宝可梦\n效果最好。$

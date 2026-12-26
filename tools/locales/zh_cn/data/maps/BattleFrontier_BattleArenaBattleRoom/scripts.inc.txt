@@ -1,0 +1,98 @@
+[BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward] 3b49e38d22
+裁判：训练家{PLAYER}！\n请到前面来！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward] ada5eabc2d
+裁判：训练家{STR_VAR_1}！\n请到前面来！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin] eb13f3f220
+裁判：定点击倒锦标赛！\n开始！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer] d4325d528e
+裁判：获胜者是{PLAYER}！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent] 6ada7baefa
+裁判：获胜者是{STR_VAR_1}！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored] 3db90d1eeb
+你的宝可梦将恢复\n全部体力。$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent] ccc533a546
+接下来，你的第二位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent] 217d816236
+接下来，你的第三位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent] 3df69ee077
+接下来，你的第四位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent] 4f44f15cbd
+接下来，你的第五位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent] 80f41dd400
+接下来，你的第六位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent] 463158b1b4
+接下来，你的第七位对手！\n准备好继续了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown] 09e35c428d
+要保存游戏并\n现在关闭吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge] f797157ab5
+要从定点击倒锦标赛的\n挑战中退役吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait] aeeb021497
+我正在保存你的游戏数据。\n请稍等。$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle] 4d44e9a16c
+要把你最近的对战记录到\n开拓区通行证上吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon] 0536b85424
+我亲爱的挑战者！\p你的实力真是惊人！\p现在我们希望你面对我们的\n首领——竞技场大亨！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon] c69de26c74
+与竞技场大亨的对战！\n你准备好了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta] 9631d3d2b9
+裁判：竞技场大亨！\n有请葛蕾！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger] 4dfcad078e
+葛蕾：嘿！\n你好啊！\p……等等，你就是挑战者？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight] 918cd5e473
+是吗？嗯……\n嗯嗯……$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy] d6d8035c12
+我不知道该怎么说，不过……\n直说吧，你看起来挺弱的。\l你确定要挑战我吗？\p嗯……\p好吧！\n一开始我们会手下留情的！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle] 119738a0ea
+好！让我看看你点燃我\n对战的热情吧！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll] 5bca61ae65
+葛蕾：哎呀，等等！\n你果然很强！\p我喜欢你！\n让我看看你的开拓区通行证。$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol] 35ba408aa4
+毅力象征被印在了\n开拓区通行证上！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime] b8a94b0428
+嗯……\p下次一定会很有趣！\n我很期待！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain] 7947387fc2
+葛蕾：嘿！你好啊！\n你终于一路赢到我这里了！\p等你等得我都担心了！\n我一直很期待再见到你！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady] 788370c5bb
+…………\n那么，准备好了吗？$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort] 6d7cc7da19
+我可不允许半吊子的努力！\n准备好挨打吧！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted] bc0aa51cab
+来吧，裁判！\n让我们开始！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway] a77ed8c209
+葛蕾：啊啊！被吹飞了！\n让我看看你的开拓区通行证！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine] 2be0fb28b2
+毅力象征散发出\n金色的光芒！$
+
+[BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose] 8bd8a2480c
+啊啊！\n这真让人火大！\p如果我们再对战，我不会输的！\n别忘了！再见！$

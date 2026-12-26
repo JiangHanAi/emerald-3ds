@@ -1,0 +1,23 @@
+[FallarborTown_Text_ShadyCharactersCozmosHome] b3fd223d8d
+出事了，\n我不喜欢这样！\p我看到一些可疑的人\n在索蓝斯博士家进进出出……$
+
+[FallarborTown_Text_RegionKnownForMeteors] c38ba80e4e
+这一带自古以来\n就以陨石闻名。\p据说很久以前，流星瀑布\n就是被坠落的陨石砸出来的。$
+
+[FallarborTown_Text_MyPreciousAzurill] ffdad0277e
+看！你看！\n这是我最宝贝的露力丽！\p它又滑又圆，还毛茸茸的！$
+
+[FallarborTown_Text_Azurill] ee131ee425
+露力丽：露哩露哩。$
+
+[FallarborTown_Text_HaveYouChallengedFlannery] a5ddf1b790
+你已经挑战过釜炎道馆的\n馆主亚莎了吗？\p那姑娘的祖父很有名。\n他曾是宝可梦联盟\l四天王之一。\p如果亚莎凭自己的本事成为\n了不起的训练家，\l我一点也不意外。$
+
+[FallarborTown_Text_BattleTentSign] eb54375aba
+对战帐篷 秋叶会场\n“愿最强的队伍齐聚于此！”$
+
+[FallarborTown_Text_TownSign] 07b9685f13
+秋叶镇\n“有小菜园的小农场。”$
+
+[FallarborTown_Text_MoveTutorSign] bcba361d4a
+招式教学师的家\n“向宝可梦教授新招式。”$

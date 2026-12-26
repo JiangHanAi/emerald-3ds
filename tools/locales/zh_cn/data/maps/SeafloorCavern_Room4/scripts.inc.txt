@@ -1,0 +1,17 @@
+[SeafloorCavern_Room4_Text_Grunt3Intro] 3d42ae2356
+你是谁？\n你从哪里进来的？$
+
+[SeafloorCavern_Room4_Text_Grunt3Defeat] 8aa34973ae
+搞砸了……$
+
+[SeafloorCavern_Room4_Text_Grunt3PostBattle] ed4c8b59fc
+我找不到出口！\p我不害怕。别误会！$
+
+[SeafloorCavern_Room4_Text_Grunt4Intro] 8a6299dca9
+你是谁？\n你以为你要去哪里？$
+
+[SeafloorCavern_Room4_Text_Grunt4Defeat] 6f9b88838e
+我没能赢！$
+
+[SeafloorCavern_Room4_Text_Grunt4PostBattle] 9d0aa3e6a6
+我的同伴把地图忘在\n那艘潜水艇里了！\p你说那算不算没用？$

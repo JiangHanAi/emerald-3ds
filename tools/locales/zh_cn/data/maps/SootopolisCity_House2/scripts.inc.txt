@@ -1,0 +1,8 @@
+[SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs] 1691cac292
+送神山……\p它的山顶放着两颗\n并排的宝珠。你知道吗？$
+
+[SootopolisCity_House2_Text_YesTwoOrbsSideBySide] 02383b91d1
+是的，两颗并排的宝珠……\p看着它们放在一起的样子……\n不知为何让人安心……$
+
+[SootopolisCity_House2_Text_OughtToVisitAndSee] 68d1e3f9ab
+是这样吗？\n也许你该去亲眼看看……$

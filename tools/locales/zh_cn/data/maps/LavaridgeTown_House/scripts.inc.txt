@@ -1,0 +1,5 @@
+[LavaridgeTown_House_Text_WifeWarmingEggInHotSprings] 720b026627
+我妻子正在温泉里孵一颗蛋。\n这是她告诉我的。\p她寄放了两只宝可梦在寄养屋。\n然后它们发现了那颗蛋！$
+
+[LavaridgeTown_House_Text_Zigzagoon] e559b21183
+蛇纹熊：噗咻！$

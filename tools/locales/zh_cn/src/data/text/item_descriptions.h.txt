@@ -1,0 +1,926 @@
+[sMasterBallDesc] f96935e404
+必定能捉到野生宝可\n梦的，性能最好的\n球。
+
+[sUltraBallDesc] ae085fc8ea
+比起超级球更容易捉\n到宝可梦，性能非常\n不错的球。
+
+[sGreatBallDesc] 925c958427
+比起精灵球更容易捉\n到宝可梦，性能还算\n不错的球。
+
+[sPokeBallDesc] 5cb226f074
+用于投向野生宝可梦\n并加以捕捉的球。胶\n囊样式的装置。
+
+[sSafariBallDesc] 20d661e0cf
+只在狩猎区里使用的\n特殊的球。
+
+[sNetBallDesc] 4e68842835
+有点与众不同的球。\n容易捉到水属性和虫\n属性的宝可梦。
+
+[sDiveBallDesc] 51292a06e7
+有点与众不同的球。\n容易捉到生活在海底\n的宝可梦。
+
+[sNestBallDesc] 01a148ce8e
+有点与众不同的球。\n宝可梦越弱，就越容\n易捉到。
+
+[sRepeatBallDesc] 988b598c27
+有点与众不同的球。\n容易捉到以前捉过的\n宝可梦。
+
+[sTimerBallDesc] 8e22ef4b68
+有点与众不同的球。\n回合数越多，宝可梦\n就越容易捉到。
+
+[sLuxuryBallDesc] 8257139c6a
+舒适宜居的球。捉到\n的宝可梦会更容易和\n训练家亲密。
+
+[sPremierBallDesc] ed73a3a29d
+有点珍贵的球。为纪\n念某件事而特制的纪\n念品。
+
+[sPotionDesc] c76bbeb374
+喷雾式伤药。能让一\n只宝可梦回复２０\nＨＰ。
+
+[sAntidoteDesc] 8883c31da1
+喷雾式药水。能治愈\n一只宝可梦的中毒状\n态。
+
+[sBurnHealDesc] b4fb17deb3
+喷雾式药水。能治愈\n一只宝可梦的灼伤状\n态。
+
+[sIceHealDesc] 6464ea6808
+喷雾式药水。能治愈\n一只宝可梦的冰冻状\n态。
+
+[sAwakeningDesc] cd5ad44f09
+喷雾式药水。能治愈\n一只宝可梦的睡眠状\n态。
+
+[sParalyzeHealDesc] 26d9c2727a
+喷雾式药水。能治愈\n一只宝可梦的麻痹状\n态。
+
+[sFullRestoreDesc] 75c05b44c0
+能回复一只宝可梦的\n所有ＨＰ，并治愈所\n有异常状态。
+
+[sMaxPotionDesc] d24b5b0a66
+喷雾式伤药。能让一\n只宝可梦回复所有Ｈ\nＰ。
+
+[sHyperPotionDesc] 86bd1b727f
+喷雾式伤药。能让一\n只宝可梦回复２００\nＨＰ。
+
+[sSuperPotionDesc] 8103306c4e
+喷雾式伤药。能让一\n只宝可梦回复５０Ｈ\nＰ。
+
+[sFullHealDesc] 35aa469c0f
+喷雾式药水。能治愈\n一只宝可梦的所有异\n常状态。
+
+[sReviveDesc] 1dd9191a17
+让一只濒死的宝可梦\n重获生机，并回复一\n半ＨＰ。
+
+[sMaxReviveDesc] 2fab8463fc
+让一只濒死的宝可梦\n重获生机，并回复所\n有ＨＰ。
+
+[sFreshWaterDesc] 88c57425ca
+富含矿物质的水。能\n让一只宝可梦回复５\n０ＨＰ。
+
+[sSodaPopDesc] 90876028ca
+翻腾气泡的汽水。能\n让一只宝可梦回复６\n０ＨＰ。
+
+[sLemonadeDesc] 649621712d
+非常香甜的饮料。能\n让一只宝可梦回复８\n０ＨＰ。
+
+[sMoomooMilkDesc] e3fd76087a
+营养百分百的牛奶。\n能让一只宝可梦回复\n１００ＨＰ。
+
+[sEnergyPowderDesc] b05fa2df91
+非常苦的药粉。能让\n一只宝可梦回复５０\nＨＰ。
+
+[sEnergyRootDesc] 6ab25368c8
+非常苦的根。能让一\n只宝可梦回复２００\nＨＰ。
+
+[sHealPowderDesc] 5da3e20791
+非常苦的药粉。能治\n愈一只宝可梦的所有\n异常状态。
+
+[sRevivalHerbDesc] a2d870128c
+非常苦的药草。能让\n一只濒死的宝可梦回\n复所有ＨＰ。
+
+[sEtherDesc] 5d691c56d0
+让一只宝可梦的其中\n一个招式回复１０Ｐ\nＰ。
+
+[sMaxEtherDesc] fd3691290b
+让一只宝可梦的其中\n一个招式回复所有Ｐ\nＰ。
+
+[sElixirDesc] b7e61d1794
+让一只宝可梦的四个\n招式各回复１０ＰＰ\n。
+
+[sMaxElixirDesc] 90d96c5caf
+让一只宝可梦的四个\n招式回复所有ＰＰ。
+
+[sLavaCookieDesc] ca4cde13ba
+釜炎镇特产的仙贝。\n能治愈一只宝可梦的\n所有异常状态。
+
+[sBlueFluteDesc] db8b15c0f0
+蓝色玻璃做的哨子。\n可以唤醒睡着的宝可\n梦。
+
+[sYellowFluteDesc] b2e164d292
+黄色玻璃做的哨子。\n可以解除混乱状态。
+
+[sRedFluteDesc] 85741bbcda
+红色玻璃做的哨子。\n可以解除着迷状态。
+
+[sBlackFluteDesc] 2d8c2feffb
+黑色玻璃做的哨子。\n使用时，更容易遇到\n强大的宝可梦。
+
+[sWhiteFluteDesc] 999f44d3a3
+白色玻璃做的哨子。\n使用时，更容易遇到\n弱小的宝可梦。
+
+[sBerryJuiceDesc] 561be7c954
+百分百的树果果汁。\n能让一只宝可梦回复\n２０ＨＰ。
+
+[sSacredAshDesc] a712c1e9b7
+能让所有濒死的宝可\n梦重获生机，并回复\n所有ＨＰ。
+
+[sShoalSaltDesc] faf1be7151
+在浅滩洞穴里找到的\n海盐。
+
+[sShoalShellDesc] 5c7c42b7af
+在浅滩洞穴里找到的\n贝壳。
+
+[sRedShardDesc] 15af81e345
+红色的小碎片。好像\n是以前某件道具的一\n部分。
+
+[sBlueShardDesc] 15af81e345
+红色的小碎片。好像\n是以前某件道具的一\n部分。
+
+[sYellowShardDesc] 15af81e345
+红色的小碎片。好像\n是以前某件道具的一\n部分。
+
+[sGreenShardDesc] 15af81e345
+红色的小碎片。好像\n是以前某件道具的一\n部分。
+
+[sHPUpDesc] ca79c1b23e
+宝可梦的营养饮料。\n能提高一只宝可梦Ｈ\nＰ的基础点数。
+
+[sProteinDesc] ac02414542
+宝可梦的营养饮料。\n能提高一只宝可梦攻\n击的基础点数。
+
+[sIronDesc] 2319062fff
+宝可梦的营养饮料。\n能提高一只宝可梦防\n御的基础点数。
+
+[sCarbosDesc] 93e769c1cd
+宝可梦的营养饮料。\n能提高一只宝可梦速\n度的基础点数。
+
+[sCalciumDesc] 900ffcd7cf
+宝可梦的营养饮料。\n能提高一只宝可梦特\n攻的基础点数。
+
+[sRareCandyDesc] a30654d807
+充满能量的糖果。能\n让一只宝可梦的等级\n提高一级。
+
+[sPPUpDesc] f829c3ea05
+让宝可梦某一个招式\n的ＰＰ最大值少量提\n高。
+
+[sZincDesc] 6bfd107a3a
+宝可梦的营养饮料。\n能提高一只宝可梦特\n防的基础点数。
+
+[sPPMaxDesc] f51e54a6c9
+把宝可梦某一个招式\n的ＰＰ最大值提到最\n高。
+
+[sGuardSpecDesc] 775e117a35
+对战时使用，五回合\n内不会让我方的能力\n降低。
+
+[sDireHitDesc] 26aeffdfaf
+对战时使用，能大幅\n提高击中要害几率。\n离场后效果消失。
+
+[sXAttackDesc] 1574342a45
+对战时提高攻击。离\n场后效果消失。
+
+[sXDefendDesc] f841551c12
+对战时提高防御。离\n场后效果消失。
+
+[sXSpeedDesc] a0c114e3e5
+对战时提高速度。离\n场后效果消失。
+
+[sXAccuracyDesc] e7c920d2e5
+对战时提高命中率。\n离场后效果消失。
+
+[sXSpecialDesc] 9bd18b5245
+对战时提高特攻。离\n场后效果消失。
+
+[sPokeDollDesc] a32d08ad53
+吸引宝可梦注意的道\n具。能从野生宝可梦\n的战斗中逃走。
+
+[sFluffyTailDesc] a32d08ad53
+吸引宝可梦注意的道\n具。能从野生宝可梦\n的战斗中逃走。
+
+[sSuperRepelDesc] e38451373f
+弱小的野生宝可梦完\n全不会出现，效果比\n除虫喷雾更持久。
+
+[sMaxRepelDesc] 9fa26a8f15
+弱小的野生宝可梦完\n全不会出现，效果比\n白银喷雾更持久。
+
+[sEscapeRopeDesc] 25bf00ee1d
+结实的长绳。能从洞\n窟或迷宫中脱身。可\n以反复使用。
+
+[sRepelDesc] 25927de60b
+使用后一段时间内，\n弱小的野生宝可梦完\n全不会出现。
+
+[sSunStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sMoonStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sFireStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sThunderStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sWaterStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sLeafStoneDesc] be06603317
+能让特定宝可梦进化\n的神奇石头。像太阳\n一样赤红。
+
+[sTinyMushroomDesc] 44078b5ec9
+没什么特别的蘑菇。\n可以低价出售。
+
+[sBigMushroomDesc] 823a33e9cf
+稀有的蘑菇。可以高\n价出售。
+
+[sPearlDesc] c24b50bb6e
+漂亮的珍珠。可以低\n价出售。
+
+[sBigPearlDesc] 374b7f171d
+又大又美的珍珠。可\n以高价出售。
+
+[sStardustDesc] aaf7bc5c7f
+美丽的红色沙子。可\n以高价出售。
+
+[sStarPieceDesc] 92d43b0c96
+红宝石碎片。可以很\n高价出售。
+
+[sNuggetDesc] 5c8b9e59a6
+纯金制成的金珠。可\n以高价出售。
+
+[sHeartScaleDesc] 926d1ab44a
+美丽的鳞片。收藏家\n很想得到它。
+
+[sOrangeMailDesc] ed84ad2fe0
+印着蛇纹熊的邮件。\n由宝可梦携带。
+
+[sHarborMailDesc] c99581ab9b
+印着长翅鸥的邮件。\n由宝可梦携带。
+
+[sGlitterMailDesc] 344a908f9e
+印着皮卡丘的邮件。\n由宝可梦携带。
+
+[sMechMailDesc] e5a00831e0
+印着小磁怪的邮件。\n由宝可梦携带。
+
+[sWoodMailDesc] 1e2974c0af
+印着懒人翁的邮件。\n由宝可梦携带。
+
+[sWaveMailDesc] 8e0d433540
+印着吼吼鲸的邮件。\n由宝可梦携带。
+
+[sBeadMailDesc] 0576e2de7a
+邮件上画着携带它\n的宝可梦的简笔画。
+
+[sShadowMailDesc] f8f252e4bf
+印着夜巡灵的邮件。\n由宝可梦携带。
+
+[sTropicMailDesc] 5e27ce5b49
+印着美丽花的邮件。\n由宝可梦携带。
+
+[sDreamMailDesc] 0576e2de7a
+邮件上画着携带它\n的宝可梦的简笔画。
+
+[sFabMailDesc] 02884c605a
+印着华丽图案的邮\n件。由宝可梦携带。
+
+[sRetroMailDesc] 8d7515850d
+画着三只宝可梦的\n邮件。由宝可梦携带。
+
+[sCheriBerryDesc] d567be7a6d
+携带道具。对战时能\n治愈麻痹。
+
+[sChestoBerryDesc] e732984a6c
+携带道具。对战时能\n唤醒宝可梦。
+
+[sPechaBerryDesc] e794ea95b6
+携带道具。对战时能\n治愈中毒。
+
+[sRawstBerryDesc] ba70b2b0bf
+携带道具。对战时能\n治愈灼伤。
+
+[sAspearBerryDesc] d4c4a09089
+携带道具。对战时能\n治愈冰冻。
+
+[sLeppaBerryDesc] 33e503958f
+携带道具。对战时能\n回复１０ＰＰ。
+
+[sOranBerryDesc] f644f4c38c
+携带道具。对战时能\n回复１０ＨＰ。
+
+[sPersimBerryDesc] 5569538cd7
+携带道具。对战时能\n解除混乱。
+
+[sLumBerryDesc] 6c5bfb8645
+携带道具。对战时能\n治愈所有异常状态。
+
+[sSitrusBerryDesc] 30b7cdf1f2
+携带道具。对战时能\n回复３０ＨＰ。
+
+[sFigyBerryDesc] 7bdf8ed386
+携带道具。能回复Ｈ\nＰ，但有时会混乱。
+
+[sWikiBerryDesc] 7bdf8ed386
+携带道具。能回复Ｈ\nＰ，但有时会混乱。
+
+[sMagoBerryDesc] 7bdf8ed386
+携带道具。能回复Ｈ\nＰ，但有时会混乱。
+
+[sAguavBerryDesc] 7bdf8ed386
+携带道具。能回复Ｈ\nＰ，但有时会混乱。
+
+[sIapapaBerryDesc] 7bdf8ed386
+携带道具。能回复Ｈ\nＰ，但有时会混乱。
+
+[sRazzBerryDesc] 7fbdf0ea28
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n蔓莓果。
+
+[sBlukBerryDesc] cf70efbba8
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n墨莓果。
+
+[sNanabBerryDesc] 149c261673
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n蕉香果。
+
+[sWepearBerryDesc] af089313b9
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n西梨果。
+
+[sPinapBerryDesc] eaeffcc653
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n凰梨果。
+
+[sPomegBerryDesc] de2bbdacb4
+能让宝可梦亲近，但\n会降低ＨＰ的基础点\n数。
+
+[sKelpsyBerryDesc] 5b71e585e0
+能让宝可梦亲近，但\n会降低攻击的基础点\n数。
+
+[sQualotBerryDesc] 11532ab3c5
+能让宝可梦亲近，但\n会降低防御的基础点\n数。
+
+[sHondewBerryDesc] 8a3a9daafc
+能让宝可梦亲近，但\n会降低特攻的基础点\n数。
+
+[sGrepaBerryDesc] 4c6df10404
+能让宝可梦亲近，但\n会降低特防的基础点\n数。
+
+[sTamatoBerryDesc] 55ad483414
+能让宝可梦亲近，但\n会降低速度的基础点\n数。
+
+[sCornnBerryDesc] 3c37c3cef4
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n玉黍果。
+
+[sMagostBerryDesc] e3c415d50b
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n岳竹果。
+
+[sRabutaBerryDesc] 44a8fa04e7
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n茸丹果。
+
+[sNomelBerryDesc] 36e9b68dd2
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n檬柠果。
+
+[sSpelonBerryDesc] 43425b6c56
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n刺角果。
+
+[sPamtreBerryDesc] c8545ac283
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n椰木果。
+
+[sWatmelBerryDesc] fcf8ae3d63
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n瓜西果。
+
+[sDurinBerryDesc] 1689afb238
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n金枕果。
+
+[sBelueBerryDesc] a115da35a4
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n靛莓果。
+
+[sLiechiBerryDesc] 6049943b49
+携带道具。在危机时\n会提高攻击。
+
+[sGanlonBerryDesc] d5ea5bf6c5
+携带道具。在危机时\n会提高防御。
+
+[sSalacBerryDesc] 90f0dc01f5
+携带道具。在危机时\n会提高速度。
+
+[sPetayaBerryDesc] 05b7b6cc90
+携带道具。在危机时\n会提高特攻。
+
+[sApicotBerryDesc] 88b52be397
+携带道具。在危机时\n会提高特防。
+
+[sLansatBerryDesc] 30a18fa795
+携带道具。在危机时\n更容易击中要害。
+
+[sStarfBerryDesc] e752e3bd99
+携带道具。在危机时\n会大幅提高某项能\n力。
+
+[sEnigmaBerryDesc] a834abb318
+制作{POKEBLOCK}的原料。\n种在沃土里会长出\n神秘的树果。
+
+[sBrightPowderDesc] 1873da99d2
+携带道具。用目光降\n低对手的命中率。
+
+[sWhiteHerbDesc] bfdaec3ae9
+携带道具。能回复降\n低的能力。
+
+[sMachoBraceDesc] 68fa9776dc
+携带道具。能促进成\n长，但会降低速度。
+
+[sExpShareDesc] 09dac8a95d
+携带道具。能获得对\n战中的经验值。
+
+[sQuickClawDesc] e572c0b75b
+携带道具。有时能抢\n先攻击。
+
+[sSootheBellDesc] 388e4ce63f
+携带道具。能安抚情\n绪，增进亲密。
+
+[sMentalHerbDesc] c9dadf1d59
+携带道具。能解除着\n迷状态。
+
+[sChoiceBandDesc] d1789b4582
+提高招式威力，但只\n能使用那一个招式。
+
+[sKingsRockDesc] dc4e8b1815
+携带道具。击中对手\n时有时会让它畏缩。
+
+[sSilverPowderDesc] 57c7c22a4f
+携带道具。能提高虫\n属性招式的威力。
+
+[sAmuletCoinDesc] 1e0455a355
+携带道具。参加对战\n时，获得的钱会加\n倍。
+
+[sCleanseTagDesc] 6b9ba0579e
+携带道具。能让野生\n宝可梦不容易靠近。
+
+[sSoulDewDesc] cb5561e0cd
+携带道具。能提高拉\n帝欧斯和拉帝亚斯的\n特攻与特防。
+
+[sDeepSeaToothDesc] 803f5305a9
+携带道具。能提高珍\n珠贝的特攻。
+
+[sDeepSeaScaleDesc] 5865a464ab
+携带道具。能提高珍\n珠贝的特防。
+
+[sSmokeBallDesc] 6c6f9357e0
+携带道具。可以保证\n从野生宝可梦身边逃\n走。
+
+[sEverstoneDesc] e68c07c649
+神奇的道具。携带后\n宝可梦不会进化。
+
+[sFocusBandDesc] 250ac78c60
+携带道具。有时即使\n受到致命攻击也不会\n倒下。
+
+[sLuckyEggDesc] ceb7f0f0bd
+携带道具。能增加对\n战中获得的经验值。
+
+[sScopeLensDesc] bc2da574e1
+携带道具。能提高击\n中要害的几率。
+
+[sMetalCoatDesc] 47bf6c8926
+携带道具。能提高钢\n属性招式的威力。
+
+[sLeftoversDesc] 68d58a4098
+携带道具。对战中能\n缓缓回复ＨＰ。
+
+[sDragonScaleDesc] 9da91c1584
+龙属性宝可梦有时\n携带的奇怪鳞片。
+
+[sLightBallDesc] 96d0997230
+携带道具。能提高皮\n卡丘的攻击和特攻。
+
+[sSoftSandDesc] 869be54e12
+携带道具。能提高地\n面属性招式的威力。
+
+[sHardStoneDesc] 306af4adee
+携带道具。能提高岩\n石属性招式的威力。
+
+[sMiracleSeedDesc] de8b649885
+携带道具。能提高草\n属性招式的威力。
+
+[sBlackGlassesDesc] b9204d5b4b
+携带道具。能提高恶\n属性招式的威力。
+
+[sBlackBeltDesc] d9e234cb4a
+携带道具。能提高格\n斗属性招式的威力。
+
+[sMagnetDesc] 14be7814b2
+携带道具。能提高电\n属性招式的威力。
+
+[sMysticWaterDesc] 0389ed8550
+携带道具。能提高水\n属性招式的威力。
+
+[sSharpBeakDesc] dcbce6f150
+携带道具。能提高飞\n行属性招式的威力。
+
+[sPoisonBarbDesc] 4ef40de13a
+携带道具。能提高毒\n属性招式的威力。
+
+[sNeverMeltIceDesc] 4ec8313c3c
+携带道具。能提高冰\n属性招式的威力。
+
+[sSpellTagDesc] 742849e179
+携带道具。能提高幽\n灵属性招式的威力。
+
+[sTwistedSpoonDesc] 487c9ea383
+携带道具。能提高超\n能力属性招式的威\n力。
+
+[sCharcoalDesc] adf71578d7
+携带道具。能提高火\n属性招式的威力。
+
+[sDragonFangDesc] 3c0c8fea15
+携带道具。能提高龙\n属性招式的威力。
+
+[sSilkScarfDesc] b0aba13829
+携带道具。能提高一\n般属性招式的威力。
+
+[sUpGradeDesc] 8cd27faa15
+西尔佛公司制造的\n奇怪的盒子。
+
+[sShellBellDesc] f7d95be975
+携带道具。攻击对手\n造成伤害时能回复Ｈ\nＰ。
+
+[sSeaIncenseDesc] a18bbce606
+携带道具。能稍微提\n高水属性招式的威\n力。
+
+[sLaxIncenseDesc] cfb2b399f8
+携带道具。能稍微降\n低对手的命中率。
+
+[sLuckyPunchDesc] e2c17ba65d
+携带道具。能提高吉\n利蛋的击中要害率。
+
+[sMetalPowderDesc] 2644dad80a
+携带道具。能提高百\n变怪的防御。
+
+[sThickClubDesc] 2ba8e19b25
+携带道具。能提高卡\n拉卡拉或嘎啦嘎啦的\n攻击。
+
+[sStickDesc] be327b9bf2
+携带道具。能提高大\n葱鸭的击中要害率。
+
+[sRedScarfDesc] 1dc0a6f6d5
+携带道具。能提高华\n丽大赛的帅气。
+
+[sBlueScarfDesc] 168239d338
+携带道具。能提高华\n丽大赛的美丽。
+
+[sPinkScarfDesc] cc0f590a97
+携带道具。能提高华\n丽大赛的可爱。
+
+[sGreenScarfDesc] 7c75657b0d
+携带道具。能提高华\n丽大赛的聪明。
+
+[sYellowScarfDesc] e4d385b8ba
+携带道具。能提高华\n丽大赛的强壮。
+
+[sMachBikeDesc] f2abaa0971
+折叠式自行车。能\n把速度提高一倍或以\n上。
+
+[sCoinCaseDesc] f76c6070f2
+最多能装９９９９枚\n代币的盒子。
+
+[sItemfinderDesc] 20a7babb29
+能靠声音告知看不见\n的道具的机器。
+
+[sOldRodDesc] f381f5e376
+在任何水域都能用\n来钓野生宝可梦。
+
+[sGoodRodDesc] 958b0cea87
+用来钓野生宝可梦\n的还不错的钓竿。
+
+[sSuperRodDesc] e5e710d031
+用来钓野生宝可梦\n的最好的钓竿。
+
+[sSSTicketDesc] 8f1b847708
+乘坐渡船所需的\n船票。
+
+[sContestPassDesc] 47e784d0d4
+参加宝可梦华丽大\n赛所需的通行证。
+
+[sWailmerPailDesc] f52359e251
+给树果和植物浇水\n的道具。
+
+[sDevonGoodsDesc] a16d16b279
+装有得文公司机械\n零件的包裹。
+
+[sSootSackDesc] 0ded4aa0c6
+用来收集和存放火\n山灰的袋子。
+
+[sBasementKeyDesc] 815d3af13d
+通往紫堇市地下新\n紫堇的钥匙。
+
+[sAcroBikeDesc] 6d3c5dbc46
+可以跳跃和翘前轮\n的折叠式自行车。
+
+[sPokeblockCaseDesc] c7d5704bac
+用来装树果搅拌机\n做出的{POKEBLOCK}的盒\n子。
+
+[sLetterDesc] c44fdf2347
+得文社长写给大吾\n的信。
+
+[sEonTicketDesc] d6b20dbdbe
+前往南方遥远岛屿\n的渡船船票。
+
+[sRedOrbDesc] 27c47266e6
+据说蕴藏着古代力\n量的红色宝珠。
+
+[sBlueOrbDesc] ee246d6a3c
+据说蕴藏着古代力\n量的蓝色宝珠。
+
+[sScannerDesc] c9ac1e22eb
+在废弃船里发现的\n装置。
+
+[sGoGogglesDesc] 1ca2b7d88d
+保护眼睛免受沙漠\n风暴伤害的护目镜。
+
+[sMeteoriteDesc] f848b7e5c6
+在流星瀑布找到的\n陨石。
+
+[sRoom1KeyDesc] d73f62a07a
+能打开废弃船里某扇\n门的钥匙。
+
+[sRoom2KeyDesc] d73f62a07a
+能打开废弃船里某扇\n门的钥匙。
+
+[sRoom4KeyDesc] d73f62a07a
+能打开废弃船里某扇\n门的钥匙。
+
+[sRoom6KeyDesc] d73f62a07a
+能打开废弃船里某扇\n门的钥匙。
+
+[sStorageKeyDesc] 8bdb650a56
+废弃船里储物室的\n钥匙。
+
+[sRootFossilDesc] fc6c603f26
+古代栖息在海底的宝\n可梦的化石。
+
+[sClawFossilDesc] fc6c603f26
+古代栖息在海底的宝\n可梦的化石。
+
+[sDevonScopeDesc] 413b436dec
+得文公司制造的装\n置，能对看不见的宝\n可梦起作用。
+
+[sTM01Desc] 49dabd5a70
+威力大，但被对手击\n中时使用者会畏缩。
+
+[sTM02Desc] 8673aa210d
+用长长而锋利的爪子\n劈砍对手。
+
+[sTM03Desc] 13f9bda7ae
+发出超声波，有时会\n让对手混乱。
+
+[sTM04Desc] 42b5167445
+集中精神，提高特攻\n和特防。
+
+[sTM05Desc] b4ec7f1b84
+野蛮的吼叫，让对手\n逃走以结束战斗。
+
+[sTM06Desc] 837d72d25a
+用会逐渐加重的毒素\n使对手中毒。
+
+[sTM07Desc] 77e0f4c14f
+制造冰雹，除冰属性\n外都会受到伤害。
+
+[sTM08Desc] 0fa075a86c
+鼓起身体，提高攻击\n和防御。
+
+[sTM09Desc] b6b9e345fb
+连续发射２到５颗种\n子攻击对手。
+
+[sTM10Desc] b15987fbbe
+攻击力会因宝可梦的\n不同而变化。
+
+[sTM11Desc] 2d64fd0546
+５回合内提高火属性\n招式的威力。
+
+[sTM12Desc] 4701781e78
+激怒对手，让它只能\n使用攻击招式。
+
+[sTM13Desc] 3812343363
+发射冰冷的射线，有\n时会让对手冰冻。
+
+[sTM14Desc] 22a503d252
+猛烈的风雪攻击，有\n时会让对手冰冻。
+
+[sTM15Desc] ca2c636fde
+威力强大，但下一回\n合需要休整。
+
+[sTM16Desc] bc473fae1c
+造出光墙，减弱特攻\n造成的伤害。
+
+[sTM17Desc] a557c81238
+能挡住所有攻击，但\n连续使用容易失败。
+
+[sTM18Desc] e80a58aa9d
+５回合内提高水属性\n招式的威力。
+
+[sTM19Desc] eca9097493
+回复此招式造成伤害\n的一半ＨＰ。
+
+[sTM20Desc] 3e10a5219d
+用神奇的力量防止异\n常状态。
+
+[sTM21Desc] 612d40d17c
+使用者越不喜欢你，\n威力越大。
+
+[sTM22Desc] 33244e0e5a
+第一回合吸收阳光，\n第二回合攻击。
+
+[sTM23Desc] 399d8b97ca
+用坚硬的尾巴拍打对\n手，有时会降低防\n御。
+
+[sTM24Desc] b7857760f6
+强大的电击，有时会\n造成麻痹。
+
+[sTM25Desc] 614088830f
+用雷电攻击对手，有\n时会造成麻痹。
+
+[sTM26Desc] 9d370f90fb
+引发地震，对飞行中\n的对手无效。
+
+[sTM27Desc] 1947f8a3be
+使用者越喜欢你，威\n力越大。
+
+[sTM28Desc] 590662e837
+第一回合钻入地下，\n第二回合攻击。
+
+[sTM29Desc] 7ad9fdf519
+强大的超能力攻击，\n有时会降低特防。
+
+[sTM30Desc] 0e2968433f
+投出黑色的块状物，\n有时会降低特防。
+
+[sTM31Desc] 4e344c4cea
+破坏光墙等屏障，并\n造成伤害。
+
+[sTM32Desc] e450bbffd6
+造出幻影分身，提高\n闪避率。
+
+[sTM33Desc] 281de63854
+造出光墙，减弱物理\n攻击。
+
+[sTM34Desc] 2cc8722815
+用电击攻击对手，必\n定命中。
+
+[sTM35Desc] 527c47f19f
+喷射火焰，有时会让\n对手灼伤。
+
+[sTM36Desc] 1267a4416a
+投掷污泥，有时会让\n对手中毒。
+
+[sTM37Desc] 3d8a5dac38
+引起沙暴，在数回合\n内持续伤害对手。
+
+[sTM38Desc] 5128412d42
+强大的火焰攻击，有\n时会让对手灼伤。
+
+[sTM39Desc] c056a30655
+用岩石封住对手的动\n作，有时会降低速\n度。
+
+[sTM40Desc] 604fa95350
+极快且无法闪避的\n攻击。
+
+[sTM41Desc] 366898bebc
+让对手无法连续使用\n同一个招式。
+
+[sTM42Desc] 6a99753d56
+中毒、灼伤或麻痹时\n攻击会提高。
+
+[sTM43Desc] f87c3c86d3
+根据所在地点，给攻\n击附加效果。
+
+[sTM44Desc] 6c7dd34244
+睡上两回合，回复体\n力并治愈状态。
+
+[sTM45Desc] 7199f522be
+让异性对手难以发动\n攻击。
+
+[sTM46Desc] bd7d3c0c1a
+攻击的同时，有时会\n偷走对手携带的道\n具。
+
+[sTM47Desc] a34c1c9a5c
+展开坚硬的翅膀撞击\n对手。
+
+[sTM48Desc] a1c0439e77
+使用时与对手交换\n特性。
+
+[sTM49Desc] 6662dd51cd
+夺走对手将要使用的\n招式的效果。
+
+[sTM50Desc] 981098bf59
+能全力攻击，但特攻\n会大幅降低。
+
+[sHM01Desc] f6e81ee5ea
+用锋利的刀刃或爪子\n攻击对手。
+
+[sHM02Desc] 87884afa45
+第一回合飞上天空，\n第二回合攻击。
+
+[sHM03Desc] f7041dfe95
+制造巨浪，砸向对\n手。
+
+[sHM04Desc] 3effc0d2fc
+积蓄巨大的力量，猛\n烈撞击对手。
+
+[sHM05Desc] f15b584bcd
+发射强烈的光束，降\n低命中率。
+
+[sHM06Desc] cca3f427e7
+威力足以粉碎岩石，\n有时会降低防御。
+
+[sHM07Desc] 78ffe8eca7
+威力强大到足以攀爬\n瀑布。
+
+[sHM08Desc] 396bd76d54
+第一回合潜入水下，\n第二回合攻击。
+
+[sOaksParcelDesc] 4c69ae5d78
+宝可梦商店店员交给\n大木博士的包裹。
+
+[sPokeFluteDesc] 7668f1aefa
+音色优美的笛子，能\n唤醒宝可梦。
+
+[sSecretKeyDesc] 72d7bccdcf
+红莲岛道馆入口的\n钥匙。
+
+[sBikeVoucherDesc] 3bf43d4e0b
+在自行车店换取自行\n车的兑换券。
+
+[sGoldTeethDesc] 7f189559e0
+狩猎区园长丢失的\n金假牙。
+
+[sOldAmberDesc] ad96c7bb3c
+含有古代宝可梦基因\n的石头。
+
+[sCardKeyDesc] d61d5fc016
+西尔佛公司办公室使\n用的卡片式门禁卡。
+
+[sLiftKeyDesc] e3efb6c327
+火箭队基地里使用的\n电梯钥匙。
+
+[sHelixFossilDesc] 61de3df4d2
+古代海洋宝可梦贝壳\n的一部分。
+
+[sDomeFossilDesc] b3fe9a24e5
+古代海洋宝可梦甲壳\n的一部分。
+
+[sSilphScopeDesc] 87b131af8c
+西尔佛公司制造的透\n视镜，能看到看不见\n的宝可梦。
+
+[sBicycleDesc] 6a25418522
+比跑鞋还快的折叠式\n自行车。
+
+[sTownMapDesc] 3ecba85fa7
+随时都能查看的地\n图，能显示你现在的\n位置。
+
+[sVSSeekerDesc] 7ba130ce26
+能提示准备对战的训\n练家的充电装置。
+
+[sFameCheckerDesc] 13adce3d5e
+能即时查阅名人资料\n的装置。
+
+[sTMCaseDesc] 74a42963c0
+能装招式学习器和秘\n传学习器的便利盒\n子。
+
+[sBerryPouchDesc] 98927931e0
+能装树果的便利容\n器。
+
+[sTeachyTVDesc] f4cebc6d0b
+能收看训练家建议节\n目的电视机。
+
+[sTriPassDesc] e05690a45b
+往返一、二、三号岛\n的渡船通行证。
+
+[sRainbowPassDesc] 3b119e4976
+往返枯叶市和七之岛\n的渡船通行证。
+
+[sTeaDesc] ccc703c35b
+老婆婆泡的消暑茶\n水。
+
+[sMysticTicketDesc] 42f1821e11
+前往肚脐岩的船的\n船票。
+
+[sAuroraTicketDesc] 60b7b27f2b
+前往诞生之岛的船的\n船票。
+
+[sPowderJarDesc] 899223f598
+用来存放树果粉碎机\n做出的树果粉末的容\n器。
+
+[sRubyDesc] 98e550f8f5
+散发着红色光辉的宝\n石，象征热情。
+
+[sSapphireDesc] 85e8c70a0a
+散发着蓝色光辉的宝\n石，象征诚实。
+
+[sMagmaEmblemDesc] 3f2755dabc
+形状和熔岩队标志一\n样的奖章状道具。
+
+[sOldSeaMapDesc] a5c12e2dac
+褪色的海图，指向某\n座岛屿。

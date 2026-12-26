@@ -1,0 +1,8 @@
+[FallarborTown_PokemonCenter_1F_Text_LanetteGreeting] 08bd31a4a8
+哦，你好。\n你是？\p好，你叫{PLAYER}{KUN}。\n我看得出你是位训练家。\p那就说明你在使用我开发的\n宝可梦存储系统。\p我是怎么得出这个结论的，\n是个简单的推理过程。\p你会和我说话，是因为你想\n在这台电脑上访问什么。\p哦，抱歉。我叫兰奈特。\p说实话，很高兴见到你——\n你在使用存储系统，这太好了。\p如果方便，请到我家来看我。\n我家在114号道路。$
+
+[FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown] 578fb96631
+很久很久以前，宝可梦\n长什么样子呢？\p也许镇上边缘的化石狂\n会知道。$
+
+[FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees] cb896cd883
+在秋叶镇的田里，我们种下\n即使在火山灰中也能\l茁壮成长的耐寒树苗。$

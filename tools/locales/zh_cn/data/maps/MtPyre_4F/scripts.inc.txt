@@ -1,0 +1,8 @@
+[MtPyre_5F_Text_AtsushiIntro] aa63bacf8f
+师父……\n请看着我的成长！$
+
+[MtPyre_5F_Text_AtsushiDefeat] 72560bd19b
+师父……\n请原谅我！$
+
+[MtPyre_5F_Text_AtsushiPostBattle] 8dc75fad9b
+在我进步之前，长眠于此的\n师父永远无法真正安息……$

@@ -1,0 +1,23 @@
+[LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales] f20870c367
+他们的清仓大甩卖不是有\n固定日期吗？\p我一直在看电视，可他们\n从来不放广告。$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_BeenWaitingForClearOutSale] 63717cedba
+太好了！这场清仓大甩卖\n我等了很久。\p这里有别处买不到的东西。\n我要大买一场，没错！$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_BoneDryThirsty] 0e036bdaa9
+哦……我渴得要命！$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike] 78f5201950
+这是自动售货机。\n你想买哪种饮料？$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown] c32321b9c2
+咣当！\p一罐{STR_VAR_1}掉了出来。$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown] 51fce6147a
+咣当！\p中奖了！又掉出来一罐\n{STR_VAR_1}！$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney] 86c13a1516
+钱不够……$
+
+[LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink] 3621bf048b
+决定不买饮料了。$

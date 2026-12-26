@@ -1,0 +1,8 @@
+[MauvilleCity_House1_Text_ImRockSmashDudeTakeThis] 9c1baeb268
+呼哦！\p我听说人们叫我碎岩男，\n可我觉得那有点贬低人。\p我觉得我该得到更多尊重，\n也许叫碎岩老兄。\p呼哦！\p总之，你的宝可梦看起来\n相当强。\p我喜欢！\n来，拿着这个秘传学习器！$
+
+[MauvilleCity_House1_Text_ExplainRockSmash] eab16eeda1
+那个秘传学习器里装着碎岩。\p如果你遇到挡住去路的\n大石头……\p就用那个秘传招式，\n把它们砸开！\p没错，先生！就是砸开石头！\n呼哦！$
+
+[MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock] 14796808a8
+哦，对了，如果你砸开石头，\n可能会有宝可梦从藏身处飞出来。\p呼哦！$

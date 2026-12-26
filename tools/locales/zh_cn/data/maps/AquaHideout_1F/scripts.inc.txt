@@ -1,0 +1,26 @@
+[AquaHideout_1F_Text_OurBossIsSnatchingSomething] 9b4af4a9ff
+什么？什么？你找\n水舰队有什么事？\p我们的老大不在这里！他去\n抢一件重要的东西了！\p……\n他去哪儿了？\p哇哈哈！你真以为我会告诉你\n那么关键的消息？$
+
+[AquaHideout_1F_Text_WhereMightMagmaHideoutBe] 2cedfd0493
+什么？什么？\n你是火岩队的小兵？\p我听说火岩队正试图在他们的\n基地唤醒一只了不起的\l宝可梦。\p可他们的基地在哪里呢？$
+
+[AquaHideout_1F_Text_BossWentToJackASubmarine] 468f06c4da
+什么？什么？你找\n水舰队有什么事？\p我们的老大不在这里！\n他去劫一艘潜水艇了！\p……\n他去哪儿了？\p哇哈哈！你真以为我会告诉你\n那么关键的消息？$
+
+[AquaHideout_1F_Text_BossIsOnRoute122] 4166b7e4d6
+什么？什么？你找\n水舰队有什么事？\p我们的老大不在这里！他正在\n前往122号道路的送神山！\p……\n他为什么去？\p哇哈哈！你真以为我会告诉你\n那么关键的消息？$
+
+[AquaHideout_1F_Text_TeamMagmaAtMtChimney] b683fab4b2
+什么？什么？\n你是火岩队的小兵？\p我听说火岩队在烟囱山\n追一只了不起的宝可梦。\p可那只宝可梦是什么样子呢？$
+
+[AquaHideout_1F_Text_BossIsInSlateportCity] 1e9696b6b0
+什么？什么？你找\n水舰队有什么事？\p我们的老大不在这里！\n他正在前往凯那市！\p……\n他为什么去？\p哇哈哈！你真以为我会告诉你\n那么关键的消息？$
+
+[AquaHideout_1F_Text_Grunt1Intro] ce1aab5545
+哎呀呀呀！\n发现可疑人物！$
+
+[AquaHideout_1F_Text_Grunt1Defeat] 68344bd56f
+呜……\n我输了！$
+
+[AquaHideout_1F_Text_Grunt1PostBattle] 2531e095e6
+我是替组织承受了失败，\n但我的任务完成了……$

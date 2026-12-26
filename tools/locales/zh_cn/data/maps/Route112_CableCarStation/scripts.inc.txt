@@ -1,0 +1,8 @@
+[Route112_CableCarStation_Text_CableCarReadyGetOn] d66e82e86e
+缆车已经准备好上山了。\n你想乘坐吗？$
+
+[Route112_CableCarStation_Text_StepThisWay] fb68724fa9
+请这边走。$
+
+[Route112_CableCarStation_Text_RideAnotherTime] af2b1bed7b
+请下次再与我们同乘。$

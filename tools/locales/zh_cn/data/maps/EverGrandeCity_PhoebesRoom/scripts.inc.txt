@@ -1,0 +1,8 @@
+[EverGrandeCity_PhoebesRoom_Text_IntroSpeech] b4c2c01931
+啊哈哈哈！\p我是四天王的芙蓉。\n我在送神山修行。\p修行时，我获得了与幽灵属性\n宝可梦交流的能力。\p没错，我与宝可梦建立的羁绊\n非常紧密。\p所以，来吧，试试看你到底能不能\n对我的宝可梦造成伤害！$
+
+[EverGrandeCity_PhoebesRoom_Text_Defeat] ca4ac344c1
+哦，糟糕。\n我居然输了。$
+
+[EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech] 3ad2a78031
+你和你的宝可梦之间也一定\n有着明确的羁绊。\p我没有认出来，所以我输了\n也是理所当然。\p嗯，我想看看你的羁绊\n能带你走多远。\p去吧，前往下一个房间。$

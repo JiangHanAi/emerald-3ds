@@ -1,0 +1,56 @@
+[Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened] 65cbe90ac5
+{PLAYER}在门上写下了密码。\p“魔术大师很好抱。”\n……………………\p锁咔嗒一声开了！$
+
+[Route110_TrickHousePuzzle7_Text_JoshuaIntro] 8481ab8fbc
+魔术大师总是像烟一样消失。\n他是怎么做到的？$
+
+[Route110_TrickHousePuzzle7_Text_JoshuaDefeat] 6dc531a47a
+哎呀！你实在太强了！\n你是怎么做到的？$
+
+[Route110_TrickHousePuzzle7_Text_JoshuaPostBattle] 1adfccee89
+真希望我也能像烟一样\n出现又消失。$
+
+[Route110_TrickHousePuzzle7_Text_PatriciaIntro] d771759c02
+在同一个地方兜圈子……\n会招来厄运……$
+
+[Route110_TrickHousePuzzle7_Text_PatriciaDefeat] b78d57ab0e
+被打败了！\n这是不好的兆头……$
+
+[Route110_TrickHousePuzzle7_Text_PatriciaPostBattle] 08c37e7e92
+我已经在同一个地方绕了\n十几圈了……这是厄运……$
+
+[Route110_TrickHousePuzzle7_Text_AlexisIntro] 0b7732965f
+谁先赢，谁就先通过这里。\n我有这种感觉。$
+
+[Route110_TrickHousePuzzle7_Text_AlexisDefeat] b43c1c546f
+哦！\n那你就先走吧！$
+
+[Route110_TrickHousePuzzle7_Text_AlexisPostBattle] f94184c0f3
+你把机关屋里的谜题\n一个个解开了。我有这种感觉。$
+
+[Route110_TrickHousePuzzle7_Text_MarielaIntro] b7a0beb812
+嗯哼哼哼，终于到了！\n那就直接开始吧！$
+
+[Route110_TrickHousePuzzle7_Text_MarielaDefeat] 12539a8646
+你赢起来也太随意了！$
+
+[Route110_TrickHousePuzzle7_Text_MarielaPostBattle] d02081ea35
+哼！我才没有不高兴！\n我没有！$
+
+[Route110_TrickHousePuzzle7_Text_AlvaroIntro] 4eaae48232
+我一直仔仔细细地看着你\n上来的！$
+
+[Route110_TrickHousePuzzle7_Text_AlvaroDefeat] da78bc4186
+这个结果我可没预料到……$
+
+[Route110_TrickHousePuzzle7_Text_AlvaroPostBattle] 5f8cbdaa50
+好吧，总之，我们俩认识的地方\n都够奇怪的。\p身为怪人，就来好好\n较量一场吧！$
+
+[Route110_TrickHousePuzzle7_Text_EverettIntro] 5458324bd2
+这里真是太挤了……$
+
+[Route110_TrickHousePuzzle7_Text_EverettDefeat] dbc4a7accf
+哦，是的，你很强。$
+
+[Route110_TrickHousePuzzle7_Text_EverettPostBattle] 885b2632ba
+我本来想着赢了你就\n和你换个位置，可是……$

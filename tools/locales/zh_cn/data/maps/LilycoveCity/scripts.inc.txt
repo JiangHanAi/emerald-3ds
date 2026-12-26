@@ -1,0 +1,161 @@
+[LilycoveCity_Text_MayShoppingLetsBattle] ca78438dee
+小遥：哦，嘿？\n{PLAYER}{KUN}，你也在买东西吗？\p我买了一堆玩偶和海报。\p当然，我也抓了很多宝可梦，\n而且都有好好培养。\p倒是{PLAYER}{KUN}，\n我更担心你有没有好好培养宝可梦。\p来和我对战吧，\n让我看看你的宝可梦，{PLAYER}{KUN}。$
+
+[LilycoveCity_Text_MayNotRaisingPokemon] 74d899ca04
+小遥：哦，为什么？{PLAYER}{KUN}，\n你没有好好培养宝可梦吧？\p这可不是训练家\n该有的表现……$
+
+[LilycoveCity_Text_MayBattleMe] fe98144411
+小遥：来吧，和我对战，\n让我看看你的宝可梦！$
+
+[LilycoveCity_Text_MayWontBeBeaten] 61ce746791
+小遥：我培养的宝可梦，\n不会被你的宝可梦打败的，{PLAYER}{KUN}！$
+
+[LilycoveCity_Text_MayDefeat] ab479eae46
+……………………\p我还记得在103号道路\n和你打的那一场，{PLAYER}{KUN}。\p那场对战让你变得\n这么强，{PLAYER}{KUN}，对吧？$
+
+[LilycoveCity_Text_MayGoingBackToLittleroot] 90b90c423b
+小遥：我打算最近回\n未白镇一趟。\p我抓了不少宝可梦，\n图鉴也收集得不错，\l所以想回去给爸爸看看。$
+
+[LilycoveCity_Text_MayYouGoingToCollectBadges] f05498fff7
+{PLAYER}{KUN}，你打算怎么做？\p收集所有道馆徽章，\n去挑战宝可梦联盟？\p好，在你收集徽章的时候，\n{PLAYER}{KUN}，我会专心做我的图鉴。\l我一定会比你先完成！\p再见！$
+
+[LilycoveCity_Text_MayYouGoingToPokemonLeague] 300b3288e1
+{PLAYER}{KUN}，你打算怎么做？\p是去挑战宝可梦联盟？\p还是完成你的图鉴？\p对战上也许我输给了你，\n但我会比你先完成图鉴！\p再见！$
+
+[LilycoveCity_Text_MayYouGoingToBattleFrontier] a5d0807431
+{PLAYER}{KUN}，你打算怎么做？\p是去挑战对战开拓区？\p还是完成你的图鉴？\p对战上也许我输给了你，\n但我会比你先完成图鉴！\p再见！$
+
+[LilycoveCity_Text_BrendanShoppingLetsBattle] 4142080439
+祐树：哦，嘿，是{PLAYER}啊。\p我在帮我爸爸办事。\n不，我不是来买玩偶的。\p总之，好久不见。\p来打一场吧，看看谁把宝可梦\n培养得更好？$
+
+[LilycoveCity_Text_BrendanNoConfidence] 22bdc825e8
+祐树：哦，怎么了？\n没信心吗？$
+
+[LilycoveCity_Text_BrendanBattleMe] 157519e19d
+祐树：要不要打一场，看看谁把\n宝可梦培养得更好？$
+
+[LilycoveCity_Text_BrendanWontBeBeaten] 171d6114ca
+祐树：哎，可你知道，\n我不会输给{PLAYER}的。$
+
+[LilycoveCity_Text_BrendanDefeat] ca711e555c
+哼……\n你培养得真不少。\p有点扎心——我明明比你\n早当上训练家……$
+
+[LilycoveCity_Text_BrendanGoingBackToLittleroot] 53f577d93f
+祐树：我……\n我打算回未白镇去。\p你知道我在帮我爸爸做图鉴。\n进展还不错，所以想回去给他看看。$
+
+[LilycoveCity_Text_BrendanYouGoingToCollectBadges] ee0cde6e6d
+{PLAYER}，你打算怎么做？\p收集所有道馆徽章，\n去挑战宝可梦联盟？\p说不定我也去试试……\p总之，加油吧！$
+
+[LilycoveCity_Text_BrendanYouGoingToPokemonLeague] 6318b276f8
+{PLAYER}，你打算怎么做？\p你这么强，\n是要去挑战宝可梦联盟吗？\p哼，就算是我，只要再\n多训练一下宝可梦，\l也能比你强，{PLAYER}。\p总之，加油吧！$
+
+[LilycoveCity_Text_BrendanYouGoingToBattleFrontier] 19da01491d
+{PLAYER}，你打算怎么做？\p是去挑战对战开拓区？\p还是完成你的图鉴？\p你这么强，\n该考虑去对战开拓区看看。\p哼，只要我再多训练宝可梦，\n就会比你强，{PLAYER}。\p说不定我也该去\n对战开拓区。\p总之，加油吧！$
+
+[LilycoveCity_Text_MovedLootIntoHideoutToday] b413a902dd
+呵呵呵……\p今天我们又把战利品\n搬进了秘密基地……\p你、你是谁？！\n我只是在自言自语！$
+
+[LilycoveCity_Text_ChanceToDoBigThings] d1a0c5b6ac
+我不过是个小兵，\n不知道老大在想什么……\p但加入了水舰队，我知道\n自己有机会干大事！\p你、你是谁？！\n我只是在自言自语！$
+
+[LilycoveCity_Text_DontGoNearCaveInCove] b31d0b0c99
+喂，你！\p别靠近小湾里的那个洞窟！\p为什么？不需要理由！\n我是大人，你听我的就行！$
+
+[LilycoveCity_Text_IfWorldBecomesOurs] 6c6dce654e
+如果整个世界都变成\n我们水舰队的，\l宝可梦也会更幸福。$
+
+[LilycoveCity_Text_WailmerLeapOutOfWater] 371a5d4051
+出来！吼吼鲸！\n从水里跳出来！$
+
+[LilycoveCity_Text_GetLostMessingUpTraining] a8c281ff41
+嗯？你想干什么？\p你打扰我们训练了，\n能麻烦你走开吗？$
+
+[LilycoveCity_Text_ContestHallInTown] 23deea1b02
+这个镇上就有一座\n宝可梦华丽大赛会场。\p也就是说，全国各地\n都会有培养得好的宝可梦来这里。\p我心里激动得不得了！$
+
+[LilycoveCity_Text_StrangeCaveInCove] 5a79f17cf7
+你看到镇子边缘小湾里\n那个奇怪的洞窟了吗？$
+
+[LilycoveCity_Text_GoingToMoveDeleterForHMs] e6726cf457
+我要教宝可梦一些新招式，\n好去参加华丽大赛。\p所以我要去找忘招师，\n让它忘掉秘传招式。$
+
+[LilycoveCity_Text_ImFromKanto] 5392c7a62a
+我是从关都来的。\p丰缘地区水多、绿意盎然，\n真美。\p嗯？等一下……\p会不会有只在这一带\n生活的稀有宝可梦？$
+
+[LilycoveCity_Text_TeamAquaBeenTrainingWailmer] aa122c1a00
+水舰队一直在小湾里\n训练他们的吼吼鲸。\p有他们在，我们这些水手\n出不了海！$
+
+[LilycoveCity_Text_SomeonePuntedTeamAquaOut] cd4d987de0
+喂，你知道吗？\p有人帮我们把水舰队\n赶走了！\p小湾里的吼吼鲸也走了，\n我们的船又能出海了。$
+
+[LilycoveCity_Text_SomeoneStoleMyPokemon] d4987da1f9
+我在海边的旅馆听着浪声\n悠闲地打盹……\p结果宝可梦被人偷了！\p是谁干的？\n水舰队？是水舰队吗？$
+
+[LilycoveCity_Text_MissingPokemonCameBack] bc11f22a06
+我不见的宝可梦……\n不知不觉就自己回来了！$
+
+[LilycoveCity_Text_ImArtDealer] aa93d62f01
+我是美术商。\p我买卖美术品，\n尤其是绘画。\p听说这里的美术馆\n正在展出精彩的作品……$
+
+[LilycoveCity_Text_SeaRemainsForeverYoung] 261898b426
+就算我们年老皱纹满面，\n大海也永远年轻，\l闪耀着生命的光辉……\p呵呵呵呵……$
+
+[LilycoveCity_Text_SixtyYearsAgoHusbandProposed] 3935773436
+六十年前，我丈夫\n就是在这里向我求婚的。\l大海还是那么美。\p呼呼呼呼……$
+
+[LilycoveCity_Text_TeamAquaRenovatedCavern] 19395df18d
+嗯，你知道这个小湾里\n那个奇怪的洞窟吗？\p那本来是天然形成的，\n后来水舰队那帮人\l跑来改造了它。\p他们自称\n“热爱自然的水舰队”！\p可他们做的和说的\n完全不一样！$
+
+[LilycoveCity_Text_TeamAquaLotGoneForGood] 604942010b
+小湾里的那个洞窟……\p我没马上注意到，\n但它现在空空如也。\p水舰队那帮人，\n一定是彻底走了。$
+
+[LilycoveCity_Text_CitySign] 0542cca470
+水静市\p“大地尽头，\n大海开始的地方。”$
+
+[LilycoveCity_Text_ContestHallSign] c596cd52ca
+宝可梦华丽大赛会场\p“训练家的聚集地！”$
+
+[LilycoveCity_Text_MotelSign] 63c9a9f38c
+水静旅馆\p“请记住水静市的水静。”$
+
+[LilycoveCity_Text_MuseumSign] 0a30bcde22
+水静美术馆\p“宝可梦名作收藏展\n正在展出！”$
+
+[LilycoveCity_Text_MuseumSignPlayersExhibit] f0105d0850
+水静美术馆\p“{PLAYER}的宝可梦收藏\n正在展出！”$
+
+[LilycoveCity_Text_HarborSignUnderConstruction] 2e9e0bf990
+水静市港口\p“渡轮潮汐号正在\n凯那市建造中。\p“即将开始\n正式运营。”$
+
+[LilycoveCity_Text_HarborSign] 80a5d7e265
+水静市港口\p“来乘坐渡轮潮汐号\n享受愉快的航行吧。”$
+
+[LilycoveCity_Text_TrainerFanClubSign] c229d02ab0
+宝可梦训练家粉丝俱乐部\p牌子上密密麻麻写满了\n训练家的名字……$
+
+[LilycoveCity_Text_DepartmentStoreSign] bb18f9bc63
+水静百货公司\p“商品丰富，热闹非凡！\p“一定能找到你需要的东西！”$
+
+[LilycoveCity_Text_MoveDeletersHouseSign] e632bf625f
+忘招师之家\p“删除不需要的宝可梦招式。”$
+
+[LilycoveCity_Text_DoYouKnowAboutBerryBlender] 675971c0ec
+你知道树果混合器\n那台机器吗？$
+
+[LilycoveCity_Text_FasterSpinBetterPokeblocks] 0d55fe6175
+要大家一起用力\n才能让它转得快。\p听说转得越快，\n能做出的{POKEBLOCK}就越好。$
+
+[LilycoveCity_Text_ExplainBerryBlender] 563278c042
+它是用来做一种叫\n{POKEBLOCK}的糖果的。\p如果给宝可梦吃好的{POKEBLOCK}，\n它的状态会大幅提升。$
+
+[LilycoveCity_Text_HeardTowerCalledSkyPillar] d3385615c4
+我听说海上某条航路上\n有一座塔。\p听说叫天空之柱。$
+
+[LilycoveCity_Text_SawTallTowerOnRoute131] 19049baaf1
+我在131号道路一带\n见过一座高塔。\p那会不会就是……？$
+
+[LilycoveCity_Text_JustArrivedAndSawRarePokemon] 1141b796d8
+我们刚到这里\n度蜜月。\p我们碰巧看到一只龙属性的\n宝可梦在高空飞过。\p丰缘地区真的有\n这么帅的宝可梦吗？$
+
+[LilycoveCity_Text_HoneymoonVowToSeeRarePokemon] 8a7f2cc124
+蜜月时我们发誓要看遍\n尽可能多的稀有宝可梦。\p所以一到就见到稀有宝可梦，\n我们特别高兴。\p我是说，我们太幸福了！$

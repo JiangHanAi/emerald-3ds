@@ -1,0 +1,47 @@
+[DewfordTown_Text_BrineyLandedInSlateportDeliverGoods] dda70f0a9b
+布里尼先生：哟！\n我们在凯那市靠岸了！\p你是要去见库斯诺吉馆长，\n把得文货物送过去吧？$
+
+[Route109_Text_BrineySailToDewfordQuestion] 44a2181f72
+布里尼先生：我以为你是来送\n得文货物的。\p那要不要开回\n武斗镇去？$
+
+[Route109_Text_BrineyDewfordItIs] 23a7c02289
+布里尼先生：那就去武斗镇！\p起锚！\n皮皮，我们出海了，我的宝贝！$
+
+[Route109_Text_BrineyDeliverDevonGoods] e2636db108
+布里尼先生：那就去送得文货物吧。\n我等着你。$
+
+[DewfordTown_Text_BrineyLandedInSlateport] 0f234c36db
+布里尼先生：哟！我们在凯那市\n靠岸了！\p想再出海的时候，\n随时告诉我！$
+
+[Route109_Text_BrineyWhereAreWeBound] c0039783b1
+布里尼先生：哟！\n为了你，我随时都能出海！\p那么，朋友，要去哪里？$
+
+[Route109_Text_BrineyTellMeWhenYouNeedToSail] 29f54d80de
+布里尼先生：想再出海的时候，\n随时告诉我！$
+
+[Route109_Text_ChillAtMyPapasSpot] 9ace4c38d5
+哟，训练家们！\n不管你是热血沸腾，\l还是冷静沉着，\l都到我老爸的店里凉快凉快！$
+
+[Route109_Text_LittleKidsDartAround] 1c5d75a60b
+小孩子跑起来太快了……\p一秒钟都不敢把眼睛\n从他们身上移开。真累人。\p我的孩子和宝可梦在一起，\n应该没问题，可是……$
+
+[Route109_Text_SandCastleTakingLongTime] 81895f3db1
+我们的沙堡\n要做很久才能做好。$
+
+[Route109_Text_YouCanHaveThis] 3af7c26e15
+这个给你！$
+
+[Route109_Text_WereGoingToMakeBigCastle] 6d85dff8c1
+我们要把整个海滩的沙子\n都拿来，做一个大城堡！\p然后我们当国王和女王。\p就让你当仆人吧。$
+
+[Route109_Text_ZigzagoonPicksUpLitter] 2324a11550
+这一带的水很干净。\p不过我有时候会让蛇纹熊\n去捡海岸上的垃圾。\p脏水会变成雨，流进我们\n喝水的河里……\p如果我们污染大海，\n最后都会报应到我们身上。$
+
+[Route109_Text_ZigzagoonCry] f65b743bde
+蛇纹熊：咕呜？$
+
+[Route109_Text_SeashoreHouseSign] b6188759f1
+海滨之家\p“让火热的对战在热沙上继续！\n热血训练家的地方！”$
+
+[Route109_Text_TrainerTipsSign] b89b232c0b
+训练家提示\p等级相同的宝可梦，\n能力值也不一定完全相同。\p据说训练家培养的宝可梦\n会比野生的宝可梦更强。$

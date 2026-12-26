@@ -1,0 +1,26 @@
+[sText_BerryProgramUpdate] 091090baa3
+树果程序更新
+
+[sText_RubySapphire] 43fdd9c8c6
+红宝石／蓝宝石
+
+[sText_Emerald] da32ecab00
+绿宝石
+
+[sText_BerryProgramWillBeUpdatedPressA] d4ca5d9d11
+将更新宝可梦红宝石／蓝宝石\n游戏卡带中的树果程序。\n{COLOR RED}{SHADOW LIGHT_RED}请按A键。
+
+[sText_EnsureGBAConnectionMatches] fcbc82acf9
+请确认Game Boy Advance主机\n按图示正确连接。\n{COLOR RED}{SHADOW LIGHT_RED}是：按A键。\n否：关闭电源后重试。
+
+[sText_TurnOffPowerHoldingStartSelect] 795e4f75cb
+同时按住START和SELECT，\n开启宝可梦红宝石／蓝宝石。\n然后确认出现上方画面。
+
+[sText_TransmittingPleaseWait] b201c01615
+正在传输，请稍候。\n{COLOR RED}{SHADOW LIGHT_RED}请勿关闭电源，也不要拔下\nGame Boy Advance通信线。
+
+[sText_PleaseFollowInstructionsOnScreen] 2c1c2ae56c
+请按照宝可梦红宝石／蓝宝石\n画面上的说明操作。
+
+[sText_TransmissionFailureTryAgain] dd5c9476f7
+传输失败。\n{COLOR RED}{SHADOW LIGHT_RED}请重试。

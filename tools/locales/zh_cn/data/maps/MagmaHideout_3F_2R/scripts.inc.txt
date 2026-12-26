@@ -1,0 +1,8 @@
+[MagmaHideout_3F_2R_Text_Grunt10Intro] 6df408c6b0
+我们首领说的话我都能理解。\n可你知道吗？\p像挖出超古代的宝可梦、\n骗取别人的陨石这种事……\p我觉得我们做得有点过分了。\n你觉得呢？$
+
+[MagmaHideout_3F_2R_Text_Grunt10Defeat] 33fe385848
+是啊，我觉得我们\n确实做错了。$
+
+[MagmaHideout_3F_2R_Text_Grunt10PostBattle] db9abf40ca
+你知道，输给你让我头脑清醒了。\p下次见到我们的首领，\n我要问问他我们到底在做什么。$

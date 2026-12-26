@@ -1,0 +1,443 @@
+[MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor] efc6a7bbb1
+嗨，我是交换商。\n想和我交换装饰品吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues] 6d33702029
+哦……\n你让我好失落……$
+
+[MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded] b415e5b711
+可我们已经交换过装饰品了，\n你和我。$
+
+[MauvilleCity_PokemonCenter_1F_Text_PickADecorItem] c598a189b9
+如果你看中我哪件装饰品，\n就说一声。$
+
+[MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything] 559de5a759
+你什么都不要？\n我觉得自己好多余……$
+
+[MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt] ef496d45ac
+那件装饰品曾经属于\n{STR_VAR_1}。\p你想要吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor] 7dcb4a60a4
+呃……等一下。你一件装饰品\n都没有啊！$
+
+[MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade] 1b6ff3138c
+好，那就挑一件你要和我\n交换的装饰品。$
+
+[MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade] d7cc49d2c9
+你不愿意和我交换？\n我觉得自己好多余……$
+
+[MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis] d94fca7b05
+能存放的{STR_VAR_2}你都已经\n有了。你没地方放这个。$
+
+[MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor] 1b9fad3082
+好，那就用我的{STR_VAR_3}\n换你的{STR_VAR_2}？$
+
+[MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse] dca93343a1
+那件装饰品正在使用中。\n不能交换。$
+
+[MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC] 6186c67fad
+那就交换吧！\n我会把我的装饰品送到你的电脑。$
+
+[MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne] 699572c154
+哎呀！抱歉！那是件非常稀有的\n装饰品。\l我不能把它换出去！\p要不要看看别的东西？$
+
+[MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale] f2bd8f7fc1
+我是讲故事的人。\n我会讲述传说训练家的\l故事。\p要听我的故事吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues] 6d33702029
+哦……\n你让我好失落……$
+
+[MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell] eada295144
+我知道这些传说。\n要让我讲哪一个？$
+
+[MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales] 7384d73c4a
+可是，我不知道有什么传说训练家。\n所以我没有故事可讲。\p去哪里才能找到值得\n传说的训练家呢？$
+
+[MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes] ec3464b607
+什么？！\n你……你……\p{STR_VAR_2}\n{STR_VAR_1}次？！\p真是了不起！\n新的传说诞生了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends] b1a6a6f4a1
+这让我想到，会不会还有\n其他拥有更惊人传说\l的训练家等着被发现？$
+
+[MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales] d70db15cdd
+你是训练家吗？\p那告诉我，你有什么\n勉强算得上传说的故事吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale] de73c057da
+顺便问一下……你还想听\n另一个传说吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend] 1194b7a2cd
+嗯……\n我不满意……\p希望你能带来配得上\n传说的消息。$
+
+[MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested] cf60ee19fe
+我希望有更多人愿意听\n我讲述传说训练家的\l史诗故事。$
+
+[MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle] 9431f432dc
+存档狂训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_SavedGameAction] c55128f045
+保存了游戏$
+
+[MauvilleCity_PokemonCenter_1F_Text_SavedGameStory] c7ac99aeba
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家保存游戏\n{STR_VAR_1}次！\p再也找不到比{STR_VAR_3}\n更谨慎的训练家了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle] 4efcc2d282
+引领潮流训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction] 5441a18c72
+开创了流行$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory] 6b35aee6f1
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家开创新潮流\n{STR_VAR_1}次！\p{STR_VAR_3}正在为整个\n丰缘地区引领潮流！$
+
+[MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle] efe3f85e0d
+种树果训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction] f98b8102d9
+种下了树果$
+
+[MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory] 559d89c6e0
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家种下树果\n{STR_VAR_1}次！\p{STR_VAR_3}是传说级的\n树果爱好者！$
+
+[MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle] 04c5335c9a
+爱自行车训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction] cd942f227d
+交换了自行车$
+
+[MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory] cb0d73c863
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家交换自行车\n{STR_VAR_1}次！\p{STR_VAR_3}一定非常非常\n热爱自行车！$
+
+[MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle] cc2e9cbafc
+接受采访训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_InterviewsAction] 20ef1d94e3
+接受了采访$
+
+[MauvilleCity_PokemonCenter_1F_Text_InterviewsStory] b8c1dfed14
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家接受采访\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位备受\n瞩目的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle] 54e0b2bd32
+对战狂训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction] bcf053c9de
+进行了对战$
+
+[MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory] 1f999c025e
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家对战{STR_VAR_1}次！\p{STR_VAR_3}一定是位从不\n放过对战机会的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle] a72b162bb9
+捕宝可梦训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction] ad44541c4c
+捕捉了宝可梦$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory] 3828868d0b
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家捕捉了\n{STR_VAR_1}只宝可梦！\p{STR_VAR_3}是传说级的野生\n宝可梦捕捉者！$
+
+[MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle] e535f06bb5
+钓鱼训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction] a9744e8060
+用钓竿抓到宝可梦$
+
+[MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory] 5c1ac1f240
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家钓鱼时\n抓到{STR_VAR_1}只宝可梦！\p{STR_VAR_3}是传说级的\n钓鱼高手！$
+
+[MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle] 15e9dbe8aa
+孵蛋训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction] b05f648ff1
+孵化了蛋$
+
+[MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory] d64cc97344
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家从蛋中孵出\n{STR_VAR_1}只宝可梦！\p{STR_VAR_3}是传说级的\n孵蛋高手！$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle] d4339c9ad6
+进化训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction] a7a792749a
+让宝可梦进化$
+
+[MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory] 2da91144ed
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家让{STR_VAR_1}只\n宝可梦进化！\p{STR_VAR_3}是宝可梦的\n究极进化者！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle] 25c2d68359
+爱宝可梦中心训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction] a9ead9d634
+使用了宝可梦中心$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory] 71845d2ae5
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在宝可梦中心\n治疗宝可梦{STR_VAR_1}次！\p没有人比{STR_VAR_3}更爱\n宝可梦中心了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle] 00f5670aac
+宅家训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction] 31a734b93c
+在家休息宝可梦$
+
+[MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory] dc753c2443
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在家治疗宝可梦\n{STR_VAR_1}次！\p没有人比{STR_VAR_3}\n更爱待在家里了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle] cacc7eded0
+爱狩猎区训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction] c87a3796ce
+进入狩猎区$
+
+[MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory] e2becba6d6
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家进入狩猎区\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位在狩猎区\n才显露野性的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle] 04c45a8a41
+砍树狂训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedCutAction] 7c1e70d434
+使用了居合斩$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedCutStory] 5b073c966b
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用居合斩\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位\n非砍不可的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle] c5dad6381c
+碎岩训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction] 993da88f82
+砸碎了岩石$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory] 19214d8367
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用碎岩\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位看到石头\n就想砸的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle] 07c0f54617
+爱搬家训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction] c934b0a9a5
+移动了秘密基地$
+
+[MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory] dea9d30e2b
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家移动秘密基地\n{STR_VAR_1}次！\p{STR_VAR_3}是位喜欢\n经常搬家的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle] 16a728c3f8
+爱水溅跃训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction] f532aae7d4
+使用了水溅跃$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory] bf0e5ea524
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用水溅跃\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位喜欢\n到处扑腾的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle] 0231bc2000
+顽强训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction] e5eaeb7f18
+被迫使用了挣扎$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory] 0e12605ef0
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家不得不依靠挣扎\n{STR_VAR_1}次！\p{STR_VAR_3}是位从不向逆境\n低头的顽强训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle] e699fe9485
+老虎机冠军$
+
+[MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction] 9e32bea777
+在老虎机中中了大奖$
+
+[MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory] d65a554abe
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在老虎机上\n中大奖{STR_VAR_1}次。\p{STR_VAR_3}是位在老虎机上\n很有运气的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle] ce87c9ae68
+轮盘冠军$
+
+[MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction] 6554253145
+在轮盘中连续获胜$
+
+[MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory] 468686dfec
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在轮盘中\n连续获胜{STR_VAR_1}次。\p{STR_VAR_3}在轮盘上运气很好！$
+
+[MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle] ee1694d554
+对战塔挑战者$
+
+[MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction] bd31a92a10
+挑战了对战塔$
+
+[MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory] 852c788a39
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家挑战对战塔\n{STR_VAR_1}次！\p{STR_VAR_3}是位在对战塔\n追求卓越的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle] caee4a2388
+爱搅拌训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction] ef775fd59b
+做出了{POKEBLOCK}$
+
+[MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory] a4f83c6074
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家制作{POKEBLOCK}\n{STR_VAR_1}次！\p没有谁比{STR_VAR_3}更会用\n树果搅拌机了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle] 155299d008
+爱华丽大赛训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction] 74b472f59b
+参加了华丽大赛$
+
+[MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory] 1769c4bc0d
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家参加华丽大赛\n{STR_VAR_1}次！\p{STR_VAR_3}一定很喜欢\n向别人展示宝可梦！$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle] 2f1d165a3e
+华丽大赛大师$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonContestsAction] 5dda9c26b1
+在华丽大赛中获胜$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonContestsStory] d1715fc9aa
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在华丽大赛中获胜\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位了不起的\n华丽大赛大师！$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle] 619aea9839
+快乐购物者$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction] 4de404147f
+购物$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory] 3beed5dc29
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在商店买东西\n{STR_VAR_1}次！\p{STR_VAR_3}一定是天生\n就爱购物的人。$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle] 1781e4e95c
+寻宝训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction] 46caf2d7f1
+使用了探宝器$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory] 98f7a51f2f
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用探宝器\n{STR_VAR_1}次！\p{STR_VAR_3}一定很喜欢在地上\n翻找隐藏的道具！$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle] 7a09000259
+淋雨训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction] dfac9b5fa2
+被雨淋了$
+
+[MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory] f0e3305a78
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家被雨淋了\n{STR_VAR_1}次！\p{STR_VAR_3}的魅力连雨水\n都要吸引！$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle] 2ce20ddaba
+宝可梦图鉴爱好者$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction] 11fd3c8280
+查看了宝可梦图鉴$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory] 44d14c41ec
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家查看宝可梦图鉴\n{STR_VAR_1}次！\p{STR_VAR_3}一定很喜欢在图鉴里\n查看宝可梦！$
+
+[MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle] 432e28ba9d
+奖章收藏家$
+
+[MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction] 5e37ff5fb1
+获得了奖章$
+
+[MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory] 8383c2ccf2
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家获得奖章\n{STR_VAR_1}个！\p{STR_VAR_3}一定是位喜欢\n收集奖章的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle] c03c0e7aad
+跳崖训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction] 9042c008d4
+跳下台阶$
+
+[MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory] eace1b65c5
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家跳下台阶\n{STR_VAR_1}次！\p只要有台阶能跳，\n{STR_VAR_3}就绝不会放过！$
+
+[MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle] daef0e412e
+传说级电视观众$
+
+[MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction] 6dde457979
+看了电视$
+
+[MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory] 754706957e
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家看电视\n{STR_VAR_1}次！\p{STR_VAR_3}一定很喜欢看电视！$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle] cd49347d56
+守时训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction] 197d0a463d
+确认了时间$
+
+[MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory] 31a13a5e1b
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家确认时间\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位很有\n时间观念的训练家。$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle] 69a9ba4575
+宝可梦抽奖高手$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction] f665dab652
+中了宝可梦抽奖$
+
+[MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory] 417b0f755e
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家中了宝可梦抽奖\n{STR_VAR_1}次！\p{STR_VAR_3}一定有很多\n可以交换宝可梦的朋友！$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle] 0f7934ece7
+使用寄养屋训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction] 1e77586ff0
+把宝可梦寄放在寄养屋$
+
+[MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory] c91348e5a8
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家把宝可梦寄放在\n寄养屋{STR_VAR_1}次！\p{STR_VAR_3}一定是位积极\n培养宝可梦的实干家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle] e2de92de9f
+爱缆车训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction] 00e39a14e2
+乘坐了缆车$
+
+[MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory] 4a933385e0
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家乘坐缆车\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位整天\n上上下下的忙碌训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle] 7dbc28216c
+爱温泉训练家$
+
+[MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction] 743c4212d8
+泡了温泉$
+
+[MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory] 622267dce8
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家泡温泉\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位皮肤\n像婴儿般光滑的训练家！$
+
+[MauvilleCity_PokemonCenter_1F_Text_HearMyStory] 8596ed8e28
+我好激动！\n我有个精彩的故事要讲给你听！\p要听我的故事吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues] 6d33702029
+哦……\n你让我好失落……$
+
+[MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking] 00f70cf48f
+另外，我还想着……$
+
+[MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain] 27c3305d8c
+大概就这些了……\p我们下次再聊！\n再见！$
+
+[MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong] 0c211c5ad1
+嗨，我是诗人。\n要听我唱首歌吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1] 6d33702029
+哦……\n你让我好失落……$
+
+[MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers] 6206fbf407
+哦，多么动人的歌……\n真希望我能唱给别人听……$
+
+[MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics] 921cb60864
+怎么样？\n你喜欢我的歌吗？\p不过我对歌词不太满意。\p你愿意帮我写一段\n新歌词吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2] 6d33702029
+哦……\n你让我好失落……$
+
+[MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou] 3a213edc8d
+太感谢你了！\n让我唱给你听。$
+
+[MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo] bb1859de8d
+你希望你的歌\n是这样唱的吗？$
+
+[MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile] 0814558f24
+好！那就这样。\n我会唱这首歌一阵子。$
+
+[MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening] 2005c80b50
+嘿，哟！大家都叫我潮流达人。\n我来教你什么是时髦流行。$
+
+[MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou] 8aa28d27e0
+不过，嘿，我已经教过你\n什么是时髦流行了。\p我想把这套好话传给\n其他人。$
+
+[MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach] 149c8a8a58
+不过，嘿，你已经很了解\n什么是时髦流行了。\p我没有新东西可教你了！$
+
+[MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord] 7d44f2672c
+嘿，你听说过\n“{STR_VAR_1}”吗？\p什么意思？嗯……\n去问问你爸爸妈妈吧，好吗？$

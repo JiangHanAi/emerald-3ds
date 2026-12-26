@@ -1,0 +1,11 @@
+[Route116_TunnelersRestHouse_Text_WeHadToStopBoring] 20a99c4223
+那条卡绿隧道……\p一开始，我们有一大群工人用\n最新机械凿穿岩石。\l可我们不得不停工。\p结果发现那样会对这一带的\n野生宝可梦造成不良影响。\p所以我们无事可做，只能\n在这里闲晃。$
+
+[Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf] afb28c8cc2
+有个人独自一人挖向\l绿荫镇。他急着打通。\p他说只要不使用机械，一点一点\n地挖，就不会打扰宝可梦，\l也能避免破坏自然环境。\p不知道他挖通了没有。$
+
+[Route116_TunnelersRestHouse_Text_GetToVerdanturfWithoutTunnel] 786204ff3a
+如果不走这条隧道去绿荫镇，\n就得渡海到武斗镇，再航行到凯那市，\l然后穿过紫堇市。$
+
+[Route116_TunnelersRestHouse_Text_TunnelHasGoneThrough] 1423d067ee
+你听说了吗？通往绿荫镇的\n隧道打通了！\p有时候，只要你的愿望足够强烈，\n梦想真的会实现。$

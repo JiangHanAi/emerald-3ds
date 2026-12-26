@@ -1,0 +1,71 @@
+[LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum] 64d9739e11
+欢迎来到水静美术馆。\p请慢慢欣赏我们以宝可梦\n为主题的精彩\l美术收藏。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings] d67f952e9d
+我是这座美术馆的馆长。\p看到像你这么年轻的人\n来参观，真让人欣慰。\p你已经看过我们的\n画作收藏了吗？$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime] 6288e13fe9
+啊，那么我就不打扰你了。\n请慢慢看。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings] 1dedcd0e11
+哦？我看你好像是\n位宝可梦训练家。\p你对绘画也有兴趣吗？$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat] 3cfe62fc5b
+原来如此……\p尽管如此你还来参观，\n我感到很荣幸。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe] e69bfbb42b
+啊，太好了！\n你确实喜欢绘画！\p那么，能请你跟我来吗？$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting] 174ada48c4
+这是一幅非常古老的画。\n颜料处处都在剥落。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery] 93c4e0c854
+这是一幅奇怪的风景画，\n景色怪异而奇幻。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman] 0913c7eb4b
+这幅画上是一位美丽的微笑女子，\n膝上趴着一只宝可梦。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon] c1eee7605a
+这幅画上是一只很久以前的\n传说的宝可梦。\p画家是凭想象画出来的。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon] 5092b338f8
+这幅画上是草属性宝可梦\n在微风中摇曳。\p它们似乎很享受风的\n轻柔抚摸。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries] ffcf16e9ee
+这幅画上的树果\n看起来很好吃。\p看了这幅画会让人肚子饿！$
+
+[LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica] 5cfdcfc3a0
+这是一件著名雕塑的复制品。\p雕刻着一只远古的鸟宝可梦。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone] 473a3aa049
+这是一个用黑石雕刻的\n大精灵球。\p据说古时候用在祭典上。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText] 0f11b8fd52
+这是一块巨大的石板，上面刻着\n宝可梦，以及密密麻麻的\l古代无法辨读的\l小字。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence] f8851e9c9b
+唔……\n多么了不起的作品……$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts] 554f07300a
+和宝可梦对战确实有趣，\n这一点我承认。\p但人不能忘记对\n美术的热爱。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration] 6a7eeb696b
+这座美术馆……你能看到\n许多精彩的画作。\p而且馆长是位很好的人。\p对我们这些画家来说，\n这座美术馆是灵感的源泉。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty] 3798c59529
+这位女士好漂亮！\n她像妈妈！$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable] d716c522ca
+这只宝可梦好可爱！\n就像我们家的小宝宝！$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings] 3283995292
+我听说这座美术馆\n收了新画。\p所以我当然赶紧跑来了。\p新画挂在二楼吗？$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful] 20cefc90db
+最近馆长心情\n特别好。\p我猜是有什么好事发生了。\n一定是。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings] 540f8de030
+我想在这里看许多名画，\n从中学习。\p我梦想有一天，自己的作品\n也能在这里展出。$
+
+[LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination] 13d1fa6e0c
+这座美术馆已经成了\n热门的观光地。\p这对水静市……\n不，对整个丰缘地区都是好事！\p我听说，楼上的画全都是\n一位训练家一个人找来的。$

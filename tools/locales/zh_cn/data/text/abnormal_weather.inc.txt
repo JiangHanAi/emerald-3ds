@@ -1,0 +1,5 @@
+[gText_AbnormalWeatherEnded_Rain] 0d0b75e4dc
+这场大暴雨似乎\n停了下来……$
+
+[gText_AbnormalWeatherEnded_Sun] c9dbf7c95b
+这强烈的阳光似乎\n减弱了……$

@@ -1,0 +1,2 @@
+[MauvilleCity_PokemonCenter_2F_Text_Youngster] c3af73bf94
+你知道你可以在这里的\n竞技场进行联机对战吗？\p他们会把你的战绩贴在墙上\n让所有人看。\p如果输的比赢的多，\n那可真丢脸……$

@@ -923,7 +923,11 @@ static void DrawSafariFeeders(const ViewState *s)
     }
     if (v->feeders > SZ_FEED_ROWS)
     {
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+        snprintf(text, sizeof(text), CtrZh_TranslateUi(more), (unsigned)(v->feeders - shown));
+#else
         snprintf(text, sizeof(text), more, (unsigned)(v->feeders - shown));
+#endif
         TextIn(Ascii(text), SZ_R, oy + 16 + shown * SZ_FEED_ROW_H, SZ_W, SZ_FEED_ROW_H, &sSmall, 'c', STYLE_GRAY, 4);
     }
 }

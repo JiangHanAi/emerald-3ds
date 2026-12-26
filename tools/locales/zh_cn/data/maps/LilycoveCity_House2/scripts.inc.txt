@@ -1,0 +1,5 @@
+[LilycoveCity_House2_Text_NotAwakeYetHaveThis] e9508a1536
+嗯？什么？那是什么？\p我还没醒透呢……\n这个给你……$
+
+[LilycoveCity_House2_Text_SleepIsEssential] 8febf137fd
+哈欠……\p睡眠对健康必不可少……\n睡吧，恢复健康……$

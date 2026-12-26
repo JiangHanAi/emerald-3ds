@@ -1,0 +1,41 @@
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet] d2fdafe1ac
+接下来是第二组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet] 8fcaa9541f
+接下来是第三组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet] 385b5525d1
+接下来是第四组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet] f718abdead
+接下来是第五组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet] 5c9cef2a27
+接下来是第六组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet] d4cd8ab130
+接下来是第七组对手。\n准备好了吗？$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext] a719a017ce
+接下来是第二组对手。\n尽力而为！$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_3rdOpponentSetNext] 69d0ee12c8
+接下来是第三组对手。\n尽力而为！$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_4thOpponentSetNext] 5a71087ca7
+接下来是第四组对手。\n尽力而为！$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_5thOpponentSetNext] 126278a66e
+接下来是第五组对手。\n尽力而为！$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_6thOpponentSetNext] 56ee3bec4f
+接下来是第六组对手。\n尽力而为！$
+
+[BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext] 7d315b2527
+接下来是第七组对手。\n尽力而为！$
+
+[gText_LinkStandby3] b6ca414b17
+联机等待中……$
+
+[gText_YourPartnerHasRetired] 4d0caab468
+你的搭档已经退役了。\p你的对战房间挑战\n将被取消。$

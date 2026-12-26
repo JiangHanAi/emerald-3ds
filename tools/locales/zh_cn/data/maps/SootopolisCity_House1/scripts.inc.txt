@@ -1,0 +1,8 @@
+[SootopolisCity_House1_Text_DevelopedThisTM] e7f28dda64
+我在琉璃市待了三十年\n磨练技艺。\p我研发了一个震撼的招式学习器。\n我把它传给你！$
+
+[SootopolisCity_House1_Text_ExplainBrickBreak] 3e3a722b7f
+招式学习器31里是劈瓦！那是一个\n可怕到我无法形容的招式。$
+
+[SootopolisCity_House1_Text_Kecleon] c20cd27902
+变隐龙：噗噗呀啊。$

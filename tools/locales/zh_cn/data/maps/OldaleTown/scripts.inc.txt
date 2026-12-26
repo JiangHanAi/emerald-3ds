@@ -1,0 +1,29 @@
+[OldaleTown_Text_SavingMyProgress] 4d4b33ace1
+我想休息一下，\n所以先存个档。$
+
+[OldaleTown_Text_IWorkAtPokemonMart] c3bc930e68
+你好！\n我在宝可梦超市工作。\p能跟我来一下吗？$
+
+[OldaleTown_Text_ThisIsAPokemonMart] b7154abb10
+这里是宝可梦超市。\n认准我们的蓝色屋顶。\p我们出售各种商品，\n包括用来捕捉宝可梦的精灵球。\p这个送给你，\n算是促销赠品。$
+
+[OldaleTown_Text_PotionExplanation] 612612b655
+伤药随时都能使用，\n在某些情况下比宝可梦中心\l还要方便。$
+
+[OldaleTown_Text_WaitDontComeInHere] dbd60e9f15
+啊啊啊！等一下！\n请不要进来。\p我刚刚发现了\n稀有宝可梦的脚印！\p等我把它们画下来，\n好吗？$
+
+[OldaleTown_Text_DiscoveredFootprints] 09e8eafd5b
+我刚刚发现了\n稀有宝可梦的脚印！\p等我把它们画下来，\n好吗？$
+
+[OldaleTown_Text_FinishedSketchingFootprints] 8018a598fa
+我把稀有宝可梦的脚印\n画完了。\p结果发现那只是\n我自己的脚印……$
+
+[OldaleTown_Text_MayLetsGoBack] 165034d8e1
+小遥：{PLAYER}{KUN}！\n这边！\l我们快回家吧！$
+
+[OldaleTown_Text_BrendanLetsGoBack] 5a799a30b3
+祐树：我现在要回\n爸爸的研究所了。\l{PLAYER}，你也快回去吧。$
+
+[OldaleTown_Text_TownSign] c61670e610
+古辰镇\n“万物始于此地。”$

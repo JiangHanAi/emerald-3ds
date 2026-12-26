@@ -1,0 +1,104 @@
+[sText_EmptyString] da39a3ee5e
+
+
+[sText_UnusedTextFormat] b659858955
+{COLOR WHITE}{HIGHLIGHT TRANSPARENT}{SHADOW DARK_GRAY}
+
+[gText_MaleSymbol4] f13f621d14
+♂
+
+[gText_FemaleSymbol4] d5d53907dd
+♀
+
+[gText_GenderlessSymbol] da39a3ee5e
+
+
+[sText_SpaceMove] 67a776235d
+ 招式
+
+[sText_NewLine] ef7e6794ca
+\n
+
+[sText_Slash] 42099b4af0
+/
+
+[sText_Lv] f60a5bd08f
+Lv.
+
+[sText_ThreeDashes] 58b63e273b
+---
+
+[sText_FourQuestionMarks] 3b93fd2d04
+????
+
+[sText_UnusedEmpty] da39a3ee5e
+
+
+[sText_IsThisTradeOkay] 369cadc6ee
+这个交换可以吗？
+
+[sText_Cancel] 1507c40f04
+取消
+
+[sText_ChooseAPkmn] ba9981c402
+选择宝可梦。
+
+[sText_Summary] 1450844d24
+概要
+
+[sText_Trade] 91e044d0ff
+交换
+
+[sText_CancelTrade] 0e4251a1c6
+取消交换？
+
+[sJPText_PressBButtonToQuit] ed17571dc1
+按B返回
+
+[sText_Summary2] 1450844d24
+概要
+
+[sText_Trade2] 91e044d0ff
+交换
+
+[sText_CommunicationStandby] 458546781c
+{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}联机待机中……\n请稍等。
+
+[sText_TheTradeHasBeenCanceled] 8ec2f04c93
+{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}交换已被\n取消。
+
+[sText_OnlyPkmnForBattle] eaea70fe85
+那是你唯一能\n战斗的宝可梦。
+
+[sText_WaitingForYourFriend] 0ab13c4c4a
+{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}正在等待你的朋友\n完成……
+
+[sText_YourFriendWantsToTrade] 95417e1658
+你的朋友想\n交换宝可梦。
+
+[sText_ShedinjaJP] b85110b2fc width=48
+脱壳忍者
+
+[INGAME_TRADE_SEEDOT__nickname] 0dbeabd42f
+多茨
+
+[INGAME_TRADE_SEEDOT__otName] 68ef9447a8
+科比
+
+[INGAME_TRADE_PLUSLE__nickname] eb3748ed22
+普拉斯
+
+[INGAME_TRADE_PLUSLE__otName] 5eedf28030
+罗曼
+
+[INGAME_TRADE_HORSEA__nickname] 9ffa607fe9
+西索尔
+
+[INGAME_TRADE_HORSEA__otName] 5129bfb149
+斯凯拉
+
+[INGAME_TRADE_MEOWTH__nickname] 73a81b8b7a
+喵呜
+
+[INGAME_TRADE_MEOWTH__otName] a6033150f4
+伊西斯

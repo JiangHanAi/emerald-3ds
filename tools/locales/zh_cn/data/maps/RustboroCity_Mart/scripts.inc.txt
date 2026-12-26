@@ -1,0 +1,8 @@
+[RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish] e35448ae6f
+我在买一些麻痹药和\n解毒药。\p以防我在橙华森林里\n遇到蘑蘑菇。$
+
+[RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead] 6389e30466
+我的宝可梦进化了。\n它现在HP很高。\p我该给它买好伤药，\n而不是普通的伤药。$
+
+[RustboroCity_Mart_Text_GettingEscapeRopeJustInCase] 5da6e4c039
+我要买一根离洞绳，\n以防在洞窟里迷路。\p我只要用它就能回到\n入口。$

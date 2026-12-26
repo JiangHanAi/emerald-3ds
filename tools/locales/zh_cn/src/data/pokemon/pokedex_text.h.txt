@@ -1,0 +1,1160 @@
+[gDummyPokedexText] 25070b4f39
+这是新发现的宝可梦。\n目前正在调查之中。\n暂无更详细的信息。
+
+[gBulbasaurPokedexText] b7c713f850
+背上的种子里储存着营养，所以即使\n好几天不吃东西也可以活得好好的！
+
+[gIvysaurPokedexText] 76c10e8b16
+它的花苞会在吸收养分后长大。当花\n苞发出香味时，就预示着它快要开花\n了。
+
+[gVenusaurPokedexText] f646be0749
+它背上开出的大花能够吸收太阳光并\n将其转换为能量。
+
+[gCharmanderPokedexText] 73b19c140d
+要是把它带到安静的地方，就能听到\n它的尾巴燃烧时发出的微小的声音。
+
+[gCharmeleonPokedexText] c3a502bb78
+在与强敌战斗的过程中，如果情绪变\n得兴奋起来，有时会喷出青白色的烈\n火。
+
+[gCharizardPokedexText] 70ab08c8fd
+从口中喷出灼热的火焰时，尾巴尖端\n的红色火焰会燃烧得更加猛烈。
+
+[gSquirtlePokedexText] 5aded8a01c
+通过从水面喷水来捕食。在危急时刻\n会将四肢缩入龟壳里保护自己。
+
+[gWartortlePokedexText] b48b784e2f
+如果拍打它的头部，它会把头缩进壳\n里，但尾巴还是会露出来一点点。
+
+[gBlastoisePokedexText] 11e091c0c9
+一旦锁定了目标，它会以超越了消防\n水枪的力道来喷水。
+
+[gCaterpiePokedexText] d4f6212efc
+被鸟宝可梦袭击时会从触角中释放出\n臭气抵抗，但也经常会成为鸟食。
+
+[gMetapodPokedexText] dc151052a3
+壳中藏着软乎乎的身体。几乎不动是\n为了防止身体一不留神就露出来。
+
+[gButterfreePokedexText] 60ebe323bd
+仔细观察那对大眼睛的话，会发现其\n实是许许多多小眼睛聚集在一起形成\n的。
+
+[gWeedlePokedexText] 6a61129654
+头上长有尖锐的针。它喜欢藏在森林\n或草丛里大量吞食树叶。
+
+[gKakunaPokedexText] b2bb717781
+虽然几乎动也动不了，但是如果遇到\n了危险，有时似乎会竖起毒刺来反\n抗。
+
+[gBeedrillPokedexText] 9ef4f79924
+它会用双手和尾部的３根毒针反复刺\n伤敌人。
+
+[gPidgeyPokedexText] e897117be0
+性格沉着冷静，即使受到攻击也很少\n反击，只会朝对手扬起沙子保护自\n己。
+
+[gPidgeottoPokedexText] 9ba888490e
+拥有超群的体力，而且飞翔范围广，\n经常飞到很远的地方寻找食物。
+
+[gPidgeotPokedexText] 91c6abb3c2
+以２马赫的飞行速度来觅食。它巨大\n的爪子是非常令人惧怕的武器。
+
+[gRattataPokedexText] 12eab770a2
+门牙会终生生长，所以必须要保养。\n不准备好锉刀的话，会把柱子都啃\n掉。
+
+[gRaticatePokedexText] 89cad1a055
+游泳很在行。后脚带有小小的蹼，会\n渡过河流，有时还会渡过大海。
+
+[gSpearowPokedexText] ed5564aa36
+翅膀很短，飞行也不大在行。忙忙碌\n碌地来回走动，啄食草丛里的虫宝可\n梦。
+
+[gFearowPokedexText] b767f8b2f4
+因为很强壮而持久力优秀。即使载着\n很重的货物持续飞行一整天也平心静\n气。
+
+[gEkansPokedexText] 8f8533b9e4
+甚至可以通过让颚脱位来吞食比自己\n更大的猎物。进食后就会蜷缩起身体\n进行休息。
+
+[gArbokPokedexText] 9bb8e95a31
+根据最新的研究显示，它们腹部的花\n纹有着２０种以上不同的图案。
+
+[gPikachuPokedexText] 26eae0e1c9
+最近发表了聚集大量皮卡丘，建造发\n电厂的计划。
+
+[gRaichuPokedexText] e7657c8b48
+电击有时候会达到十万伏特，不小心\n碰到的话，连印度象也会昏厥。
+
+[gSandshrewPokedexText] dcc597cb71
+可以蜷缩身体变成球的样子。骨碌碌\n滚动着在沙漠里高速移动。
+
+[gSandslashPokedexText] bdac78e5bd
+虽然锐利却有点儿脆弱的爪子和刺经\n常会折断。因为第二天就会长好，所\n以不必在意。
+
+[gNidoranFPokedexText] e668b7b831
+虽然它性格温顺不喜欢战斗，但由于\n小犄角中含有毒液，请一定要小心提\n防。
+
+[gNidorinaPokedexText] 762374cad7
+待在巢穴深处的时候，它一定会把身\n上的刺收起来。这表明它正处于放松\n状态。
+
+[gNidoqueenPokedexText] 14bc17c003
+坚硬的鳞片覆盖着强壮的身体。据说\n它的鳞片会自己长出新的。
+
+[gNidoranMPokedexText] b198c16a19
+一直竖起它的大耳朵感知周围的情\n形。当它察觉到危险便会使用毒针。
+
+[gNidorinoPokedexText] f34d6aee08
+头上的犄角里含有毒素，当犄角撞穿\n了什么东西时，毒素就会随着冲击而\n流出。
+
+[gNidokingPokedexText] c6fda8833b
+通过活用自己钢一般坚硬的皮肤来使\n出强力的撞击。它的犄角坚硬得能够\n刺穿钻石。
+
+[gClefairyPokedexText] ef2d6b99cc
+因为可爱的举止和样子，不论男女老\n幼都很喜欢它。但数量稀少。
+
+[gClefablePokedexText] 307a31b76e
+不喜欢在人面前现身。喜欢群居在深\n山里静静地生活。
+
+[gVulpixPokedexText] 683ef599a4
+因为毛色和尾巴非常漂亮，所以很有\n人气。伴随着成长，尾巴会分开，长\n得越来越多。
+
+[gNinetalesPokedexText] 0fea7540b1
+至今还流传着９位圣者合体变成九尾\n的传说，是充满神秘色彩的宝可梦。
+
+[gJigglypuffPokedexText] 4d29b59be2
+把肚子鼓得大大的，唱出神奇的旋\n律。听到后就会马上昏昏欲睡。
+
+[gWigglytuffPokedexText] 6e3450cfc2
+蓬松的毛发会随着季节转换而掉落。\n收集这些毛发后纺织成的毛线是高级\n商品。
+
+[gZubatPokedexText] 867b288161
+白天在洞穴里睡觉。因为没有眼睛，\n所以用超音波一边探测周围，一边飞\n行。
+
+[gGolbatPokedexText] 7bdc6607a2
+粗粗的牙齿像吸管一样，中间是空\n的，因而意想不到的脆弱。是为了吸血\n而特别进化的。
+
+[gOddishPokedexText] 2999bef146
+要是以为它是普通的草而将它拔起，\n就会听到它的叫声。这让人感到莫名\n的恐怖。
+
+[gGloomPokedexText] 92ec78f4f9
+奇臭无比！即使如此，一千个人里总\n会出现一个人喜欢闻这种味道。
+
+[gVileplumePokedexText] f0019db74d
+为了散布有毒的花粉而摇动其巨大的\n花瓣，同时发出震耳的响声。
+
+[gParasPokedexText] ca2281428b
+即使不停地吃，获取的营养也几乎都\n会被背上生长的蘑菇夺走。
+
+[gParasectPokedexText] 1e51491b46
+大大的蘑菇操纵着派拉斯特。经常和\n灯罩夜菇争夺领地。
+
+[gVenonatPokedexText] bc619db556
+在明亮的地方你便能发现它具有雷达\n功能的大眼其实是由许多个小眼睛聚\n集而成的。
+
+[gVenomothPokedexText] 5d8b40a9da
+如果不小心把它翅膀上的鳞粉沾到了\n身上，那不但会很难去除，更糟的是\n毒素也会从那里渗入。
+
+[gDiglettPokedexText] 0a6d1a90b0
+在地下啃食树根。因有些品种的蔬菜\n会遭其啃食，是可能对农户造成灾害\n的宝可梦。
+
+[gDugtrioPokedexText] 030154e693
+三胞胎合作行动。甚至连地下１００\n公里都能挖到，这种力量是团队合作\n的成果。
+
+[gMeowthPokedexText] 6c31e50894
+白天就一直睡啊睡地度过，太阳落山\n时才开始活动。在夜晚的街道上搜寻\n硬币。
+
+[gPersianPokedexText] 3b8c7e11ea
+性情粗暴，只要视线对上就会猛扑过\n来。被锐利的爪子抓到的话，就会留\n下很深的伤口。
+
+[gPsyduckPokedexText] 52b2d9f071
+不受自己控制，时不时地会产生念\n力，导致头痛流泪。
+
+[gGolduckPokedexText] 476092f560
+据说戴着额头红色的部分就会被赋予\n神通力，过去也曾因此被人类过度捕\n捉。
+
+[gMankeyPokedexText] 88008b81e3
+会没有任何征兆突然发怒。如果大肆\n胡闹后谁都不在了的话，又会因无法\n忍受孤独而再次发怒。
+
+[gPrimeapePokedexText] 9eb624a33e
+因为太过生气以致于就这么死去，这\n种事也是有的。但死的时候表情很安\n详。
+
+[gGrowlithePokedexText] 0e999457c8
+机灵而忠诚。但是对于不认识的或是\n侵犯领地的，会狂吠不停并作出威\n吓。
+
+[gArcaninePokedexText] 9a095ea22f
+在东方的古代传说中也会出现。充满\n威严，强壮而又美丽的宝可梦。
+
+[gPoliwagPokedexText] 07dca7a27a
+漩涡是透明可见的内脏。当颜色带有\n白色时，说明是生什么病了。
+
+[gPoliwhirlPokedexText] 894a81c263
+即使在陆地上也能正常生活，但因为\n天敌的宝可梦较少，所以更喜欢在水\n中生活。
+
+[gPoliwrathPokedexText] c076dc6bf3
+阿罗拉的蚊香泳士擅长蛙泳。模仿蚊\n香泳士学习游泳的孩子也很多。
+
+[gAbraPokedexText] 11e4837717
+１天中有１８个小时在睡觉。即使睡\n着，也能用瞬间移动在树上移动，采\n树果吃。
+
+[gKadabraPokedexText] 8f105c1888
+也有说是超能力少年无法抑制自己体\n内的精神力量，变身而成。
+
+[gAlakazamPokedexText] 8f5029f51a
+智商大约有５０００。强大的念力满\n溢出来，光是呆在旁边就会头痛不\n已。
+
+[gMachopPokedexText] 663b53b925
+非常喜欢锻炼。盯着自己每天不断增\n大的肌肉，愈加勤奋地锻炼。
+
+[gMachokePokedexText] b7a3e2ec3f
+不断锻炼的结果就是拥有了非常惊人\n的力量。灵活运用这力量帮助人类工\n作。
+
+[gMachampPokedexText] a121db91ed
+使出百万吨级的拳击，将阻挡的敌人\n击飞到地平线的另一端。
+
+[gBellsproutPokedexText] 18be367def
+喜欢温度高，有一定湿度的地方。它\n会用身上的藤蔓抓小虫来吃。
+
+[gWeepinbellPokedexText] 5f948119c8
+它在肚子饿的时候会吞掉周围会动的\n东西，分泌溶解液让其致命。
+
+[gVictreebelPokedexText] 2ad71a50ca
+用花蜜的香味引诱猎物。据说被它吞\n入嘴里的东西，只要1天就会溶解到\n连骨头都不剩。
+
+[gTentacoolPokedexText] 44b567d62f
+在沙滩等地方晒干后，依然能存活的\n情况也有很多。泡在水里的话就会湿\n润复活。
+
+[gTentacruelPokedexText] 1abd0b5dac
+有毒的触手通常是８０根。活得越\n久，触手的数量就越会减少。
+
+[gGeodudePokedexText] cb2a36b283
+圆圆的很容易拿，但要互相扔的话，\n又硬又重。像打雪仗那样扔着玩会很\n危险。
+
+[gGravelerPokedexText] 85a703fe88
+非常喜欢吃长有苔藓的岩石。发着嘎\n吱嘎吱的声音，１天吃１吨以上。
+
+[gGolemPokedexText] d483d398c6
+即使用炸药爆破身体也毫发无伤，但\n非常讨厌湿气和雨。
+
+[gPonytaPokedexText] 27a628f634
+在用力跳跃之后，会用蹄子和脚上的\n肌肉来缓解着地时的撞击。
+
+[gRapidashPokedexText] 2de98b188d
+总之就是喜欢跑步。如果发现有谁跑\n得比自己更快，就会用尽全力去追\n赶。
+
+[gSlowpokePokedexText] 2be8928e0a
+长长的尾巴经常被揪断。因为也不会\n觉得特别痛，马上会长出来，所以并\n不在意。
+
+[gSlowbroPokedexText] 5d9cdfcf7c
+呆呆地望着大海。因大舌贝的毒在身\n体中循环而变得越来越傻乎乎。
+
+[gMagnemitePokedexText] 21c3c931a5
+聚集在有电的地方。也会密密麻麻地\n贴在输送电力的铁塔等地方。
+
+[gMagnetonPokedexText] 9f2e275c87
+连接的时候，３只小磁怪的脑袋也会\n连成一体。但并不会变得３倍聪明。
+
+[gFarfetchdPokedexText] 53130a880b
+居住在茎状植物生长的地方。由于这\n种植物极为稀少而罕见，大葱鸭的数\n量似乎也在减少。
+
+[gDoduoPokedexText] 93d03f2b91
+羽毛较短所以不擅长飞行，但是拥有\n发达的双脚，能够以很快的速度奔\n跑。
+
+[gDodrioPokedexText] 2c3004afa7
+由嘟嘟的某个头分裂出的变种。以6\n0千米的时速在草原上奔跑。
+
+[gSeelPokedexText] 62310e4631
+人们一直以为它只生活在寒冷的海\n域。它出现在阿罗拉的原因是个谜。
+
+[gDewgongPokedexText] d5351da730
+能以８节的速度在海里游动，并搜寻\n能当做猎物的宝可梦。特别喜欢吃弱\n丁鱼。
+
+[gGrimerPokedexText] 1221f4c845
+工厂排放的污泥废液是其主要的饵\n料。最近数量减少了。
+
+[gMukPokedexText] 4ee57eae98
+总之就是臭得鼻子都不敢呼吸。但是\n也存在着部分觉得这味道很不错的臭\n臭泥爱好者。
+
+[gShellderPokedexText] 6caa16f7c5
+壳的硬度超过钻石。过去，人们会收\n集壳来做成盾牌。
+
+[gCloysterPokedexText] 69de2acd4f
+坚硬的外壳连燃烧弹也无法击碎。壳\n中的正身至今不明。
+
+[gGastlyPokedexText] 43856892cd
+如果在已成废墟的建筑物里亮着怪异\n的光，说明那里潜藏着鬼斯。
+
+[gHaunterPokedexText] 9d086fe5f6
+从阴暗处袭击人类。如果被其冰冷的\n舌头舔到，就会一天天虚弱至死。
+
+[gGengarPokedexText] beafd835aa
+如果突然被寒气侵袭，那就是被耿鬼\n袭击的证据。没有可逃之法，所以死\n心吧。
+
+[gOnixPokedexText] 71ed8af37c
+以惊人之势钻地觅食。在它通过之后\n形成的洞穴会被地鼠们当作自己的住\n处。
+
+[gDrowzeePokedexText] bb5e2d831c
+吞食梦来生存的宝可梦。被认为与食\n梦梦和梦梦蚀有着共同的祖先。
+
+[gHypnoPokedexText] eff5d08e99
+是非常危险的宝可梦，但祈求良好睡\n眠的人们称其为救世主。
+
+[gKrabbyPokedexText] 42c5606ac2
+钳子是它强悍的武器，但在攻击时钳\n子偶尔会脱落。脱落后很快会长出新\n的来。
+
+[gKinglerPokedexText] 3e8c7dc237
+一边的钳子很是巨大，虽说硬如钢铁\n还拥有１万马力，但还是太重了。
+
+[gVoltorbPokedexText] 59f9aadef5
+据说它与精灵球相似的外形其实是它\n的保护色，但它很容易自爆这一点也\n出人意料。
+
+[gElectrodePokedexText] 9758c41a97
+只要受到一点撞击，就会由于体内的\n电能溢出导致爆炸。
+
+[gExeggcutePokedexText] f473bd2859
+用心灵感应与伙伴交流。据说兼有植\n物与某种别的遗传基因。
+
+[gExeggutorPokedexText] edd5d29b4e
+各个脑袋里有各自的思想，通过心灵\n感应来交谈，决定大家要做什么。
+
+[gCubonePokedexText] b8104865bd
+想起与自己天人永隔的母亲而大声哭\n泣。被听到声音的秃鹰娜从空中袭\n击。
+
+[gMarowakPokedexText] c37fcdf23a
+原本因体弱而很胆小。进化后变成了\n挥舞着骨头的粗暴性格。
+
+[gHitmonleePokedexText] 17d8f408f7
+在踢中敌人的瞬间，脚底会变得像钻\n石般坚硬，将对手踢成碎片。
+
+[gHitmonchanPokedexText] da2a9affea
+它的拳击好似钻头一般！在它的攻击\n之下，哪怕是水泥墙也会被钻出洞\n来。
+
+[gLickitungPokedexText] 0dd29c296b
+不管是什么，都会用长舌头去舔舔\n看。被舔到的部位如果放着不管就会红\n肿发炎。
+
+[gKoffingPokedexText] 6fbdc67157
+在炎热的地方，它体内的气体会由于\n膨胀而产生爆炸的危险，需要注意。
+
+[gWeezingPokedexText] e614eaaf8d
+它要靠吸收垃圾里的毒气、细菌和灰\n尘来维持生命。
+
+[gRhyhornPokedexText] 46418d7e8c
+单细胞的脑子只能思考一件事情。一\n旦它开始猛撞，直到睡着前都不会停\n止。
+
+[gRhydonPokedexText] 7294497f53
+可以只用后腿行走，智力也发达了许\n多。像盔甲一样的皮肤可以抵挡住岩\n浆。
+
+[gChanseyPokedexText] 9d8fa8a481
+吉利蛋生下的蛋饱含丰富的营养。是\n许多宝可梦非常爱吃的东西。
+
+[gTangelaPokedexText] 563d1aa19c
+全身被蓝色的蔓藤覆盖，真面目不为\n人知。据说，它的蔓藤会持续不断地\n生长。
+
+[gKangaskhanPokedexText] 64c66d969e
+袋兽的母爱很深。如果是为了守护自\n己的孩子，据说连死都毫不畏惧。
+
+[gHorseaPokedexText] 8a232cbc4e
+在感到危险时会从嘴里用力地喷出水\n或者特殊的墨汁。
+
+[gSeadraPokedexText] a9f637a47f
+摸它的背鳍会导致麻痹。为了避免在\n睡觉时被水冲走，它会用尾巴缠住珊\n瑚。
+
+[gGoldeenPokedexText] 8b8cf78dbe
+天气变得暖和之后，就会成群结队溯\n流而上。那画面正如告知春天的风景\n诗。
+
+[gSeakingPokedexText] ae32d6e16a
+凉飕飕的时候，全身就会晕染成鲜红\n色。那样子正如令人感觉到秋意的风\n景诗。
+
+[gStaryuPokedexText] 9fcacb1792
+大多在海边栖息。夜幕降临时，身体\n的正中会闪耀出怪异的红色。
+
+[gStarmiePokedexText] f5a58daf95
+据说会从闪着光的内核收发神秘的电\n波。靠近的话可能会头痛。
+
+[gMrMimePokedexText] 4bda99e6b4
+有着非凡的默剧表演实力。在你看入\n迷的时候，不知不觉间就会出现一面\n真正的墙壁。
+
+[gScytherPokedexText] a402645ce6
+以忍者般敏捷的动作令猎物感到迷\n惑。然后趁对方麻痹大意的一瞬间用镰\n刀将其切碎。
+
+[gJynxPokedexText] 80d043a0c0
+会按独特的节奏扭动腰部。栖息在阿\n罗拉的迷唇姐，那动作更是妙不可\n言。
+
+[gElectabuzzPokedexText] f56b520961
+突发的停电，有一半是因为电击兽聚\n集在发电厂胡乱吞食电力造成的。
+
+[gMagmarPokedexText] 1c083be6d8
+感到疲劳时就跳入火山口，浸泡在熔\n岩中让身体解乏。全身以１２００度\n燃烧着。
+
+[gPinsirPokedexText] 9ff0800c2c
+用长长的角把对手夹住，就这么把对\n方夹成两半。非常强大，但很害怕寒\n冷。
+
+[gTaurosPokedexText] 2c0997e759
+在世界各地都有骑着肯泰罗生活的历\n史，但这一切的开端据说是在阿罗\n拉。
+
+[gMagikarpPokedexText] 0f8940380f
+力量很弱，派不上用场，但就只有繁\n殖力惊人。多得简直要看腻了。
+
+[gGyaradosPokedexText] cb421e199e
+据说，让暴鲤龙怒火中烧的某个街镇\n在一晚上就被燃烧殆尽，然后便消失\n无踪了。
+
+[gLaprasPokedexText] c174ca4014
+拥有很高的智商，理解人类的语言。\n心情好的时候会用美妙的声音唱歌。
+
+[gDittoPokedexText] 4edf614433
+通过重组细胞让自己样子变得和眼前\n的对手一模一样。相似度依个体而有\n所不同。
+
+[gEeveePokedexText] 34352dc029
+拥有不平衡性外加不稳定的遗传基\n因，因而蕴含着各种各样的进化可能\n性。
+
+[gVaporeonPokedexText] 08b10fcaf2
+细胞构造与水分子非常相似。在水边\n栖息，所以有时候会被错认为是人\n鱼。
+
+[gJolteonPokedexText] c9216bdde5
+喷出大约１００００伏特的电力。因\n为相当神经质，所以要与它变得亲密\n是非常困难的。
+
+[gFlareonPokedexText] 1ab490c232
+如果寻获树果或是捉到猎物，就会喷\n出火焰将其烤至完全熟透，之后大口\n大口吃掉。
+
+[gPorygonPokedexText] 9adaa52095
+大约２０年前，集当时的科学力量于\n一身，创造出来的人工宝可梦。
+
+[gOmanytePokedexText] 707ac9970f
+生活在古代海洋中的宝可梦。好像曾\n是始祖大鸟的食物，发现过带有齿痕\n的化石。
+
+[gOmastarPokedexText] 014db8f203
+被认为是由于身上沉重的壳而灭绝的\n古代宝可梦。好像是章鱼桶的远祖。
+
+[gKabutoPokedexText] 7ffbf1f093
+３亿年前繁衍兴旺的宝可梦。据说在\n某些地区，至今仍能偶尔看见活着的\n化石盔。
+
+[gKabutopsPokedexText] e26b9d207e
+为了在陆地上也能活动，身体开始了\n演化，但没等演化完，它就灭绝了。
+
+[gAerodactylPokedexText] 21511457db
+恐龙时代的宝可梦。用锯子一样的牙\n齿将猎物撕碎后吞食。
+
+[gSnorlaxPokedexText] f209359f2e
+据说拥有最强的胃袋。就连臭臭泥的\n毒对卡比兽的舌头来说也只是调味料\n而已。
+
+[gArticunoPokedexText] 4b86910eaf
+传说的鸟宝可梦。它能将冬日空中的\n空气中含有的水分冻结，降下雪花。
+
+[gZapdosPokedexText] d77ebe9ffc
+当天空黑暗，落雷不断时，这只传说\n的宝可梦就会出现。
+
+[gMoltresPokedexText] 2a8352b1ec
+传说的鸟宝可梦。当它挥舞起剧烈燃\n烧着的双翅，哪怕是夜空也会被点\n亮。
+
+[gDratiniPokedexText] 83f7799159
+通过反复蜕皮一点点长大。将蜕下的\n皮鞣制后做成的靴子是超高级商品。
+
+[gDragonairPokedexText] 4b5f8db7ad
+据说，在水晶般的珠子里蕴含着操纵\n天气的力量。
+
+[gDragonitePokedexText] 730ac210f6
+遇难得救的男人被带去的那个孤岛，\n是曾属于快龙的乐园。
+
+[gMewtwoPokedexText] f074d4bb3b
+超梦的基因几乎和梦幻完全一样，但\n是大小和性格却迥异得让人吃惊。
+
+[gMewPokedexText] 3277e185b2
+用显微镜可以看到它身上极短极细且\n密集的体毛。
+
+[gChikoritaPokedexText] d840a17170
+挥动头顶的叶片来威吓对手。\n同时叶片会飘出甜美的香气，\n营造出令对战双方都平静的\n柔和氛围。
+
+[gBayleefPokedexText] b4dee0433f
+脖子一圈生长着卷曲的叶片。\n每一片卷叶里都藏着一小株嫩芽，\n那株嫩芽散发的清香会让人\n充满干劲。
+
+[gMeganiumPokedexText] 801e5bcb38
+大竺葵花朵的芬芳能抚平情绪、\n使人冷静下来。战斗时它会\n散发更多让人舒缓的香气，\n削弱对手的斗志。
+
+[gCyndaquilPokedexText] 4dd9e63ef4
+遇到危险时会从背部喷出火焰\n保护自己。发怒时火势猛烈，\n疲惫时则会因为燃烧不充分\n而火花断断续续。
+
+[gQuilavaPokedexText] 772207ba1b
+会用猛烈的火焰风暴与灼热气流\n威吓对手。身手极其敏捷，\n即使在炙烤敌人时也能\n轻松闪避攻击。
+
+[gTyphlosionPokedexText] 31667effc2
+能借助炽热火焰制造出摇曳的\n热雾来隐藏身形。暴走时会引发\n猛烈的大爆炸，将周围一切\n化为灰烬。
+
+[gTotodilePokedexText] cf092dda72
+虽然体型娇小，下颚却极具力量。\n它也许只是在开玩笑似地轻咬，\n却拥有足以造成严重创伤的\n惊人咬合力。
+
+[gCroconawPokedexText] b950aa45ea
+一旦咬住猎物就绝对不会松口。\n由于牙齿尖端像鱼钩一样向后倒弯，\n咬入后就会死死卡住\n怎么也拔不出来。
+
+[gFeraligatrPokedexText] 84a382b163
+会张开大嘴来威吓敌人。\n战斗时会蹬动粗壮有力的后腿\n猛踢地面，以惊人的速度\n向对手猛冲过去。
+
+[gSentretPokedexText] e3172baef1
+到了睡觉时间会轮流负责放哨。\n一旦察觉危险，哨兵就会唤醒\n所有同伴。如果和群体走散，\n它会因恐惧而无法入睡。
+
+[gFurretPokedexText] 53605c80f2
+身躯非常苗条细长。遇到袭击时\n能钻进狭小的缝隙逃走。\n虽然四肢很短，但动作却极其\n矫健灵活。
+
+[gHoothootPokedexText] 7d9258bffc
+每天必定会按固定的节奏倾斜脖子。\n过去人们会养它来代替时钟。
+
+[gNoctowlPokedexText] 5d2d7bb392
+即便是在黑暗里，它的眼睛也能看得\n一清二楚，不会放过任何猎物。所以\n也被称为黑夜帝王。
+
+[gLedybaPokedexText] 3a9dc1c137
+因为胆小，不总是聚在一起就会感到\n不安。背后的花纹每只都会有细微的\n不同。
+
+[gLedianPokedexText] b0ff23b94c
+据说星光是它的能量，但平时也非常\n喜爱吃树果。白天就用草包裹着睡\n觉。
+
+[gSpinarakPokedexText] bde6b659da
+一心一意地等着，直到爱吃的萌虻落\n入巢中。实在是有耐心的宝可梦。
+
+[gAriadosPokedexText] 8f2d561ed8
+也有地区会使用阿利多斯的丝来织\n布。因布料结实而广受好评。
+
+[gCrobatPokedexText] 446d2dcfa8
+连双脚也变成翅膀的结果就是不擅长\n在地上行动。只能爬着到处活动。
+
+[gChinchouPokedexText] c46bd8fa62
+２根触手原本是鳍。释放电力让猎物\n麻痹后进行袭击。
+
+[gLanturnPokedexText] 6d54a6b259
+探头望向夜晚的海面，如果看到犹如\n闪烁的星星一样的光，那是电灯怪\n哦。
+
+[gPichuPokedexText] 09744a3e45
+运用电的水平还不够。稍不留神就被\n自己的电麻到也时有发生。
+
+[gCleffaPokedexText] 9821f14456
+在流星闪耀的深夜里凝望着天空的样\n子，似乎是在怀念故乡。
+
+[gIgglybuffPokedexText] dfc81dd52b
+喜欢唱歌，但还不怎么在行。如果能\n给予恰当的表扬，就会渐渐有所提高\n哦。
+
+[gTogepiPokedexText] 3dd8447ef0
+壳内好像塞满了很多幸福，据说如果\n能温柔对待它，它就会把幸运分给对\n方。
+
+[gTogeticPokedexText] dfa54c88d1
+据说它是为了将幸福带给性格温柔的\n人而现身的。
+
+[gNatuPokedexText] 64d2ef20de
+虽然还无法飞行，但跳跃力超群。能\n跳上很高的树枝啄食树芽。
+
+[gXatuPokedexText] e63fe542e8
+据说该宝可梦虽然有着能预知未来的\n力量，但却没有能改变未来的力量。
+
+[gMareepPokedexText] 0a9682f7ec
+用咩利羊的毛制成的衣服容易起静\n电，所以会做特殊加工。
+
+[gFlaaffyPokedexText] 8f504ad84f
+毛发不生有如橡胶一样的皮肤不会导\n电，即便触电了也很安全。
+
+[gAmpharosPokedexText] c894742a32
+尾巴上的光能传至宇宙，所以身在何\n处一目了然。因此它平时不会让尾巴\n发光。
+
+[gBellossomPokedexText] 2608572e13
+在南国大量生活着。跳舞时花瓣会互\n相碰触，发出悦耳的声音。
+
+[gMarillPokedexText] 4ae4305472
+圆圆的尾巴拥有救生圈的功能。球里\n满是转变为了油脂的营养。
+
+[gAzumarillPokedexText] b980b0ba0e
+一天大部分的时间都在水中度过。天\n晴时会浮到水面上晒太阳。
+
+[gSudowoodoPokedexText] 693a3830e7
+为了不被袭击而模仿成树木的样子，\n但如果被讨厌的水泼到，就会慌慌张\n张地逃走。
+
+[gPolitoedPokedexText] 23ec1d1fb4
+在有月亮的夜晚聚集起来大合唱。那\n鸣叫声如怒吼般，并不美妙，但却别\n有韵味。
+
+[gHoppipPokedexText] d4d32572e6
+会顺着微风四处飘浮游荡。\n一旦感觉到强风即将逼近，\n毽子草们就会彼此连结叶片\n以免被狂风吹飞。
+
+[gSkiploomPokedexText] b446222020
+气温升到大约18度以上时，\n花朵就会绽放。由于开花状态\n会随气温变化，它有时还会被\n用来当作温度计。
+
+[gJumpluffPokedexText] 2e1f389fb9
+乘着温暖的南风越过海洋，\n飞向遥远的异国他乡。\n飘浮在空中时若碰上冷空气，\n就会降落到地面上。
+
+[gAipomPokedexText] 0f6a9ee01b
+习惯用尾巴做各种事情后，手就变得\n不怎么灵活了。会在很高的树上筑\n巢。
+
+[gSunkernPokedexText] 34b2069a19
+为了保留体内用来进化的养分，\n总是尽可能减少行动。\n它不进食其它食物，只靠饮用\n清晨的露水维生。
+
+[gSunfloraPokedexText] fd8978c0c3
+能将阳光转化为自身所需的营养。\n在温暖的白天精力十足地活动，\n然而只要太阳一下山，就会立刻\n停止一切动作。
+
+[gYanmaPokedexText] ae0760b1de
+不用转动眼球就能看到周围\n360度的景象。飞行技术高超，\n擅长急停与空中转向，能迅速\n追上瞄准的猎物。
+
+[gWooperPokedexText] 9bc119a42e
+在冰冷的水中生活。附近天气变凉之\n后，也会来到地上觅食。
+
+[gQuagsirePokedexText] 3eaf5fd734
+就算脑袋撞上船底或河里的岩石，也\n完全不会去在意，悠然自在地游泳的\n悠闲宝可梦。
+
+[gEspeonPokedexText] a4d2d2a846
+利用又细又短的体毛，从空气的流动\n中，连对手的行动也能一瞬间就察\n觉。
+
+[gUmbreonPokedexText] ec2efe3683
+发怒的时候会从全身的毛孔里喷出混\n合了毒素的汗液，袭击对手的眼睛。
+
+[gMurkrowPokedexText] ed550ae60c
+日落时醒来，夜晚飞行。也有俗话\n说，黑暗鸦出窝，赶紧要回家。
+
+[gSlowkingPokedexText] dbc7366080
+受被咬到的毒素影响，拥有天才的头\n脑。能自由自在地操纵精神力量。
+
+[gMisdreavusPokedexText] 3f32ce755f
+千方百计地吓唬人类，吸取生命的能\n量。吓人的练习一天也不落。
+
+[gUnownPokedexText] bb7b52ced9
+外形酷似古代文字的宝可梦。\n尽管研究仍在进行，但究竟是\n古代文字在先还是未知图腾在先，\n至今仍是一个谜。
+
+[gWobbuffetPokedexText] c2af79bdba
+讨厌光和冲击。受到攻击时，身体就\n会膨胀，反击也会因此变强。
+
+[gGirafarigPokedexText] 783607bed2
+草食性的宝可梦，吃草和树芽。\n当它正在进食时，它那根尾巴\n也会配合着做出宛如在咀嚼\n吞咽般的动作。
+
+[gPinecoPokedexText] a0910dd9b5
+会挂在树上静静等待作为它猎物的虫\n宝可梦送上门来。在阿罗拉，它喜欢\n吃的是萌虻。
+
+[gForretressPokedexText] 91c1c5baf8
+只要一有东西靠近，它就会射出钢铁\n外壳的碎片进行攻击。这是一种无意\n识的条件反射。
+
+[gDunsparcePokedexText] 949e8a03c4
+能挖掘地面移动。会友好地和地鼠共\n用各自的隧道。
+
+[gGligarPokedexText] b472b7be99
+滑翔时不会发出丝毫声响。\n会用后脚与前臂的大钳子紧紧\n抓住对手的脸部，随后再以\n毒针刺向对方。
+
+[gSteelixPokedexText] c968c7735a
+据说当大岩蛇活到了１００年以上，\n身体的成分就会变得如同钻石一般。
+
+[gSnubbullPokedexText] 3b1b83cdb0
+脸很严厉，但其实相当胆小。拼命威\n吓的表情在女性中很有人气。
+
+[gGranbullPokedexText] a3f9617745
+发达的下颚和沉重的牙齿是它的武\n器。只要不惹怒它，很少会被咬到哦。
+
+[gQwilfishPokedexText] daa978ede1
+对手的体型越是巨大，它就会喝下越\n多的水使身体膨胀，仿佛马上就要破\n裂一般。
+
+[gScizorPokedexText] d1c8831789
+为了防止战斗时变得过热，而令金属\n的身体熔化，会使用翅膀调节体温。
+
+[gShucklePokedexText] 39903e96e7
+甲壳里储存着树果。为了避免受到袭\n击，它会一动不动地躲在岩石下面。
+
+[gHeracrossPokedexText] 9d4ff3d632
+粗粗的角是其骄傲。在阿罗拉，锹农\n炮虫是它最大的竞争者，双方经常大\n打出手。
+
+[gSneaselPokedexText] 3f59fd4b5a
+狡黠凶恶的性格。趁着双亲不在就侵\n入巢穴，将蛋盗出。
+
+[gTeddiursaPokedexText] d58cba5737
+常常舔食渗满蜂蜜的甜美手掌。\n熊宝宝会自己收集树果与大针蜂\n采集的花粉，把它们混合在一起\n制作专属蜂蜜。
+
+[gUrsaringPokedexText] d8404b8fbb
+据说在溪流众多、参天大树林立的\n森林里生活着圈圈熊。\n它每天都会在自己的森林中漫步\n寻找可口的食物。
+
+[gSlugmaPokedexText] d75da53eff
+栖息在火山地带的宝可梦。\n身体一旦变冷，表皮就会变硬\n导致动弹不得。为了避免那样，\n它总是在岩浆附近睡觉。
+
+[gMagcargoPokedexText] c528e19cbf
+背上的外壳是由冷却凝固的岩浆\n构成的。漫长岁月中在火山口\n生活的经历，使熔岩蜗牛的身躯\n都化作了滚烫岩浆。
+
+[gSwinubPokedexText] 79ecf1cc55
+为了寻找食物，会用鼻子摩擦地面并\n进行挖掘。偶尔会挖到温泉。
+
+[gPiloswinePokedexText] 74ac6e9a2c
+朝着对手冲过去时，背上的体毛会倒\n竖起来。对声音极度敏感。
+
+[gCorsolaPokedexText] efa50bb528
+头顶上长着珊瑚枝。虽然相当容易折\n断，但大约３天就能恢复哦。
+
+[gRemoraidPokedexText] 67b95b4994
+会粘在巨翅飞鱼身上，吃一点残羹剩\n饭。如果巨翅飞鱼受到袭击，它就会\n与其一同战斗。
+
+[gOctilleryPokedexText] 995d451b9b
+逃跑时吐出来的墨汁很特别。里面有\n着能让嗅觉变迟钝的成分，连鼻子灵\n敏的宝可梦也能迷惑。
+
+[gDelibirdPokedexText] c49318b6c2
+原本很喜欢寒冷的地方，但是阿罗拉\n的信使鸟好像即便是有点儿炎热也能\n忍耐。
+
+[gMantinePokedexText] bb69baf1f6
+阿罗拉的人气特产是绘有巨翅飞鱼在\n海浪上优雅跳跃的明信片及海报。
+
+[gSkarmoryPokedexText] a9349a2465
+每次成长都会脱落的羽毛又薄又锐\n利。过去的战士将之当做刀来使用。
+
+[gHoundourPokedexText] 32bd9edd7e
+擅长与伙伴的合作。如果成为同伴，\n就会非常听从训练家的命令。
+
+[gHoundoomPokedexText] 2f8be246e4
+能喷出混有毒素的火焰结果对手。会\n和群体中的成员平分猎物。
+
+[gKingdraPokedexText] fcc0bbb17e
+会在暴风雨袭来时出现在海面上。如\n果遇到快龙，便会开始激烈的争斗。
+
+[gPhanpyPokedexText] e0dc4e6634
+大大的耳朵就像一把宽扇子。\n觉得炎热时，它会不住地扇动\n耳朵乘凉。别看它年纪还小，\n力气却非常大。
+
+[gDonphanPokedexText] 2ded9a7233
+拥有轻易拉动自卸卡车的怪力。\n表皮已硬化到岩石般的强度，\n普通的攻击连在它身上留下\n一点擦痕都做不到。
+
+[gPorygon2PokedexText] 6ea3ae49d9
+将行星的开发纳入视野，以当时的最\n新技术升级了多边兽。
+
+[gStantlerPokedexText] 6f3536f1cf
+惊角鹿华丽优雅的鹿角曾被当作\n珍贵艺术品以高价交易。\n正因如此，这种宝可梦一度被\n过度捕猎到几近灭绝。
+
+[gSmearglePokedexText] a552158a16
+用从尾巴尖尖慢慢渗出的体液绘出独\n有的标记，宣告自己的领地。
+
+[gTyroguePokedexText] 04482c4329
+永远都是精力充沛的样子。为了变\n强，就算输了一次又一次，也会不断地\n站起来迎战对手。
+
+[gHitmontopPokedexText] 7b2d618851
+会旋转身体使出踢击。当它高速旋转\n身体时，会直接钻进地底下。
+
+[gSmoochumPokedexText] 8276b2fa5e
+在确认某样东西时，会先用嘴唇而不\n是手去触碰试试。会经常用舌头舔去\n污渍。
+
+[gElekidPokedexText] 2fb557e4af
+在家的时候，插座就相当于奶瓶。可\n以从中滋滋地吸取电力哦。
+
+[gMagbyPokedexText] e108bdefd3
+在火山地带经常能见到。如果冒失地\n给了它食物的话会很高兴，激动地喷\n出６００度的火。
+
+[gMiltankPokedexText] 90ca91f2d0
+这款牛奶营养丰富且热量很高。所以\n饮用过量的话就会变成大奶罐那样的\n体型。
+
+[gBlisseyPokedexText] 1e621ba34a
+如果吃了据说饱含着幸福的幸福蛋的\n蛋，无论怎么残暴的宝可梦都会变得\n温和。
+
+[gRaikouPokedexText] 576de9d4be
+体能如闪电疾驰般迅猛的宝可梦。\n它的咆哮宛如无数道落雷轰然炸响，\n能震动大地与天空，在空气中\n掀起强烈的冲击波。
+
+[gEnteiPokedexText] 81dd16329b
+体内蕴含着岩浆般炽热斗志的\n宝可梦。传说它诞生于火山喷发，\n能够吐出吞噬一切的烈焰将所及之物\n燃烧殆尽。
+
+[gSuicunePokedexText] 41b2fb07b4
+蕴含清泉般温柔灵气的宝可梦。\n能够以优雅华丽的身姿滑过大地，\n并且拥有将污浊的污水一瞬间\n净化的神奇力量。
+
+[gLarvitarPokedexText] 5ab8dc9271
+诞生于地下，会一边吃着泥土，一边\n朝至亲所在的地面前进。因为光线刺\n眼，所以它不太能适应哦。
+
+[gPupitarPokedexText] bb0a712876
+它是令人头痛的宝可梦。不等进化完\n成就会利用压缩气体四处乱飞大闹来\n纾解压力。
+
+[gTyranitarPokedexText] d4e78cdcdd
+会在山中徘徊以寻求战斗对手。但如\n果遇到的是比自己弱小的对手，它就\n会视若无睹地离开。
+
+[gLugiaPokedexText] 20554bbbfb
+哪怕只是轻轻扇动一下翅膀，\n威力也足以掀翻房屋。正因如此，\n它选择远离尘世，隐居在人迹罕至\n的幽暗深海之中。
+
+[gHoOhPokedexText] 354fae5393
+身上的羽毛会随照射角度的不同\n闪耀七彩光辉，据说能带来幸福。\n传说它就栖息在绚丽彩虹的\n尽头之处。
+
+[gCelebiPokedexText] 13534b8d07
+拥有能够穿越时光的力量。在许多时\n代都留下了将它视为森林之神的记\n录。
+
+[gTreeckoPokedexText] 94c51cbf5a
+会在森林中的参天巨树上筑巢。\n只要有外来者靠近自己的地盘，\n就会毫不留情地加以威吓，因此被称为\n森林树木的守护者。
+
+[gGrovylePokedexText] 5cb18f74db
+全身各处长着浓密的叶片。\n在草木繁茂的深林当中，这些叶片\n能帮助森林蜥蜴很好地隐蔽身形，\n避开天敌的视线。
+
+[gSceptilePokedexText] 96c4fa6f13
+在密林中拥有无人能敌的实力。\n会细心地照料森林中的树木花草，\n并且通过沐浴阳光来调节\n自身的体温。
+
+[gTorchicPokedexText] b979dbd379
+遭遇袭击时会吐出体腹内孕育的\n火球进行反击。因为身处黑暗之中\n就看不见四周的情况，所以火稚鸡\n十分讨厌漆黑的地方。
+
+[gCombuskenPokedexText] d15e1bd82f
+每秒能迅猛地踢出10记飞腿。\n内心充满强烈的斗志，在对手\n彻底放弃之前，它的攻势绝不会\n有一刻停歇。
+
+[gBlazikenPokedexText] eb190d1dc1
+会修习活用拳打与脚踢的格斗技。\n每隔几年身上的旧羽毛就会燃尽，\n随后重新长出焕然一新的柔韧\n鲜亮羽毛。
+
+[gMudkipPokedexText] c549e9ac01
+在陆地上时，能用四只脚稳稳扎地，\n凭借强大的爆发力撬起巨大的岩石。\n到了睡觉的时候，会把自己埋进\n水边的泥土里休息。
+
+[gMarshtompPokedexText] 30b5d9b50c
+发达强韧的后肢让它得以直立行走。\n由于皮肤一旦干燥就会变得虚弱，\n它会通过在泥巴地里玩耍来给\n身体补充水分。
+
+[gSwampertPokedexText] 93a67beb47
+一旦敏锐察觉到暴风雨和海啸\n即将逼近，就会搬来巨石堆叠起\n坚固的堤坝护住海边巢穴。游泳速度\n堪比水上摩托艇。
+
+[gPoochyenaPokedexText] 2ab9440c00
+会露出尖锐的獠牙凶狠地威吓敌人，\n并死咬不放地追赶逃跑的猎物。\n但要是对方转而奋起反击，\n它就会立刻夹起尾巴逃跑。
+
+[gMightyenaPokedexText] 70d3cefbfd
+在野外以群体为单位生活，绝不\n违抗首领的指令。大狼犬会以\n天衣无缝的团队协作，将面前的\n猎物彻底击倒。
+
+[gZigzagoonPokedexText] 019c084ad9
+会用背上的硬毛摩擦树木，留下代表\n自己地盘的标记。性情比伽勒尔的蛇\n纹熊温驯。
+
+[gLinoonePokedexText] dd861ad402
+体毛拥有良好的韧度与质感。用它身\n上掉下来的毛制成的剃须刷是最上等\n的高级货。
+
+[gWurmplePokedexText] 1b6953801a
+喜欢扒在树枝上啃食树叶。从嘴里\n吐出的白丝一接触到空气就会变得\n黏糊糊的，能借此减缓逼近的\n敌人动作。
+
+[gSilcoonPokedexText] a390b03c65
+动用在刺尾虫时期储蓄起来的能量\n静静为进化作准备。靠着两只眼睛\n时刻警戒并观察着周遭的风吹草动。
+
+[gBeautiflyPokedexText] b73017cc02
+色彩斑斓的花纹翅膀是它最醒目的\n特征。经常飞过繁花盛开的草地\n吸食花蜜。一旦被惹怒，就会凶猛地\n向对手发起攻击。
+
+[gCascoonPokedexText] 7a62f83691
+为了躲避天敌的追捕，会藏身在\n宽大树叶背面或枝桠缝隙里一动不动，\n还会将枯叶贴在身上当作伪装。
+
+[gDustoxPokedexText] 2384d33208
+夜间才会活动的夜行性宝可梦，\n常会被街灯吸引从山野飞来。\n挥动翅膀时会从鳞粉中撒落\n剧毒粉末。
+
+[gLotadPokedexText] 7f1b37c316
+会走来走去寻找清水。如果长时间不\n饮水的话，头上的叶子就会枯萎。
+
+[gLombrePokedexText] 4674fe913b
+傍晚时开始活动的夜行性宝可梦。喜\n欢吃河底的水苔。
+
+[gLudicoloPokedexText] ff75544c8e
+快乐的音乐节奏会让乐天河童的细胞\n活性化，使其发挥出强大的力量。
+
+[gSeedotPokedexText] 9114be87f6
+在它一动不动的时候，看上去和树果\n没有分别。以吓唬来啄食自己的宝可\n梦为乐。
+
+[gNuzleafPokedexText] d4e8bbc8c0
+栖息于森林的深处。会用头上的叶子\n做成笛子，吹出令人感到不安的音\n色。
+
+[gShiftryPokedexText] baa54d4c19
+过去被敬畏为森林之神的宝可梦。有\n着读取对手想法并抢先一步行动的能\n力。
+
+[gTaillowPokedexText] a10e657298
+尽管身形娇小却胆识过人，即使\n面对体格庞大的盔甲鸟也敢势均力敌\n地交锋。不过一饿肚子，斗志就会\n一下子减弱。
+
+[gSwellowPokedexText] bed9310edb
+大王燕会从高空高速俯冲捕捉猎物，\n从未失过手。它会振翅飞向气候\n温暖怡人的土地寻找新的居所。
+
+[gWingullPokedexText] 5aa1a4248a
+为了轻盈，骨骼空空的。用大大的翅\n膀迎风，向着浩瀚天空飞翔。
+
+[gPelipperPokedexText] 5748d7a603
+鸟嘴鼓得大大的，幼儿园小朋友这么\n大的孩子正好能完全进入。
+
+[gRaltsPokedexText] 407b4d0b93
+能敏锐地捕捉人和宝可梦的感情。感\n受到敌意后就会躲进暗处。
+
+[gKirliaPokedexText] e174a50b42
+当训练家高兴的时候，奇鲁莉安会充\n满能量，开心地转着圈跳舞。
+
+[gGardevoirPokedexText] 7d8e2f5cb5
+有着预知未来的能力。在保护训练家\n的时候，会发挥出最强的力量。
+
+[gSurskitPokedexText] dfd764e198
+在水面像滑行一样移动。为了寻找食\n物，几次三番和滴蛛打架。
+
+[gMasquerainPokedexText] 26d5b1d168
+用触角上的眼珠花纹威吓敌人。用４\n根翅膀前后左右灵活飞行。
+
+[gShroomishPokedexText] ba7751f658
+最爱啃食森林里潮湿肥沃的腐殖土。\n如果在大雨刚歇的雨后走进森林，\n经常能看见许多蘑蘑菇正在专心地\n享用地上的腐土。
+
+[gBreloomPokedexText] fad99d9dc4
+会从头顶伞帽的小孔撒布毒孢子。\n喜爱温暖湿润的环境，平时以\n草原与森林里的植物和树果为食。
+
+[gSlakothPokedexText] 8a718d6a16
+一整天从早到晚都在呼呼大睡。\n一生中几乎不会更换栖居的巢穴，\n但偶尔也会顺着水流游过长长的\n河流迁徙。
+
+[gVigorothPokedexText] fb55f1e938
+浑身涌动着过剩的精力而根本闲不住。\n整天都在原野与山林间狂奔不止，\n若不宣泄完体力，晚上甚至\n连睡都睡不着。
+
+[gSlakingPokedexText] d29204184c
+每当果实成熟的季节，成群请假王\n就会聚集在果树四周，一动不动地\n耐心等待树上熟透的果实自己\n掉落下来。
+
+[gNincadaPokedexText] f7e6c1c026
+因为长时间生活在地下，所以眼睛几\n乎什么都看不到。会靠触角来探察周\n围的情况。
+
+[gNinjaskPokedexText] 5573edc922
+如果一直听它的叫声，就会让人头痛\n不止。会以眼睛无法看清的速度移\n动。
+
+[gShedinjaPokedexText] 8f7ebce165
+它是一种在土居忍士进化时，会神不\n知鬼不觉地出现在精灵球里的神奇宝\n可梦。
+
+[gWhismurPokedexText] 29c62ad9b8
+叫声的音量超过了１００分贝。如果\n听到它在近处大叫，之后的一整天都\n会头痛不止。
+
+[gLoudredPokedexText] 7cbb90446f
+它的耳朵有着扬声器的功能。会从耳\n朵中发射出威力足以掀翻一整座房子\n的音波。
+
+[gExploudPokedexText] 91a07c123f
+以前的人们曾利用爆音怪发出的巨\n响，与相隔遥远的城镇居民联系。
+
+[gMakuhitaPokedexText] 0044f3c2ca
+最早是从其他地区被带到这儿来的，\n但现在阿罗拉的幕下力士比较有名。
+
+[gHariyamaPokedexText] 9e7e1b8dfd
+因怪力而为人所知，但上了年纪后就\n会停止战斗，转而负责训练幕下力\n士。
+
+[gAzurillPokedexText] 90cbeb9d13
+球形的尾巴拥有如同橡胶球一般的弹\n性，里面贮满了它成长所需的营养。
+
+[gNosepassPokedexText] e3a9c01133
+朝北鼻鼻子上的磁铁绝对不会失灵，\n所以是训练家旅行时的良伴。
+
+[gSkittyPokedexText] 10c6a8bd3a
+天真可爱的举止让它倍受欢迎。\n在进入战斗状态时会让尾巴高高翘起，\n并用尖锐的吼叫声试图威吓对手。
+
+[gDelcattyPokedexText] 83a3be47e1
+不会固定栖息在同一个巢穴，而是\n习惯四处寻觅舒适温暖的地方睡觉。\n属夜行性宝可梦，每到黄昏时分\n才开始活跃起来。
+
+[gSableyePokedexText] f2279f3dba
+非常喜欢宝石，因此到处追着小碎\n钻。但却被尖牙陆鲨半路夺走。
+
+[gMawilePokedexText] 37038003a5
+狡黠而又恐怖的宝可梦。用可爱的举\n止让人麻痹大意，然后出其不意地用\n大颚一口吞下。
+
+[gAronPokedexText] 9f2194b1a2
+食用铁矿石，偶尔也会吃铁路的轨\n道，从而打造出保护身体的钢铁盔甲。
+
+[gLaironPokedexText] eddcf2a49d
+由于可多拉所栖息的山上有着丰富的\n泉水和铁矿石，因此经常会与人类发\n生争端。
+
+[gAggronPokedexText] 2212fabb4d
+会用能够刺穿铁板的锐利尖角在撞击\n敌人的同时攻击对方。
+
+[gMedititePokedexText] 302c889faa
+每天都坚持打坐冥想数小时之久。\n经历了极其严苛的瑜伽修行之后，\n精神力被锻炼到连身体都能靠意念\n飘浮在半空。
+
+[gMedichamPokedexText] 299fe84574
+在突破极限的艰苦瑜伽修行中，\n获得了预知对手下一步行动的能力。\n对战时会以宛如优雅舞蹈般的身姿\n来回周旋。
+
+[gElectrikePokedexText] 7556871a43
+通过空气与体毛的摩擦产生静电。落\n雷兽如果奔跑，会发出噼里啪啦的声\n音。
+
+[gManectricPokedexText] 0894bd6c89
+在不自然的雷云之下有着雷电兽。听\n说会用和雷同等的速度奔驰。
+
+[gPluslePokedexText] f1dc1dbaf4
+有着为同伴鼓劲加油的习性。\n它会让自己爪子放出的电流发生短路，\n以此制作出闪烁着电火花的啦啦队\n彩球来助威。
+
+[gMinunPokedexText] afaa186df9
+在一场宝可梦学术会议上有报告指出，\n同时沐浴正电拍拍与负电拍拍\n发出的电流，能促进血液循环，\n让人精神焕发。
+
+[gVolbeatPokedexText] 92cb61d254
+会点亮尾部的发光器成群结队飞行，\n在夜空中描绘出几何图案。\n如果池水变得污浊，它们就会\n举族迁移筑巢。
+
+[gIllumisePokedexText] 36398bf62e
+入夜后才开始活动的夜行性宝可梦。\n它会引导电萤虫群在夜空中画出图纹，\n至今已确认超过200种不同图案。
+
+[gRoseliaPokedexText] 7396c14d84
+只要闻到它的花香，就能放松心情。\n浓郁的香味是毒蔷薇有活力的证明。
+
+[gGulpinPokedexText] dbf13d8ff1
+这种宝可梦的胃液甚至能消化废铁。\n张开大嘴只需要一口，就能吞下\n与自己身体差不多大小的东西。
+
+[gSwalotPokedexText] 356f26cb66
+拥有几乎能消化世间万物的强酸胃液。\n全世界唯一一样吞食兽没法消化的，\n就只有它自己的胃袋而已。
+
+[gCarvanhaPokedexText] 63df389ac3
+每个群体都拥有自己的领地。对于入\n侵者，会毫不留情地露出牙齿发动袭\n击。
+
+[gSharpedoPokedexText] d801f41bf3
+以１２０公里的时速追击猎物，用连\n铁都能咬碎的牙齿捕杀。通常称之为\n大海恶霸。
+
+[gWailmerPokedexText] e27330011b
+喜欢吓人。喝入海水鼓成球一样，弹\n跳着玩。
+
+[gWailordPokedexText] e8942a7d8e
+有成群结队追逐猎物的习性。用大大\n的嘴巴将弱丁鱼群一口气尽数吞下。
+
+[gNumelPokedexText] 011d5ca35e
+呆火驼在背上的驼峰里蓄存着滚烫的\n岩浆。身体非常结实强壮，能驮运\n重达100公斤的货物，自古以来\n就在协助人类劳作。
+
+[gCameruptPokedexText] 7161f50a00
+栖息在火山口的宝可梦。每过10年，\n背上的火山口都会剧烈喷发一次。\n关于火山喷发的具体原因，目前\n仍在调查研究之中。
+
+[gTorkoalPokedexText] 43ad6eef7e
+煤炭是其能量的来源。在煤炭龟栖息\n着的山里，沉睡着大量的煤炭。
+
+[gSpoinkPokedexText] 3784122879
+能够随心所欲操控超能力的宝可梦。\n哪怕在睡着之后，它的弹跳都不会\n停下来。最喜欢吃生长在地下的\n可口蘑菇。
+
+[gGrumpigPokedexText] 22392620d6
+会把蕴蓄的超能力储存在额头的黑珍珠\n里面。使出超能力时会跳起奇妙的\n舞步，那种舞姿在海外地区一度\n大受欢迎。
+
+[gSpindaPokedexText] 216888be7d
+晃晃悠悠，步伐不稳健，但晃晃斑自\n己是打算要笔直走路的哦。
+
+[gTrapinchPokedexText] ba01c6fbae
+一整个星期什么都不吃也能生存。一\n动不动地呆在巢穴底部等待猎物的到\n来。
+
+[gVibravaPokedexText] 8462535c06
+还不发达的翅膀，比起飞行，反而更\n多地用于通过摩擦产生超音波攻击敌\n人。
+
+[gFlygonPokedexText] 79a64880fe
+挥动翅膀的声音简直就是歌声。凡是\n被这声音迷惑的，最终会被卷入沙暴\n成为沙漠蜻蜓的食物。
+
+[gCacneaPokedexText] d0ae8ee2d7
+生长在几乎终年无雨的酷热沙漠里。\n对战时会挥舞长满粗大尖刺的手臂。\n一年只会开出一次亮丽娇嫩的\n黄色小花。
+
+[gCacturnePokedexText] 3151e63536
+经历了数千年漫长岁月在严酷沙漠中\n的洗礼，血液也变得和沙子一模一样。\n因为习性偏向夜行，只在夜晚\n外出猎食。
+
+[gSwabluPokedexText] a0ef08c9b8
+像丝绵一样的翅膀中含有空气，触感\n蓬松。绝不会忽视对翅膀精细地保\n养。
+
+[gAltariaPokedexText] 490ba699d6
+一边舒适地在天空中飞翔，一边发出\n优美的哼唱，让听到之人都为之沉\n醉。
+
+[gZangoosePokedexText] a861ce1d0e
+战斗时会用双足直立，挥动前爪锋利\n尖锐的利爪发起进攻。只要碰上\n任何一只饭匙蛇，浑身的毛发\n都会瞬间倒竖起来。
+
+[gSeviperPokedexText] ee83e959ae
+与猫鼬斩是一辈子的宿敌。\n它会甩动那条渗出剧毒的刀锋长尾，\n以此反击猫鼬斩那令人眼花缭乱的\n敏捷身法。
+
+[gLunatonePokedexText] d7c318a9c6
+月亮的盈缺似乎会影响它力量的增\n减。每到满月之夜就会变得活跃。
+
+[gSolrockPokedexText] 7ea2ae274d
+当它旋转自己的身体时，会发出太阳\n般的光芒，让敌人的眼睛暂时失明。
+
+[gBarboachPokedexText] c206e3d458
+２根胡子是灵敏的雷达。即使在泥泞\n浑浊的水中，也能侦查到猎物的位\n置。
+
+[gWhiscashPokedexText] 045b1a84d4
+只要是动的东西，无论什么都会咬住\n不放大吃特吃。平常就一直埋伏在沼\n泽底部一动不动地等待着猎物。
+
+[gCorphishPokedexText] 2259895ce8
+被没有坚持培育的训练家放生了的个\n体在增加，即使在阿罗拉也变得时常\n能见到了。
+
+[gCrawdauntPokedexText] 8451b5d1f8
+性格暴躁，喜欢打架，但如果钳子掉\n落，就会一下子弱下来。在再生之\n前，都会提心吊胆的。
+
+[gBaltoyPokedexText] 1337cbfe24
+在原始人所居住的洞穴墙壁上，描绘\n着像是天秤偶的宝可梦的样子。
+
+[gClaydolPokedexText] c492596323
+如果淋湿，身体就会溶解掉。所以下\n雨时会用精神力量包住全身，保护自\n己。
+
+[gLileepPokedexText] c4f0c97c61
+曾生活在古代温暖的海里。伪装成海\n草，埋伏着等待猎物，等对方靠近的\n时候一口吞下。
+
+[gCradilyPokedexText] 3c751c7206
+平常栖息在海的浅滩底部，退潮的时\n候就爬到陆地上，四处寻找猎物。
+
+[gAnorithPokedexText] 79660a79ae
+从化石复原而来的太古羽虫即使放到\n海里，也不会有精神。因为现在的水\n质已和当时不同了。
+
+[gArmaldoPokedexText] 96c5c22d1c
+生活在陆地上，曾为了寻找猎物而出\n发去海里狩猎。锐利的爪子是它最大\n的武器。
+
+[gFeebasPokedexText] 91fbab425d
+即使在脏水里也完全不介意的强壮的\n宝可梦。但破破烂烂一副寒酸的样\n子，所以不受欢迎。
+
+[gMiloticPokedexText] 2074df6fb9
+也被称为最美的宝可梦，一直给予许\n多艺术家灵感。
+
+[gCastformPokedexText] eaf4181d31
+根据天气而改变样子。听说气温和湿\n度的变化对细胞有影响。
+
+[gKecleonPokedexText] b737c113c3
+能改变身体的颜色，融入周围景色\n中。如果长时间不管它，就会闹别扭不\n现身。
+
+[gShuppetPokedexText] 1f1c582b22
+因为会吞食类似于怨恨、嫉妒之类的\n感情，所以对于有的人来说是可贵的\n存在。
+
+[gBanettePokedexText] ede570e003
+怨念附在被丢弃的玩偶身上，打算寻\n找丢弃自己的人来报仇。
+
+[gDuskullPokedexText] 9f80242df2
+据说，一旦发现不听话的孩子，就会\n在深夜将其带去某个地方。
+
+[gDusclopsPokedexText] d021c4833f
+身体内部是空的。只要一张开嘴就会\n像黑洞一样吸入所有东西
+
+[gTropiusPokedexText] fa62ebd5a2
+栖息在阿罗拉的热带龙脖子里结的那\n串水果比其他地区的甜得多，是最最\n棒的。
+
+[gChimechoPokedexText] bf706d82f0
+只要酷暑季节一到就会活跃地飞翔。\n群体之间会使用7种音色迥异、\n辨识度极高的叫声彼此进行\n交谈联络。
+
+[gAbsolPokedexText] caa0da9eb2
+在迷信盛行的过去，因被认为会招来\n灾祸而遭到厌恶，并被赶到深山中\n去。
+
+[gWynautPokedexText] 301c34c3c9
+和大群伙伴一起行动，通过和伙伴彼\n此推挤来锻炼自己的忍耐力。
+
+[gSnoruntPokedexText] 0d7da56747
+等发觉时，已在阿罗拉增多起来。据\n说，雪童子栖息过的家庭会子孙满堂\n家族繁荣。
+
+[gGlaliePokedexText] e32f0dfceb
+据说是即将登顶雪山，却罹难的登山\n家的遗憾，附在岩石上诞生而成。
+
+[gSphealPokedexText] 7cf00be66f
+圆溜溜的身体被厚厚的脂肪包裹着，\n滚起来比走路要快。
+
+[gSealeoPokedexText] b77e7b96bb
+在浮冰上生活。能一边游泳一边分辨\n猎物的味道，找到对方的位置并将其\n捕获。
+
+[gWalreinPokedexText] f46bb413e9
+２、３０只一起群居。受到敌人袭击\n时，首领会拼命保护族群。
+
+[gClamperlPokedexText] 49cfcb2000
+别看它长这样，它可是食肉的。用２\n片外壳牢牢夹住猎物，直到完全不动\n了才会放开。
+
+[gHuntailPokedexText] b7716a1565
+游泳能力不太强。会挥动尾巴来吸引\n猎物，在很接近的时候一口咬住。
+
+[gGorebyssPokedexText] d4a147a68e
+身体的颜色根据水温而变化。阿罗拉\n的樱花鱼呈现出令人炫目的鲜艳色\n彩。
+
+[gRelicanthPokedexText] 35581c057f
+从１亿年前起就是相同的样子。因为\n体内富含脂肪，所以可以承受深海的\n水压。
+
+[gLuvdiscPokedexText] dd3161371b
+变成只有独自１只的爱心鱼无精打采\n地，尽是空虚。就在那时被大嘴鸥叼\n走了。
+
+[gBagonPokedexText] adc8458340
+它相信自己早晚能飞，听说是因为受\n到遗传基因中信息的影响。
+
+[gShelgonPokedexText] 94c16ea68e
+细胞在壳中以爆发般的速度变化，为\n进化做准备。
+
+[gSalamencePokedexText] d956aeba91
+一生气就会忘记自我，把周围都破坏\n掉。破坏会持续不断，直到暴飞龙精\n疲力尽。
+
+[gBeldumPokedexText] 8e70073d46
+细胞全部是磁铁。使用磁力和伙伴之\n间进行交流。
+
+[gMetangPokedexText] 44fed8d277
+２只铁哑铃组合起来，精神力量也变\n为２倍。但是智商并没有发生改变。
+
+[gMetagrossPokedexText] 0b985df509
+用４只爪子和庞大的身体牢牢地按住\n猎物后，用腹部的牙齿嘎嘣嘎嘣地啃\n咬。
+
+[gRegirockPokedexText] ce5508181c
+身上任何一个部分都由岩石构成。即\n使身体磨损了也会自己用岩石去修\n补。
+
+[gRegicePokedexText] 67a87241f1
+会操控冰冷至零下２００度的冷气，\n将接近自己的家伙一下子冰镇起来。
+
+[gRegisteelPokedexText] e2617894e5
+虽然也拥有能伸能缩的柔软性，但它\n其实是由比任何金属都要结实的神秘\n物质构成的。
+
+[gLatiasPokedexText] 8e8c2063b0
+它们会组成只有几只成员的小群一同行动，\n极少与人类或其它宝可梦接触。\n一旦察觉到有敌人靠近，就会\n迅速隐藏起身影。
+
+[gLatiosPokedexText] 499b00eb0c
+即便隐蔽了行踪，也能靠心灵感应\n察觉到同伴的所在并感知对方心意。\n拥有极高智商，甚至能够听懂\n人类的语言。
+
+[gKyogrePokedexText] 63c5e0e701
+在神话中作为创造海洋的存在登场。\n在与固拉多进行了长年累月的死斗后，\n终于沉睡到幽深的海底世界。\n
+
+[gGroudonPokedexText] 8f8529a82e
+在神话中作为开拓大地的存在登场。\n一直沉睡在地下灼热的岩浆里，传说\n一旦它苏醒，四周的火山就会\n猛烈喷发。
+
+[gRayquazaPokedexText] bae4c88524
+长年累月在臭氧层中穿梭飞翔的\n宝可梦。传说如果固拉多和盖欧卡\n陷入激战，它就会亲自从天而降\n平息事态。
+
+[gJirachiPokedexText] 1ab40c5d9d
+每１０００年让它听一次清澈的歌\n声，就能让它维持７天的清醒。
+
+[gDeoxysPokedexText] b971c7bf34
+由附着在陨石上的宇宙病毒经激光\n照射发生突变而诞生的宝可梦。\n这副形态经过高度特化，追求\n极致的速度与敏捷。

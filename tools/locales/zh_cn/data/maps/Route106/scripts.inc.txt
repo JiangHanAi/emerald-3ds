@@ -1,0 +1,2 @@
+[Route106_Text_TrainerTips] cd9cfcaa45
+训练家提示\p用钓竿抓宝可梦的建议：\n有东西上钩时就按A键。$

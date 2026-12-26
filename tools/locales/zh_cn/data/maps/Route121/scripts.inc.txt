@@ -1,0 +1,11 @@
+[Route121_Text_OkayMoveOutToMtPyre] c1f25946f6
+好！\n我们要出发去送神山了！$
+
+[Route121_Text_AheadLoomsMtPyre] 4fbb4b331f
+前方隐约可见送神山……\p那是为逝去的宝可梦的灵魂\n而立的天然纪念碑……$
+
+[Route121_Text_MtPyrePierSign] 0a22e71ca1
+送神山码头\n……标牌又旧又破。\n字迹几乎看不清了……$
+
+[Route121_Text_SafariZoneSign] 18739e5693
+“充满稀有的宝可梦！”\n狩猎区$

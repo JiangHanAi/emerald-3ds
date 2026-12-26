@@ -1,0 +1,29 @@
+[VerdanturfTown_Text_ManTryingToDigTunnel] 2d2213fe3c
+我爸爸告诉我的。\p他说这条隧道里都是\n胆小的宝可梦。\p它们一听到大声响就害怕，\n闹得天翻地覆。\p所以那条大隧道工程\n不得不停下来。\p但有一个人。他想一个人\n把隧道挖通！$
+
+[VerdanturfTown_Text_ManDugTunnelForLove] e762ba5c23
+曾有个男人为他心爱的女人\n挖了一条隧道。\p我不太懂，不过，嘿！$
+
+[VerdanturfTown_Text_AirCleanHere] 4b09488556
+就风向而言，火山灰\n从不会吹到这个方向。\p这里的空气又干净又好。\n住在这里连体弱多病的人\l都会好起来。$
+
+[VerdanturfTown_Text_MakeBattleTentDebut] cf15c9d17b
+我和我的宝可梦一直\n连战连胜。\p所以我决定在这个镇子\n首次挑战对战帐篷。$
+
+[VerdanturfTown_Text_GuyTryingToBustThroughCave] e3d5a207d6
+你看到宝可梦商店旁边\n那个洞窟了吗？\p里面有个人正试着砸开巨石，\n想打通到另一边。\p要是能过去就好了……\n那样去卡那兹市就方便了。$
+
+[VerdanturfTown_Text_EasyToGetToRustboroNow] 7641238aac
+宝可梦商店旁边的那个洞窟\n现在成了一条通往对面的隧道。\p太棒了——现在去卡那兹市\n买新得文产品很方便。$
+
+[VerdanturfTown_Text_TownSign] 8eb760fe45
+绿荫镇\p“微风习习的高地，\n带着青草的芬芳。”$
+
+[VerdanturfTown_Text_WandasHouse] 8fa355439a
+旺达的家$
+
+[VerdanturfTown_Text_BattleTentSign] 6dc7fd188d
+对战帐篷 绿荫会场\n“尽情欣赏对战！”$
+
+[VerdanturfTown_Text_RusturfTunnelSign] 16a397d8cb
+卡绿隧道\n“连接卡那兹市与绿荫镇\p“隧道工程已经\n中止。”$

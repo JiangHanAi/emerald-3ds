@@ -1,0 +1,38 @@
+[EverGrandeCity_ChampionsRoom_Text_IntroSpeech] 4cf7976458
+米可利：欢迎，{PLAYER}{KUN}。\p琉璃市发生的那件事……\n你一个人就平息了那场危机，\l干得太出色了。\p哦！\p说你一个人平息了危机，\n那并不公平。\p你是和宝可梦同心协力，\n才渡过了那个难关。\p我们训练家给宝可梦道具、\n教它们新的战斗技巧，\l借此培养它们。\p但其实我们自己，\n也从宝可梦身上学到很多。\p而这里，就是让你的成果\n和与你相似的其他人\l一较高下的地方。\p现在！\p在丰缘，谁能最优雅地\n与自己的宝可梦共舞？\p就在这里，现在就让我看看！$
+
+[EverGrandeCity_ChampionsRoom_Text_Defeat] ed45b100ec
+我身为冠军，败下阵来……\p真是精彩。\n你的优雅让人不甘心。\l却又无比辉煌！\p为你喝彩，{PLAYER}{KUN}！\p你是位真正高贵的\n宝可梦训练家！$
+
+[EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech] 51e4732c15
+米可利：你派上场的宝可梦……\p时而像春风般起舞，\n时而像闪电般突击。\p你以轻快而稳健的优雅\n指挥着你的宝可梦。\p连我都被你精湛的表演\n晃得眼花！\p你现在站在宝可梦联盟\n辉煌的顶点。\p我现在宣布，你就是丰缘地区\n新的……$
+
+[EverGrandeCity_ChampionsRoom_Text_MayAdvice] 15d1a49a2c
+小遥：{PLAYER}{KUN}！\p在你挑战冠军之前，\n给你一点建议……$
+
+[EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver] 407a732b0d
+小遥：嗯？\n什、什么？\p{PLAYER}{KUN}……\n难道说……\l已经结束了？$
+
+[EverGrandeCity_ChampionsRoom_Text_BrendanAdvice] 27580c54cf
+祐树：{PLAYER}！\p在你挑战冠军之前，\n要不要听点建议？……$
+
+[EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon] c3ed69e325
+祐树：{PLAYER}……\p你是想告诉我……\n你已经打败冠军了？$
+
+[EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex] 1a3db433a1
+小田卷博士：看到了吧？\n我跟你说过吧，{RIVAL}？\p我不是说过，不用担心\n{PLAYER}{KUN}吗？\p……………………\n{PLAYER}{KUN}，你终于做到了。\p听说你在橙华道馆打败了\n自己的父亲时，\l我就觉得你或许有机会……\p可没想到你真的成了\n冠军！\p啊，对了！\p你的图鉴怎么样？\n来，让我看看。$
+
+[EverGrandeCity_ChampionsRoom_Text_BirchCongratulations] 2222e0fff2
+小田卷博士：总之，\n恭喜你！\p现在，自豪地走进\n最后一个房间吧！$
+
+[EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe] bc9c973d38
+米可利：{PLAYER}{KUN}……\p不，让我正确地重新称呼你。\p新的冠军！\p请跟我来。$
+
+[EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside] bfd38e8561
+米可利：抱歉，不过……\p从这里开始，只有成为了冠军的\n训练家才能进入。\p请你在外面\n和小田卷博士一起等候。$
+
+[EverGrandeCity_ChampionsRoom_Text_MayCongratulations] 882302a68d
+小遥：唉……\p……………………\n……………………\p我开玩笑的！没关系！\n这是规定嘛！\p{PLAYER}{KUN}！\n真心恭喜你！$
+
+[EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations] a70e64f8eb
+祐树：什么？！……\n……………………\p既然是规定，那也没办法。\p{PLAYER}，干得好！\n恭喜你！$

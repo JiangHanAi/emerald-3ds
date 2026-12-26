@@ -1,0 +1,11 @@
+[sText_MysteryGiftOldSeaMapForYou] 4a4ca5fd5c
+感谢你使用神秘\n礼物系统。\p让我确认一下——你是{PLAYER}吗？\p我们收到了这张寄给你的\n古代海图。$
+
+[sText_MysteryGiftOldSeaMapUseAtPort] 92253a72d5
+看起来是在水静市的港口\n使用的。\p何不去试试，看看\n那是什么？$
+
+[sText_MysteryGiftOldSeaMapThankYou] d213ee074c
+感谢你使用神秘\n礼物系统。$
+
+[sText_MysteryGiftOldSeaMapBagFull] a2d54d9296
+哦，抱歉，{PLAYER}。\n你背包的关键道具口袋满了。\p请先把东西存到电脑，\n再回来领取这个。$

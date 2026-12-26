@@ -1,0 +1,188 @@
+[gEasyChatWord_MatchUp] b2f336131b width=72
+相配
+
+[gEasyChatWord_Go] f63f96efcf width=72
+上吧
+
+[gEasyChatWord_No1] 2bd8d3e7d0 width=72
+第一名
+
+[gEasyChatWord_Decide] 02977df2c2 width=72
+决定
+
+[gEasyChatWord_LetMeWin] e4e4b12302 width=72
+让我赢
+
+[gEasyChatWord_Wins] 725ac89c26 width=72
+赢
+
+[gEasyChatWord_Win] 662fae5f62 width=72
+胜利
+
+[gEasyChatWord_Won] d72fe13093 width=72
+赢了
+
+[gEasyChatWord_IfIWin] 622040a7c9 width=72
+如果我赢
+
+[gEasyChatWord_WhenIWin] 250d47a4ab width=72
+等我赢了
+
+[gEasyChatWord_CantWin] 422be98d79 width=72
+赢不了
+
+[gEasyChatWord_CanWin] 89990960ec width=72
+能赢
+
+[gEasyChatWord_NoMatch] df02320017 width=72
+不是对手
+
+[gEasyChatWord_Spirit] 9ee6f5d16c width=72
+斗志
+
+[gEasyChatWord_Decided] e51756cf3f width=72
+已定
+
+[gEasyChatWord_TrumpCard] 845f6ddb8d width=72
+王牌
+
+[gEasyChatWord_TakeThat] 84ed085000 width=72
+接招
+
+[gEasyChatWord_ComeOn] 0a8665e24c width=72
+来吧
+
+[gEasyChatWord_Attack] df86d4b6db width=72
+攻击
+
+[gEasyChatWord_Surrender] 31f550ac3f width=72
+投降
+
+[gEasyChatWord_Gutsy] 73c9980780 width=72
+有胆量
+
+[gEasyChatWord_Talent] fcbfa876c2 width=72
+才能
+
+[gEasyChatWord_Strategy] b571d21b72 width=72
+战术
+
+[gEasyChatWord_Smite] bae09f13a2 width=72
+痛击
+
+[gEasyChatWord_Match] ce71241b2a width=72
+比赛
+
+[gEasyChatWord_Victory] 6f5794b900 width=72
+胜利
+
+[gEasyChatWord_Offensive] bd311e2ff2 width=72
+进攻
+
+[gEasyChatWord_Sense] 173d63cb15 width=72
+感觉
+
+[gEasyChatWord_Versus] db2cccb472 width=72
+对决
+
+[gEasyChatWord_Fights] 44f17af7e2 width=72
+战斗
+
+[gEasyChatWord_Power] c2b6b521a7 width=72
+威力
+
+[gEasyChatWord_Challenge] e9166b5b8a width=72
+挑战
+
+[gEasyChatWord_Strong] f38464c067 width=72
+很强
+
+[gEasyChatWord_TooStrong] b0f34480e1 width=72
+太强了
+
+[gEasyChatWord_GoEasy] 6e99587706 width=72
+手下留情
+
+[gEasyChatWord_Foe] 7a6f74ccd8 width=72
+对手
+
+[gEasyChatWord_Genius] 331e71d760 width=72
+天才
+
+[gEasyChatWord_Legend] b9da8246f5 width=72
+传说
+
+[gEasyChatWord_Escape] ac47189c97 width=72
+逃跑
+
+[gEasyChatWord_Aim] e9a0764143 width=72
+瞄准
+
+[gEasyChatWord_Battle] ce9e1aaf32 width=72
+对战
+
+[gEasyChatWord_Fight] bc62a1966b width=72
+格斗
+
+[gEasyChatWord_Resuscitate] 98974c3766 width=72
+复活
+
+[gEasyChatWord_Points] 4c6c9e97e2 width=72
+分数
+
+[gEasyChatWord_Serious] 41e4df808c width=72
+认真
+
+[gEasyChatWord_GiveUp] e85153af7a width=72
+放弃
+
+[gEasyChatWord_Loss] 72ab4b12b8 width=72
+失败
+
+[gEasyChatWord_IfILose] 4ec8ec7126 width=72
+如果我输
+
+[gEasyChatWord_Lost] 29494e88e9 width=72
+输了
+
+[gEasyChatWord_Lose] 8df6be46fc width=72
+输
+
+[gEasyChatWord_Guard] 3174d87eba width=72
+防守
+
+[gEasyChatWord_Partner] b51dab963d width=72
+伙伴
+
+[gEasyChatWord_Reject] 40c5a5dedb width=72
+拒绝
+
+[gEasyChatWord_Accept] 514158e803 width=72
+接受
+
+[gEasyChatWord_Invincible] aaaff748ef width=72
+无敌
+
+[gEasyChatWord_Received] a7503f744a width=72
+收到了
+
+[gEasyChatWord_Easy] 493f11f4dd width=72
+简单
+
+[gEasyChatWord_Weak] ad3bf419c6 width=72
+很弱
+
+[gEasyChatWord_TooWeak] fa5f60724e width=72
+太弱了
+
+[gEasyChatWord_Pushover] ea8d216c17 width=72
+好对付
+
+[gEasyChatWord_Leader] b9f1c90aaa width=72
+首领
+
+[gEasyChatWord_Rule] aaa398a28b width=72
+规则
+
+[gEasyChatWord_Move] 3bf08a84f1 width=72
+移动

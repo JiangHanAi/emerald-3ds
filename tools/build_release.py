@@ -142,12 +142,26 @@ def build_localized_variant(args, tag: str, out: Path, locale: dict) -> None:
              "--gba-elf", reference, "--image-elf", port / "build/gamedata_image.elf",
              "--image-map", port / "build/gamedata_image.map", "--nm", args.nm, "--decomp", tree,
              "--report", DIST / ("recipe-literal-report-%s.txt" % locale["code"])]
+            + (["--max-literal", str(locale["max_literal"])]
+               if locale.get("max_literal") else [])
+            + (["--max-game-literal", str(locale["max_game_literal"])]
+               if locale.get("max_game_literal") else [])
             + (["--translation", ROOT / locale["translation"]] if locale.get("translation") else []))
     precompile(recipe, locale["rom"], port)
     out.mkdir(parents=True, exist_ok=True)
     for name in ("Emerald3DS.3dsx", "Emerald3DS.smdh"):
         shutil.copy2(port / "dist" / name, out / name)
     shutil.copy2(recipe, out / "emerald3ds.recipe")
+    if locale["code"] == "zh":
+        zh_txt = ROOT / "tools" / "locales" / "zh_cn_followers.txt"
+        zh_map = ROOT / "3ds_port" / "assets" / "fonts" / "charmap_zh.txt"
+        if zh_txt.is_file() and zh_map.is_file():
+            sys.path.insert(0, str(ROOT / "builder"))
+            from emerald3ds_builder import followers as _followers
+            lines = zh_txt.read_text(encoding="utf-8").splitlines()
+            (out / "followers_zh.bin").write_bytes(
+                _followers.convert_zh_texts(lines, zh_map.read_text(encoding="utf-8"))
+            )
 
 
 VOXEL_GENERATE: list[str] = []      # --voxel-generate: files left to the builders' generators
@@ -219,6 +233,8 @@ def main() -> None:
                     help="clean Japanese (BPEJ) ROM: also build the Japanese variant (payload/ja/)")
     ap.add_argument("--portuguese", action="store_true",
                     help="also build the Brazilian Portuguese translation from the English ROM (payload/pt/)")
+    ap.add_argument("--chinese", action="store_true",
+                    help="also build the Simplified Chinese translation from the English ROM (payload/zh/)")
     ap.add_argument("--platform", choices=["Windows", "macOS"], default="Windows",
                     help="platform of the standalone builder ZIP (default: Windows)")
     ap.add_argument("--nm", default=os.environ.get("NM", "arm-none-eabi-nm"))
@@ -310,6 +326,10 @@ def main() -> None:
     if args.portuguese:
         locales.append({"code": "pt", "stem": "portuguese", "rom": args.rom, "script": "localize_portuguese.py",
                         "port_lang": "pt_br", "translation": "tools/locales/pt_br"})
+    if args.chinese:
+        locales.append({"code": "zh", "stem": "chinese", "rom": args.rom, "script": "localize_chinese.py",
+                        "port_lang": "zh_cn", "translation": "tools/locales/zh_cn",
+                        "max_literal": 73728, "max_game_literal": 12288})
     for locale in locales:
         build_localized_variant(args, tag, payload / locale["code"], locale)
 

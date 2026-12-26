@@ -1,0 +1,62 @@
+[VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore] c3e52cdc42
+小胜：嗨！{PLAYER}！\p看到我在这里，你一定很吃惊吧！\p我能走到这里，\n全靠你！\p{PLAYER}，那次输给你\n让我变强了！\p但我不会再输了！\p我要赢！为了给过我\n勇气和力量的宝可梦！\p好……我来了！$
+
+[VictoryRoad_1F_Text_WallyEntranceDefeat] b37e8b9b15
+哇！\n{PLAYER}，你果然很强！$
+
+[VictoryRoad_1F_Text_WallyPostEntranceBattle] 4ea1efc8b4
+小胜：今天我没能赢你，\n{PLAYER}，但总有一天，\l我会追上你的！$
+
+[VictoryRoad_1F_Text_WallyIntro] 0c2fbb4706
+小胜：嗨！{PLAYER}！\p从那以后我变强了！\n我想让你看看，{PLAYER}！\p好……我来了！$
+
+[VictoryRoad_1F_Text_WallyDefeat] b37e8b9b15
+哇！\n{PLAYER}，你果然很强！$
+
+[VictoryRoad_1F_Text_WallyPostBattle] 97e13b6ff4
+小胜：这次我也没能赢你……\n但总有一天，{PLAYER}，\l我会追上你……\p然后去挑战宝可梦联盟！$
+
+[VictoryRoad_1F_Text_EdgarIntro] 77821fe24b
+我走到这里好几次了，\n但最后一段路实在太长……$
+
+[VictoryRoad_1F_Text_EdgarDefeat] 70fde0e9b9
+我的梦想又在这里结束了……$
+
+[VictoryRoad_1F_Text_EdgarPostBattle] 624a21f768
+你走到这里了。就保持这股势头\n去成为冠军吧！\l要说谁能做到，那就是你！$
+
+[VictoryRoad_1F_Text_AlbertIntro] 1ebd5cce4d
+我走这么远，可不是为了输。\n那种可能不存在！$
+
+[VictoryRoad_1F_Text_AlbertDefeat] 663b5928bb
+不可能……\n我输了？$
+
+[VictoryRoad_1F_Text_AlbertPostBattle] cbb5470ae9
+我在这里输了……\p也就是说，我还不具备\n成为冠军的资格……$
+
+[VictoryRoad_1F_Text_HopeIntro] a9df1b7a86
+这条看似无尽又严酷的道路，\n配得上“冠军之路”这个名字。$
+
+[VictoryRoad_1F_Text_HopeDefeat] 6a6d71a1cb
+你的战斗风格太精彩了……$
+
+[VictoryRoad_1F_Text_HopePostBattle] f0a4a6c7be
+你似乎有成为\n冠军的潜力。$
+
+[VictoryRoad_1F_Text_QuincyIntro] b933aa1b8c
+冠军之路是什么？\n你要是赢了，我就告诉你！$
+
+[VictoryRoad_1F_Text_QuincyDefeat] 1843ca4739
+好！\n干得漂亮！$
+
+[VictoryRoad_1F_Text_QuincyPostBattle] eae596293d
+能安全通过这里——那就是\n所有以宝可梦冠军\l为目标的训练家最后的考验。\p所以这里才叫\n冠军之路。$
+
+[VictoryRoad_1F_Text_KatelynnIntro] 8228c62983
+对走到这里的人，\n我没什么可说的。来吧！$
+
+[VictoryRoad_1F_Text_KatelynnDefeat] 5564b385c6
+这真是耻辱……$
+
+[VictoryRoad_1F_Text_KatelynnPostBattle] 1b5ab77131
+哼，你尽管往前走。\n我无所谓。$

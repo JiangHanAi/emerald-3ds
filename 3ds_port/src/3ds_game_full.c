@@ -97,6 +97,7 @@
 #ifdef CTR_STEREO_BATTLE
 #include "3ds_stereo_mon.h"
 #endif
+#include "3ds_gen5_sprite.h"
 #include "3ds_dex_top.h"
 #include "3ds_extras.h"
 #include "3ds_field_terrain.h"
@@ -1719,6 +1720,7 @@ void CtrGame_WaitFrame(void)
     /* Preserve the regular game frame when stereoscopic mons are disabled. */
     if (CtrStereoBattle_Enabled()) CtrStereoMonGame_Frame();
 #endif
+    if (CtrGen5_Enabled()) CtrGen5Game_Frame();
     CtrCycle_Frame();
     CtrPlatform_EndFrame();
     /* What the frame just shown was decides the game's next fade step. */

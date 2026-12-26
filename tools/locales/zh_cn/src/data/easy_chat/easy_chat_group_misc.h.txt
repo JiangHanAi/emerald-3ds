@@ -1,0 +1,125 @@
+[gEasyChatWord_Highs] 513f344fe3 width=72
+高潮
+
+[gEasyChatWord_Lows] 39ae210117 width=72
+低谷
+
+[gEasyChatWord_Um] d8d9cfd36f width=72
+嗯
+
+[gEasyChatWord_Rear] 5c131756af width=72
+后面
+
+[gEasyChatWord_Things] a039574349 width=72
+东西
+
+[gEasyChatWord_Thing] 472f09c674 width=72
+事物
+
+[gEasyChatWord_Below] 98e36bbede width=72
+下面
+
+[gEasyChatWord_Above] 7510135eae width=72
+上面
+
+[gEasyChatWord_Back] 587eac1112 width=72
+返回
+
+[gEasyChatWord_High] d77d0b2795 width=72
+高
+
+[gEasyChatWord_Here] c00e02ca1e width=72
+这里
+
+[gEasyChatWord_Inside] 918c6bc1d4 width=72
+里面
+
+[gEasyChatWord_Outside] cbbef8ce7e width=72
+外面
+
+[gEasyChatWord_Beside] 420818279c width=72
+旁边
+
+[gEasyChatWord_ThisIsItExcl] df26a9a55c width=72
+就是这个！
+
+[gEasyChatWord_This] b8d962f5bb width=72
+这个
+
+[gEasyChatWord_Every] 0e47f08f11 width=72
+每个
+
+[gEasyChatWord_These] bb87c34c31 width=72
+这些
+
+[gEasyChatWord_TheseWere] 082e62de47 width=72
+这些是
+
+[gEasyChatWord_Down] 30e504c829 width=72
+下面
+
+[gEasyChatWord_That] 61a26854ee width=72
+那个
+
+[gEasyChatWord_ThoseAre] 6d82b5ea75 width=72
+那些是
+
+[gEasyChatWord_ThoseWere] 00ab02c34a width=72
+那些是
+
+[gEasyChatWord_ThatsItExcl] 02bdae84b0 width=72
+就是那个！
+
+[gEasyChatWord_Am] 80d305c58f width=72
+是
+
+[gEasyChatWord_ThatWas] 256fe11cb7 width=72
+那是
+
+[gEasyChatWord_Front] bf753d1d75 width=72
+前面
+
+[gEasyChatWord_Up] 11a66854c0 width=72
+上面
+
+[gEasyChatWord_Choice] 20d9bcdb36 width=72
+选择
+
+[gEasyChatWord_Far] dca1e7382d width=72
+远
+
+[gEasyChatWord_Away] da4fee0a59 width=72
+遥远
+
+[gEasyChatWord_Near] 58a3022f7f width=72
+近
+
+[gEasyChatWord_Where] 1c255b91e7 width=72
+哪里
+
+[gEasyChatWord_When] e3eafa40a0 width=72
+什么时候
+
+[gEasyChatWord_What] 943f25cc8d width=72
+什么
+
+[gEasyChatWord_Deep] 5c787a1912 width=72
+深
+
+[gEasyChatWord_Shallow] bde039c5b7 width=72
+浅
+
+[gEasyChatWord_Why] 2b7b6b871b width=72
+为什么
+
+[gEasyChatWord_Confused] 2e95c4b670 width=72
+困惑
+
+[gEasyChatWord_Opposite] 42882b0312 width=72
+相反
+
+[gEasyChatWord_Left] 969e2cc476 width=72
+左
+
+[gEasyChatWord_Right] 95253203f7 width=72
+右

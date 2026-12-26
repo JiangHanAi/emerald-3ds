@@ -1,0 +1,74 @@
+[sHardyNatureName] 993daed1ef width=80
+勤奋
+
+[sLonelyNatureName] b7eb61e1fa width=80
+孤独
+
+[sBraveNatureName] 693cb59a5c width=80
+勇敢
+
+[sAdamantNatureName] 6c511451f8 width=80
+固执
+
+[sNaughtyNatureName] 38371d79e5 width=80
+顽皮
+
+[sBoldNatureName] 7f5468283f width=80
+大胆
+
+[sDocileNatureName] 226a1c1202 width=80
+坦率
+
+[sRelaxedNatureName] f5edffa209 width=80
+悠闲
+
+[sImpishNatureName] 641e3cdc2c width=80
+淘气
+
+[sLaxNatureName] 1c78add8d6 width=80
+乐天
+
+[sTimidNatureName] 2ad7f80cde width=80
+胆小
+
+[sHastyNatureName] da6cfa9990 width=80
+急躁
+
+[sSeriousNatureName] 41e4df808c width=80
+认真
+
+[sJollyNatureName] de216f5b17 width=80
+开朗
+
+[sNaiveNatureName] b0306dc551 width=80
+天真
+
+[sModestNatureName] 12a270ad59 width=80
+内敛
+
+[sMildNatureName] c503df249d width=80
+慢吞吞
+
+[sQuietNatureName] 3917a4bff5 width=80
+冷静
+
+[sBashfulNatureName] 339e0d3ccb width=80
+害羞
+
+[sRashNatureName] 626c79e3a6 width=80
+马虎
+
+[sCalmNatureName] 703eaed2de width=80
+温和
+
+[sGentleNatureName] bb1bed8321 width=80
+温顺
+
+[sSassyNatureName] d1dea07311 width=80
+自大
+
+[sCarefulNatureName] 3f7647f8a7 width=80
+慎重
+
+[sQuirkyNatureName] 0f913ac272 width=80
+浮躁

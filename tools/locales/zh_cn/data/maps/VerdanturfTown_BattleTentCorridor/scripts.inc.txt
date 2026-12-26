@@ -1,0 +1,11 @@
+[VerdanturfTown_ContestHall_Text_WhichContestYouEntering] f5858b1ec5
+你要参加哪个华丽大赛？\n要听点建议吗？\p在任何华丽大赛里，比如可爱\n大赛，我认为第一轮他们\l并不是只看可爱。\p你需要想出更好的\n培育宝可梦的方法。$
+
+[VerdanturfTown_ContestHall_Text_RaisedMonToBeCute] 2323bf4f5b
+我把宝可梦培养得很可爱。\p我发现可以让宝可梦参加\n可爱类的华丽大赛！\p我很庆幸自己是用爱心\n培育宝可梦的……$
+
+[VerdanturfTown_ContestHall_Text_MyMonRules] 2c279e392e
+我的宝可梦最棒了！\p它既帅气又强壮，还美丽、可爱、\n聪明。它完美无缺！\p我干脆去每个华丽大赛\n都拿个优胜吧。$
+
+[VerdanturfTown_ContestHall_Text_NormalRankStage] 8da97c476f
+宝可梦华丽大赛\n普通级别舞台！$

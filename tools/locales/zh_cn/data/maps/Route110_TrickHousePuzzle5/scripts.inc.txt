@@ -1,0 +1,74 @@
+[Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened] 4b2435edd2
+{PLAYER}在门上写下了密码。\p“魔术大师是个天才。”\n……………………\p锁咔嗒一声开了！$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll1Intro] 65a4f2e810
+咔嗒咔嗒……\n我是机械人偶1号！\p如果你能正确回答问题，\n就能去机械人偶5号那里。\l然后就能拿到密码。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1] 2458207e82
+机械人偶1号的提问。\p这些宝可梦里，有一种不在\n110号道路出现。是哪一种？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2] a80ce0e5b1
+机械人偶1号的提问。\p这些宝可梦里，有一种不是\n水属性。是哪一种？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3] 13bb323788
+机械人偶1号的提问。\p这些宝可梦里，有一种不会\n吸血。是哪一种？$
+
+[Route110_TrickHousePuzzle5_Text_CorrectGoThrough] 306ed40c42
+恭喜。你答对了。\n请通过。$
+
+[Route110_TrickHousePuzzle5_Text_DisappointmentError] 42e7312d93
+哔——真令人失望。\n错误。$
+
+[Route110_TrickHousePuzzle5_Text_Wahahahaha] 645b5d0d66
+哇哈哈哈哈！哇哈哈哈哈！\n咔嗒咔嗒！$
+
+[Route110_TrickHousePuzzle5_Text_WaitForNextChallenge] e528fdaa4d
+我们等着你的下一个挑战。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll2Intro] 41db91a650
+咔嗒咔嗒……\n我是机械人偶2号！\p机械人偶1号的问题\n难度设得太低了。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1] aaf29d04b7
+机械人偶2号的提问。\p这些宝可梦里，小胜从你爸爸\n那里借来的是哪一只？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2] aa5d29ff20
+机械人偶2号的提问。\p这些宝可梦里，追赶\n小田卷博士的是哪一只？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3] 4dee28c132
+机械人偶2号的提问。\p这些宝可梦里，水舰队在橙华\n森林用的是哪一只？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll3Intro] f9b5ec15a8
+咔嗒咔嗒……\n我是机械人偶3号！\p我只关心钱的问题。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1] 751d11d820
+机械人偶3号的提问。\p哪个更贵？\n三张港口邮件还是一瓶灼伤药？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2] 51e533c0fc
+机械人偶3号的提问。\p卖掉一个超级球，买一瓶\n伤药，还剩多少钱？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3] 7b7ba1e691
+机械人偶3号的提问。\p一瓶除虫喷雾和一瓶汽水\n比一瓶好伤药贵吗？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll4Intro] 58a12f186b
+咔嗒咔嗒……\n我就是机械人偶4号！\p我的问题是一件艺术品。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1] 2e1e9bf4ee
+机械人偶4号的提问。\p在海滨之家，男人多\n还是女人多？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2] f445f05540
+机械人偶4号的提问。\p在釜炎镇，老头多\n还是老太太多？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3] eec3ee3f49
+机械人偶4号的提问。\p在训练家学校，\n有几个女学生？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll5Intro] 8cb7e43fc8
+咔嗒咔嗒……\n我是机械人偶5号！\p我是大师最出色、最自豪\n的作品。$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1] 1b4df3a4f7
+机械人偶5号的提问。\p在凯那市的宝可梦粉丝俱乐部，\n有几只宝可梦？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2] 0d0e99c1c1
+机械人偶5号的提问。\p在茵郁市，\n有几座树屋？$
+
+[Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3] a3d47ce061
+机械人偶5号的提问。\p在自行车道上，\n有几名铁人三项选手？$

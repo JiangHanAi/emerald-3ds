@@ -1,0 +1,32 @@
+[Route103_Text_MayRoute103Pokemon] 791c6152bf
+小遥：我看看……\n103号道路上能找到的宝可梦有……$
+
+[Route103_Text_MayLetsBattle] a081286d69
+哎呀，你好，{PLAYER}{KUN}！\p……哦，我明白了，\n我爸爸送了你一只宝可梦。\p既然碰上了，\n我们就来比一场吧！\p让你也见识见识\n当训练家是什么感觉。$
+
+[Route103_Text_MayDefeated] 263d8bc0c5
+哇！真厉害！\n{PLAYER}{KUN}，你挺有两下子的嘛！$
+
+[Route103_Text_MayTimeToHeadBack] 29e38f5e02
+小遥：我现在明白爸爸\n为什么看好你了。\p你才刚得到那只宝可梦，\n它就已经那么喜欢你了。\p说不定你能和任何宝可梦\n都成为好朋友。\p好了，该回研究所了。$
+
+[Route103_Text_BrendanRoute103Pokemon] dc5bc4f640
+祐树：好，103号道路上\n住的就是这一只和那一只……$
+
+[Route103_Text_BrendanLetsBattle] af659cef92
+嘿，是{PLAYER}啊！\p……对了，爸爸给了你\n一只宝可梦。\p既然碰上了，\n要不要比一场？\p我来教教你\n当训练家是怎么回事！$
+
+[Route103_Text_BrendanDefeated] 1923858112
+嘿，{PLAYER}，你还挺厉害的。$
+
+[Route103_Text_BrendanTimeToHeadBack] da35013662
+祐树：我明白了。\n我知道爸爸\l为什么看好你了。\p你看，你才刚得到的宝可梦，\n就已经那么喜欢你了。\p{PLAYER}，我感觉你\n和任何宝可梦都能轻松成为朋友。\p我们该回研究所了。$
+
+[Route103_Text_ShouldHaveBroughtPotion] de79df34c6
+我的宝可梦累得走不动了……\n我该带一瓶伤药来的……$
+
+[Route103_Text_ShortcutToOldale] e3f9bf2c44
+从这里穿过海面，\n就能抄近路到古辰镇。\p呵呵呵，很方便吧？$
+
+[Route103_Text_RouteSign] 987fed7f10
+103号道路\n{DOWN_ARROW} 古辰镇$

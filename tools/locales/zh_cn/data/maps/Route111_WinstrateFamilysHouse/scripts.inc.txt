@@ -1,0 +1,17 @@
+[Route111_WinstrateFamilysHouse_Text_MySonIsStrongerThanYou] 1b407f28e2
+你是我见过的第一位能把宝可梦\n运用得如此出色的训练家。\p不过我该告诉你——我儿子\n比你更强。\p我告诉你，他甚至还挑战过\n宝可梦联盟。$
+
+[Route111_WinstrateFamilysHouse_Text_LikeYouToHaveMachoBrace] a02d5ed33d
+我们用这个强制锻炼器\n更有效地强化宝可梦\l的训练。\p既然你打赢了我们全家人，\n我不知道你需不需要，不过\l我们希望你把我们的强制锻炼器收下。$
+
+[Route111_WinstrateFamilysHouse_Text_PassionateAboutBattles] fe06e13734
+说到宝可梦对战，\n我们家的人都很热血。$
+
+[Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers] 7cf456f234
+妈妈比爸爸强。\p我比妈妈强。\p而奶奶比我还强！\p不过我哥哥比奶奶\n还要强。$
+
+[Route111_WinstrateFamilysHouse_Text_GrandsonStrong] de0b29cd21
+毫无疑问你很强。\p但如果你和我孙子对战，\n你会哭着后悔的。\p他比我们家认识的任何训练家\n都强得多。\p他现在一定在挑战宝可梦联盟\n冠军了。\p以我孙子的本事，他说不定\n已经是冠军了！$
+
+[Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort] 865e3e7bdc
+我孙子现在一定在挑战\n宝可梦联盟冠军了。\p以我孙子的本事，他说不定\n已经是冠军了！$

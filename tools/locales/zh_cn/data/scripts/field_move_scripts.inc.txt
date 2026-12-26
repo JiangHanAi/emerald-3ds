@@ -1,0 +1,53 @@
+[Text_WantToCut] b909125e4d
+这棵树看起来可以\n砍倒！\p要砍倒它吗？$
+
+[Text_MonUsedFieldMove] 3183671143
+{STR_VAR_1}使用了{STR_VAR_2}！$
+
+[Text_CantCut] fd0dabc6f0
+这棵树看起来可以\n砍倒！$
+
+[Text_WantToSmash] c7f523f872
+这块岩石似乎可以打碎。\n要使用碎岩吗？$
+
+[Text_CantSmash] d43cba62b3
+这是块坚硬的岩石，不过\n宝可梦也许能打碎它。$
+
+[Text_WantToStrength] 7d9382c206
+这是块大石头，不过\n宝可梦也许能把它推开。\p要使用怪力吗？$
+
+[Text_MonUsedStrength] 82b5af72f7
+{STR_VAR_1}使用了怪力！\p{STR_VAR_1}的怪力让\n移动大石头成为可能！$
+
+[Text_CantStrength] c2d2f0fa7d
+这是块大石头，不过\n宝可梦也许能把它推开。$
+
+[Text_StrengthActivated] 7c96f319fe
+怪力让移动大石头\n成为可能。$
+
+[Text_CantWaterfall] 1d07b25e02
+一道水墙以巨大的轰鸣\n倾泻而下。$
+
+[Text_WantToWaterfall] 4b18966e53
+这是一道大瀑布。\n要使用攀瀑吗？$
+
+[Text_MonUsedWaterfall] e8086528b4
+{STR_VAR_1}使用了攀瀑。$
+
+[Text_CantDive] a7310180f4
+这里的海很深。宝可梦\n也许能潜到水下。$
+
+[Text_WantToDive] 0128b6a735
+这里的海很深。\n要使用潜水吗？$
+
+[Text_MonUsedDive] 3de7899cdd
+{STR_VAR_1}使用了潜水。$
+
+[Text_CantSurface] 41b02842c5
+光线从上方透下来。\n宝可梦也许能浮出水面。$
+
+[Text_WantToSurface] b83e4efae6
+光线从上方透下来。\n要使用潜水吗？$
+
+[Text_FailSweetScent] d2e9573796
+这里似乎什么都没有……$

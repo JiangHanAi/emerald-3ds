@@ -1,0 +1,26 @@
+[Route104_MrBrineysHouse_Text_WaitUpPeeko] 1940bd5823
+布里尼先生：等等，小姑娘！\n等一下，皮皮！$
+
+[Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford] 77a42342db
+嗯？你是{PLAYER}{KUN}！\n你救了我心爱的皮皮！\l我们欠你太多了！\p什么？\n你想和我一起出海？\p嗯嗯……\p你有一封信要送到武斗镇，\n还有一个包裹要送到凯那市，是吗？\p你的日子一定很忙！\p不过，当然，你要求的\n完全没问题。\p你找对人了！\n我们出海去武斗镇。$
+
+[Route104_MrBrineysHouse_Text_SetSailForDewford] 23a7c02289
+布里尼先生：那就去武斗镇！\p起锚！\n皮皮，我们出海了，我的宝贝！$
+
+[Route104_MrBrineysHouse_Text_DeclineDeliverySail] c2a2c68827
+布里尼先生：是这样吗？\n你的送货可以等？\p那你随时告诉我想什么时候\n出海就行！$
+
+[Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford] 749884f465
+布里尼先生：嘿！\n我完全知道你想说什么！\p你要把一封信送到武斗镇，\n把包裹送到凯那市。\p你需要我做的事完全没问题——\n我就是干这个的！\p首先，我们出海去武斗镇。$
+
+[Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford] cdf4af1954
+布里尼先生：嘿！\n我完全知道你想说什么！\p你要把包裹送到凯那市的\n库斯诺吉馆长那里。\p你需要我做的事完全没问题——\n我就是干这个的！\p首先，我们出海去武斗镇。$
+
+[Route104_MrBrineysHouse_Text_WhereAreWeBound] c0039783b1
+布里尼先生：哟！\n为了你，我随时都能出海！\p那么，朋友，要去哪里？$
+
+[Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail] 231bcbed95
+布里尼先生：是这样吗？\n好吧，皮皮欠你一命。\p那你随时告诉我想什么时候\n出海就行！$
+
+[Route104_MrBrineysHouse_Text_Peeko] fe97d4c30b
+皮皮：皮——皮哟！$

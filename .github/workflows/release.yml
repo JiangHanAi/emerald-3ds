@@ -159,6 +159,8 @@ jobs:
       - name: Bundle Windows Builder EXE, zip release, audit, and checksum
         env:
           VERSION: ${{ inputs.version }}
+          PYTHONUTF8: "1"
+        shell: bash
         run: |
           python - <<'PY'
           import os, subprocess, sys
@@ -214,10 +216,16 @@ jobs:
         shell: bash
         run: |
           TAG="v${VERSION}"
-          gh release create "$TAG" --title "Emerald 3DS $TAG" --generate-notes \
-            dist/Emerald3DS-${TAG}-Windows.zip \
-            dist/Emerald3DS*.3dsx \
-            dist/Emerald3DS*.smdh \
-            dist/Emerald3DS-WebPayload.zip \
-            dist/web-manifest.json \
+          ASSETS=(
+            dist/Emerald3DS-${TAG}-Windows.zip
+            dist/Emerald3DS*.3dsx
+            dist/Emerald3DS*.smdh
+            dist/Emerald3DS-WebPayload.zip
+            dist/web-manifest.json
             dist/SHA256SUMS.txt
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          else
+            gh release create "$TAG" --title "Emerald 3DS $TAG" --generate-notes "${ASSETS[@]}"
+          fi

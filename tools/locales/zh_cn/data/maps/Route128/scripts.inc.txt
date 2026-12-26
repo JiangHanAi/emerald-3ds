@@ -1,0 +1,23 @@
+[Route128_Text_ArchieWhatHappened] 00b15ecb26
+水梧桐：发生了什么……\n这悲惨的景象是怎么回事……\p我……是不是犯下了\n可怕的错误？$
+
+[Route128_Text_ArchieIOnlyWanted] ef6e633124
+我……\n我只是想……$
+
+[Route128_Text_MaxieDoYouUnderstandNow] 248dd42966
+赤焰松：你现在明白了吗，\n水梧桐？\p你终于看清你的梦想\n酿成了多大的灾难吗？\p我们得赶快！必须在局势彻底\n失控之前做点什么！$
+
+[Route128_Text_MaxieResposibilityFallsToArchieAndMe] c573fdea67
+赤焰松：{PLAYER}，什么都别说。\p我知道我没有资格\n批评水梧桐……\p可照现在这样，我怀疑\n我们人类有没有能力\l做点什么。\p但我们也不能就这么\n束手无策地看着。\p终结这一切的责任，\n落在水梧桐和我身上……$
+
+[Route128_Text_MaxieThisDefiesBelief] d0b02e61b6
+赤焰松：这简直难以置信……\p那些超古代的宝可梦……\p它们的力量难以置信。\n它们打乱了自然的平衡……$
+
+[Route128_Text_StevenWhatIsHappening] 1b007ab7c3
+大吾：{PLAYER}{KUN}！\n发生什么事了？$
+
+[Route128_Text_StevenWholeWorldWillDrown] 5621076194
+这太可怕了……\p酷热的热浪结束后，\n又下起了这场暴雨。\p如果这停不下来，整个丰缘……\n不，整个世界都会被淹没。\p这团巨大的雨云正从\n琉璃市上方扩散开来……\p那里到底在发生什么？\p在这里争论没有意义……\n琉璃市也许能给出答案……$
+
+[Route128_Text_StevenImGoingToSootopolis] 6401e022f6
+{PLAYER}{KUN}……\n我不知道你打算做什么，\l但别做鲁莽的事。\p好。\n我要去琉璃市了。$

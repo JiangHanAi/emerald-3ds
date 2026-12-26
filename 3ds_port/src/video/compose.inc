@@ -297,7 +297,23 @@ static void Layers(unsigned mask)
             float shift = sLayerShift;
             uint32_t tilesBefore = sStats.tiles;
             if (sFieldUi && bg == 0 && !sFieldBanner) sLayerShift += CTR_FIELD_UI_SHIFT / sShiftZoom;
-            if ((mode == 1 && bg == 2) || mode == 2) DrawAffineBg(bg);
+            if (sBattle && (sGen5BgMask & (1u << bg)) && !((mode == 1 && bg == 2) || mode == 2)
+                && !((sLineMask >> (bg * 2)) & 3u))
+            {
+                if (CtrGen5_BgShouldDraw((unsigned)bg))
+                {
+                    ++sStats.sprites;
+                    SpriteBatchFlush();
+                    ViewBase();
+                    if (CtrGen5_ConsumeTexDirty())
+                        TexCacheClear();
+                    CtrGen5_DrawBg((unsigned)bg, CTR_VIEW_X + sLayerShift, CTR_VIEW_Y,
+                                   &sTint, sPaletteFade, sPaletteFadeColor);
+                    C2D_Flush();
+                    sBgDrawn[bg] += 1u;
+                }
+            }
+            else if ((mode == 1 && bg == 2) || mode == 2) DrawAffineBg(bg);
             else if (sBattle && (bg == 0 || (BattleBoxLayers() & (1u << bg)))) DrawBattleTextLayer(bg);
             else if (!DrawLineBg(bg) && !DrawFieldBgTex(bg) && !DrawStageBgTex(bg) && !DrawBandBgTex(bg)
                      && !DrawBattleBgTex(bg))
@@ -1007,11 +1023,16 @@ static void ObjWindowCompose(void)
     unsigned display = Reg(0), out = Reg(0x4a) & 63, in = (Reg(0x4a) >> 8) & 63;
     /* Not the battle's text box: it is composed apart (DrawBattleTextLayer). */
     unsigned layers = in & ~out & (display >> 8) & (sBattle ? 14u : 15u);
+    unsigned bldcnt = Reg(0x50), bldEff = (bldcnt >> 6) & 3;
     int x0 = 0, y0 = 0, x1 = 0, y1 = 0, size;
 
     sObjWin.ready = false;
     if (!sBattle && !sStage) return;
     if ((display & 0x9000) != 0x9000 || (display & 7) > 2) return;
+    /* OBJ window that turns BLDY brighten/darken on inside the window (e.g.
+     * the title screen's diagonal shine across BG2). */
+    if (!layers && (in & 32u) && !(out & 32u) && bldEff >= 2 && (Reg(0x54) & 31u))
+        layers = in & out & (display >> 8) & (bldcnt & 15u) & (sBattle ? 14u : 15u);
     /* A window that adds no layer but changes the effects, the sprites or
      * hides one (Encore's and Flatter's spotlight: BLDY off inside it) is
      * not drawn: counted, for the frames that lose it. */
@@ -1021,6 +1042,8 @@ static void ObjWindowCompose(void)
         return;
     }
     if (!ObjWindowBounds(&x0, &y0, &x1, &y1)) return;
+    if (sBattle && sGen5MonCount)
+        CtrGen5_ExpandObjWinBounds(&x0, &y0, &x1, &y1);
     /* Only what can be on screen: the VS letters end sliding off it as they
      * grow, a box far wider than any surface. */
     if (x0 < VIEW_LEFT) x0 = VIEW_LEFT;

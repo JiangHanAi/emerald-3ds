@@ -1,0 +1,20 @@
+[BattleFrontier_RankingHall_Text_ExplainRankingHall] 387fc02bd3
+这里是名人堂。\p在这里，我们纪念那些在对战\n开拓区各项活动中留下\l伟大纪录、永不磨灭的训练家。$
+
+[BattleFrontier_RankingHall_Text_DomePikeFactoryRecords] 289bb8af7f
+对战巨蛋、对战管道，\n以及对战工厂的纪录$
+
+[BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords] a2ee2d958d
+对战宫殿、对战竞技场，\n以及对战金字塔的纪录$
+
+[BattleFrontier_RankingHall_Text_IsYourNameOnThisList] f206b978c2
+嗨，你的名字在这份名单上吗？$
+
+[BattleFrontier_RankingHall_Text_WowThatsSuper] 0a46607c43
+哇，太棒了！\n我也得更加努力！$
+
+[BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName] 40e62d0c4d
+哦，是吗？\p如果你在这里看到你朋友的名字，\n我相信那会让你更努力！$
+
+[BattleFrontier_RankingHall_Text_MyNamesNotUpThere] 6c46f169c3
+嗯……\n我的名字不在上面……\p嗯，这很正常，因为我还没\n接受过任何挑战。$

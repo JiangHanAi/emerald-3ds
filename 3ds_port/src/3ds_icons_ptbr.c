@@ -1399,6 +1399,10 @@ void Port_TransformAsset(const char *path, unsigned char *data, unsigned size)
     }
 }
 
+#elif CTR_LANG_ZH_CN
+
+#include "3ds_icons_zh.inc"
+
 #else
 
 void Port_TransformAsset(const char *path, unsigned char *data, unsigned size)

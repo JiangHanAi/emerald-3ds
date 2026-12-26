@@ -1,0 +1,2 @@
+[Underwater_SeafloorCavern_Text_SubExplorer1] 216187ffb4
+船身上写着“潜水探险艇1号”。\p这是水舰队在凯那市\n偷走的那艘潜水艇！\p水舰队一定在这里\n上岸了。$

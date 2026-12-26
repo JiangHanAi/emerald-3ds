@@ -1,0 +1,188 @@
+[gEasyChatWord_Excl] 0ab8318aca width=72
+!
+
+[gEasyChatWord_ExclExcl] b4613f8681 width=72
+！！
+
+[gEasyChatWord_QuesExcl] 59c2264cdb width=72
+？！
+
+[gEasyChatWord_Ques] 5bab61eb53 width=72
+?
+
+[gEasyChatWord_Ellipsis] df316e17de width=72
+…
+
+[gEasyChatWord_EllipsisExcl] 3d3204eaa2 width=72
+……！
+
+[gEasyChatWord_EllipsisEllipsisEllipsis] 82bdff36e1 width=72
+…………
+
+[gEasyChatWord_Dash] 3bc15c8aae width=72
+-
+
+[gEasyChatWord_DashDashDash] 775dcaa356 width=72
+— — —
+
+[gEasyChatWord_UhOh] d2cfaa1761 width=72
+糟糕
+
+[gEasyChatWord_Waaah] a9d33427b8 width=72
+哇啊
+
+[gEasyChatWord_Ahaha] a1fc74370c width=72
+啊哈哈
+
+[gEasyChatWord_OhQues] cd963294e1 width=72
+哦？
+
+[gEasyChatWord_Nope] 0bf3c3d382 width=72
+才不
+
+[gEasyChatWord_Urgh] be4c4992c3 width=72
+呜
+
+[gEasyChatWord_Hmm] a4a616525a width=72
+嗯
+
+[gEasyChatWord_Whoah] 52a2100150 width=72
+哇
+
+[gEasyChatWord_WroooaarExcl] cd4b063beb width=72
+吼啊啊！
+
+[gEasyChatWord_Wow] eef81420a3 width=72
+哇哦
+
+[gEasyChatWord_Giggle] f1f7affb14 width=72
+嘻嘻
+
+[gEasyChatWord_Sigh] bdedbbabc6 width=72
+叹气
+
+[gEasyChatWord_Unbelievable] b8829ce170 width=72
+难以置信
+
+[gEasyChatWord_Cries] 341f1ea3c5 width=72
+哭了
+
+[gEasyChatWord_Agree] 2fb7c47c43 width=72
+同意
+
+[gEasyChatWord_EhQues] 5831b746ea width=72
+诶？
+
+[gEasyChatWord_Cry] 2d82e9c303 width=72
+哭
+
+[gEasyChatWord_Ehehe] 5aa4bc0fe7 width=72
+嘿嘿
+
+[gEasyChatWord_OiOiOi] d056df8693 width=72
+喂喂喂
+
+[gEasyChatWord_OhYeah] 14dfd9af43 width=72
+哦，好
+
+[gEasyChatWord_Oh] 184460b947 width=72
+哦
+
+[gEasyChatWord_Oops] 6ad21d0a20 width=72
+哎呀
+
+[gEasyChatWord_Shocked] 5382bb9b85 width=72
+震惊
+
+[gEasyChatWord_Eek] 1ac80603d8 width=72
+呀
+
+[gEasyChatWord_Graaah] 42c3e9451f width=72
+呜哇
+
+[gEasyChatWord_Gwahahaha] 58a7db81d0 width=72
+哇哈哈哈
+
+[gEasyChatWord_Way] 2ad160e3d5 width=72
+厉害
+
+[gEasyChatWord_Tch] 58e7d51438 width=72
+啧
+
+[gEasyChatWord_Hehe] 8427fc76f0 width=72
+嘿嘿
+
+[gEasyChatWord_Hah] eaad9c4b96 width=72
+哈
+
+[gEasyChatWord_Yup] 03ebe81611 width=72
+嗯
+
+[gEasyChatWord_Hahaha] 92e9fd1a04 width=72
+哈哈哈
+
+[gEasyChatWord_Aiyeeh] 7cde0b22ed width=72
+呀啊
+
+[gEasyChatWord_Hiyah] d54832b3de width=72
+嗨呀
+
+[gEasyChatWord_Fufufu] 1f38054264 width=72
+呼呼呼
+
+[gEasyChatWord_Lol] 8a30407962 width=72
+哈哈
+
+[gEasyChatWord_Snort] 27512a5c43 width=72
+哼
+
+[gEasyChatWord_Humph] 7946c5716e width=72
+哼
+
+[gEasyChatWord_Hehehe] f3f665443e width=72
+嘿嘿嘿
+
+[gEasyChatWord_Heh] 2ad74d51d6 width=72
+嘿
+
+[gEasyChatWord_Hohoho] acc72f6222 width=72
+呵呵呵
+
+[gEasyChatWord_UhHuh] 917424f4b6 width=72
+嗯哼
+
+[gEasyChatWord_OhDear] 995752b5e5 width=72
+哎呀呀
+
+[gEasyChatWord_Arrgh] ca0ff33da9 width=72
+啊呜
+
+[gEasyChatWord_Mufufu] b5cd52599d width=72
+嗯呼呼
+
+[gEasyChatWord_Mmm] 251f18d4e6 width=72
+唔
+
+[gEasyChatWord_OhKay] a38a6203f3 width=72
+好嘞
+
+[gEasyChatWord_Okay] 7ae4a90c64 width=72
+好的
+
+[gEasyChatWord_Lalala] e0f0d17d40 width=72
+啦啦啦
+
+[gEasyChatWord_Yay] 09c150cda7 width=72
+耶
+
+[gEasyChatWord_Aww] b3c5450036 width=72
+哎呀
+
+[gEasyChatWord_Wowee] 9cd3f51d1a width=72
+哇塞
+
+[gEasyChatWord_Gwah] a63091a507 width=72
+哇哈
+
+[gEasyChatWord_Wahahaha] 4b71322cad width=72
+哇哈哈哈

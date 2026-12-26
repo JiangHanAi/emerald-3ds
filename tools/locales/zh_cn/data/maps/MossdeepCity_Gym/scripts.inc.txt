@@ -1,0 +1,155 @@
+[MossdeepCity_Gym_Text_GymGuideAdvice] aeb8eaa2b2
+哟，未来的冠军{PLAYER}，\n过得怎么样？\p这里的道馆馆主使用\n超能力属性的宝可梦。\p要是用格斗属性或毒属性的宝可梦\n去挑战，\l会被打得很惨！\p而且他们还会使出\n出色的组合攻击。\p想赢的话，就得让他们看到\n你和宝可梦有多默契。\l加油！$
+
+[MossdeepCity_Gym_Text_GymGuidePostVictory] b7b7b53ac7
+哇，真了不起！\n你是位出色的训练家！$
+
+[MossdeepCity_Gym_Text_PrestonIntro] 1b977a97ab
+对战靠的是精神的强度！\n精神软弱的人赢不了！$
+
+[MossdeepCity_Gym_Text_PrestonDefeat] afbf1da719
+我输了！\n我得重新磨练精神！$
+
+[MossdeepCity_Gym_Text_PrestonPostBattle] 9a5029870a
+犹豫不决的人会输。\n这是给你的忠告。$
+
+[MossdeepCity_Gym_Text_VirgilIntro] 82a90ff895
+让我看看你的才华！$
+
+[MossdeepCity_Gym_Text_VirgilDefeat] 0a2cb41800
+你的才华真是惊人！$
+
+[MossdeepCity_Gym_Text_VirgilPostBattle] e19ffed541
+如果世上有天才，\n那我们的馆主就是！\p不过，你可能\n比他们更有才华……$
+
+[MossdeepCity_Gym_Text_BlakeIntro] 3fd413b407
+呵呵呵……看我念力\n把精灵球飘起来！\p呜哇啊啊啊！\n………………\p有时候，我会失手……$
+
+[MossdeepCity_Gym_Text_BlakeDefeat] 2fb97aebcf
+我的宝可梦对战技术\n也失手了！$
+
+[MossdeepCity_Gym_Text_BlakePostBattle] 81e26ccf3d
+精灵球太重用念力抬不起来。\n但这团灰尘……\p呼————！\n………………\p不，我没作弊！\n我没吹气！真的！$
+
+[MossdeepCity_Gym_Text_HannahIntro] 99f7660bc8
+输给我之后，\n别太责怪自己。\p不是你太弱——\n只是我太强了！$
+
+[MossdeepCity_Gym_Text_HannahDefeat] c4132dd90b
+你实在太强了！$
+
+[MossdeepCity_Gym_Text_HannahPostBattle] 4c1c9a416b
+我不会因为输了就消沉。\n我只是需要更加努力地训练。\p积极思考——\n这是我的优点！$
+
+[MossdeepCity_Gym_Text_SamanthaIntro] fea00ca6f2
+我看到了……\n我看到了你的未来……\p如果你能打败我，\n我就告诉你你的未来！$
+
+[MossdeepCity_Gym_Text_SamanthaDefeat] 4770c63c6e
+我投降！$
+
+[MossdeepCity_Gym_Text_SamanthaPostBattle] b6a3350469
+你将和我们馆主\n展开一场惊天动地的对战……\p结果……\n我可不会告诉你！$
+
+[MossdeepCity_Gym_Text_MauraIntro] 768edb6b6c
+你走过的路……\n你经历过的事……\p用你学到的一切\n向我进攻吧！$
+
+[MossdeepCity_Gym_Text_MauraDefeat] b47c700ed6
+你走过了一条伟大之路！$
+
+[MossdeepCity_Gym_Text_MauraPostBattle] 740a4d3600
+勤奋努力的人\n会有光明的未来。\p懒散度日的人\n只能走向绝望。\p因果报应，丝毫不爽……$
+
+[MossdeepCity_Gym_Text_SylviaIntro] 5fad0e919b
+就算拼上性命，\n我也要赢这场对战！$
+
+[MossdeepCity_Gym_Text_SylviaDefeat] 302c824af3
+你的所作所为……\n让我感到恐惧……$
+
+[MossdeepCity_Gym_Text_SylviaPostBattle] 23f10a6a2f
+你竟敢打败我……\p要是你遭遇什么可怕的事，\n可不能怪我……$
+
+[MossdeepCity_Gym_Text_NateIntro] 942b87c3f9
+呵呵呵。\p就让你见识一下\n超能力属性有多难缠。$
+
+[MossdeepCity_Gym_Text_NateDefeat] 0c82c933ff
+哦！哎呀呀！\n你的战斗风格太精彩了！$
+
+[MossdeepCity_Gym_Text_NatePostBattle] ea3bcd9286
+我……我不会因为输了\n就……就动摇。$
+
+[MossdeepCity_Gym_Text_KathleenIntro] f0aab3266d
+让我给你一段完美的、\n可怕的时间！$
+
+[MossdeepCity_Gym_Text_KathleenDefeat] 5696e822fb
+不——要啊！$
+
+[MossdeepCity_Gym_Text_KathleenPostBattle] c755fab99f
+你的活力会传染！\n快离我远点！$
+
+[MossdeepCity_Gym_Text_CliffordIntro] 173a1d3d34
+我可能过了巅峰期，\n但劝你别小看我。$
+
+[MossdeepCity_Gym_Text_CliffordDefeat] 9dd17d2bfe
+啊，你浑身都是\n青春的力量！$
+
+[MossdeepCity_Gym_Text_CliffordPostBattle] 0583b4a716
+看来我敌不过\n你的青春活力。$
+
+[MossdeepCity_Gym_Text_MaceyIntro] 51c3712a5f
+你别想到达终点！\n只要我在，就不可能！$
+
+[MossdeepCity_Gym_Text_MaceyDefeat] f65e55af4c
+你怎么会强得这么离谱？$
+
+[MossdeepCity_Gym_Text_MaceyPostBattle] d8efff292e
+哼！你也许很强，\n但不适合超能力属性！\p你的打法实在太粗暴了！$
+
+[MossdeepCity_Gym_Text_NicholasIntro] 783bc83dfb
+呜哇！尝尝我超强的\n宝可梦硬派对战实力！$
+
+[MossdeepCity_Gym_Text_NicholasDefeat] 7fbaa2c3f1
+哦！\n完蛋了！$
+
+[MossdeepCity_Gym_Text_NicholasPostBattle] 2288df19c8
+好！下次我要开发出\n无敌的宝可梦特殊能力。$
+
+[MossdeepCity_Gym_Text_TateAndLizaIntro] 8c5eac96d7
+小南：嘿嘿……吓到你了吗？\p小兰：呵呵呵……吓到你了吗？\p小南：这里有两个道馆馆主？\n小兰：这里有两个道馆馆主？\p小南：我们是双胞胎！\n小兰：我们是双胞胎！\p小南：我们不用说话，因为……\n小兰：我们都能知道……\p小南：对方在想什么……\n小兰：全在心里！\p小南：我们的这套组合……\n小兰：你能打得过吗？$
+
+[MossdeepCity_Gym_Text_TateAndLizaDefeat] e706474fd6
+小南：什么？！我们的组合……\n小兰：被打碎了！\p小南：没办法。是你们赢了……\n小兰：那么，作为认可，收下这个吧。$
+
+[MossdeepCity_Gym_Text_ReceivedMindBadge] 375167ef06
+{PLAYER}从小南和小兰那里\n得到了心灵徽章。$
+
+[MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis] 5059f4dc8e
+小南：心灵徽章能提升\n宝可梦的特攻和特防。\p小兰：还能在对战之外\n使用秘传招式潜水。\p小南：这个也一起拿去吧。$
+
+[MossdeepCity_Gym_Text_ExplainCalmMind] 96214231f3
+小南：那个TM04里装着……\n小兰：冥想！\p小南：它能提升特攻……\n小兰：还能提升特防！\p小南：这招最适合……\n小兰：超能力宝可梦！\p………………$
+
+[MossdeepCity_Gym_Text_RegisteredTateAndLiza] f719e7d2a5
+把道馆馆主小南和小兰\n登录到了领航员里。$
+
+[MossdeepCity_Gym_Text_TateAndLizaPostBattle] cc6ed3ab4f
+小南：看来你和宝可梦之间的羁绊，\n远比我们双胞胎的羁绊\l还要深。\p小兰：你会变得更强！\n和你对战过，我们知道。$
+
+[MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons] 6245c69fe2
+小南：嘿嘿……吓到你了吗？\p小兰：这里有两个道馆馆主？\p小南：糟糕，你只有一只……\n小兰：能战斗的宝可梦。\p小南：这样可没法打！\p小兰：想挑战我们的话，\n多带几只宝可梦来。$
+
+[MossdeepCity_Gym_Text_GymStatue] ad2ce84e7c
+绿岭市宝可梦道馆$
+
+[MossdeepCity_Gym_Text_GymStatueCertified] 64af8edc83
+绿岭市宝可梦道馆\p小兰和小南认可的挑战者：\n{PLAYER}$
+
+[MossdeepCity_Gym_Text_TateAndLizaPreRematch] e0205ec3c4
+小南：宝可梦……\n小兰：宝可梦……\p小南：改变队伍的搭配……\n小兰：战斗风格就会改变。\p小南：但我……\n小兰：但我……\p小南：我会永远和小兰在一起！\n小兰：我会永远和小南在一起！\p小南：我们的组合……\n小兰：会一次又一次地展示给你！$
+
+[MossdeepCity_Gym_Text_TateAndLizaRematchDefeat] 443eddd98c
+小南：你和你的宝可梦……\n小兰：简直就像兄弟姐妹一样！$
+
+[MossdeepCity_Gym_Text_TateAndLizaPostRematch] ef6fdd2e37
+小南：你可以打倒我们，\n但我们绝不会一直倒下！\p小兰：因为我们两个人，\n总是互相支持！$
+
+[MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons] 3703c28b35
+小南：你又来了……\n小兰：你又来了……\p小南：来再打一场。\n小兰：来再打一场。\p小南：可是……\n小兰：要对战的话……\p小南：你只带了一只宝可梦！\n小兰：你只带了一只宝可梦！\p小南：希望你至少带……\n小兰：两只宝可梦再来。$

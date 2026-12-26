@@ -1,0 +1,74 @@
+[gText_PokemartSign] 505113cfca
+“为你精选的商品！”\n宝可梦商店$
+
+[gText_PokemonCenterSign] 8c51d5ca41
+“让你疲惫的伙伴恢复活力！”\n宝可梦中心$
+
+[gText_MomOrDadMightLikeThisProgram] c972c0dc7b
+{STR_VAR_1}可能会喜欢这个节目。\n……………………………………\p快走吧！$
+
+[gText_WhichFloorWouldYouLike] 3521c6ed75
+欢迎来到水静市百货商店。\p你要去哪一层？$
+
+[gText_SandstormIsVicious] 2457eab70f
+沙暴太猛烈了。\n无法继续前进。$
+
+[gText_SelectWithoutRegisteredItem] 0d286bda8d
+背包里的一个道具可以\n登录到SELECT键，方便使用。$
+
+[gText_PokemonTrainerSchoolEmail] e514ab540c
+有一封来自宝可梦训练家\n学校的邮件。\p………………\p一只宝可梦最多可以学会四个招式。\p训练家的本事，在为他们选择的\n招式组合上就能看出来。\p………………$
+
+[gText_PlayerHouseBootPC] 65e0936607
+{PLAYER}打开了电脑。$
+
+[gText_PokeblockLinkCanceled] 2e60f250e7
+联机已取消。$
+
+[gText_UnusedNicknameReceivedPokemon] 40cb85ccbe
+要给你收到的{STR_VAR_2}\n起昵称吗？$
+
+[gText_PlayerWhitedOut] fb2fabb2b9
+{PLAYER}没有可用的\n宝可梦了！\p{PLAYER}眼前一黑！$
+
+[gText_RegisteredTrainerinPokeNav] 28d3a6075d
+在宝可梦导航器中登录了\n{STR_VAR_1} {STR_VAR_2}。$
+
+[gText_ComeBackWithSecretPower] 69d3dcb5f1
+你知道招式学习器秘密之力吗？\p我们这一伙人，最爱\n招式学习器秘密之力了。\p我们的一位成员会把它给你。\n拿到后回来给我看看。\p我们就接纳你为成员，\n并偷偷卖给你好东西。$
+
+[gText_PokerusExplanation] ef21dda05f
+你的宝可梦可能感染了\n宝可病毒。\p关于宝可病毒人们所知不多，\n只知道它们是附着在宝可梦身上的\l微生物。\p据说感染期间，宝可梦\n成长得特别好。$
+
+[gText_DoorOpenedFarAway] 883d8e0f5b
+听起来像是远处某处\n有一扇门打开了。$
+
+[gText_BigHoleInTheWall] 0be310613c
+墙上有一个大洞。$
+
+[gText_SorryWirelessClubAdjustments] 68708d0cdc
+非常抱歉。\n宝可梦无线俱乐部\l正在进行调试。$
+
+[gText_UndergoingAdjustments] 8d7dea7bd4
+它似乎正在\n调试中……$
+
+[gText_SorryTradeCenterInspections] 1181d22376
+非常抱歉。交换中心\n正在检查中。$
+
+[gText_SorryRecordCornerPreparation] 52fd5801a4
+非常抱歉。记录角\n正在准备中。$
+
+[gText_PlayerHandedOverTheItem] b1004dd743
+{PLAYER}交出了\n{STR_VAR_1}。$
+
+[gText_ThankYouForAccessingMysteryGift] 06566e3077
+感谢你访问\n神秘礼物系统。$
+
+[gText_PlayerFoundOneTMHM] 1d04945bb6
+{PLAYER}找到了一个{STR_VAR_1}\n{STR_VAR_2}！$
+
+[gText_Sudowoodo_Attacked] 75240706d4
+奇怪的树不喜欢\n吼吼鲸喷壶！\p奇怪的树发动了攻击！$
+
+[gText_LegendaryFlewAway] 30cf7e7f11
+{STR_VAR_1}飞走了！$

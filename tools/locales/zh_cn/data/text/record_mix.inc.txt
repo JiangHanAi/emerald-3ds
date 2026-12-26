@@ -1,0 +1,5 @@
+[Text_WouldYouLikeToMixRecords] 3df8110e5f
+你想和其他训练家\n混合记录吗？$
+
+[Text_WeHopeToSeeYouAgain] 407712edb8
+期待再次见到你！$

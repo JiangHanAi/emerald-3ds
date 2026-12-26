@@ -1,0 +1,8 @@
+[BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring] 7636d8f366
+不知道今天会不会播出\n对强硬训练家的采访？$
+
+[BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere] ebbdd1e681
+如果我在这里开一家餐厅，\n一定能赚钱。$
+
+[BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles] 0de0668eef
+呼……\p经历了几场激烈的对战后，\n我需要喘口气……\p但即使现在，我也从不停下\n构思战术和组合。$

@@ -1,0 +1,272 @@
+[CableClub_Text_WelcomeWhichCableClubService] 10ded92965
+欢迎来到宝可梦\n有线俱乐部。\p您想使用哪项服务？$
+
+[CableClub_Text_WhichService] ce7f8638f4
+您想使用哪项服务？$
+
+[CableClub_Text_TradeUsingLinkCable] 94e04c8fa7
+用GBA游戏连接线\n和其他玩家交换宝可梦。$
+
+[CableClub_Text_BattleUsingLinkCable] a89c69f446
+用GBA游戏连接线\n和其他训练家对战。$
+
+[CableClub_Text_RecordCornerUsingLinkCable] 7bfa89918d
+用GBA游戏连接线\n和别人一起使用记录区。$
+
+[CableClub_Text_CloseThisMenu] 2cd886ef51
+关闭这个菜单。$
+
+[CableClub_Text_NeedTwoMonsForDoubleBattle] 8a7ef095e5
+进行双打对战，至少需要\n两只宝可梦。$
+
+[CableClub_Text_NeedTwoMonsToTrade] 47b1df1a54
+要交换的话，至少需要\n带两只宝可梦。$
+
+[CableClub_Text_CantTradeEnigmaBerry] 417fb59248
+携带{STR_VAR_1}树果的宝可梦\n不能交换。$
+
+[gText_PleaseWaitForLink] d7862dfbb3
+请稍等。\n…… B键：取消$
+
+[gText_ConfirmLinkWhenPlayersReady] 35d786a6ae
+所有玩家都准备好后……\nA键：确认\lB键：取消$
+
+[gText_ConfirmStartLinkWithXPlayers] 777a8a3bcb
+和{STR_VAR_1}名玩家开始连接。\nA键：确认\lB键：取消$
+
+[gText_AwaitingLinkup] 8276d5b5c1
+正在等待连接……\n…… B键：取消$
+
+[CableClub_Text_OkayToSaveProgress] 428756ddc0
+连接之前需要保存进度。\n要保存吗？$
+
+[CableClub_Text_PleaseEnter] 6710d6ec43
+请进。$
+
+[CableClub_Text_DirectYouToYourRoom] f2cf687248
+现在带您去您的房间。$
+
+[Text_SomeoneIsNotReadyToLink] b0ac585bd0
+还有人没有准备好连接。\p请大家做好准备之后\n再来。$
+
+[Text_LinkErrorPleaseReset] d3f2645065
+抱歉，连接出错了……\n请重启后再试。$
+
+[Text_PlayersMadeDifferentSelections] f44ebfc996
+连接对象好像\n做了不同的选择。$
+
+[CableClub_Text_PleaseVisitAgain] dca5d477be
+请再来。$
+
+[CableClub_Text_IncorrectNumberOfParticipants] ebb9f01c75
+参加人数不正确。$
+
+[CableClub_Text_CantSingleBattleWithXPlayers] 9b6798a6bf
+单打对战模式\n无法由{STR_VAR_1}名玩家进行。$
+
+[CableClub_Text_CantDoubleBattleWithXPlayers] 417af37dd4
+双打对战模式\n无法由{STR_VAR_1}名玩家进行。$
+
+[CableClub_Text_NeedFourPlayers] e75442f3ef
+这个对战模式需要四名玩家。$
+
+[CableClub_Text_PleaseConfirmNumberAndRestart] abac3eaca4
+请确认参加人数\n后重新开始。$
+
+[Text_TerminateLinkConfirmation] 95a116a189
+离开房间就会断开连接。\n可以吗？$
+
+[Text_TerminateLinkPleaseWait] e80c802cfd
+正在断开连接……\n将带您离开房间。\l请稍等。$
+
+[CableClub_Text_TooBusyToNotice] cae0b90a38
+这位训练家太忙了，\n没注意到……$
+
+[CableClub_Text_GotToLookAtTrainerCard] 00c5c0086f
+太幸运了！看到{STR_VAR_1}的\n训练家卡了！$
+
+[CableClub_Text_GotToLookAtColoredTrainerCard] da2e4a473e
+太幸运了！看到{STR_VAR_1}的\n训练家卡了！\p是{STR_VAR_2}卡！$
+
+[BattleColosseum_2P_Text_TakePlaceStartBattle] 8f02649ee5
+请就座，开始\n你们的对战。$
+
+[TradeCenter_Text_TakeSeatStartTrade] 1db1b8702b
+请就座，开始\n你们的交换。$
+
+[RecordCorner_Text_ThanksForComing] c784f9b6bd
+谢谢光临。$
+
+[CableClub_Text_TrainerCardDataOverwritten] cf7d061df7
+训练家卡的数据\n将被覆盖。$
+
+[CableClub_Text_HopeToSeeYouAgain] 013831f0c2
+希望再见到你！$
+
+[CableClub_Text_NotSetUpForFarAwayRegion] 51d4f787d3
+非常抱歉。\p我们目前还无法和\n远在其他地区的训练家\l进行交换……$
+
+[CableClub_Text_OtherTrainerNotReady] 65687457df
+对方训练家还没有准备好。$
+
+[CableClub_Text_YouHaveAMonThatCantBeTaken] e4ba442817
+你至少有\n一只宝可梦不能带走。$
+
+[RecordCorner_Text_TakeSeatAndWait] 9718c9362e
+请就座等待。$
+
+[RecordCorner_Text_PlayerSentOverOneX] e953f6de90
+{STR_VAR_1}送来了\n一只{STR_VAR_2}。$
+
+[CableClub_Text_CantMixWithJapaneseGame] 88fb2c8e7a
+抱歉，传输出错。\p不能和日版的\n红宝石或蓝宝石混合记录。\p也不能同时和日版的绿宝石\n以及海外版的红宝石\l或蓝宝石混合记录。$
+
+[CableClub_Text_AdapterNotConnected] 702f99735a
+无线适配器\n没有正确连接。$
+
+[CableClub_Text_ParticipantsStepUpToCounter] 5959f79326
+请参加者到\n接待台前来。$
+
+[CableClub_Text_Hello] 202ab164fd
+你好！$
+
+[CableClub_Text_PleaseWait] 29d26b0269
+请稍等。$
+
+[CableClub_Text_YouMayTradeHere] 4252712074
+你可以在这里和其他训练家\n交换宝可梦。$
+
+[CableClub_Text_YouMayBattleHere] 11312fffc1
+你可以在这里\n和朋友对战。$
+
+[CableClub_Text_CanMakeBerryPowder] 236495d946
+2到5名训练家可以一起\n制作树果粉末。$
+
+[CableClub_Text_CanMixRecords] 867c44773c
+2到4名玩家的记录\n可以混合在一起。$
+
+[CableClub_Text_GuideToVariousServices] 7d5d1ec6f8
+无线俱乐部各种服务的\n使用指南。$
+
+[CableClub_Text_CancelSelectedItem] d1b38e71e6
+取消选中的菜单项。$
+
+[CableClub_Text_WhichBattleMode] 95fa03ff50
+你想选择哪种对战模式？$
+
+[CableClub_Text_ReturnsToPreviousStep] f73fed552b
+返回上一步。$
+
+[CableClub_Text_NeedBerryForBerryCrush] 41ebf21b59
+使用树果粉碎服务，\n至少需要一颗树果。$
+
+[CableClub_Text_NeedTwoMonsForUnionRoom] 2edccaa8c1
+进入联合房间，至少需要\n两只宝可梦。$
+
+[CableClub_Text_NoEnigmaBerryInUnionRoom] 5f89adb5bf
+携带{STR_VAR_1}树果的宝可梦\n不能进入联合房间。$
+
+[CableClub_Text_UnionRoomAdapterNotConnected] a93b21f1f9
+这里是宝可梦无线俱乐部\n的联合房间。\p很遗憾，你的无线适配器\n没有正确连接。\p请下次再来。$
+
+[CableClub_Text_OhExcuseMe] 301536debf
+哦……\n不好意思！$
+
+[CableClub_Text_PlayerIsWaiting] fc0b8d1bba
+看来{STR_VAR_1}正在玩。\l去试试吧！$
+
+[MossdeepCity_GameCorner_1F_Text_DescribeWhichGame] f88cc047f8
+如果你愿意，我可以为你讲解\n游戏规则。\p你想听哪个游戏的说明？$
+
+[MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo] d5630000c3
+“宝可梦跳绳”\p用A键让你的宝可梦\n跳过藤鞭做的绳子。\p只有28英寸左右的\n小宝可梦才能参加。\p只会游泳、挖洞或飞翔的\n宝可梦不擅长跳绳。\p所以那些宝可梦\n不能参加。\p如果大家都能及时跳起，\n就会有好事发生。$
+
+[MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo] fd9a41b9e3
+“嘟嘟利采树果”\p指挥嘟嘟利的三个头\n接住落下的树果。\p用{PLUS}十字键的上、左、右\n来移动三个头。\p要玩这个游戏，\n你必须有一只嘟嘟利。$
+
+[MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay] 8bbde7c2f7
+如果想玩游戏，\n请告诉我旁边的那位老人。$
+
+[MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait] b06877a66e
+嗨，欢迎！\n你是来玩无线通信游戏的吗？\p能稍等一下吗？$
+
+[MossdeepCity_GameCorner_1F_Text_ComeAgain] 26c1d2e029
+好的，再来玩！$
+
+[MossdeepCity_GameCorner_1F_Text_AdapterNotConnected] 8601ea1c92
+无线适配器没有连接。\n连上之后再来吧！$
+
+[MossdeepCity_GameCorner_1F_Text_PlayWhichGame] 466fc3cbf0
+好，你想玩哪个游戏？$
+
+[MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon] 2c7c24da29
+你想让哪只宝可梦参加？$
+
+[MossdeepCity_GameCorner_1F_Text_AllGoodToGo] 8b01a99d98
+好，你可以去了。\n别让别人赢了你！$
+
+[MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain] a8870dec4b
+你要走了吗？\n请再来玩！$
+
+[MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon] 43505af198
+看来你没有可以参加的\n宝可梦……\p要我说明一下\n什么样的宝可梦能参加吗？$
+
+[MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed] 1590119657
+“宝可梦跳绳”只允许\n28英寸左右的宝可梦参加。\p不能参加的是那些\n不会跳的宝可梦。\p比如只会游泳、挖洞\n或飞翔的宝可梦。\p要知道的就这些。$
+
+[MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed] 4e981a2821
+嘟嘟利采树果是只有\n嘟嘟利才能参加的游戏。$
+
+[MossdeepCity_GameCorner_1F_Text_RetryPlease] bb227aca5c
+能请你从开头\n再试一次吗？$
+
+[CableClub_Text_WelcomeWhichDirectCornerRoom] 67782d6e56
+欢迎来到宝可梦无线俱乐部\n的直连区。\p你可以在这里和朋友们\n直接互动。\p你想进入哪个房间？$
+
+[CableClub_Text_TradePokemon] 51416fc9a5
+你想交换宝可梦吗？$
+
+[CableClub_Text_PlayWhichBattleMode] 435b2c816e
+你想玩哪种对战模式？$
+
+[CableClub_Text_AccessRecordCorner] 73ab0b50c2
+你想使用记录区吗？$
+
+[CableClub_Text_UseBerryCrush] 2e56ce53e1
+你想使用树果粉碎\n系统吗？$
+
+[CableClub_Text_ExplainBattleModes] ff19652122
+共有三种对战模式。\p单打对战是两名训练家\n各带一只以上宝可梦的对战。\p每位训练家同时\n派出一只宝可梦。\p双打对战是两名训练家\n各带两只以上宝可梦的对战。\p每位训练家同时\n派出两只宝可梦。\p多人对战是四名训练家\n各带一只以上宝可梦的对战。\p每位训练家同时\n派出一只宝可梦。$
+
+[CableClub_Text_ChooseGroupLeaderOfTwo] f2ec546f29
+请你们两位决定\n谁当队长。\p另一位玩家要选择\n“加入小组”。$
+
+[CableClub_Text_ChooseGroupLeaderOfFour] c44e2ca71d
+请你们四位决定\n谁当小组队长。\p其他玩家要选择\n“加入小组”。$
+
+[CableClub_Text_ChooseGroupLeader] 8160cd76d1
+请你们决定\n谁当小组队长。\p其他玩家要选择\n“加入小组”。$
+
+[CableClub_Text_WelcomeUnionRoomEnter] 9277fc773d
+欢迎来到宝可梦无线俱乐部\n的联合房间。\p你可以在这里和甚至\n不认识的训练家\l直接互动。\p要进入这个房间吗？$
+
+[CableClub_Text_UnionRoomInfo] 556f0640b8
+联合房间里的训练家，\n就是附近同样进入了\l这个房间的玩家。\p在这里你可以做各种事情，\n比如互相问候。\p可以带上两只30级以下的宝可梦\n进行一对一的对战。\p可以和2到5个人一起聊天。\p也可以登记一只宝可梦\n用来交换。\p要进入这个房间吗？$
+
+[CableClub_Text_EnjoyUnionRoom] e782149d84
+希望你在联合房间里\n玩得开心。$
+
+[CableClub_Text_FirstTimeRightThisWay] c09bd165d7
+你好！\n我叫蒂拉。\p你一定是第一次\n来这里吧。\p我来给你介绍无线\n通信系统的用法。\p首先，我带你看看宝可梦中心\n的这一层。\p请跟我来。$
+
+[CableClub_Text_ExplainWirelessClubFirstTime] 69497383ba
+顶层有两个房间。\p首先是左边的房间。\n那是联合房间。\p你可以和附近同样进入\n联合房间的训练家\l连接起来。\p和他们可以聊天、对战\n和交换。\p其次，右边的房间是\n直连区。\p在那里可以和朋友们\n交换或对战宝可梦。\p如果没有连接无线适配器，\n还可以用GBA游戏\l连接线来连接。\p这种情况下，你必须去\n直连区。\p希望你喜欢无线\n通信系统。$
+
+[CableClub_Text_AskAboutLinking] faf59b82ad
+你好，{PLAYER}！\p是我，宝可梦中心二楼的\n接待员蒂拉。\p关于连接，你有什么\n想问我的吗？$
+
+[CableClub_Text_ExplainWirelessClub] 40ed9bd1f8
+我来讲解一下宝可梦\n无线俱乐部的用法。\p在这顶层有两个房间。\p首先是左边的房间。\n那是联合房间。\p你可以和附近同样进入\n联合房间的训练家\l连接起来。\p和他们可以聊天、对战\n和交换。\p其次，右边的房间是\n直连区。\p在那里可以和朋友们\n交换或对战宝可梦。\p有时候你可能会在联合房间\n或直连区里找不到朋友。\p那种情况下，请靠近\n你的朋友们。\p如果没有连接无线适配器，\n还可以用GBA游戏\l连接线来连接。\p这种情况下，你必须去\n直连区。\p希望你喜欢无线\n通信系统。$
+
+[CableClub_Text_HopeYouEnjoyWirelessSystem] bc895cfbb6
+希望您用得愉快，\n无线通信系统。$

@@ -1,0 +1,14 @@
+[MauvilleCity_House2_Text_BuyHarborMailAtSlateport] 663e5adefe
+如果我有自行车，骑车去\n凯那市购物就轻松了。\p我就能在凯那市的宝可梦商店\n买到港口邮件……$
+
+[MauvilleCity_House2_Text_TradeHarborMailForCoinCase] 72c920eda8
+哦！你有港口邮件？\n你愿意用一枚代币盒和它交换吗？$
+
+[MauvilleCity_House2_Text_IllTradeYouCoinCase] 5425ef6a4c
+哦，我太高兴了！\n好，我用代币盒和你换！$
+
+[MauvilleCity_House2_Text_UseCoinCaseAtGameCorner] ccdc24b159
+那个代币盒可以在\n游戏城使用。$
+
+[MauvilleCity_House2_Text_ThatsDisappointing] cb639154fe
+哦，真让人失望。\p要在游戏城玩，\n就需要代币盒。$

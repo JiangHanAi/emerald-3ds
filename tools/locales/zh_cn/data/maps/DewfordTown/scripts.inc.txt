@@ -1,0 +1,77 @@
+[DewfordTown_Text_TinyIslandCommunity] ba0ed1af68
+武斗镇是个小小的海岛城镇。\n这里一旦流行起什么，\l大家马上就会跟风。$
+
+[DewfordTown_Text_TownSign] 01292ca4b4
+武斗镇\n“蓝色大海中的小岛。”$
+
+[DewfordTown_Text_GymSign] 0a5dee15ab
+武斗镇宝可梦道馆\n馆主：藤树\l“格斗的巨浪！”$
+
+[DewfordTown_Text_HallSign] 664dbc8af9
+武斗会馆\n“大家的信息交流站！”$
+
+[Route104_Text_LandedInDewfordDeliverLetter] 11b0a5cc61
+布里尼先生：哟！\n我们到武斗镇了。\p你是要去送那封信给……\n叫什么来着，大吾是吧！$
+
+[DewfordTown_Text_SetSailBackToPetalburg] 9d10a052b2
+布里尼先生：信送完了吗？\p还是说，你想回橙华市？$
+
+[DewfordTown_Text_PetalburgWereSettingSail2] db131e3025
+布里尼先生：那就去橙华市！\p起锚！\n小鸭嘴，我们出发了，亲爱的！$
+
+[DewfordTown_Text_GoDeliverIllBeWaiting] 6b3108eb33
+布里尼先生：那就去送信吧。\n我等着你。$
+
+[DewfordTown_Text_BrineyLandedInDewford] dede7ad429
+布里尼先生：哟！\n我们到武斗镇了！\p想再出海的时候，\n随时告诉我！$
+
+[DewfordTown_Text_WhereAreWeBound] c0039783b1
+布里尼先生：哟！\n为了你，我随时都能出海！\p那么，朋友，要去哪里？$
+
+[DewfordTown_Text_PetalburgWereSettingSail] 67b78ac0cc
+布里尼先生：橙华市吗？\p起锚！\n小鸭嘴，我们出发了，亲爱的！$
+
+[DewfordTown_Text_SlateportWereSettingSail] 1f7486a7fb
+布里尼先生：凯那市吗？\p起锚！\n小鸭嘴，我们出发了，亲爱的！$
+
+[DewfordTown_Text_JustTellMeWhenYouNeedToSetSail] 29f54d80de
+布里尼先生：想再出海的时候，\n随时告诉我！$
+
+[DewfordTown_Text_GettingItchToFish] f8c596fabb
+这里是很有名的钓鱼点。\n是不是手痒想钓鱼了？$
+
+[DewfordTown_Text_GiveYouOneOfMyRods] de774b1e7b
+我明白，我喜欢你这话！\p送你一根我的钓竿。$
+
+[DewfordTown_Text_ThrowInFishingAdvice] 31637cac59
+顺便再免费教你一点钓鱼心得！\p首先要面向水面，\n然后使用钓竿。\p集中精神……\n有动静就拉竿。\p有时候马上就能钓到，\n但想钓大鱼，\l就要把握好拉竿的时机。$
+
+[DewfordTown_Text_ThatsTooBadThen] a6cf72b783
+哦，是吗？\n那就太遗憾了。$
+
+[DewfordTown_Text_HowsYourFishing] 73c3af544f
+哟！\n钓鱼钓得怎么样？$
+
+[DewfordTown_Text_GreatHaulInSomeBigOnes] 49f7389d9e
+是吗！太好了！\n钓几条大的上来！$
+
+[DewfordTown_Text_FishingAdvice] 8011c94edd
+哦，嘿，别灰心！\n我教你一点钓鱼心得。\p首先要面向水面，\n然后使用钓竿。\p集中精神……\n有动静就拉竿。\p有时候马上就能钓到，\n但想钓大鱼，\l就要把握好拉竿的时机。$
+
+[DewfordTown_Text_XIsTheBiggestHappeningThingRight] 859307ea24
+我喜欢时髦、流行、有格调的东西。\n我总是在关注这些。\p听着，你听说过这个新的\n“{STR_VAR_1}”吗？\p没错！\n你当然知道！\p我是说，天哪，\n“{STR_VAR_1}”……\l它可是最热门的东西！\p不管你从哪儿来，\n“{STR_VAR_1}”\l都是最流行的事，对吧？$
+
+[DewfordTown_Text_TellMeWhatsNewAndIn] 37c039b465
+嗯？\n这不是最流行的东西？\p那你得告诉我，\n现在什么最新潮、最“in”？$
+
+[DewfordTown_Text_OfCourseIKnowAboutThat] 04d22016ab
+嗯？\n“{STR_VAR_2}”？\p……\p……呃……对！没错！\n对，我知道！我早就知道了！\p我当然知道那个！\n“{STR_VAR_2}”，对吧？\p对，就是这个，就是它！\n“{STR_VAR_2}”\l不是最酷的吗？\p它可是时髦里的时髦。\n你以为我会不知道吗？\p“{STR_VAR_1}”……\n那都是五分钟前的事了。\p现在，“{STR_VAR_2}”才是\n重要又合时代潮流的东西！$
+
+[DewfordTown_Text_XHuhIThinkYIsCool] 347863be65
+嗯……\n“{STR_VAR_2}”，是吗？\p不过我个人认为，\n“{STR_VAR_1}”\l才是真正的酷。$
+
+[DewfordTown_Text_HearOfAnyTrendsComeShareWithMe] bbfe65317b
+要是你听说有什么新潮流，\n来告诉我，好吗？$
+
+[DewfordTown_Text_YeahDefinitionOfInRightNow] 7f16642f1c
+对，完全正确！\p“{STR_VAR_1}”就是\n现在“流行”的定义。$

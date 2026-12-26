@@ -1,0 +1,11 @@
+[SootopolisCity_Mart_Text_PPUpIsGreat] 2bc792504c
+ＰＰ提升剂太棒了！\p它能提升宝可梦招式的\nＰＰ值。$
+
+[SootopolisCity_Mart_Text_TooScaryOutside] d273c9916a
+什么……\n发生什么了？\p我真的很想知道，可出门\n太可怕了。$
+
+[SootopolisCity_Mart_Text_FullRestoreItemOfDreams] 0b92e7e01f
+你知道全复药吗？\p完全回复HP！\n消除所有状态问题！\p真是你梦寐以求的道具！$
+
+[SootopolisCity_Mart_Text_DidSomethingAwaken] 013b940043
+这天气……\n有什么东西被唤醒了吗？$

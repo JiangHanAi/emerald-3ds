@@ -1,0 +1,191 @@
+[BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid] 67e1975a67
+训练家们展现勇气之处！\p欢迎来到对战金字塔！\p我是冒险任务的\n向导。$
+
+[BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge] 4c9a6e656d
+你有勇气接受\n冒险任务的挑战吗？$
+
+[BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge] 6d156a642d
+我们期待你日后的挑战！$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid] 31f8a63f04
+冒险任务是一项对战活动，\n你必须探索金字塔，\l努力登上塔顶。\p金字塔内有七层迷宫，\n不仅布满技艺高超的训练家，\l还有野生的宝可梦。\p你必须带三只宝可梦进入，\n而且它们都不能携带道具。\p在攀登途中，你会获得一个\n用于装道具的对战用包。\p如果你挑战失败，放进对战用包\n里的任何道具都会消失。\p如果你想中断挑战，\n必须选择“休息”\l并保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode] 1ab5842b1b
+金字塔有两种级别，\n50级和自由级别。\l你要进入哪一种？$
+
+[BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons] 352af13564
+很好。那么，请选择你希望\n同行的三只宝可梦。$
+
+[BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen] df3311eda7
+有点小问题，冒险者！\p你似乎没有三只\n符合条件的宝可梦。\p另外请记得取下你宝可梦\n携带的所有道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后，请来\n和我说一声。$
+
+[BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50] a4d06248a2
+有点小问题，冒险者！\p你似乎没有三只\n符合条件的宝可梦。\p这三只宝可梦必须各不相同，\n且都不超过50级。\p另外请记得取下你宝可梦\n携带的所有道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后，请来\n和我说一声。$
+
+[BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge] fc89cd5a62
+在你进入对战金字塔前，\n游戏必须保存。可以吗？$
+
+[BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid] cc4ca28c55
+很好。我现在就带你\n进入对战金字塔。$
+
+[BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping] dc1b98d44f
+{PLAYER}，在你探索期间，\n我们会替你保管背包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag] 54035997b3
+作为交换，请拿上这个对战用包，\n就是你上次用的那个。$
+
+[BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag] e509281095
+作为交换，请拿上这个\n对战用包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag] cb96504ec3
+{PLAYER}用背包换取了\n对战用包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel] c76cd83ba2
+当你踩上本层的地板开关，\n就会被传送到金字塔内\l更高的楼层。\p但愿你的冒险\n一路平安！$
+
+[BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag] bc88a3f746
+大问题，探险家！\p你上次结束挑战前\n没有保存。\p很遗憾，你的挑战\n因此被取消了。\p这是替你保管的背包。\p{PLAYER}取回了背包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid] 4f75dfb61e
+很高兴看到你回来！\p你征服了金字塔！\n太了不起了！$
+
+[BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake] b4bcd54eb3
+啊，有点小问题。\p至少有一只宝可梦\n携带了道具。\p很遗憾，在金字塔里获得的道具\n不能带出去。$
+
+[BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag] 8e66903585
+{PLAYER}，你的宝可梦携带的\n所有道具都会移到对战用包里。$
+
+[BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep] 42371bc88d
+很抱歉，对战用包\n装不下你所有的道具。\p请选择要保留在对战用包里\n以及留在宝可梦身上的道具。$
+
+[BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem] 4ae7d133cd
+至少还有一只宝可梦\n携带了道具。$
+
+[BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep] 6d49e4e5b6
+请选择要保留在对战用包里\n以及留在宝可梦身上的道具。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld] 6615106fee
+{PLAYER}归还了宝可梦\n携带的所有东西。$
+
+[BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept] 8d36058ef7
+你用过的对战用包会留在\n这里，以备下次挑战。\p{PLAYER}交出了对战用包，\n换回了背包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait] 07e61f8e4c
+我必须记录你的成绩。\n请稍等。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis] 38e45f81db
+作为征服对战金字塔的\n纪念，请收下这个。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[BattleFrontier_BattlePyramidLobby_Text_BagIsFull] 1986db194d
+……啊……\n你的背包似乎满了。\p请整理好背包里的东西\n之后再来。$
+
+[BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag] 3c46cdfe7d
+真为你感到遗憾……\p这是替你保管的背包。\p{PLAYER}取回了背包。$
+
+[BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge] 38a17e5219
+我们期待你的\n下一次挑战！$
+
+[BattleFrontier_BattlePyramidLobby_Text_HereIsPrize] a4fe0d4807
+我们一直在等\n你的到来！\p这是你征服金字塔的\n奖品。$
+
+[BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait] 0f6cb316f0
+欢迎……\p我很乐意告诉你，\n金字塔里有哪些不幸在等着你……$
+
+[BattleFrontier_BattlePyramidLobby_Text_Aah] 42e907927b
+………………\n………………\p………………\n啊！$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintParalysis] e215d19a09
+我看到一阵火花飞溅……\p……在其中，我看到你的宝可梦\n在麻痹中挣扎……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintPoison] 312fe156d1
+我看到了毒……\p……而且，我看到你的宝可梦\n受到中毒效果的折磨……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintBurn] 533f2c9b05
+我看到鲜红的火焰……\p……而且，我看到你的宝可梦\n在灼伤中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintPPWaste] 18652f218f
+我感受到一股无处发泄的\n愤怒带来的巨大压力……\p那是诅咒……\p……而且，我看到你的宝可梦\n耗尽PP，无计可施，\l只能用挣扎……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintLevitate] 7eae50732c
+我看到宝可梦高高飞在空中……\p……而且，我看到你的宝可梦\n被无力的地面属性招式困住……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility] ed3577bdbb
+我感受到脚下的大地\n涌起惊人的能量……\p……而且，我看到你的宝可梦\n无法逃脱那力量的掌控……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintIce] d2556e2307
+我看到冰属性的宝可梦……\p……而且，我看到你的宝可梦\n在与冰冻效果抗争……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintExplosion] 4c53b9ff70
+我看到一连串会伤及\n自身的招式……\p……而且，我看到你的宝可梦\n因此倒下……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintPsychic] e03f87e11d
+我看到超能力属性的宝可梦……\p……而且，我看到你的宝可梦\n在超能力招式中痛苦不堪……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintRock] 0619dd2ab5
+我看到岩石属性的宝可梦……\p……而且，我看到你的宝可梦\n在岩石招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintFighting] f4c94ef98b
+我看到格斗属性的宝可梦……\p……而且，我看到你的宝可梦\n被格斗招式痛击……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintWeather] e64a747526
+求雨……大晴天……\n沙暴……冰雹……\p我看到会随天气变强的\n宝可梦……\p……而且，我看到你的宝可梦\n被各种属性的招式困住……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintBug] fcb1ebea6d
+我看到虫属性的宝可梦……\p……而且，我看到你的宝可梦\n在各种攻击下受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintDark] 052b8c33d7
+我看到恶属性的宝可梦……\p……而且，我看到你的宝可梦\n在恶属性招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintWater] 2c75e79910
+我看到水属性的宝可梦……\p……而且，我看到你的宝可梦\n在水属性招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintGhost] 432d2941d4
+我看到幽灵属性的宝可梦……\p……而且，我看到你的宝可梦\n在幽灵招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintSteel] 4b2f294762
+我看到钢属性的宝可梦……\p……而且，我看到你的宝可梦\n在强得惊人的招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon] e974d1c2c0
+我看到飞在空中的宝可梦……\p……而且，我看到你的宝可梦\n在强得惊人的招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve] e4af7170df
+我看到那些借石头之力\n进化而来的宝可梦……\p我还感受到火、水，\n以及电……\p……而且，我看到你的宝可梦\n在那三种力量下受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_HintNormal] 11ead28ce1
+我看到一般属性的宝可梦……\p……而且，我看到你的宝可梦\n在强得惊人的招式中受苦……$
+
+[BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot] 1503c8f9d8
+你信不信我的预言，\n都由你自己决定……\p未来随时都能改变……\n祝你一路平安……$
+
+[BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning] 843bf06b8c
+你知道吗？\p如果你跑得快，训练家可能会\n注意到你，追上来找你战斗。\p所以，如果你想避开训练家，\n就别进入他们的视线，\l小心安静地从他们身边溜过。$
+
+[BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems] 55cc63be91
+呜哇啊啊啊啊！\p我本来有好多道具，可我一输，\n就全部弄丢了！\p呜哇啊啊啊啊！$
+
+[BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing] 763e281ffb
+欢迎回来！\n你做到了不可能的事！\p你击败了金字塔之王，\n征服了对战金字塔！$
+
+[BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints] f3147bbdad
+年轻的探险家！\n为表彰你的勇气，\l我们授予你这些对战点数！$
+
+[BattleFrontier_BattlePyramidLobby_Text_RulesAreListed] cae1773b47
+这里列出了冒险任务的规则。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules] b18afef330
+当金字塔被征服后，\n其中出现的野生宝可梦\l会换成不同的种类。\p去探索、观察，并了解你可能\n遇到哪些野生宝可梦吧。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules] 2c7080da0d
+训练家正埋伏在\n金字塔里等着你。\p每一层最多有\n八位训练家。\p当你击败一位训练家，\n就会得到一条对冒险有帮助的提示。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules] 63adff7b68
+金字塔里的迷宫每次进入\n都会重新排列。\p迷宫光线昏暗。\n你必须小心前进。\p每当你击败一只野生宝可梦\n或一位训练家，光线就会变亮。$
+
+[BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules] fad8311452
+在金字塔里，对战用包\n就是你的背包。\p对战用包有两种——\n50级和\l自由级别冒险各一个。\p它们各自能装十种道具，\n每种最多99个。\p如果冒险失败，对战用包里的\n东西就会全部丢失。$

@@ -1,0 +1,11 @@
+[LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls] 256d6489d6
+这里满是可爱的玩偶。\p我该给自己买一些，\n而不只是给孩子买。$
+
+[LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon] 1b0db0b333
+我还没到能养宝可梦的年龄，\n所以买个可爱的玩偶代替。$
+
+[LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere] bf4488dfcc
+这里卖很多可爱的垫子。\p不知道我该买哪一个？\n也许我全都买……$
+
+[LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather] 9a22b92b88
+我想今天屋顶被封了，\n因为天气太恶劣了。$

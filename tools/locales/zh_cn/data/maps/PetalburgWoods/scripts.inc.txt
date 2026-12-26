@@ -1,0 +1,86 @@
+[PetalburgWoods_Text_NotAOneToBeFound] 5ab5114ce3
+嗯……\n一只都找不到……$
+
+[PetalburgWoods_Text_HaveYouSeenShroomish] 4e38e448c8
+你好，你在这附近\n见过一种叫蘑蘑菇的宝可梦吗？\p我特别喜欢那种宝可梦。$
+
+[PetalburgWoods_Text_IWasGoingToAmbushYou] 56c4d49330
+我本来打算伏击你的，\n可你居然在橙华森林里\l磨蹭了那么久？\p我等得不耐烦了，\n所以就来了！$
+
+[PetalburgWoods_Text_HandOverThosePapers] 9ce37749e5
+你！得文的研究员！\p把那些文件交出来！$
+
+[PetalburgWoods_Text_YouHaveToHelpMe] 5b306b95f3
+哇啊啊！\p你是宝可梦训练家吧？\n求你了，帮帮我！$
+
+[PetalburgWoods_Text_NoOneCrossesTeamAqua] e3eddd00e5
+嗯？你想干什么？\n怎么，你要保护他？\p敢碍水舰队的事，\n就算是小孩也绝不放过！\p来打一场吧！$
+
+[PetalburgWoods_Text_YoureKiddingMe] 149de01808
+开玩笑吧！你挺强的嘛！$
+
+[PetalburgWoods_Text_YouveGotSomeNerve] eafb24dd4d
+唔……你竟敢插手\n水舰队的事！\l再来打一场！\p我倒是想这么说，\n可是我的宝可梦已经……\p而且，我们水舰队\n在卡那兹市还有别的目标。\p今天就放过你！$
+
+[PetalburgWoods_Text_ThatWasAwfullyClose] b04621e0a8
+呼……\n真是太险了！\p多亏了你，这些重要文件\n才没被抢走。\p我知道了，作为谢礼，\n这个超级球送给你！$
+
+[PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro] 1e1ca60ab8
+那个水舰队的家伙\n是不是说过\l他们也在卡那兹市找东西？$
+
+[PetalburgWoods_Text_ICantBeWastingTime] 11dcacc12b
+糟糕！这是紧急情况！\n我没时间耽搁了！$
+
+[PetalburgWoods_Text_YoureLoadedWithItems] 5e06127f5f
+你的道具已经满了，\n这个超级球给不了你。$
+
+[PetalburgWoods_Text_GoBugPokemonTeam] 79a1725625
+我抓了好多宝可梦！\p上啊，上啊，上啊！\n我的虫宝可梦队！$
+
+[PetalburgWoods_Text_ICouldntWin] 18632eba73
+我有这么多宝可梦，\n却还是赢不了……$
+
+[PetalburgWoods_Text_ImOutOfPokeBalls] 349b5bed16
+我抓了一堆宝可梦，\n现在精灵球用完了。$
+
+[PetalburgWoods_Text_InstantlyPopularWithBugPokemon] 0dba4b8e00
+把虫宝可梦带去学校，\n立刻就会变成人气王！$
+
+[PetalburgWoods_Text_CantBePopularIfILose] 6a5eb8f7b4
+输了可当不了人气王。$
+
+[PetalburgWoods_Text_PeopleRespectYou] d7b5846de4
+有一只大个的虫宝可梦，\n大家都会尊敬你。$
+
+[PetalburgWoods_Text_IWantRematch1] 6bc4b2054e
+等我的虫宝可梦长大，\n我要再和你比一场！\p我把你登录到领航员里了！$
+
+[PetalburgWoods_Text_IWantRematch2] e270006431
+等我的虫宝可梦长大，\n我要再和你比一场！\p我把你登录到领航员里了！$
+
+[PetalburgWoods_Text_MyPokemonHaveGrown] 7ac6acf3a3
+我的虫宝可梦长大了。\n我又能成为人气王了。$
+
+[PetalburgWoods_Text_CantBePopularIfLose] 6a5eb8f7b4
+输了可当不了人气王。$
+
+[PetalburgWoods_Text_IveBeenTrainingHard] 3bc57af4f9
+有强大的宝可梦，\n就能变成人气王，对吧？\l所以我一直在努力训练。$
+
+[PetalburgWoods_Text_StayOutOfTallGrass] 8781f95d6e
+哟！\n你的宝可梦还好吗？\p如果宝可梦很弱、\n又不想对战的话，\l就别走进草丛里。$
+
+[PetalburgWoods_Text_HiddenItemsExplanation] fd0fc18964
+有时候地上有东西，\n哪怕你看不见。\p所以我走路的时候\n总是会仔细检查。$
+
+[PetalburgWoods_Text_TryUsingThisItem] ec992fc145
+哦，不错！\n那是卡那兹道馆的徽章！\p你一定是训练家。\n试试用用这个道具吧。$
+
+[PetalburgWoods_Text_MiracleSeedExplanation] 7ee6b83282
+这是奇迹种子。\n宝可梦带着它，\l草属性招式的威力就会提高。\p除了奇迹种子，\n应该还有其他方便宝可梦\l携带的道具。$
+
+[PetalburgWoods_Text_TrainerTipsExperience] a7e7b9f5e2
+训练家提示\p哪怕只在战斗中出场一次，\n宝可梦也能获得经验值。\p想练弱小的宝可梦，\n就把它放在队伍最左边。\p战斗一开始就把它换下，\n它就能不受伤害地\l拿到经验值。$
+
+[PetalburgWoods_Text_TrainerTipsPP] 733e722dc4
+训练家提示\p除了HP，宝可梦还有\n在战斗中使用招式所需的PP。\p如果宝可梦的PP用完了，\n就得带它去宝可梦中心。$

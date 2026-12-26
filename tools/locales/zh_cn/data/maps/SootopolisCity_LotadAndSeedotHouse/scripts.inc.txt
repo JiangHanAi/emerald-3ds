@@ -1,0 +1,47 @@
+[SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot] ebe0b8e71b
+你知道橡实果这只宝可梦吗？\n在琉璃市几乎见不到。\p总之，我喜欢大橡实果。\n越大越好。\p可我弟弟说，\n莲叶童子更大。\p那太荒唐了。\n橡实果一定比它大！\p嗯？你身上带着橡实果？\n拜、拜托，让我看看！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad] e2746b9a75
+{STR_VAR_2}英寸！\n天哪，这只真大！\p说不定能比过我弟弟\n见过的那只大莲叶童子！\p谢谢你让我看。\n这是我的谢礼！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1] a62031aff8
+{PLAYER}得到了伤药。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1] dff7b8e014
+嗯？\n你的背包塞得满满的。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot] 6896e05ff7
+{STR_VAR_2}英寸吗？\p嗯……我见过比这只\n更大的橡实果。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot] f7bb1e3ee9
+哦，这只确实不小……\n可它不是橡实果！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot] e4cc332357
+你没有大橡实果？\n太可惜了……\p要是你得到了大橡实果，\n请来让我看看。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory] 56724b1b02
+史上最大的橡实果！\n{STR_VAR_2}的{STR_VAR_3}英寸巨物！\p一直想要一只\n比莲叶童子更大的橡实果！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad] 3a21c8ff70
+你知道莲叶童子这只宝可梦吗？\n在琉璃市很少见。\p我超级超级喜欢\n大莲叶童子！\p我哥哥说橡实果更大。\p但那不对！大家都知道\n莲叶童子大得多。\p嗯？你有莲叶童子？\n拜、拜托让我看看！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot] 9cd7aec33c
+{STR_VAR_2}英寸！\n哇，真大！\p说不定比我哥哥见过的那只\n大橡实果还大。\p谢谢你让我看！\n这是我的谢礼！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2] a62031aff8
+{PLAYER}得到了伤药。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2] dff7b8e014
+嗯？\n你的背包塞得满满的。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad] eb2c35dd76
+{STR_VAR_2}英寸？\p嗯……我见过比这只\n更大的莲叶童子。$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad] 17dab85d4b
+哎呀，这只真不小！\n可它不是莲叶童子！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad] 3b73f6683e
+你没有大莲叶童子？\n真让人失望……\p要是你得到了大莲叶童子，\n请来让我看看！$
+
+[SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory] e5fc21315e
+史上最大的莲叶童子！\n{STR_VAR_2}的{STR_VAR_3}英寸巨物！\p一直想要一只\n比橡实果更大的莲叶童子！$

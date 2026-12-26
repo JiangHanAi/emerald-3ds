@@ -1,0 +1,11 @@
+[Route114_FossilManiacsTunnel_Text_LookInDesertForFossils] 82541aee74
+我是化石狂……\n我是个喜欢化石的好人……\p你想要化石吗？\p可这一带的化石\n全都是我的……没你的份……\p如果你实在离不开化石，\n就去有巨岩和沙子的沙漠找找，\l那里也许藏着化石……$
+
+[Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils] 50fb616705
+你找到化石了，对吧？\n真好啊……像做梦一样……\p你打算拿那块化石\n做什么？\p据我所知，得文公司正在研究\n从化石中复活宝可梦……\p我很爱我的化石，所以我绝不会\n做那种事……$
+
+[Route114_FossilManiacsTunnel_Text_FossilsAreWonderful] ac0ec1a1da
+化石真是……太美妙了……\n像做梦一样……$
+
+[Route114_FossilManiacsTunnel_Text_NotSafeThatWay] b7b5ee796c
+哦……\n那边不安全……\p你看，我当时正在挖……\n结果整面墙塌了下来……\p我想现在下面有个\n巨大的洞窟……\p不过我放着没管，因为我觉得\n那里没有化石……$

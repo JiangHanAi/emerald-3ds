@@ -1,0 +1,92 @@
+[MauvilleCity_Gym_Text_GymGuideAdvice] bf57f5f389
+嘿，未来的冠军{PLAYER}，\n过得怎么样？\p紫堇道馆的馆主铁旋\n使用电属性的宝可梦。\p你要是用水属性宝可梦挑战他，\n会被电得噼里啪啦！\p而且他还在道馆里装了\n一堆开关控制的门！真是怪人！\p嘿，加油吧！$
+
+[MauvilleCity_Gym_Text_GymGuidePostVictory] 0b7525d8dc
+哇，你真是电力十足！\n门被你通电打开了！$
+
+[MauvilleCity_Gym_Text_KirkIntro] 9aa4bfd3a4
+我电一般的灵魂，\n会把你的梦想打个粉碎，\l哇耶耶！$
+
+[MauvilleCity_Gym_Text_KirkDefeat] 2c0c71d4a1
+那真是通电、增压、\n超负荷的电击啊，老兄！$
+
+[MauvilleCity_Gym_Text_KirkPostBattle] 44627e1fb2
+宝可梦和摇滚，全靠一颗心，\n哇耶！$
+
+[MauvilleCity_Gym_Text_ShawnIntro] 03d404cd50
+我可是在铁旋手下训练过的！\n绝不会轻易输！$
+
+[MauvilleCity_Gym_Text_ShawnDefeat] 85ba0ad2ad
+被拔掉插头，断电了……$
+
+[MauvilleCity_Gym_Text_ShawnPostBattle] 768c340dc4
+我们的馆主铁旋\n可是资历很老很老的人了。\p你爸爸还没出生的时候，\n他就在对战了，真是个硬骨头。$
+
+[MauvilleCity_Gym_Text_BenIntro] 9a5d8cf3b8
+这个道馆有谜题！\n是不是很有趣？$
+
+[MauvilleCity_Gym_Text_BenDefeat] 51b0787638
+输了一点都不好玩……$
+
+[MauvilleCity_Gym_Text_BenPostBattle] 27614c7d82
+铁旋说他喜欢用开关\n设置各种小陷阱。$
+
+[MauvilleCity_Gym_Text_VivianIntro] ee338524cc
+凭我的魅力和宝可梦的招式，\n你会被电到的！$
+
+[MauvilleCity_Gym_Text_VivianDefeat] e39212fa0e
+你的实力让我震惊！$
+
+[MauvilleCity_Gym_Text_VivianPostBattle] 53a6b52750
+听说紫堇市是铁旋\n建立的。\p在我们当上训练家很久以前，\n他就是训练家了。\l他一定什么都懂！$
+
+[MauvilleCity_Gym_Text_AngeloIntro] 04f10e3d34
+我最喜欢闪闪发光的东西！$
+
+[MauvilleCity_Gym_Text_AngeloDefeat] ebd6ba4906
+哦……\n我的眼睛都花了……$
+
+[MauvilleCity_Gym_Text_AngeloPostBattle] 9226698f07
+紫堇道馆的铁旋\n有个亮闪闪的脑门。看着真开心！$
+
+[MauvilleCity_Gym_Text_WattsonIntro] 28736aac22
+我已经放弃改造城市的计划了。\p所以我把时间都花在\n给道馆做门陷阱上了。\p哦？那你在这里做什么？\p什么？你说你穿过了\n我所有装了机关的门？\p哇哈哈哈！\n这可有意思了！\p那么，我，紫堇道馆的馆主铁旋，\n就来电你一下！$
+
+[MauvilleCity_Gym_Text_WattsonDefeat] 184a38157b
+哇哈哈哈！\n好，我输了！\p你倒是让我兴奋了一场！\n这个徽章给你！$
+
+[MauvilleCity_Gym_Text_ReceivedDynamoBadge] ecd5769156
+{PLAYER}从铁旋那里\n得到了电力徽章。$
+
+[MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis] 90d2e6badf
+有了电力徽章，宝可梦就能\n在对战之外使用碎岩。\p还能让你的宝可梦\n稍微快一点。\p嗯……\n这个你也拿去吧！$
+
+[MauvilleCity_Gym_Text_ExplainShockWave] 45025b427a
+那个TM34里装着电击波。\p是个绝不会打空的\n可靠招式！你就放心用吧！\p………………$
+
+[MauvilleCity_Gym_Text_RegisteredWattson] 17ff72a0f2
+把道馆馆主铁旋\n登录到了领航员里。$
+
+[MauvilleCity_Gym_Text_WattsonPostBattle] b20bfe1b7b
+看到你这么有前途的年轻训练家，\n我满心乐观！$
+
+[MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor] ddb5dae42b
+哇哈哈哈！\n年轻人，去努力吧！$
+
+[MauvilleCity_Gym_Text_GymStatue] a55c9b7256
+紫堇市宝可梦道馆$
+
+[MauvilleCity_Gym_Text_GymStatueCertified] e7eaa191a0
+紫堇市宝可梦道馆\p铁旋认可的挑战者：\n{PLAYER}$
+
+[MauvilleCity_Gym_Text_WattsonPreRematch] 12c585c821
+铁旋：啊哈！终于来了！\n我知道你想要什么。\l你想要和我的宝可梦对战！\p哇哈哈哈！\p我要让你身上冒火花！\n别说我没提醒你！$
+
+[MauvilleCity_Gym_Text_WattsonRematchDefeat] 9d2542b15c
+唔……\n我们的电池用完了……$
+
+[MauvilleCity_Gym_Text_WattsonPostRematch] e244a441cc
+铁旋：我们得再充充电。\p等我们充满电，\n随时欢迎你来挑战。\p所以，以后再来吧，\n好吗？$
+
+[MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons] 0a882926de
+铁旋：啊哈！终于来了！\n我知道你想要什么。\l你想要和我的宝可梦对战！\p哇哈哈哈！\p哦！等等！\n你只带了一只宝可梦！\p带两只以上再来找我，\n好吗？$

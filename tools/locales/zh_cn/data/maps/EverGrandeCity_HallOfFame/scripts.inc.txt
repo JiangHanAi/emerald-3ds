@@ -1,0 +1,5 @@
+[EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions] 6490f7051d
+米可利：这个房间……\p这里保存着在严酷对战中\n胜出的宝可梦的记录。\p联盟冠军就是在这里\n受到表彰的。$
+
+[EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames] 64a6ff088b
+米可利：来吧，让我们把你的名字\n记录为战胜宝可梦联盟的训练家，\l以及与你并肩作战的\l伙伴们的名字。$

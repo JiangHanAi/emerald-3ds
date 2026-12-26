@@ -1,0 +1,5 @@
+[SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep] c97dd61bb6
+嘿！\n我记得你的脸！\p你出现在这里，就说明\n你又要来捣乱了！\p像你这样的小子，你真以为\n能对抗水舰队？\p我看你还早了一万亿年！\p你倒是很适合\n加入熔岩队！\p说到熔岩队，我听说有人在\n绿岭市附近看到他们。\p那群蠢货，在海边\n看起来真不像样！$
+
+[SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort] d9f9a9aec8
+像你这样的小子，你真以为\n能对抗水舰队？\p我看你还早了一万亿年！\p你倒是很适合\n加入熔岩队！\p说到熔岩队，我听说有人在\n绿岭市附近看到他们。\p那群蠢货，在海边\n看起来真不像样！$

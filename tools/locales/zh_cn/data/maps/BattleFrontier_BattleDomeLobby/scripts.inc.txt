@@ -1,0 +1,122 @@
+[BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle] 66e2628618
+训练家们展现策略之处！\p欢迎来到对战巨蛋！\p我是单打对战\n锦标赛的向导。$
+
+[BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge] 934c64ac87
+你想挑战\n单打对战锦标赛吗？$
+
+[BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain] edad93ef51
+期待再次见到你。$
+
+[BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge] 1af61f5665
+单打对战锦标赛正如其名——\n是一场单打对战的锦标赛。\p所有参赛的训练家都必须\n各派三只宝可梦。\p每场对战中，三只宝可梦中\n必须有一只留作后备。\p另外两只宝可梦\n只能一只一只地出场。\p在查看对手的三只宝可梦后，\n再选择出战的两只宝可梦。\p击败四位训练家\n就能赢得锦标赛。\p对战点数将颁发给\n锦标赛的冠军。\p如果你想中断锦标赛，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge] 6a66736f2b
+在带你去对战巨蛋之前，\n我必须保存数据。可以吗？$
+
+[BattleFrontier_BattleDomeLobby_Text_WhichLevelMode] d8574dd33b
+锦标赛提供两种挑战级别，\n50级和自由级别。\l你选哪一个？$
+
+[BattleFrontier_BattleDomeLobby_Text_SelectThreeMons] a476f3f3d2
+现在请选择你想参加的\n三只宝可梦。$
+
+[BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen] 334ce4346f
+打扰一下！\p你没有三只符合条件的宝可梦。\p而且这些宝可梦必须携带\n不同种类的道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后再来找我。$
+
+[BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50] 040db04edb
+打扰一下！\p你没有三只符合条件的宝可梦。\p你必须拥有三只50级以下的\n不同宝可梦才能参赛。\p它们还必须携带不同种类的\n道具。\p蛋{STR_VAR_1}不符合条件。\p准备好后再来找我。$
+
+[BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome] 3a1664c282
+我现在带你去\n对战巨蛋。$
+
+[BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting] 23b819eebf
+打扰一下！\p你上次退出挑战前\n没有保存。\p因此，你目前的挑战\n已被取消。抱歉！$
+
+[BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney] 23dc4f543e
+恭喜你赢得\n对战锦标赛！$
+
+[BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize] 2f99e23664
+这是你赢得对战\n锦标赛的奖品。$
+
+[BattleFrontier_BattleDomeLobby_Text_ReceivedPrize] 1b34ee42d5
+{PLAYER}获得了奖品\n{STR_VAR_1}。$
+
+[BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom] bc435f03c8
+哦，你的背包似乎满了。\p请在背包里腾出空间，\n再来找我。$
+
+[BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying] 4c057a289e
+感谢你的游玩！$
+
+[BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved] 6e89c3c9d3
+你的记录将被保存。\n请稍等。$
+
+[BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou] 03dccd1c3b
+我们一直在等你！$
+
+[BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge2] 6a66736f2b
+在带你去对战巨蛋之前，\n我必须保存数据。可以吗？$
+
+[BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle] 07be390c4c
+训练家们展现策略之处！\p欢迎来到对战巨蛋！\p我是双打对战\n锦标赛的向导。$
+
+[BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge] ee309194d3
+你想挑战\n双打对战锦标赛吗？$
+
+[BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge] 9cd95b54b9
+双打对战锦标赛正如其名——\n是一场双打对战的锦标赛。\p所有参赛的训练家都必须\n各派三只宝可梦。\p每场对战中，三只宝可梦中\n必须有一只留作后备。\p剩下的两只宝可梦必须\n参加双打对战。\p在查看对手的三只宝可梦后，\n再选择出战的两只宝可梦。\p击败四位训练家\n就能赢得锦标赛。\p对战点数将颁发给\n锦标赛的冠军。\p如果你想中断锦标赛，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+
+[BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50] 70d89c475d
+这是上一届\n50级单打对战锦标赛的结果。$
+
+[BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50] b6ccbbd3fb
+这是上一届\n50级双打对战锦标赛的结果。$
+
+[BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen] 6789f2d05b
+这是上一届\n自由级别单打对战锦标赛的结果。$
+
+[BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen] c99217c4c5
+这是上一届\n自由级别双打对战锦标赛的结果。$
+
+[BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough] 8a669e591d
+你看到了吗？\n上一届对战锦标赛？\p冠军{STR_VAR_1}\n真的非常强。\p你应该看看电脑旁边\n显示器上的结果。$
+
+[BattleFrontier_OutsideWest_Text_LongDreamedAboutBattleFrontier] d97fe55c41
+对战开拓区……\n我早就梦想有这样一处地方。$
+
+[BattleFrontier_OutsideWest_Text_BattleDomeSign2] 3a64906193
+对战巨蛋\n成为天下无敌的超级明星！$
+
+[BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction] 0ce7186f3b
+？？？？？？\n施工中！$
+
+[BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation] 9cbf213889
+当训练家在对战巨蛋连续\n赢下锦标赛，他或她就会\l赢得明星般的名声。\p强硬的目标训练家会被这份名声\n吸引到对战巨蛋。\p真正的超级明星，是能\n不断赢下锦标赛的训练家。$
+
+[BattleFrontier_BattleDomeLobby_Text_TrashedInFirstRound] adfd678277
+我在第一轮就碰上了\n锦标赛的热门选手。\p当然，我被彻底打爆了……$
+
+[BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully] e6c51ee97f
+要是我把这只宝可梦\n留作后备，我本来会赢的。\p你必须在选择出战宝可梦前\n仔细查看对手的宝可梦。$
+
+[BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker] dc8f71fc69
+恭喜！\p你击败了巨蛋之星，\n赢下了对战锦标赛！$
+
+[BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints] be294312cb
+为表彰你的策略——\n那真是赏心悦目——\l我们授予你这些对战点数！$
+
+[BattleFrontier_BattleDomeLobby_Text_RecordLastMatch] 68da1a2797
+要把你最近一场对战巨蛋的\n比赛记录到\l开拓区通行证上吗？$
+
+[BattleFrontier_BattleDomeLobby_Text_RulesAreListed] 323646ba46
+这里列出了对战锦标赛的规则。$
+
+[BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading] d059e37e85
+你想阅读哪一项？$
+
+[BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules] 1b5e119474
+锦标赛的对阵是根据训练家\n所持宝可梦的强弱\l来编排的。\p这样的对阵可以避免强硬的\n训练家一开始就碰上。$
+
+[BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree] 64b9610bf5
+锦标赛的对阵表，我们称之为\n“树状图”，可以在候赛区\l从任何一位向导那里查看。\p锦标赛树状图会提供\n若干种数据。\p其中包括上一届锦标赛的结果、\n训练家所持的宝可梦，\l以及训练家的战斗风格。$
+
+[BattleFrontier_BattleDomeLobby_Text_ExplainDoubleKORules] 892dfdcdb2
+如果在锦标赛对战中，\n出战的宝可梦同时倒下——\l也就是双双击倒——裁判会\l复核比赛并宣布获胜者。$

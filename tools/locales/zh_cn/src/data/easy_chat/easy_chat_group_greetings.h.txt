@@ -1,0 +1,125 @@
+[gEasyChatWord_Thanks] ffa4516bff width=72
+谢谢
+
+[gEasyChatWord_Yes] 8fff039853 width=72
+是
+
+[gEasyChatWord_HereGoes] d83d276396 width=72
+开始啦
+
+[gEasyChatWord_HereICome] a93324ae72 width=72
+我来啦
+
+[gEasyChatWord_HereItIs] 2108f0b67e width=72
+就是这个
+
+[gEasyChatWord_Yeah] aef62a01cc width=72
+耶
+
+[gEasyChatWord_Welcome] 0139615b45 width=72
+欢迎
+
+[gEasyChatWord_Oi] 11d8efc984 width=72
+喂
+
+[gEasyChatWord_HowDo] b3921f3933 width=72
+你好吗
+
+[gEasyChatWord_Congrats] 815e48fbb5 width=72
+恭喜
+
+[gEasyChatWord_GiveMe] 7d32d0972e width=72
+给我
+
+[gEasyChatWord_Sorry] 08b4b7de83 width=72
+抱歉
+
+[gEasyChatWord_Apologize] 3fcc3b0779 width=72
+对不起
+
+[gEasyChatWord_Forgive] 6383ff7bc0 width=72
+原谅我
+
+[gEasyChatWord_HeyThere] 89b470e374 width=72
+嘿，你好
+
+[gEasyChatWord_Hello] c65f99f8c5 width=72
+你好
+
+[gEasyChatWord_GoodBye] 24cdc930cf width=72
+再见
+
+[gEasyChatWord_ThankYou] 04209ee721 width=72
+谢谢
+
+[gEasyChatWord_IveArrived] 0b189fc5eb width=72
+我到了
+
+[gEasyChatWord_Pardon] 3fcfe01d26 width=72
+抱歉
+
+[gEasyChatWord_Excuse] ca56e7cb00 width=72
+不好意思
+
+[gEasyChatWord_SeeYa] c23aca1285 width=72
+回头见
+
+[gEasyChatWord_ExcuseMe] 8047baa862 width=72
+打扰一下
+
+[gEasyChatWord_WellThen] b061f4649b width=72
+那么
+
+[gEasyChatWord_GoAhead] c07dacf64b width=72
+请吧
+
+[gEasyChatWord_Appreciate] 1118f07f93 width=72
+谢谢啦
+
+[gEasyChatWord_HeyQues] 46261e4523 width=72
+嘿？
+
+[gEasyChatWord_WhatsUpQues] 83b79c2225 width=72
+怎么了？
+
+[gEasyChatWord_HuhQues] 012c8efd07 width=72
+嗯？
+
+[gEasyChatWord_No] a0509b7780 width=72
+否
+
+[gEasyChatWord_Hi] 253420c115 width=72
+嗨
+
+[gEasyChatWord_YeahYeah] cca20c4607 width=72
+好啦好啦
+
+[gEasyChatWord_ByeBye] c46b7d7e0f width=72
+拜拜
+
+[gEasyChatWord_MeetYou] 71e1412641 width=72
+见到你
+
+[gEasyChatWord_Hey] a880c390a6 width=72
+嘿
+
+[gEasyChatWord_Smell] 341e57c0ac width=72
+闻到
+
+[gEasyChatWord_Listening] 2b013e9128 width=72
+在听
+
+[gEasyChatWord_HooHah] f6a7564d0a width=72
+呼哈
+
+[gEasyChatWord_Yahoo] 5aba460ca2 width=72
+呀呼
+
+[gEasyChatWord_Yo] 5cd0bd9220 width=72
+哟
+
+[gEasyChatWord_ComeOver] f5cab6b098 width=72
+过来
+
+[gEasyChatWord_CountOn] e901963cd3 width=72
+靠得住

@@ -1,0 +1,17 @@
+[Text_BootUpPC] 65e0936607
+{PLAYER}打开了电脑。$
+
+[gText_WhichPCShouldBeAccessed] d133095ab6
+要访问哪台电脑？$
+
+[gText_AccessedSomeonesPC] e90ca4b7e7
+访问了某人的电脑。$
+
+[gText_StorageSystemOpened] e9bffd19f1
+宝可梦存储系统已打开。$
+
+[gText_AccessedPlayersPC] e4903959ff
+访问了{PLAYER}的电脑。$
+
+[gText_AccessedLanettesPC] 5fce4284c5
+访问了兰奈特的电脑。$

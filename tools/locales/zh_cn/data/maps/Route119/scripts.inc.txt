@@ -1,0 +1,53 @@
+[Route119_Text_MayIntro] 66560c2118
+小遥：{PLAYER}{KUN}！\n你去哪儿了？我一直在找你！\p你变强了多少？\n我来帮你检查一下！\p宝可梦准备好了吗？\n当然准备好了！上！$
+
+[Route119_Text_MayDefeat] de94e59b91
+哎呀！\n{PLAYER}{KUN}，你很强！\p我还担心你会不会\n训练得很辛苦呢。$
+
+[Route119_Text_MayPresentForYou] c825295d60
+小遥：结果完全没什么\n好担心的！继续保持！\p而且，来！我有礼物送给你。$
+
+[Route119_Text_MayExplainFly] f2ded53e24
+小遥：使用飞翔，你的宝可梦\n就能立刻带你去任何\l已经去过的城镇。\p不过要使用飞翔，\n得拿到茵郁市的道馆徽章。\l这一点很重要，别忘了。\p你可以飞回家，\n顺便去未白镇看看。\p{PLAYER}{KUN}，你妈妈\n一定很担心你。\p那么，我们哪天再见吧！$
+
+[Route119_Text_BrendanIntro] 34dc0012a8
+祐树：{PLAYER}！原来你在这里\n找宝可梦啊？\p让我看看你变得多强。\n我来考考你！\p现在！\n既然是对战，那就打吧！$
+
+[Route119_Text_BrendanDefeat] 13debbda65
+嗯……\n你变得相当不错了。$
+
+[Route119_Text_BrendanIllGiveYouThis] d547ee7d3e
+祐树：我看你已经有本事\n去任何地方找宝可梦了。\p来，这个给你。\n试试看吧。$
+
+[Route119_Text_BrendanExplainFly] 108959ba09
+祐树：使用飞翔，你的宝可梦\n就能立刻带你去任何\l已经去过的城镇。\p不过那需要茵郁市的\n道馆徽章。\p总之，我得走了。$
+
+[Route119_Text_ScottWayToGoBeSeeingYou] 77e5c728a5
+斯科特：哈哈哈！\n干得好，{PLAYER}{KUN}！\p我刚才路过一个\n骑自行车的训练家。\p你刚刚打败了那个训练家吧？\n看得出来，太明显了。\p那孩子气得脸都红了，\n看起来很不甘心。\p我好像经常遇见你。\n你接下来要去茵郁道馆吗？\p我相信你在道馆会有好表现。\n那么，回头见！$
+
+[Route119_Text_ScottYouWonAtFortreeGym] 06f07511b9
+………………\n…………滴！\p斯科特：嗨，{PLAYER}{KUN}，是我！\p果然，你在茵郁道馆赢了。\p你的实力……\n也许你真是我一直在\l寻找的训练家。\p记住，你有我这个粉丝。\n我会在旁边为你加油。\l继续加油！\p………………\n…………咔嚓！$
+
+[Route119_Text_StayAwayFromWeatherInstitute] e56b59cbb2
+我们在放哨。\p喂，你！离天气研究所远一点。\n那里不安全。$
+
+[Route119_Text_DontGoNearWeatherInstitute] ff851c88c9
+放哨真是出奇地无聊。\p喂，你！请别靠近\n天气研究所。$
+
+[Route119_Text_ThoughtFlyByCatchingBirdMons] d10fb73950
+我还以为飞翔就是抓一大群\n鸟宝可梦，然后想办法\l挂在它们身上飞过去。\p结果竟然是有一招秘传招式\n叫做飞翔！\p真希望我早点知道……$
+
+[Route119_Text_TallGrassSnaresBikeTires] a7d8c8cf31
+啧……\n不行……\p高草会缠住自行车的轮子。\n这里根本没法骑车。$
+
+[Route119_Text_CanYourMonMakeSecretBase] f15110addd
+你的宝可梦能在草丛堆上\n使用秘密之力，\l做出秘密基地吗？$
+
+[Route119_Text_RouteSignFortree] b4c95d2200
+119号道路\n{RIGHT_ARROW}茵郁市$
+
+[Route119_Text_WeatherInstitute] f69ce00ceb
+天气研究所$
+
+[Route119_Text_TrainerTipsDecoration] 6351deecaa
+训练家提示\p秘密基地里最多可以摆放\n十六件装饰品和家具。\p挑出你最喜欢的物件，\n打造只属于你自己的\l秘密基地吧！$

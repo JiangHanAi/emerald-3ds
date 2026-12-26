@@ -1,0 +1,95 @@
+[BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay] 029fb5f2f0
+你是第一次来这里吗？\n请这边走！$
+
+[BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier] a289a7fee3
+宝可梦对战的前线！\n欢迎来到对战开拓区！$
+
+[BattleFrontier_ReceptionGate_Text_IssueFrontierPass] 9877ebab7e
+对首次来访的客人，我们会\n发放开拓区通行证。\p它可在对战开拓区的\n所有设施使用。\p给你！$
+
+[BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass] 306c6f8a07
+{PLAYER}获得了\n开拓区通行证。$
+
+[BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass] 0c3b0a41cb
+{PLAYER}把训练家卡\n放进了开拓区通行证。$
+
+[BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier] 46b55636d9
+希望你尽情享受对战开拓区\n提供的一切！$
+
+[BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame] 19fdb5d47b
+？？？：哎呀，这不是{PLAYER}{KUN}吗！\n你也到这里来了！$
+
+[BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay] 13d8dcf36c
+向导：哦！斯科特先生！\n先生，您好！$
+
+[BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere] c5229d937d
+斯科特：能在这里见到你太好了，\n真的！\p希望你慢慢来，\n到处都去看看。\p当然，我也希望你体验\n对战的纯粹本质。\p我在这里也有住处，\n有时间请随时来访。$
+
+[BattleFrontier_ReceptionGate_Text_YourGuideToFacilities] ceafbf7f46
+我是你在对战开拓区\n各个设施的向导。$
+
+[BattleFrontier_ReceptionGate_Text_LearnAboutWhich2] fbeaad940f
+你想了解哪一个？$
+
+[BattleFrontier_ReceptionGate_Text_BattleTowerInfo] af9280ed2c
+那就是被视为对战开拓区\n象征的巨塔。\p塔内有四种对战房间，分别是\n单打、双打、多人\l和联机多人对战。$
+
+[BattleFrontier_ReceptionGate_Text_BattleDomeInfo] 00422dd45b
+对战巨蛋是那座形状像\n巨大蛋的大建筑。\p这里举办名为对战锦标赛的\n活动。\p对战锦标赛分为两种路线——\n单打和\l双打对战。$
+
+[BattleFrontier_ReceptionGate_Text_BattlePalaceInfo] d20842f6cf
+对战宫殿是对战开拓区右侧的\n红色建筑。\p那里有两种对战大厅，\n用于单打和双打对战。$
+
+[BattleFrontier_ReceptionGate_Text_BattleArenaInfo] 28ca811952
+对战竞技场是对战开拓区\n中偏右那座像\l道场的建筑。\p那里举办名为定点击倒锦标赛的\n活动。$
+
+[BattleFrontier_ReceptionGate_Text_BattleFactoryInfo] 1d3244f769
+对战工厂是离我们最近的\n那座大建筑。\p那里举办名为对战交换的\n活动。\p对战交换活动分为两种路线，\n用于单打和双打\l对战。$
+
+[BattleFrontier_ReceptionGate_Text_BattlePikeInfo] 342ed6388d
+对战管道是对战开拓区\n中偏左那座形状像\l宝可梦的建筑。\p那里举办名为对战选择的\n活动。$
+
+[BattleFrontier_ReceptionGate_Text_BattlePyramidInfo] 238b5c95db
+对战金字塔是那座\n巨大的金字塔。\p那里举办名为冒险任务的\n活动。$
+
+[BattleFrontier_ReceptionGate_Text_RankingHallInfo] ed6cc8fb6c
+名人堂位于对战塔附近。\p在那里，你可以看到挑战过\n对战开拓区各项设施的训练家\l留下的最惊人的纪录。$
+
+[BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo] f7a4c8be0f
+兑换服务中心在对战塔附近。\p你在对战开拓区赢得的对战点数\n可以在那里兑换\l精美的奖品。$
+
+[BattleFrontier_ReceptionGate_Text_YourGuideToRules] 2a4209fcd9
+我是向导，为你介绍对战开拓区\n各设施所有挑战\l共通的基本规则。$
+
+[BattleFrontier_ReceptionGate_Text_LearnAboutWhat] 6f8d8f1078
+你想了解什么？$
+
+[BattleFrontier_ReceptionGate_Text_LevelModeInfo] 9a9a8f75e8
+对战开拓区各设施的所有挑战\n都分为两种路线——\l50级和自由级别。$
+
+[BattleFrontier_ReceptionGate_Text_Level50Info] cb1a18d20d
+50级路线面向50级及以下\n的宝可梦。\p不过请记住，你面对的任何\n训练家都不会有\l50级以下的宝可梦。\p这条路线是对战开拓区\n对战的入门级别。\p首先，我们希望你来挑战\n这条路线。$
+
+[BattleFrontier_ReceptionGate_Text_OpenLevelInfo] f46d642085
+自由级别路线对参加挑战的\n宝可梦等级没有限制。\p对手的等级会根据你宝可梦的\l等级进行调整。\p不过，你面对的任何训练家\n都不会有60级以下的宝可梦。$
+
+[BattleFrontier_ReceptionGate_Text_MonEntryInfo] b6989b4423
+几乎所有种类的宝可梦都能\n参加各设施的挑战。\p不过蛋和某些种类的宝可梦\n不被允许。\p挑战所需的宝可梦数量\n取决于设施。\p但在所有设施，同一种宝可梦\n都不能带两只以上。$
+
+[BattleFrontier_ReceptionGate_Text_HoldItemsInfo] cb6f500b29
+在对战开拓区设施参加挑战时，\n宝可梦不能携带同种类的\l道具。\p请确保所有参加挑战的宝可梦\n携带不同种类的\l道具。$
+
+[BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass] 2da186958f
+我是开拓区通行证的向导。$
+
+[BattleFrontier_ReceptionGate_Text_LearnAboutWhich1] fbeaad940f
+你想了解哪一个？$
+
+[BattleFrontier_ReceptionGate_Text_SymbolsInfo] fe414a9550
+对战开拓区有七个设施。\p凭借实力获得认可的训练家\n可能会得到各设施授予的\l象征。\p要获得象征，训练家可能需要\n连续击败其他训练家，\l也可能需要反复赢下活动。\p获得象征当然不容易。\n祝你好运！$
+
+[BattleFrontier_ReceptionGate_Text_RecordedBattleInfo] e9aa85c2b5
+你可以把一场对战记录在\n开拓区通行证上。\p你可以记录与朋友或\n朋友们的对战。\p也可以记录在对战开拓区进行的\n对战，但不包括\l对战管道和对战金字塔的\l比赛。\p你可以在对战结束时选择\n记录你的比赛。$
+
+[BattleFrontier_ReceptionGate_Text_BattlePointsInfo] 7587e37a85
+对战点数是对战开拓区中\n表现杰出的训练家获得的\l奖励。\p你可以在兑换服务中心\n用对战点数兑换\l奖品。$

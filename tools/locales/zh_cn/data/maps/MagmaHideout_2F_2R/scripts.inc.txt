@@ -1,0 +1,35 @@
+[MagmaHideout_2F_2R_Text_Grunt15Intro] 616571e8ab
+我跟你没仇。\n我只是服从命令！$
+
+[MagmaHideout_2F_2R_Text_Grunt15Defeat] 29a90ce9f6
+我可能输了，不过……$
+
+[MagmaHideout_2F_2R_Text_Grunt15PostBattle] 6e102260a0
+我们挖出了难以置信的东西！\n而且拿到了靛蓝宝珠！\p剩下的就是老大……\n呵呵呵……哇哈哈！$
+
+[MagmaHideout_2F_2R_Text_Grunt6Intro] bb1f525169
+我受不了热。也许我该\n去加入水舰队……$
+
+[MagmaHideout_2F_2R_Text_Grunt6Defeat] 9d2c6689b0
+是啊，我可能真的不适合\n熔岩队……$
+
+[MagmaHideout_2F_2R_Text_Grunt6PostBattle] 4672cc2e44
+在这种地方，你不会\n想念大海吗？$
+
+[MagmaHideout_2F_2R_Text_Grunt7Intro] 4542593412
+这里有时候能听到震动。\p是火山在响吗？\n还是固拉……\p糟了！\n不，不，没什么！$
+
+[MagmaHideout_2F_2R_Text_Grunt7Defeat] a400ca382f
+你打起架来真火爆。\n就像火山一样！$
+
+[MagmaHideout_2F_2R_Text_Grunt7PostBattle] f800e29a5b
+这次只是碰巧你赢了，\n但那不重要。\p熔岩队的目标就要\n达成了！$
+
+[MagmaHideout_2F_2R_Text_Grunt8Intro] 3a887a74cd
+我们有个家伙因为弄丢了\n熔岩徽章而抓狂……\p等等！\n是你捡到的吗？$
+
+[MagmaHideout_2F_2R_Text_Grunt8Defeat] 195926fbf3
+我真难以相信……$
+
+[MagmaHideout_2F_2R_Text_Grunt8PostBattle] aa34a3fa1d
+我有种感觉，我们的计划\n要以失败告终了……$

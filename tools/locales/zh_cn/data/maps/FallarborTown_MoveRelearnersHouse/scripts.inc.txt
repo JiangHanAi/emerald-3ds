@@ -1,0 +1,23 @@
+[FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor] 1a0e42beb0
+我是招式教学师。\p宝可梦能学会的所有招式，\n我全都知道——每一个——\l我可以教宝可梦这些招式。\p如果你愿意，我可以教你的\n一只宝可梦一个招式。\p我会收一颗心之鳞片。\n我现在正在收集。$
+
+[FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove] 41f0509664
+哦！就是这个！这真是一颗\n货真价实的心之鳞片！\p让我猜猜，你想让我教你\n一个招式吗？$
+
+[FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon] af92a75bff
+哪只宝可梦需要教学？$
+
+[FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove] d4c4f66972
+我该教哪个招式？$
+
+[FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon] f61a3992ab
+抱歉……\p我似乎没有可以教给\n那只宝可梦的招式。$
+
+[FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale] e459074440
+{PLAYER}交出了一颗心之鳞片\n作为交换。$
+
+[FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale] e4764593f2
+如果你的宝可梦需要学招式，\n请带着心之鳞片再来。$
+
+[FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg] b13763fb3f
+嗯？我可没法教蛋\n学会任何招式。$

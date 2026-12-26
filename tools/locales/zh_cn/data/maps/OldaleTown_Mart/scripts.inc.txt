@@ -1,0 +1,8 @@
+[OldaleTown_Mart_Text_PokeBallsAreSoldOut] 4164750046
+店员说全都卖光了。\n买不到精灵球。$
+
+[OldaleTown_Mart_Text_ImGoingToBuyPokeBalls] a8f2f57aad
+我要买一大堆精灵球，\n抓一大堆宝可梦！$
+
+[OldaleTown_Mart_Text_RestoreHPWithPotion] 4e209fa127
+宝可梦受伤、HP归零倒下后，\n就无法再战斗了。\p不想让它倒下的话，\n就用伤药恢复HP吧。$

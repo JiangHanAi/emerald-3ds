@@ -1,0 +1,179 @@
+[gEasyChatWord_Listen] 9c6023564f width=72
+听
+
+[gEasyChatWord_NotVery] 6a87582b5d width=72
+不太
+
+[gEasyChatWord_Mean] 340f67415a width=72
+意思
+
+[gEasyChatWord_Lie] bcd0fe1c87 width=72
+说谎
+
+[gEasyChatWord_Lay] 55f45c5348 width=72
+躺下
+
+[gEasyChatWord_Recommend] 16bb3355eb width=72
+推荐
+
+[gEasyChatWord_Nitwit] 56867b129c width=72
+傻瓜
+
+[gEasyChatWord_Quite] 3638ee08b4 width=72
+相当
+
+[gEasyChatWord_From] 8e7f00cffd width=72
+从
+
+[gEasyChatWord_Feeling] aff9ce4f73 width=72
+感觉
+
+[gEasyChatWord_But] 8457600636 width=72
+但是
+
+[gEasyChatWord_However] 29ba2d97b4 width=72
+然而
+
+[gEasyChatWord_Case] 55c417bda0 width=72
+情况
+
+[gEasyChatWord_The] 7164935b03 width=72
+这个
+
+[gEasyChatWord_Miss] c3a5a328e1 width=72
+小姐
+
+[gEasyChatWord_How] ceec1eb27d width=72
+怎么
+
+[gEasyChatWord_Hit] 395ed46c43 width=72
+命中
+
+[gEasyChatWord_Enough] bfd86c4cbd width=72
+足够
+
+[gEasyChatWord_ALot] f23d5a3409 width=72
+很多
+
+[gEasyChatWord_ALittle] 35eae64672 width=72
+一点
+
+[gEasyChatWord_Absolutely] cff12bbb0b width=72
+绝对
+
+[gEasyChatWord_And] c2f934cb8c width=72
+而且
+
+[gEasyChatWord_Only] b144599df5 width=72
+只有
+
+[gEasyChatWord_Around] 15259cd370 width=72
+周围
+
+[gEasyChatWord_Probably] 0cfb2abcfb width=72
+大概
+
+[gEasyChatWord_If] 7be63e2881 width=72
+如果
+
+[gEasyChatWord_Very] c1ad58ada2 width=72
+非常
+
+[gEasyChatWord_ATinyBit] 5648e68f74 width=72
+一点点
+
+[gEasyChatWord_Wild] dbee673b17 width=72
+狂野
+
+[gEasyChatWord_Thats] 486a5e0028 width=72
+那是
+
+[gEasyChatWord_Just] 6a27ab22cf width=72
+只是
+
+[gEasyChatWord_EvenSo] 68bca771b8 width=72
+即使如此，
+
+[gEasyChatWord_MustBe] b55fc0c200 width=72
+一定是
+
+[gEasyChatWord_Naturally] ca959887cc width=72
+自然
+
+[gEasyChatWord_ForNow] 1f870bb4fb width=72
+暂时，
+
+[gEasyChatWord_Understood] 8f03c74733 width=72
+明白了
+
+[gEasyChatWord_Joking] d5f2991992 width=72
+开玩笑
+
+[gEasyChatWord_Ready] fc554d02b8 width=72
+准备好
+
+[gEasyChatWord_Something] 0c8c841f7d width=72
+某样东西
+
+[gEasyChatWord_Somehow] 1c8b5cbaf4 width=72
+不知怎么
+
+[gEasyChatWord_Although] 8b4c3d8917 width=72
+虽然
+
+[gEasyChatWord_Also] 85325d7bbf width=72
+也
+
+[gEasyChatWord_Perfect] e77da5ea9d width=72
+完美
+
+[gEasyChatWord_AsMuchAs] d42ea5f034 width=72
+尽量
+
+[gEasyChatWord_Really] 9227274777 width=72
+真的
+
+[gEasyChatWord_Truly] b1c2cf1cb4 width=72
+确实
+
+[gEasyChatWord_Seriously] 26f227ceb8 width=72
+认真地
+
+[gEasyChatWord_Totally] d211bfeb3f width=72
+完全
+
+[gEasyChatWord_Until] 79b599773c width=72
+直到
+
+[gEasyChatWord_AsIf] f0175a2472 width=72
+仿佛
+
+[gEasyChatWord_Mood] e91ffe548d width=72
+气氛
+
+[gEasyChatWord_Rather] 307a15b453 width=72
+宁愿
+
+[gEasyChatWord_Awfully] 352330b816 width=72
+非常地
+
+[gEasyChatWord_Mode] 5a5019b690 width=72
+模式
+
+[gEasyChatWord_More] 2c624e5265 width=72
+更多
+
+[gEasyChatWord_TooLate] 09364f556d width=72
+太迟了
+
+[gEasyChatWord_Finally] 94834a39a7 width=72
+终于
+
+[gEasyChatWord_Any] 113a97cdab width=72
+任何
+
+[gEasyChatWord_Instead] aeb597e62b width=72
+反而
+
+[gEasyChatWord_Fantastic] bbe6565a2e width=72
+太棒了

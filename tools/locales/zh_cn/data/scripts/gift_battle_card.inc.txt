@@ -1,0 +1,5 @@
+[sText_MysteryGiftBattleCountCard] cec5d57755
+感谢你使用神秘\n礼物系统。\p你的对战记录卡会记录你与\n持有相同卡片的\l训练家的对战成绩。\p去寻找并与持有和你相同卡片的\n训练家对战吧。\p你可以通过阅读新闻\n查看总排名。\p请务必试一试！$
+
+[sText_MysteryGiftBattleCountCard_WonPrize] 167eaf1c9f
+感谢你使用神秘\n礼物系统。\p恭喜！\p你赢得了三场对战，\n获得了一份奖品！\p希望你能因此受到鼓舞，\n再去对战几场。$

@@ -3,6 +3,10 @@
 #include <stddef.h>
 #include <stdint.h>
 
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#include "3ds_zh_text.h"
+#endif
+
 /* Japanese kana, in game code order from 0x01 (the Japanese charmap). */
 static const uint16_t sCtrLocaleKana[0xA0] = {
     0x3042, 0x3044, 0x3046, 0x3048, 0x304A, 0x304B, 0x304D, 0x304F, 0x3051, 0x3053,
@@ -41,15 +45,32 @@ static inline uint8_t CtrLocale_Glyph(uint32_t c)
     if (c >= '0' && c <= '9') return 0xA1 + c - '0';
     switch (c)
     {
+    case '\n': return 0xFE;
+    case 0x3000:
     case ' ': return 0x00;
     case '/': return 0xBA;
     case '-': return 0xAE;
-    case '.': return 0xAD;
+    case '.':
+    case 0x3002: return 0xAD; /* 。 与 . 同用单字节 0xAD */
     case ',': return 0xB8;
     case ':': return 0xF0;
-    case '!': return 0xAB;
-    case '?': return 0xAC;
+    case ';': return 0x36;
+    case '+': return 0x2E;
+    case '=': return 0x35;
+    case '(': return 0x5C;
+    case ')': return 0x5D;
+    case '<': return 0x85;
+    case '>': return 0x86;
+    case '!':
+    case 0xFF01: return 0xAB;
+    case '?':
+    case 0xFF1F: return 0xAC;
+    case '"':
+    case 0x201D: return 0xB2;
+    case 0x201C: return 0xB1;
+    case 0x2018: return 0xB3;
     case '\'': case 0x2019: return 0xB4;
+    case 0x00B7: return 0xAF;
     case '*': return 0x1B; /* Original POK*MON labels. */
     case '%': return 0x5B;
     case '&': return 0x2D;
@@ -119,8 +140,13 @@ static inline uint8_t CtrLocale_Glyph(uint32_t c)
 static inline size_t CtrLocale_ToGame(uint8_t *out, size_t capacity, const char *text)
 {
     size_t n = 0;
-    const unsigned char *p = (const unsigned char *)text;
+    const unsigned char *p;
     if (!capacity) return 0;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (text)
+        text = CtrZh_TranslateUi(text);
+#endif
+    p = (const unsigned char *)(text ? text : "");
     while (*p && n + 1 < capacity)
     {
         uint32_t c = *p++;
@@ -140,6 +166,20 @@ static inline size_t CtrLocale_ToGame(uint8_t *out, size_t capacity, const char 
             }
             else c = 0xfffd;
         }
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+        {
+            uint8_t pair[2];
+
+            if (CtrZh_EncodeCodepoint(c, pair))
+            {
+                if (n + 2 >= capacity)
+                    break;
+                out[n++] = pair[0];
+                out[n++] = pair[1];
+                continue;
+            }
+        }
+#endif
         out[n++] = CtrLocale_Glyph(c);
     }
     out[n] = 0xff;

@@ -1,0 +1,26 @@
+[RivalsHouse_2F_Text_MayWhoAreYou] 27ee5986dc
+嗯？\n你……你是谁？\p……………………\n……………………\p哦，你是{PLAYER}{KUN}。\n原来你今天搬来了。\p嗯……我叫小遥。\n很高兴认识你！\p我……\n我有个梦想，就是和全世界的\l宝可梦成为朋友。\p我……我从我爸爸小田卷博士\n那里听说过你，{PLAYER}{KUN}。\p我一直希望你能是个好人，\n{PLAYER}{KUN}，希望我们能成为朋友。\p哦，这真傻，对吧？\n我……我才刚认识你，{PLAYER}{KUN}。\p嘻嘻……\p哦，不好！我忘了！\p我本该去帮爸爸抓\n野生宝可梦的！\p{PLAYER}{KUN}，回头见！$
+
+[RivalsHouse_2F_Text_MayGettingReady] 44e1db1915
+宝可梦已全部恢复！\n道具也备好了，还有……$
+
+[RivalsHouse_2F_Text_BrendanWhoAreYou] 5a77bb58ee
+嘿！\n你……\p你是谁？\p哦，你是{PLAYER}，对吧？\n搬到隔壁来的？\p我不知道你是个女孩。\p我爸爸小田卷博士说，\n我们的新邻居是道馆\l馆主的孩子，所以我以为\l你是个男孩。\p我叫小悠。\n那么，你好，邻居！\p嗯？嘿，{PLAYER}，你有\n宝可梦吗？\p要我去帮你抓一只吗？\p哎呀，糟糕，我忘了……\p我本该去帮爸爸抓\n野生宝可梦的。\p下次吧，好吗？$
+
+[RivalsHouse_2F_Text_BrendanGettingReady] 8072d579e9
+宝可梦已全部恢复……\n道具也收拾好了，还有……$
+
+[RivalsHouse_2F_Text_ItsRivalsPokeBall] 9b9f880b32
+那是{RIVAL}的精灵球！\p最好别动，就放在原处。$
+
+[RivalsHouse_2F_Text_MayJustCheckingMyPokedex] 8d46bdb2be
+小遥：{PLAYER}{KUN}！\p我刚在看我的宝可梦图鉴。\p还有好多宝可梦我见过却\n没抓到。\p还有很多我想应该会进化的。\p我在想下一个该去哪里\n抓宝可梦呢？$
+
+[RivalsHouse_2F_Text_MayWhereShouldIGoNext] c20c7856ee
+小遥：我在想下一个该去哪里\n抓宝可梦呢？\p{PLAYER}{KUN}，要是我们\n碰上了，那该多好笑？$
+
+[RivalsHouse_2F_Text_BrendanJustCheckingMyPokedex] b5b1e9aec5
+小悠：嘿，是{PLAYER}。\p我刚在看我的宝可梦图鉴。\p我知道还有好多宝可梦\n需要抓，不过这份\l图鉴看起来相当不错了。\p看着这份图鉴就让我\n想再次上路。$
+
+[RivalsHouse_2F_Text_BrendanWhereShouldIGoNext] 7c3655a074
+小悠：我正为难下一个该去哪里\n抓宝可梦。\p嘿，{PLAYER}，如果我外出抓宝可梦时\n碰上你，你愿意的话\l我可以邀你对战。$

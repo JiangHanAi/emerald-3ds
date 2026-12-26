@@ -1,0 +1,5 @@
+[SlateportCity_SternsShipyard_2F_Text_ShipDesignMoreLikeBuilding] 859eb90158
+设计一艘大船更像是\n建造一栋大楼，\l而不是组装一辆交通工具。$
+
+[SlateportCity_SternsShipyard_2F_Text_FloatsBecauseBuoyancy] f6832372a8
+你不觉得用沉重的铁造的船\n能浮起来很奇怪吗？\p它浮起来是因为一个叫\n浮力的原理。$

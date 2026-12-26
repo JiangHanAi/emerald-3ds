@@ -1,0 +1,5 @@
+[VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon] 66d53ac1c0
+如果你不相信自己的宝可梦，\n就不能算是真正的训练家。\p只有那些能相信自己对战的\n宝可梦的人，才能\l坚持到最后获胜。$
+
+[VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent] 135d5c28b5
+人们来绿荫镇的理由……\p当然是对战帐篷。\n这还用说。\p还是说，这里有\n你想见的人？$

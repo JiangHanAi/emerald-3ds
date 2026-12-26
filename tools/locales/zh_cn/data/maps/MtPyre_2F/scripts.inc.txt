@@ -1,0 +1,56 @@
+[MtPyre_2F_Text_MemoriesOfSkitty] 08bdc7fa26
+我亲爱的向尾喵的回忆……\n一想到它我的眼睛就湿了。$
+
+[MtPyre_2F_Text_TumbledFromFloorAbove] 63991b196e
+哎呀，好痛……这里地上\n到处是洞。\p我没注意到，从楼上一路\n摔了下来。$
+
+[MtPyre_2F_Text_MarkIntro] a659c1021b
+喂！你在找宝可梦吗？\n你比我后到的！真没礼貌！$
+
+[MtPyre_2F_Text_MarkDefeat] 0b4712ceb3
+呀啊！\n对不起，请原谅我！$
+
+[MtPyre_2F_Text_MarkPostBattle] 127cac0734
+这里很少有人来，所以我想\n说不定有稀有的宝可梦。$
+
+[MtPyre_2F_Text_LukeIntro] 06d65ddc20
+卢克：我们是来接受挑战的。\p嘿嘿，要是我让她看到我多帅，\n她一定会喜欢上我。我知道！\p我知道了！我要把你打得落花流水，\n让她看看我有多帅！$
+
+[MtPyre_2F_Text_LukeDefeat] f3743b86c8
+卢克：哎呀！$
+
+[MtPyre_2F_Text_LukePostBattle] fec4a7a5e8
+卢克：好吧，我们输了，不过没关系！\n我就在你身边。\l我们一起通过这个挑战！$
+
+[MtPyre_2F_Text_LukeNotEnoughMons] e5325d70af
+卢克：想挑战我，\n就多带几只宝可梦来。\p不然我就没法在我女朋友面前\n显摆我有多帅了！$
+
+[MtPyre_2F_Text_DezIntro] b1c4d69ac8
+迪兹：我是和男朋友\n一起接受挑战来的。\p真的很可怕，但有男朋友陪着，\n就还好。\p我知道了！让我男朋友把你打败，\n他看起来就很帅了！$
+
+[MtPyre_2F_Text_DezDefeat] ef7484d595
+迪兹：哇啊！好可怕！$
+
+[MtPyre_2F_Text_DezPostBattle] f272b338d8
+迪兹：我们很恩爱，所以\n就算输了也不在乎！$
+
+[MtPyre_2F_Text_DezNotEnoughMons] 8890c93444
+迪兹：想挑战我们，\n至少得带两只宝可梦。\p我男朋友很强。\n只有一只宝可梦可不行。$
+
+[MtPyre_2F_Text_LeahIntro] e51f71db53
+你看起来很陌生……\n在遭遇什么之前，快离开吧！$
+
+[MtPyre_2F_Text_LeahDefeat] 1bb2d20408
+嗯……\n你很结实。$
+
+[MtPyre_2F_Text_LeahPostBattle] e26fbbc02c
+从我曾祖母那一代起，\n我们家就一直是这里的训练家……\p守护这座山\n是我的职责……$
+
+[MtPyre_2F_Text_ZanderIntro] 56c700ace6
+呀啊！\n我好害怕！$
+
+[MtPyre_2F_Text_ZanderDefeat] e7e279342a
+不要啊！\n我都吓糊涂了！$
+
+[MtPyre_2F_Text_ZanderPostBattle] 2513445097
+一看到有什么东西动，\n我就吓一跳……\p我不该来这里训练的……$
