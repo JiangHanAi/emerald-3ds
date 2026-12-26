@@ -345,6 +345,7 @@ def main() -> None:
             shutil.copy2(src, licenses / rel)
     for rel in ("3ds_port/src/voxel/NOTICE.md",):
         shutil.copy2(ROOT / rel, licenses / "voxel-NOTICE.md")
+    shutil.copy2(ROOT / "3ds_port" / "third_party" / "opendsp" / "LICENSE", licenses / "opendsp-LICENSE.txt")
 
     # What an earlier run left in dist is not this release's: a failed run
     # kept the old sums beside new files, and a variant no longer built kept

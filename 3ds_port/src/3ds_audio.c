@@ -17,9 +17,11 @@
 
 #include <3ds.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "3ds_audio.h"
+#include "3ds_opendsp.h"
 #include "3ds_platform.h"
 
 /* Eight frames is 133 ms of headroom; CTR_AUDIO_TARGET_DEPTH is where we sit. */
@@ -37,6 +39,12 @@ static unsigned sPrimed;
 static float sRate;
 static bool sReady;
 static CtrAudioStats sStats;
+static void *sOpenDspImage;
+static void *sOpenDspSleepMem;
+static dspHookCookie sOpenDspPowerCookie;
+static bool sOpenDspPowerHooked;
+static bool sOpenDspRunning;
+static bool sOpenDspContextSaved;
 /* The sound engine's worker, at the end of this file. */
 static Thread sWorker;
 static LightEvent sKick, sIdle;
@@ -46,16 +54,199 @@ static volatile bool sClock;
 
 CtrAudioStats *CtrAudio_Stats(void) { return &sStats; }
 
+static vu16 *OpenDspMailbox(uint16_t outHeader[CTR_OPENDSP_EXT_REPLY])
+{
+    u32 address = 0;
+    vu16 *box;
+
+    if (R_FAILED(DSP_ConvertProcessAddressFromDspDram(CTR_OPENDSP_EXT_BASE, &address)) || address == 0)
+        return NULL;
+    box = (vu16 *)(uintptr_t)address;
+    for (unsigned i = 0; i < CTR_OPENDSP_EXT_REPLY; ++i)
+        outHeader[i] = box[i];
+    return CtrOpenDsp_MailboxIsValid(outHeader, CTR_OPENDSP_EXT_REPLY) ? box : NULL;
+}
+
+static void OpenDspPowerHook(DSP_HookType type)
+{
+    uint16_t header[CTR_OPENDSP_EXT_REPLY];
+    vu16 *box;
+
+    if (type != DSPHOOK_ONWAKEUP || !sOpenDspRunning || !sOpenDspContextSaved)
+        return;
+    box = OpenDspMailbox(header);
+    if (box == NULL || box[CTR_OPENDSP_SLEEP_RESTORED] != 1)
+        CtrLog_Write(CTR_LOG_AUDIO, "OpenDSP wake-up: DSP context was not restored");
+}
+
+static bool ReadOpenDspFirmware(const char *path, void **outData, u32 *outSize)
+{
+    FILE *fp = fopen(path, "rb");
+    long fileSize;
+    void *buf;
+
+    if (fp == NULL)
+        return false;
+    if (fseek(fp, 0, SEEK_END) != 0)
+    {
+        fclose(fp);
+        return false;
+    }
+    fileSize = ftell(fp);
+    if (fileSize < (long)CTR_OPENDSP_DSP1_MIN_SIZE || fileSize > (long)CTR_OPENDSP_MAX_FIRMWARE_BYTES)
+    {
+        fclose(fp);
+        return false;
+    }
+    rewind(fp);
+    buf = malloc((size_t)fileSize);
+    if (buf == NULL)
+    {
+        fclose(fp);
+        return false;
+    }
+    if (fread(buf, 1, (size_t)fileSize, fp) != (size_t)fileSize)
+    {
+        free(buf);
+        fclose(fp);
+        return false;
+    }
+    fclose(fp);
+    if (!CtrOpenDsp_IsValidImage(buf, (size_t)fileSize))
+    {
+        free(buf);
+        return false;
+    }
+    *outData = buf;
+    *outSize = (u32)fileSize;
+    return true;
+}
+
+static bool OpenDspSendSleepSet(vu16 *box, u32 physAddr, u32 sizeBytes)
+{
+    uint16_t args[4];
+    u16 seq;
+    u64 deadline;
+
+    if (!CtrOpenDsp_BuildSleepArgs(physAddr, sizeBytes, args))
+        return false;
+    for (unsigned i = 0; i < 4; ++i)
+        box[CTR_OPENDSP_EXT_ARGS + i] = args[i];
+    box[CTR_OPENDSP_EXT_COMMAND] = CTR_OPENDSP_CMD_SLEEP_SET;
+    seq = (u16)(box[CTR_OPENDSP_EXT_ACK] + 1);
+    __dsb();
+    box[CTR_OPENDSP_EXT_SEQUENCE] = seq;
+    __dsb();
+
+    deadline = svcGetSystemTick() + (u64)SYSCLOCK_ARM11 / 5;
+    for (;;)
+    {
+        if (box[CTR_OPENDSP_EXT_ACK] == seq)
+            return box[CTR_OPENDSP_EXT_STATUS] == CTR_OPENDSP_EXT_OK;
+        if (svcGetSystemTick() >= deadline)
+            return false;
+        svcSleepThread(500000LL);
+    }
+}
+
+static void OpenDspConfigureSleep(void)
+{
+    uint16_t header[CTR_OPENDSP_EXT_REPLY];
+    vu16 *box = OpenDspMailbox(header);
+    u32 caps;
+
+    if (box == NULL)
+        return; /* HLE 模拟器无需也不能执行 OpenDSP 邮箱协议，跳过睡眠缓冲区配置 */
+    sOpenDspRunning = true;
+    caps = CtrOpenDsp_MailboxCaps(header, CTR_OPENDSP_EXT_REPLY);
+    if ((caps & CTR_OPENDSP_CAP_SLEEP) == 0)
+        return;
+
+    if (sOpenDspSleepMem == NULL)
+        sOpenDspSleepMem = linearMemAlign(CTR_OPENDSP_SLEEP_BYTES, 128);
+    if (sOpenDspSleepMem == NULL)
+    {
+        CtrLog_Write(CTR_LOG_AUDIO, "OpenDSP sleep buffer alloc failed (%u bytes); continuing without sleep save",
+                     (unsigned)CTR_OPENDSP_SLEEP_BYTES);
+        return;
+    }
+    memset(sOpenDspSleepMem, 0, CTR_OPENDSP_SLEEP_BYTES);
+    DSP_FlushDataCache(sOpenDspSleepMem, CTR_OPENDSP_SLEEP_BYTES);
+    DSP_InvalidateDataCache(sOpenDspSleepMem, CTR_OPENDSP_SLEEP_BYTES);
+    if (OpenDspSendSleepSet(box, osConvertVirtToPhys(sOpenDspSleepMem), CTR_OPENDSP_SLEEP_BYTES))
+        sOpenDspContextSaved = true;
+    else
+        CtrLog_Write(CTR_LOG_AUDIO, "OpenDSP sleep handshake failed; continuing without sleep save");
+}
+
+static void ReleaseOpenDspFallback(void)
+{
+    sOpenDspRunning = false;
+    sOpenDspContextSaved = false;
+    if (sOpenDspPowerHooked)
+    {
+        dspUnhook(&sOpenDspPowerCookie);
+        sOpenDspPowerHooked = false;
+    }
+    if (sOpenDspSleepMem != NULL && !dspIsComponentLoaded())
+    {
+        linearFree(sOpenDspSleepMem);
+        sOpenDspSleepMem = NULL;
+    }
+    if (sOpenDspImage != NULL)
+    {
+        ndspUseComponent(NULL, 0, 0, 0);
+        free(sOpenDspImage);
+        sOpenDspImage = NULL;
+    }
+}
+
+static Result InitOpenDspFallback(bool *outUsedFallback)
+{
+    u32 imageSize = 0;
+    Result rc;
+
+    *outUsedFallback = false;
+    if (!ReadOpenDspFirmware(CTR_OPENDSP_ROMFS_PATH, &sOpenDspImage, &imageSize))
+    {
+        CtrLog_Write(CTR_LOG_ERROR, "OpenDSP fallback unavailable: %s missing or invalid",
+                     CTR_OPENDSP_ROMFS_PATH);
+        return MAKERESULT(RL_PERMANENT, RS_NOTFOUND, RM_DSP, RD_NOT_FOUND);
+    }
+    if (!sOpenDspPowerHooked)
+    {
+        dspHook(&sOpenDspPowerCookie, OpenDspPowerHook);
+        sOpenDspPowerHooked = true;
+    }
+    /* 注入内嵌开源 OpenDSP 后重调 ndspInit()，libctru 将跳过 sdmc:/3ds/dspfirm.cdc */
+    ndspUseComponent(sOpenDspImage, imageSize, 0xFF, 0xFF);
+    rc = ndspInit();
+    if (R_FAILED(rc))
+    {
+        ReleaseOpenDspFallback();
+        return rc;
+    }
+    *outUsedFallback = true;
+    OpenDspConfigureSleep();
+    return rc;
+}
+
 bool CtrAudio_Init(void)
 {
     Result rc;
+    bool usedOpenDsp = false;
 
     if (sReady)
         return true;
 
-    /* NDSP needs the DSP firmware dumped to the SD card. Without it there is
-     * no way to make a sound, and reporting success would hide that. */
+    /* 优先使用玩家 SD 卡上的 dspfirm.cdc 或 hb:ndsp；缺失时回退至内置开源 OpenDSP */
     rc = ndspInit();
+    if (R_FAILED(rc))
+    {
+        CtrLog_Write(CTR_LOG_AUDIO, "ndspInit failed (%08lx): trying OpenDSP fallback",
+                     (unsigned long)rc);
+        rc = InitOpenDspFallback(&usedOpenDsp);
+    }
     if (R_FAILED(rc))
     {
         CtrLog_Write(CTR_LOG_ERROR,
@@ -70,6 +261,7 @@ bool CtrAudio_Init(void)
         CtrLog_Write(CTR_LOG_ERROR, "no linear memory for %u audio frames",
                      CTR_AUDIO_BUFFERS * CTR_AUDIO_MAX_FRAMES);
         ndspExit();
+        ReleaseOpenDspFallback();
         return false;
     }
     memset(sSamples, 0, CTR_AUDIO_BUFFERS * CTR_AUDIO_MAX_FRAMES * 2 * sizeof(int16_t));
@@ -97,8 +289,9 @@ bool CtrAudio_Init(void)
     sNext = 0;
     sPrimed = 0;
     sReady = true;
-    CtrLog_Write(CTR_LOG_AUDIO, "NDSP ready: stereo %d Hz, %d frame buffers",
-                 CTR_AUDIO_SAMPLE_RATE, CTR_AUDIO_BUFFERS);
+    CtrLog_Write(CTR_LOG_AUDIO, "NDSP ready: stereo %d Hz, %d frame buffers%s",
+                 CTR_AUDIO_SAMPLE_RATE, CTR_AUDIO_BUFFERS,
+                 usedOpenDsp ? " (OpenDSP fallback)" : "");
     return true;
 }
 
@@ -116,10 +309,14 @@ void CtrAudio_Shutdown(void)
         sWorker = NULL;
     }
     if (!sReady)
+    {
+        ReleaseOpenDspFallback();
         return;
+    }
     sReady = false;
     ndspChnWaveBufClear(0);
     ndspExit();
+    ReleaseOpenDspFallback();
     if (sSamples != NULL)
     {
         linearFree(sSamples);

@@ -35,6 +35,10 @@ permission for those packs remains unconfirmed.
 ## Libraries used by the build
 
 - **libctru, citro2d, citro3d** (devkitPro), zlib licence — linked into the 3DSX.
+- **OpenDSP** (Cellenseres/OpenDSP v1.3.1, commit `f115ee7564f1d09a3110bda4bdbd70a8d4cb7a63`),
+  BSD 2-Clause licence — open-source DSP firmware fallback bundled at
+  `3ds_port/third_party/opendsp/` (`LICENSE` included) for setups without
+  `sdmc:/3ds/dspfirm.cdc`.
 - **devkitARM / GCC / newlib** — toolchain and C library.
 
 ## Bundled with the Windows builder

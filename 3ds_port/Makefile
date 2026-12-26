@@ -52,7 +52,7 @@ HOSTCC ?= gcc
 ROOT := ..
 SCRIPTS := ../tools/port_common
 EXESUFFIX := $(if $(filter Windows_NT,$(OS)),.exe,)
-SOURCES := src/main_3ds.c src/3ds_log.c src/3ds_platform.c src/3ds_input.c src/3ds_input_decode.c src/3ds_fs.c src/3ds_save_io.c src/3ds_audio.c src/3ds_icons_ptbr.c
+SOURCES := src/main_3ds.c src/3ds_log.c src/3ds_platform.c src/3ds_input.c src/3ds_input_decode.c src/3ds_fs.c src/3ds_save_io.c src/3ds_audio.c src/3ds_opendsp_decode.c src/3ds_icons_ptbr.c
 SOURCES += src/3ds_data.c src/3ds_pak.c src/3ds_settings.c src/3ds_prof.c src/3ds_gpumem.c src/3ds_scenario.c
 SOURCES += src/3ds_video.c src/3ds_video_decode.c src/3ds_bottom_screen.c
 # The OAM's draw list, published by the sprite engine (include/3ds_obj_list.h).
@@ -376,13 +376,18 @@ zh-fonts-prune:
 $(TARGET).3dsx release: zh-fonts-prune
 endif
 
+ROMFS_OPENDSP := romfs/engine/opendsp.cdc
+romfs/engine/opendsp.cdc: third_party/opendsp/opendsp.cdc
+	@mkdir -p $(@D)
+	cp $< $@
+
 $(TARGET).3dsx: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin $(EMBED_MARKER) \
-	$(ROMFS_FOLLOWERS) $(ROMFS_ZH_FONTS)
+	$(ROMFS_FOLLOWERS) $(ROMFS_ZH_FONTS) $(ROMFS_OPENDSP)
 	$(DEVKITPRO)/tools/bin/3dsxtool $< $@ --smdh=$(TARGET).smdh --romfs=romfs
 
 # Release: the executable with engine files only. Its game data is the data
 # pack the player's builder generates.
-release: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin $(ROMFS_ZH_FONTS)
+release: build/$(TARGET)_3dsx.elf $(TARGET).smdh romfs/boot.txt $(ROMFS_DATA_OUTS) romfs/engine/abi.bin romfs/engine/build_id.bin $(ROMFS_ZH_FONTS) $(ROMFS_OPENDSP)
 	"$(PYTHON)" $(SCRIPTS)/staging.py engine --romfs romfs --out build/romfs_release
 	@mkdir -p dist
 	$(DEVKITPRO)/tools/bin/3dsxtool build/$(TARGET)_3dsx.elf dist/$(APP_FILE).3dsx \
@@ -591,6 +596,15 @@ build/pak_test.exe: tests/pak_test.c src/3ds_pak.c include/3ds_pak.h
 # Checks that ran only in CI or by hand, so a change could break one unseen
 # (the stereo runtime fixture did): synthetic data and extracted functions,
 # none needs the ROM or the build's assets.
+VERIFY_HOST_CHECKS += verify-opendsp
+.PHONY: verify-opendsp
+verify-opendsp: build/opendsp_test$(EXESUFFIX) third_party/opendsp/opendsp.cdc
+	./build/opendsp_test$(EXESUFFIX) third_party/opendsp/opendsp.cdc
+
+build/opendsp_test$(EXESUFFIX): tests/opendsp_test.c src/3ds_opendsp_decode.c include/3ds_opendsp.h
+	@mkdir -p $(@D)
+	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/opendsp_test.c src/3ds_opendsp_decode.c -o $@
+
 VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text
 .PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text
 verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
