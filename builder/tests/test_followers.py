@@ -224,6 +224,22 @@ class FetchTests(unittest.TestCase):
         self.assertIn("followers/text/en.bin", out)
         self.assertEqual(info["missing"], ["text_fr"])
 
+    def test_concurrent_shared_sha256_cache(self):
+        from concurrent.futures import ThreadPoolExecutor
+
+        shared_files = {"mon/dup_%d.NSBTX" % i: (self.good, "%03d" % (i + 1)) for i in range(16)}
+        shared_files["tp_param.csv"] = self.files["tp_param.csv"]
+        sources = sources_for(shared_files)
+        fetch, _ = self.network({p: d for p, (d, _) in shared_files.items()})
+        entries = followers.sprite_files(sources)
+        with tempfile.TemporaryDirectory() as tmp:
+            fetcher = followers.Fetcher(sources, cache=Path(tmp), fetch=fetch, workers=8)
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                results = list(pool.map(fetcher.get, entries))
+            self.assertEqual(len(results), 16)
+            self.assertTrue(all(r == self.good for r in results))
+            self.assertEqual(list(Path(tmp).glob("*.tmp")), [])
+
 
 class PinnedListTests(unittest.TestCase):
     def test_pinned_list(self):

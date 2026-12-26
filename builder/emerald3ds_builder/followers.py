@@ -339,9 +339,12 @@ class Fetcher:
                     return data
         cached = self.cache / entry["sha256"] if self.cache else None
         if cached is not None and cached.is_file():
-            data = cached.read_bytes()
-            if check(entry, data):
-                return data
+            try:
+                data = cached.read_bytes()
+                if check(entry, data):
+                    return data
+            except OSError:
+                pass
         if not self.network:
             return None
         for url in urls(self.sources, entry, self.hosts):
@@ -353,13 +356,17 @@ class Fetcher:
                 with self._lock:
                     self.downloaded += 1
                 if cached is not None:
+                    # 按进程与线程 ID 生成唯一临时文件名，避免 Windows 并发读写同 SHA-256 缓存文件竞争
+                    tmp = cached.with_name("%s.%d.%d.tmp" % (cached.name, os.getpid(), threading.get_ident()))
                     try:
                         cached.parent.mkdir(parents=True, exist_ok=True)
-                        tmp = cached.with_suffix(".tmp")
                         tmp.write_bytes(data)
                         tmp.replace(cached)
                     except OSError:
-                        pass
+                        try:
+                            tmp.unlink(missing_ok=True)
+                        except OSError:
+                            pass
                 return data
         return None
 
