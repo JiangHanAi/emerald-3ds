@@ -47,10 +47,16 @@ without them).
 
 ### Sound
 
-Audio requires `dspfirm.cdc` at **`SD:/3ds/dspfirm.cdc`**, directly inside the
-SD card's `3ds` folder, **not** inside `3ds/emerald3ds/`. This file is not
-included with the release. If it is missing, the game may otherwise run
-normally but without sound.
+Since `v0.6.2`, `Emerald3DS.3dsx` bundles the open-source **OpenDSP** (`v1.3.1`,
+BSD 2-Clause) firmware inside its engine RomFS as an automatic fallback: fresh
+emulators (such as Azahar) and consoles without a dumped firmware file play
+audio out of the box.
+
+If you prefer to use a console-dumped `dspfirm.cdc` (recommended for maximum
+hardware compatibility on a real 3DS), place it at **`SD:/3ds/dspfirm.cdc`**,
+directly inside the SD card's `3ds` folder, **not** inside `3ds/emerald3ds/`.
+When `SD:/3ds/dspfirm.cdc` (or `hb:ndsp`) is present, the engine always uses it
+first without loading the fallback image.
 
 ## Update an existing installation
 

@@ -26,6 +26,8 @@
 - **双语桌面构建器（`Emerald3DS-Builder.exe`）**：支持 **简体中文 / English** 界面切换，支持 **标准拆分包**（`Emerald3DS.3dsx` + `emerald3ds.pak`）与 **单文件直玩版**（内嵌游戏数据 `Emerald3DS.3dsx`）。
 - **开箱即响的音频兜底（OpenDSP）**：引擎内置开源 **OpenDSP**（BSD 2-Clause）作为自动兜底方案；已配置 `SD:/3ds/dspfirm.cdc` 时优先使用原有固件，全新模拟器（如 Azahar）或未导出固件的实机在缺少 `dspfirm.cdc` 时也会自动发声。
 
+> 完整实现细节与扩展规范请参阅 **[简体中文增强版技术说明文档（docs/TECHNICAL_ZH.md）](docs/TECHNICAL_ZH.md)**。
+
 ### 中文版安装与打包步骤
 
 1. 前往 **[Releases 下载页面](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** 下载最新的 **`Emerald3DS-vX.Y.Z-Windows.zip`** 并完整解压到同一文件夹。
@@ -221,7 +223,7 @@ Other languages and ROM hacks are not supported.
 2. Run `Emerald3DS-Builder.exe`, choose your supported ROM, language, optional Gen 5 battle sprites, output mode, and your SD card, then press **Install**.
 3. Follow the [installation guide](docs/INSTALLATION.md), including sound setup, and launch the game from the Homebrew Launcher.
 
-The builder writes `/3ds/emerald3ds/Emerald3DS.3dsx`, `Emerald3DS.smdh` and `emerald3ds.pak`. Your ROM is only read, not copied, uploaded or modified. The desktop builder needs an Internet connection only to download the optional follower sprites.
+The builder writes `/3ds/emerald3ds/Emerald3DS.3dsx`, `Emerald3DS.smdh` and `emerald3ds.pak` (or a standalone embedded `Emerald3DS.3dsx` when the embedded output mode is selected). Your ROM is only read, not copied, uploaded or modified. The desktop builder needs an Internet connection only to download the optional follower and Gen 5 sprites.
 
 When an existing save is present, each desktop-builder install creates a new backup of it and any available clock/tracker companions in `SD:/3ds/emerald3ds/backup/<YYYYMMDD-HHMMSS>[-N]/`. Backups accumulate and are never pruned automatically. You can remove older backup folders manually when no longer needed; keep a recent complete backup. See the [builder documentation](builder/) for the backed-up files and incomplete `.partial` folders.
 
@@ -284,6 +286,7 @@ the development loop, loose data, data packs and host tests.
 | Guide | What's inside |
 | :--- | :--- |
 | [Install and update](docs/INSTALLATION.md) | Installation, sound setup and updating an existing installation. |
+| [Technical guide (zh-CN)](docs/TECHNICAL_ZH.md) | Architecture and specifications for Simplified Chinese, Gen 5 `.g5s` sprites, OpenDSP fallback, standalone builds, and CI/Release pipelines. |
 | [Development](docs/DEVELOPMENT.md) | Build requirements, workflow and tests. |
 | [Spanish build](docs/SPANISH.md) | Playing in Spanish with your own Pokémon Esmeralda (Spain) ROM. |
 | [French build](docs/FRENCH.md) | Playing in French with your own Pokémon Émeraude (France) ROM. |

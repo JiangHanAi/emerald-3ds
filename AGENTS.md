@@ -41,3 +41,16 @@
 
 ### 2.4 底部触屏菜单（`ENHANCEMENTS`）开关与持久化
 - 开关定义于 `3ds_port/src/3ds_extras.c`（`gCtrExtras[]`）并在 `3ds_port/src/3ds_bottom_options.inc` 注册对应 UI 行，通过 `3ds_settings.c` 的异步线程持久化至 `sdmc:/3ds/emerald3ds/settings.txt`。
+
+## 3. 开源 OpenDSP 音频兜底规范
+
+- **外部固件优先原则**：`3ds_port/src/3ds_audio.c` 中的 `CtrAudio_Init()` 须优先调用标准 `ndspInit()`（读取 `sdmc:/3ds/dspfirm.cdc` 或 `hb:ndsp`）；仅当其失败时，才从 `romfs:/engine/opendsp.cdc` 按需加载开源 OpenDSP，通过 `ndspUseComponent()` 注入后重试 `ndspInit()`。
+- **许可与合规**：第三方目录 `3ds_port/third_party/opendsp/` 必须保留 `LICENSE`（BSD 2-Clause）与来源说明 `NOTICE.md`，并在 `tools/build_release.py` 与 `tools/build_web_payload.py` 中将其打包为 `LICENSES/opendsp-LICENSE.txt`（WebPayload 为 `licenses/opendsp-LICENSE.txt`）。
+- **引擎分类与纯 C 校验**：`romfs/engine/opendsp.cdc` 在 `tools/port_common/staging.py` 中归属 `engine/*`（不改变 `abi.bin`）；`DSP1` 头解析与扩展邮箱协议须维持在纯 C99 模块 `3ds_port/src/3ds_opendsp_decode.c`，并接入 `VERIFY_HOST_CHECKS`（`verify-opendsp`）。
+
+## 4. 简体中文（`PORT_LANG=zh_cn`）与单文件直玩版规范
+
+- **双字库引擎**：`PORT_LANG=zh_cn` 生成 `romfs/engine/fonts/chinese_normal.latfont`、`chinese_small.latfont` 与 `OFL.txt`，不进入 `abi.bin`；双字节编码解码与 UI 映射保留在纯 C99 模块 `3ds_port/src/3ds_zh_text.c` / `3ds_zh_ui.c`（通过 `verify-zh-text` 验证）。
+- **单文件直玩版（`--embedded`）**：`builder/emerald3ds_builder/romfs.py` 在合并数据包与可选资源重写 `.3dsx` RomFS 时，必须完整保留原 `Emerald3DS.3dsx` 中的 `engine/*`（含中文字库与 `opendsp.cdc`）并写入 `data.embedded` 标记；生成的内嵌文件严禁提交仓库或附带至公开 Release。
+
+> 更多实现细节与架构图参阅 [`docs/TECHNICAL_ZH.md`](docs/TECHNICAL_ZH.md)。

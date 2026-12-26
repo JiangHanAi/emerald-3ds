@@ -40,6 +40,7 @@ make devdata                     # build/devdata/ for the loose backend
 Options: `VOXEL_LIGHTING=0`, `SHOW_FPS=0`, `EMBED_DATA=0`, `STEREO_BATTLE=0`
 (leaves out the 3D POKéMON battle option and its depth packs,
 `docs/STEREO_68_LICENSE.md`),
+`PORT_LANG=en|pt_br|zh_cn` (Brazilian Portuguese or Simplified Chinese port interface and localization; `zh_cn` also stages `romfs/engine/fonts/`),
 `DATA_BACKEND=1|2|3` (force romfs, loose or pak), `SAMPLE_OVERLAY_DIR=...`
 (replacement sample .bin files, for private experiments), `VOXEL_STEREO=1|0`
 (what OPTIONS' 3D WORLD on AUTO does: the voxel world per eye with the 3D
@@ -94,8 +95,9 @@ to check generated pages as well, or run `verify-night-windows` in that tree.
 See [day/night validation](DAY_NIGHT.md) for the hardware acceptance checklist.
 
 `make verify` builds and runs the C host tests (input decoding, video decode,
+OpenDSP image/mailbox validation, Simplified Chinese text codec, Gen 5 sprite decoder/runtime,
 pack parser, voxel world hashing, arena, atlas, trees, lighting, ground mesh,
-signposts, relief) and audits the link. The builder's tests:
+signposts, relief) and audits the link (`make -C 3ds_port verify-opendsp verify-zh-text verify-gen5-sprite verify-gen5-runtime`). The builder's tests:
 
 ```
 python -m unittest discover -s builder/tests

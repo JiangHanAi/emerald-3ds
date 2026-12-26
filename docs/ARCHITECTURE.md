@@ -49,7 +49,10 @@ function pointers (callbacks, native script commands) are guarded for
    its frames as on the GBA, save under its party menu, summary and bag,
    where hidden frames keep real time; the sound engine stays on the DSP's
    clock in a battle too, except a link battle's, so a late frame costs no
-   click; without a DSP the clock mode mixes once per frame as before);
+   click; if `ndspInit()` fails because `sdmc:/3ds/dspfirm.cdc` and `hb:ndsp`
+   are absent, `CtrAudio_Init()` falls back to the bundled open-source OpenDSP
+   image at `romfs:/engine/opendsp.cdc` via `ndspUseComponent()`; without any
+   working DSP the clock mode mixes once per frame as before);
 2. latches the GBA registers, OAM and palettes and presents: the compositor
    decodes changed tiles into an RGBA5551 atlas and draws BG/OBJ layers with
    the PICA200 at native 400x240 on the top screen; the voxel overworld, when
@@ -79,9 +82,15 @@ filled from linear buffers with `C3D_SyncTextureCopy`.
 
 ## Data outside the executable
 
-The 3DSX carries code and engine files only; game data comes from
-`CtrData_*` (`3ds_port/src/3ds_data.c`): the RomFS of a development build, loose
-files under `sdmc:/3ds/emerald3ds/devdata/`, or `sdmc:/3ds/emerald3ds/emerald3ds.pak`.
+The 3DSX carries code and engine files (`romfs:/engine/*`, including
+`opendsp.cdc` and, in `zh_cn` builds, the bitmap font atlases); game data
+comes from `CtrData_*` (`3ds_port/src/3ds_data.c`): the RomFS of a development
+or standalone embedded build (`data.embedded`), loose files under
+`sdmc:/3ds/emerald3ds/devdata/`, or `sdmc:/3ds/emerald3ds/emerald3ds.pak`.
+Optional Gen 5 animated battle sprites (`gen5_sprites/`) stream asynchronously
+from `sdmc:/3ds/emerald3ds/gen5_sprites/` (or the optional pack/RomFS section)
+into four preallocated `128×128 RGBA5551` slots in the linear heap (`128 KiB`
+total, no additional VRAM), silently falling back to GBA sprites when missing.
 How each kind of data reaches the game (INCBIN stubs, map descriptors, bundled
 regions, the `.gamedata` section) is described in
 [ASSET_PIPELINE.md](ASSET_PIPELINE.md).
