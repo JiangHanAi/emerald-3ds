@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.6.2 — 2026-12-26
+
+- Audio: bundled open-source OpenDSP (`v1.3.1`, BSD 2-Clause) as an automatic
+  fallback in `romfs:/engine/opendsp.cdc`. Setups with an existing
+  `sdmc:/3ds/dspfirm.cdc` or `hb:ndsp` keep using it unchanged; fresh emulators
+  (such as Azahar) and consoles without dumped DSP firmware now play sound out
+  of the box, with `LICENSES/opendsp-LICENSE.txt` included in releases and web
+  payloads.
+
 ## 0.6.1 — 2026-12-19
 
 - Luma3DS's Rosalina menu no longer freezes a New 3DS when it closes: the

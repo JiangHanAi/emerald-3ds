@@ -6,7 +6,7 @@ on:
       version:
         description: "Release version (must match 3ds_port/Makefile APP_VERSION)"
         required: true
-        default: "0.6.1"
+        default: "0.6.2"
       chinese:
         description: "Include Simplified Chinese (--chinese) variant"
         type: boolean
