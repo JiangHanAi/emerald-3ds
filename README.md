@@ -10,13 +10,36 @@
 </p>
 
 <p align="center">
-  <a href="https://emerald-3ds.com/"><img src="https://img.shields.io/badge/Play_now-Web_builder-168B67?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Generate the latest version in your browser"></a>
+  <a href="https://github.com/JiangHanAi/emerald-3ds/releases/latest"><img src="https://img.shields.io/badge/Releases-Download_Windows_Builder-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download the latest Windows Builder from Releases"></a>
+  <a href="https://emerald-3ds.com/"><img src="https://img.shields.io/badge/Upstream-Web_builder-168B67?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Upstream web builder"></a>
   <a href="https://x.com/DustZallax"><img src="https://img.shields.io/badge/Follow-%40DustZallax-18181B?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @DustZallax on X"></a>
   <a href="https://discord.com/invite/tfqHF8496P"><img src="https://img.shields.io/badge/Discord-Join_the_community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join the community on Discord"></a>
   <a href="https://ko-fi.com/zallax"><img src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Buy Zallax a coffee on Ko-fi"></a>
 </p>
 
-## Get the latest version — directly in your browser
+## 简体中文增强版（五代动态战斗精灵 + 简体中文完整汉化）
+
+本仓库基于上游 **[ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds)** 构建，在原版双屏 3D 体素、昼夜光照与触屏交互特性之外，重点新增并维护以下内容：
+
+- **简体中文完整汉化**：采用双字库字模引擎渲染，涵盖简体中文标题 Logo 与流光窗口特效、剧情脚本、宝可梦/招式/特性/道具/图鉴文本、下屏 3DS 原生效用界面以及 **759 条跟随宝可梦互动台词**。
+- **五代动态战斗精灵（`.g5s`）**：可选在构建时自动拉取并转码五代黑白风格动态战斗贴图（支持普通与异色），采用固定 128 KiB 线性堆槽位与后台异步只读加载；缺图或特殊战斗图元自动静默回退原版 2D 贴图，并可在底部触屏 `ENHANCEMENTS` 菜单实时开关与持久化。
+- **双语桌面构建器（`Emerald3DS-Builder.exe`）**：支持 **简体中文 / English** 界面切换，支持 **标准拆分包**（`Emerald3DS.3dsx` + `emerald3ds.pak`）与 **单文件直玩版**（内嵌游戏数据 `Emerald3DS.3dsx`）。
+
+### 中文版安装与打包步骤
+
+1. 前往 **[Releases 下载页面](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** 下载最新的 **`Emerald3DS-vX.Y.Z-Windows.zip`** 并完整解压到同一文件夹。
+2. 自行准备合法提取的原版美/欧版《宝可梦 绿宝石》GBA ROM（`Pokémon Emerald (USA, Europe)`，SHA-1：`f3ae088181bf583e55daf962a92bb46f4f1d07b7`）。
+3. 双击运行 **`Emerald3DS-Builder.exe`**：
+   - 在 **游戏语言** 中选择 **`简体中文`**（或 `English`）；
+   - 按需选择是否开启 **五代动态战斗贴图（含异色）** 及 **打包输出形式**（标准拆分包 / 单文件直玩版）；
+   - 指定 3DS SD 卡根目录或输出文件夹后开始安装。
+4. 将生成的 `/3ds/emerald3ds/` 目录写入 3DS SD 卡，通过 Homebrew Launcher 或模拟器打开（3DS 实机需确保 `/3ds/dspfirm.cdc` 存在以正常发声）。
+
+> **合规声明**：本仓库与所有 Releases 附件均经过严格审计，**不包含任何原版游戏 ROM 或受版权保护的提取数据**。由构建器生成的 `emerald3ds.pak` 与内嵌数据单文件版 `Emerald3DS.3dsx` 仅限个人本地游玩，请勿公开分享或分发。
+
+---
+
+## Get the latest version — directly in your browser (Upstream)
 
 **Visit [emerald-3ds.com](https://emerald-3ds.com/) to generate and download the latest version from your own supported ROM. No desktop builder or source code download is required.**
 
@@ -88,9 +111,9 @@ interface on the bottom screen replaces the START menu. Enable the optional
 | :--- | :--- |
 | **Native 3DS homebrew** | Runs directly on the console's ARM11 using libctru, Citro2D and Citro3D, without an emulator. |
 | **Two screens, one adventure** | The game on top, with a dedicated touch interface below in place of the START menu: party, bag, Pokédex and map, the game's own menus as buttons, a touch keyboard, and touch screens for the Berry Blender, contests, Easy Chat, the Battle Factory and the Safari Zone. |
-| **Seven languages** | English, Spanish, French, Italian, German (experimental) and Japanese (experimental), each built from your own cartridge of that language: texts, graphics and credits come from your ROM. Brazilian Portuguese is a fan translation built from the English cartridge. |
+| **Eight languages** | English, Spanish, French, Italian, German (experimental) and Japanese (experimental), each built from your own cartridge of that language: texts, graphics and credits come from your ROM. Brazilian Portuguese and Simplified Chinese are fan translations built from the English cartridge. |
 | **Optional voxel overworld** | Most of Hoenn modelled in 3D, inside and out: buildings, interiors, trees and terrain relief, with weather, real-time shadows, moonlit nights and real stereoscopic 3D on a New 3DS. |
-| **HD battle interface** | Info boxes and text box drawn at the top screen's full resolution; optional 3D battles over the voxel world. |
+| **HD battle interface & Gen 5 sprites** | Info boxes and text box drawn at the top screen's full resolution; optional 3D battles over the voxel world, plus optional Gen 5 animated battle sprites (`.g5s`, normal + shiny) toggled in `ENHANCEMENTS`. |
 | **Follower Pokémon** | Optional: your lead Pokémon walks behind you with its HeartGold/SoulSilver overworld sprite and answers when you talk to it. |
 | **Optional day/night lighting** | Morning, daylight, sunset and night outdoors in 2D and voxel mode, lit windows and street lamps, and a clock that can run up to 120X. |
 | **Event legendaries** | Jirachi, Deoxys, Celebi, Mew, Latias and Latios, Lugia and Ho-Oh can be met in the game itself, through new quests and the event tickets. |
@@ -175,6 +198,7 @@ unmodified dumps are accepted:
 | German (experimental) | Pokémon Smaragd-Edition (Germany) | BPED |
 | Japanese (experimental) | Pocket Monsters Emerald (Japan) | BPEJ |
 | Brazilian Portuguese | Pokémon Emerald Version (USA, Europe), choosing Portuguese in the builder | BPEE |
+| Simplified Chinese | Pokémon Emerald Version (USA, Europe), choosing 简体中文 in the builder | BPEE |
 
 Other languages and ROM hacks are not supported.
 
@@ -192,8 +216,8 @@ Other languages and ROM hacks are not supported.
 
 ### Windows
 
-1. Download `Emerald3DS-vX.Y.Z-Windows.zip` from the [latest GitHub release](https://github.com/ZallaxDev/emerald-3ds/releases/latest) and extract the whole ZIP.
-2. Run `Emerald3DS-Builder.exe`, choose your supported ROM and your SD card, then press **Install**.
+1. Download `Emerald3DS-vX.Y.Z-Windows.zip` from the [latest GitHub release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) (for Simplified Chinese, Gen 5 battle sprites, bilingual UI, and standalone `.3dsx` support) or [upstream](https://github.com/ZallaxDev/emerald-3ds/releases/latest), and extract the whole ZIP.
+2. Run `Emerald3DS-Builder.exe`, choose your supported ROM, language, optional Gen 5 battle sprites, output mode, and your SD card, then press **Install**.
 3. Follow the [installation guide](docs/INSTALLATION.md), including sound setup, and launch the game from the Homebrew Launcher.
 
 The builder writes `/3ds/emerald3ds/Emerald3DS.3dsx`, `Emerald3DS.smdh` and `emerald3ds.pak`. Your ROM is only read, not copied, uploaded or modified. The desktop builder needs an Internet connection only to download the optional follower sprites.
@@ -235,6 +259,7 @@ python tools/bootstrap.py --make --spanish-rom esmeralda.gba  # Spanish build
 python tools/bootstrap.py --make --french-rom emeraude.gba    # French build
 python tools/bootstrap.py --make --italian-rom smeraldo.gba   # Italian build
 python tools/bootstrap.py --make --port-lang pt_br             # Brazilian Portuguese build
+python tools/bootstrap.py --make --port-lang zh_cn             # Simplified Chinese build
 python tools/bootstrap.py --make --german-rom smaragd.gba      # German build
 python tools/bootstrap.py --make --japanese-rom emerald-ja.gba # Japanese build
 ```
