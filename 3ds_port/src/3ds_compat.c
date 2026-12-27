@@ -414,6 +414,54 @@ static bool LoadChineseFont(unsigned slot)
     sChineseFonts[slot].size = (u32)size;
     return true;
 }
+static struct {
+    const char *path;
+    u8 *raw;
+    u32 size;
+    bool failed;
+} sChinesePinyin = {
+    "engine/fonts/zh_pinyin.bin", NULL, 0, false
+};
+
+static bool LoadChinesePinyin(void)
+{
+    FILE *file;
+    long size;
+
+    if (sChinesePinyin.raw != NULL)
+        return true;
+    if (sChinesePinyin.failed)
+        return false;
+    file = CtrFs_OpenAsset(sChinesePinyin.path);
+    if (file == NULL)
+    {
+        sChinesePinyin.failed = true;
+        PORT_LOG("[ERROR] chinese pinyin missing: %s\n", sChinesePinyin.path);
+        return false;
+    }
+    if (fseek(file, 0, SEEK_END) != 0 || (size = ftell(file)) <= 16
+     || fseek(file, 0, SEEK_SET) != 0)
+    {
+        sChinesePinyin.failed = true;
+        fclose(file);
+        PORT_LOG("[ERROR] chinese pinyin invalid size: %s\n", sChinesePinyin.path);
+        return false;
+    }
+    sChinesePinyin.raw = malloc((size_t)size);
+    if (sChinesePinyin.raw == NULL
+     || fread(sChinesePinyin.raw, 1, (size_t)size, file) != (size_t)size)
+    {
+        free(sChinesePinyin.raw);
+        sChinesePinyin.raw = NULL;
+        sChinesePinyin.failed = true;
+        fclose(file);
+        PORT_LOG("[ERROR] chinese pinyin unreadable: %s\n", sChinesePinyin.path);
+        return false;
+    }
+    fclose(file);
+    sChinesePinyin.size = (u32)size;
+    return true;
+}
 #endif
 
 const unsigned char *Port_ChineseGlyph(bool small, u16 index)
@@ -433,6 +481,25 @@ const unsigned char *Port_ChineseGlyph(bool small, u16 index)
 #endif
 }
 
+const void *Port_ChinesePinyinData(u32 *sizeOut)
+{
+#if CTR_LANG_ZH_CN
+    if (!LoadChinesePinyin())
+    {
+        if (sizeOut != NULL)
+            *sizeOut = 0u;
+        return NULL;
+    }
+    if (sizeOut != NULL)
+        *sizeOut = sChinesePinyin.size;
+    return sChinesePinyin.raw;
+#else
+    if (sizeOut != NULL)
+        *sizeOut = 0u;
+    return NULL;
+#endif
+}
+
 void Port_PreloadLatinFonts(void)
 {
     unsigned i;
@@ -442,6 +509,7 @@ void Port_PreloadLatinFonts(void)
 #if CTR_LANG_ZH_CN
     LoadChineseFont(0u);
     LoadChineseFont(1u);
+    LoadChinesePinyin();
 #endif
 }
 

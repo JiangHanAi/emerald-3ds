@@ -74,7 +74,7 @@ SOURCES += src/3ds_encounters.c
 # The part of the overworld on screen, for the map objects.
 SOURCES += src/3ds_field_view.c
 SOURCES += src/3ds_gen5_sprite_decode.c src/3ds_gen5_sprite_battle.c
-SOURCES += src/3ds_zh_text.c
+SOURCES += src/3ds_zh_text.c src/3ds_zh_ime.c
 # The credited #68 battle compositor (OPTIONS > 3D > POKéMON, off until the
 # player turns it on), with the author's depth packs in assets/stereo.
 # STEREO_BATTLE=0 leaves out its modules, hooks and packs entirely.
@@ -358,13 +358,16 @@ endif
 # Simplified Chinese bitmap fonts (scripts/gen_zh_font.py): staged under
 # romfs/engine/fonts/ when PORT_LANG=zh_cn, outside emerald3ds.pak and abi.bin.
 ifeq ($(CTR_LANG_ZH_CN),1)
-ROMFS_ZH_FONTS := romfs/engine/fonts/chinese_normal.latfont romfs/engine/fonts/chinese_small.latfont romfs/engine/fonts/OFL.txt
+ROMFS_ZH_FONTS := romfs/engine/fonts/chinese_normal.latfont romfs/engine/fonts/chinese_small.latfont romfs/engine/fonts/zh_pinyin.bin romfs/engine/fonts/OFL.txt
 romfs/engine/fonts/chinese_normal.latfont: assets/fonts/chinese_normal.png scripts/gen_zh_font.py
 	@mkdir -p $(@D)
 	"$(PYTHON)" scripts/gen_zh_font.py --latfont-in $< --latfont-out $@
 romfs/engine/fonts/chinese_small.latfont: assets/fonts/chinese_small.png scripts/gen_zh_font.py
 	@mkdir -p $(@D)
 	"$(PYTHON)" scripts/gen_zh_font.py --latfont-in $< --latfont-out $@
+romfs/engine/fonts/zh_pinyin.bin: assets/fonts/charmap_zh.txt assets/fonts/zh_pinyin_table.txt scripts/gen_zh_pinyin.py
+	@mkdir -p $(@D)
+	"$(PYTHON)" scripts/gen_zh_pinyin.py --charmap assets/fonts/charmap_zh.txt --table assets/fonts/zh_pinyin_table.txt --out $@
 romfs/engine/fonts/OFL.txt: assets/fonts/OFL.txt
 	@mkdir -p $(@D)
 	cp $< $@
@@ -605,8 +608,8 @@ build/opendsp_test$(EXESUFFIX): tests/opendsp_test.c src/3ds_opendsp_decode.c in
 	@mkdir -p $(@D)
 	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/opendsp_test.c src/3ds_opendsp_decode.c -o $@
 
-VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text
-.PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text
+VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime
+.PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime
 verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
 	./build/gen5_sprite_test$(EXESUFFIX)
 	"$(PYTHON)" -B tests/gen5_sprites_test.py --c-bin ./build/gen5_sprite_test$(EXESUFFIX)
@@ -617,6 +620,17 @@ verify-gen5-runtime:
 verify-zh-text: build/zh_text_test$(EXESUFFIX)
 	./build/zh_text_test$(EXESUFFIX)
 	"$(PYTHON)" -B tests/zh_font_test.py --c-bin ./build/zh_text_test$(EXESUFFIX) --cc "$(HOSTCC)"
+
+verify-zh-ime: build/zh_ime_test$(EXESUFFIX) build/zh_pinyin.bin
+	./build/zh_ime_test$(EXESUFFIX) build/zh_pinyin.bin
+
+build/zh_pinyin.bin: assets/fonts/charmap_zh.txt assets/fonts/zh_pinyin_table.txt scripts/gen_zh_pinyin.py
+	@mkdir -p $(@D)
+	"$(PYTHON)" scripts/gen_zh_pinyin.py --charmap assets/fonts/charmap_zh.txt --table assets/fonts/zh_pinyin_table.txt --out $@
+
+build/zh_ime_test$(EXESUFFIX): tests/zh_ime_test.c src/3ds_zh_ime.c src/3ds_zh_text.c include/3ds_zh_ime.h include/3ds_zh_text.h include/3ds_zh_font_data.h
+	@mkdir -p $(@D)
+	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/zh_ime_test.c src/3ds_zh_ime.c src/3ds_zh_text.c -o $@
 
 build/zh_text_test$(EXESUFFIX): tests/zh_text_test.c src/3ds_zh_text.c src/3ds_zh_ui.c include/3ds_zh_text.h include/3ds_zh_font_data.h include/3ds_locale_text.h
 	@mkdir -p $(@D)
