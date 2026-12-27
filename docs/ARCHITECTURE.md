@@ -87,10 +87,14 @@ The 3DSX carries code and engine files (`romfs:/engine/*`, including
 comes from `CtrData_*` (`3ds_port/src/3ds_data.c`): the RomFS of a development
 or standalone embedded build (`data.embedded`), loose files under
 `sdmc:/3ds/emerald3ds/devdata/`, or `sdmc:/3ds/emerald3ds/emerald3ds.pak`.
-Optional Gen 5 animated battle sprites (`gen5_sprites/`) stream asynchronously
+Optional Gen 5 animated sprites (`gen5_sprites/`) stream asynchronously
 from `sdmc:/3ds/emerald3ds/gen5_sprites/` (or the optional pack/RomFS section)
 into four preallocated `128×128 RGBA5551` slots in the linear heap (`128 KiB`
-total, no additional VRAM), silently falling back to GBA sprites when missing.
+total, no additional VRAM) for both battles and the Pokédex top-screen window
+(`3ds_dex_top.c`), silently falling back to GBA sprites when missing. In
+`zh_cn` builds, startup data-pack errors (`3ds_data.c`, `3ds_platform.c`) also
+render directly onto the top framebuffer using `romfs:/engine/fonts/chinese_normal.latfont`
+and a compact 5×7 ASCII bitmap before falling back to the plain console.
 How each kind of data reaches the game (INCBIN stubs, map descriptors, bundled
 regions, the `.gamedata` section) is described in
 [ASSET_PIPELINE.md](ASSET_PIPELINE.md).

@@ -44,6 +44,7 @@
   - `chinese_small.latfont`（`10px` 宽，行高 `13px`，用于 `FONT_SMALL=0` 与 `FONT_SMALL_NARROW=8`）
   - 随附 `OFL.txt`
 - **标题画面与 UI 适配**：涵盖简体中文版标题 Logo、斜向流光 `OBJ` 窗口特效、下屏原生效用界面中文映射（[`3ds_zh_ui.c`](../3ds_port/src/3ds_zh_ui.c)），以及由 [`build.py`](../builder/emerald3ds_builder/build.py) 随构建打入的 `followers/text/zh.bin`（`759` 条跟随宝可梦中文互动台词）。
+- **启动期数据异常简体中文直绘**：[`3ds_data.c`](../3ds_port/src/3ds_data.c) 为数据包缺失、魔数错误、ABI 版本不匹配及 ROM 校验失败等启动异常补齐简体中文文案；[`3ds_platform.c`](../3ds_port/src/3ds_platform.c) 在 `CTR_LANG_ZH_CN` 下于 `CtrPlatform_ShowDataError()` 中直接加载 `romfs:/engine/fonts/chinese_normal.latfont` 并配合内置 5×7 ASCII 点阵（`sFatalAscii5x7`）与纯 C99 UTF-8 解码器 `CtrZh_NextUtf8Codepoint()` 向顶屏帧缓冲渲染清晰中文提示；仅当字库缺失等极端场景才安全回退至英文控制台输出。
 - **文本本地化流水线**：[`localize_chinese.py`](../tools/localize_chinese.py) 消费 [`tools/locales/zh_cn/`](../tools/locales/zh_cn)、[`charmap_zh.txt`](../3ds_port/assets/fonts/charmap_zh.txt) 与简体中文脚本/表格清单，并在 [`randomizer_locale_test.py`](../3ds_port/tests/randomizer_locale_test.py) 中维护补丁地址一致性校验。
 
 ---
@@ -62,11 +63,12 @@
 - **128 KiB 固定线性堆预算**：实机 3D 体素战斗场景可用 VRAM 极为紧张，严禁新增常驻 VRAM 分配或改动体素页预算（`slots.inc` / `CtrVoxel_LendPagesGap()`）。系统在启动阶段于 **8 MiB 线性堆** 预分配 `1` 张 `256×256 RGBA5551` 纹理图集（切分为 `4` 个 `128×128` 战斗槽位，共 `128 KiB`），全生命周期复用、无逐帧分配释放。
 - **PICA200 写回与缓存失效**：CPU 按 [`CtrVideo_Texel()`](../3ds_port/src/3ds_video_decode.c) 执行 8×8 Morton Swizzle 写入线性缓冲后，调用 `C3D_TexFlush` 并在绘制前触发 PICA200 纹理缓存失效，防止实机残留旧帧或花屏。
 
-### 3.3 异步加载、静默回退与构建缓存
+### 3.3 异步加载、图鉴顶屏动画、静默回退与构建缓存
 - 支持外部目录 `sdmc:/3ds/emerald3ds/gen5_sprites/` 流式只读加载，也支持在打包阶段写入 `emerald3ds.pak` 或内嵌至单文件 `.3dsx` 的 `gen5_sprites/`。
 - 通过独立后台线程异步读盘解码；当文件缺失、尚未加载完成、检验失败或遇到训练家立绘、蛋、替身玩偶时，**自动静默无缝回退至原版 GBA 战斗贴图**。
+- **图鉴顶屏动态精灵渲染**：[`3ds_dex_top.c`](../3ds_port/src/3ds_dex_top.c) 在图鉴展开时调用 `CtrGen5_PrepareDex()` / `CtrGen5_DrawDex()`（按 `CtrGen5_ComputeDexScale()` 适配 2× 视窗与顶边钳制），直接复用既有 128 KiB 线性堆槽位图集（零新增 VRAM），并在 [`video/present.inc`](../3ds_port/src/video/present.inc) 中按 `CtrGen5_ConsumeTexDirty()` 触发 PICA200 纹理缓存失效；同时 [`3ds_gen5_sprite_game.c`](../3ds_port/src/3ds_gen5_sprite_game.c) 仅在退出战斗时清理战斗槽位，避免在图鉴等非战斗界面反复清空图集。
 - 底部触屏 `ENHANCEMENTS` 菜单提供 **`GEN 5 SPRITES`** 开关（键名 `battle_gen5`），由 `3ds_settings.c` 异步持久化至 `sdmc:/3ds/emerald3ds/settings.txt`。
-- 构建器侧（[`gen5.py`](../builder/emerald3ds_builder/gen5.py)）采用多进程并发转码，并写入本机用户目录共享的原子 SHA-256 缓存（`g5s_v1`），避免重复拉取与转码。
+- 构建器侧（[`gen5.py`](../builder/emerald3ds_builder/gen5.py)）采用多进程并发转码，写入本机用户目录共享的原子 SHA-256 缓存（`g5s_v1`），并通过 `stats_progress` 回调实时向界面汇报缓存命中与新增下载进度，支持中断后断点续传。
 
 ---
 
@@ -92,6 +94,7 @@
 
 - **桌面构建器（`builder/emerald3ds_builder/`）**：
   - [`gui.py`](../builder/emerald3ds_builder/gui.py) 与 [`cli.py`](../builder/emerald3ds_builder/cli.py) 支持 **简体中文 / English** 界面切换、游戏语言选择（含 `简体中文`）、五代动态精灵开关（**关闭 / 开启（含异色）**）以及输出形态切换。
+  - **GUI 体验增强**：自动原子保存与恢复上次使用的界面语言、ROM 路径、目标 SD 卡/输出目录、游戏语言、五代精灵选项及输出模式（存储于本地缓存目录下的 `gui_prefs.json`）；构建阶段提供完整简体中文进度提示（含五代贴图“命中缓存 / 新下载”断点续传统计），并新增 **“打开输出目录”** 按钮方便构建完成后一键定位文件。
   - **单文件直玩版（`--embedded` / [`romfs.py`](../builder/emerald3ds_builder/romfs.py)）**：读取发布包 `Emerald3DS.3dsx` 既有 RomFS（保留全部 `engine/*`，包括中文字库与 `opendsp.cdc`），合并由玩家 ROM 生成的游戏数据包、可选跟随精灵与五代贴图，并写入 `data.embedded` 标记生成单一可执行文件；运行时 [`3ds_data.c`](../3ds_port/src/3ds_data.c) 自动切换至 `CTR_DATA_ROMFS` 后端读取数据。
 - **云端 CI 与 Release 工作流（`.github/workflows/`）**：
   - [`ci.yml`](../.github/workflows/ci.yml)：在每次推送运行 `release_audit.py --repo . --strict`、Python 3.11 / 3.15.2 构建器单元测试、`gcc -std=c99 -Werror` 宿主测试（含 `opendsp_test`、`zh_text_test`、`gen5_sprite_test`）以及 Docker 固定工具链下的全量 3DS 编译（同时验证 `STEREO_BATTLE=1` 与 `STEREO_BATTLE=0`）。

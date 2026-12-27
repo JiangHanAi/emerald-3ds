@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-## 0.6.2 — 2026-12-26
+## 0.6.2 — 2026-12-27
 
 - Audio: bundled open-source OpenDSP (`v1.3.1`, BSD 2-Clause) as an automatic
   fallback in `romfs:/engine/opendsp.cdc`. Setups with an existing
@@ -10,6 +10,18 @@
   (such as Azahar) and consoles without dumped DSP firmware now play sound out
   of the box, with `LICENSES/opendsp-LICENSE.txt` included in releases and web
   payloads.
+- Pokédex & Gen 5 sprites: the Pokédex top-screen window (`3ds_dex_top.c`) now
+  plays live Gen 5 animated sprites (`.g5s`) when enabled, reusing the existing
+  128 KiB linear-heap atlas with zero extra VRAM allocation and falling back
+  silently to the classic sprite when unavailable.
+- Simplified Chinese (`zh_cn`): added native Simplified Chinese startup error
+  screens (`3ds_data.c`, `3ds_platform.c`) rendered directly with the bundled
+  bitmap font (`chinese_normal.latfont`) when `emerald3ds.pak` is missing,
+  corrupt, or mismatched.
+- Desktop Builder GUI: automatically remembers last ROM path, destination
+  folder, UI/game language, Gen 5 sprite option, and output mode
+  (`gui_prefs.json`); shows localized build progress with Gen 5 cache-hit /
+  download resumable stats; and adds an **Open folder** button next to Install.
 
 ## 0.6.1 — 2026-12-19
 

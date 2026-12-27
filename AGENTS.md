@@ -29,7 +29,7 @@
 
 ### 2.2 128 KiB 线性堆纹理预算与 PICA200 内存布局
 - **严禁占用 VRAM**：实机多图集 3D 体素战斗仅剩余约 194–210 KiB VRAM，且 `slots.inc` 依赖 `SLOT_WORLD_RESERVE (128 KiB)`。**禁止**新增常驻 VRAM 分配，也**禁止**修改 `VOXEL_CHUNK_VRAM_BUDGET`、`VOXEL_PAGE_VRAM_BUDGET` 或 `CtrVoxel_LendPagesGap()`。
-- **固定线性堆预分配**：在 `CtrVideo_Init()` 启动阶段于 **8 MiB 线性堆（`C3D_TexInit`）** 预分配 4 个固定 `128×128 RGBA5551` 槽位（例如 1 张 `256×256 RGBA5551` 图集纹理，`4 × 32 KiB = 128 KiB`），全生命周期复用，**严禁每帧重复分配或释放**。
+- **固定线性堆预分配**：在 `CtrVideo_Init()` 启动阶段于 **8 MiB 线性堆（`C3D_TexInit`）** 预分配 4 个固定 `128×128 RGBA5551` 槽位（例如 1 张 `256×256 RGBA5551` 图集纹理，`4 × 32 KiB = 128 KiB`），战斗与图鉴顶屏（`3ds_dex_top.c` → `CtrGen5_PrepareDex` / `CtrGen5_DrawDex`）全生命周期复用该图集，**严禁每帧重复分配或释放**，也禁止新增 VRAM。
 - **PICA200 纹理布局与缓存一致性**：
   - CPU 写入纹理数据时必须按 [`CtrVideo_Texel()`](3ds_port/src/3ds_video_decode.c) 执行 8×8 tile + Morton Swizzle；
   - 更新线性纹理后必须调用 `C3D_TexFlush`（即 `GSPGPU_FlushDataCache`），并在绘制前触发 PICA200 纹理缓存失效（`TexCacheDrop()`），防止实机纹理花屏或采样残留旧帧。
@@ -50,7 +50,7 @@
 
 ## 4. 简体中文（`PORT_LANG=zh_cn`）与单文件直玩版规范
 
-- **双字库引擎**：`PORT_LANG=zh_cn` 生成 `romfs/engine/fonts/chinese_normal.latfont`、`chinese_small.latfont` 与 `OFL.txt`，不进入 `abi.bin`；双字节编码解码与 UI 映射保留在纯 C99 模块 `3ds_port/src/3ds_zh_text.c` / `3ds_zh_ui.c`（通过 `verify-zh-text` 验证）。
+- **双字库引擎与启动报错直绘**：`PORT_LANG=zh_cn` 生成 `romfs/engine/fonts/chinese_normal.latfont`、`chinese_small.latfont` 与 `OFL.txt`，不进入 `abi.bin`；双字节编解码、UTF-8 码点解码（`CtrZh_NextUtf8Codepoint`）与 UI 映射保留在纯 C99 模块 `3ds_port/src/3ds_zh_text.c` / `3ds_zh_ui.c`（通过 `verify-zh-text` 验证），`3ds_platform.c` 在数据包异常时直绘中文提示并保留英文控制台兜底。
 - **单文件直玩版（`--embedded`）**：`builder/emerald3ds_builder/romfs.py` 在合并数据包与可选资源重写 `.3dsx` RomFS 时，必须完整保留原 `Emerald3DS.3dsx` 中的 `engine/*`（含中文字库与 `opendsp.cdc`）并写入 `data.embedded` 标记；生成的内嵌文件严禁提交仓库或附带至公开 Release。
 
 > 更多实现细节与架构图参阅 [`docs/TECHNICAL_ZH.md`](docs/TECHNICAL_ZH.md)。

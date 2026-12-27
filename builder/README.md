@@ -42,10 +42,10 @@ data ABI.
 | `pak.py` | writes and reads the data pack |
 | `build.py` | ROM → data pack or standalone embedded `.3dsx` (`romfs.py`) |
 | `followers.py` | fetches and converts optional HGSS follower sprites (+ `followers_zh.bin` for `zh`) |
-| `gen5.py` | fetches and converts optional Gen 5 animated battle sprites (`.g5s`, cached under `g5s_v1`) |
+| `gen5.py` | fetches and converts optional Gen 5 animated battle/Pokédex sprites (`.g5s`, cached under `g5s_v1` with cache/download progress stats) |
 | `romfs.py` | builds/merges RomFS v1 images into standalone `Emerald3DS.3dsx` while preserving `engine/*` |
 | `install.py` | SD card detection and installation |
-| `cli.py`, `gui.py` | the two desktop front ends |
+| `cli.py`, `gui.py` | the two desktop front ends (`gui.py` persists last paths/options to `gui_prefs.json`, localizes progress messages, and includes an *Open folder* button) |
 | `web.py` | entry point of the web builder (Pyodide in the browser) |
 | `webmanifest.py` | `web-manifest.json`, the contract between a release and the website |
 
