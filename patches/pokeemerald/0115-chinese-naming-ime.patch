@@ -1,0 +1,208 @@
+Emerald 3DS changes to pret/pokeemerald 76463dac15cad36aca5e2b3f6366abf9e53f814f: Simplified Chinese naming screen double-byte input hooks
+Applies after 0114-chinese-follower-texts.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/naming_screen.c b/src/naming_screen.c
+--- a/src/naming_screen.c
++++ b/src/naming_screen.c
+@@ -32,6 +32,10 @@
+ #ifdef PLATFORM_3DS
+ #include "3ds_game_views.h"
+ #include "3ds_naming_kana.h"
++#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++#include "3ds_zh_ime.h"
++#include "3ds_zh_text.h"
++#endif
+ 
+ // The bottom screen's own keyboard (CtrNaming_GetView, CtrNaming_NativeTap).
+ bool8 CtrMenu_TakeAck(void);
+@@ -1134,9 +1138,19 @@
+ {
+     const s16 y[] = {2, 3, 2, 1};
+     u8 pos;
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    u8 span = 1;
++#endif
+ 
+     pos = GetTextEntryPosition();
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    if (pos + 1 < sNamingScreen->template->maxChars
++     && CtrZh_IsPair(sNamingScreen->textBuffer[pos], sNamingScreen->textBuffer[pos + 1]))
++        span = 2;
++    if ((u8)sprite->sId < pos || (u8)sprite->sId >= pos + span)
++#else
+     if (pos != (u8)sprite->sId)
++#endif
+     {
+         sprite->y2 = 0;
+         sprite->sYPosId = 0;
+@@ -1808,13 +1822,13 @@
+ 
+ static void DrawMonTextEntryBox(void)
+ {
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     u8 buffer[48];
+ #else
+     u8 buffer[32];
+ #endif
+ 
+-#if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
++#if defined(PORT_BRIDGE) && (GAME_LANGUAGE == LANGUAGE_GERMAN || (defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN))
+     StringCopy(gStringVar1, gSpeciesNames[sNamingScreen->monSpecies]);
+     StringExpandPlaceholders(buffer, sNamingScreen->template->title);
+ #else
+@@ -1920,14 +1934,31 @@
+ #ifdef PLATFORM_3DS
+     // A cell tapped on the bottom screen: the next key writes there.
+     if (sCtrCaret < sNamingScreen->template->maxChars)
++#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    {
++        size_t len = CtrZhIme_ByteLen(sNamingScreen->textBuffer, sNamingScreen->template->maxChars);
++
++        if (sCtrCaret < len)
++            return (u8)CtrZhIme_SnapCharOffset(sNamingScreen->textBuffer, sNamingScreen->template->maxChars, sCtrCaret);
++        return (u8)(len < sNamingScreen->template->maxChars
++                    ? len
++                    : CtrZhIme_PrevCharOffset(sNamingScreen->textBuffer, sNamingScreen->template->maxChars, len));
++    }
++#else
+         return sCtrCaret;
++#endif
+ #endif
+     for (i = 0; i < sNamingScreen->template->maxChars; i++)
+     {
+         if (sNamingScreen->textBuffer[i] == EOS)
+             return i;
+     }
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    return (u8)CtrZhIme_PrevCharOffset(sNamingScreen->textBuffer, sNamingScreen->template->maxChars,
++                                       sNamingScreen->template->maxChars);
++#else
+     return sNamingScreen->template->maxChars - 1;
++#endif
+ }
+ 
+ static u8 GetPreviousTextCaretPosition(void)
+@@ -1944,7 +1975,9 @@
+ 
+ static void DeleteTextCharacter(void)
+ {
++#if !(defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN)
+     u8 index;
++#endif
+     u8 keyRole;
+ 
+ #ifdef PLATFORM_3DS
+@@ -1954,11 +1987,19 @@
+         return;
+     }
+ #endif
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    if (CtrZhIme_DeleteBefore(sNamingScreen->textBuffer, sNamingScreen->template->maxChars, NULL))
++    {
++        DrawTextEntry();
++        CopyBgTilemapBufferToVram(3);
++    }
++#else
+     index = GetPreviousTextCaretPosition();
+     sNamingScreen->textBuffer[index] = 0;
+     DrawTextEntry();
+     CopyBgTilemapBufferToVram(3);
+     sNamingScreen->textBuffer[index] = EOS;
++#endif
+     keyRole = GetKeyRoleAtCursorPos();
+ 
+     // The below flashes the Back key once on delete
+@@ -2015,6 +2056,11 @@
+     if (kanaMark)
+         return FALSE;
+ #endif
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    if (CtrZhIme_ByteLen(sNamingScreen->textBuffer, sNamingScreen->template->maxChars) < sNamingScreen->template->maxChars)
++        return FALSE;
++    return atEnd;
++#else
+     if (GetPreviousTextCaretPosition() != sNamingScreen->template->maxChars - 1)
+         return FALSE;
+ #ifdef PLATFORM_3DS
+@@ -2022,10 +2068,23 @@
+ #else
+     return TRUE;
+ #endif
++#endif
+ }
+ 
+ static void BufferCharacter(u8 ch)
+ {
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    u8 max = sNamingScreen->template->maxChars;
++    size_t caret = GetTextEntryPosition();
++    bool8 hadCaret = sCtrCaret < max;
++
++    if (CtrZhIme_WriteAt(sNamingScreen->textBuffer, max, &caret, &ch, 1u) && hadCaret)
++    {
++        size_t len = CtrZhIme_ByteLen(sNamingScreen->textBuffer, max);
++
++        sCtrCaret = caret < len ? (u8)caret : CTR_NO_CARET;
++    }
++#else
+     u8 index = GetTextEntryPosition();
+     sNamingScreen->textBuffer[index] = ch;
+ #ifdef PLATFORM_3DS
+@@ -2040,12 +2099,16 @@
+         sCtrCaret = index + 1 < end ? index + 1 : CTR_NO_CARET;
+     }
+ #endif
++#endif
+ }
+ 
+ static void SaveInputText(void)
+ {
+     u8 i;
+ 
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    CtrZhIme_SafeTruncate(sNamingScreen->textBuffer, sNamingScreen->template->maxChars);
++#endif
+     for (i = 0; i < sNamingScreen->template->maxChars; i++)
+     {
+         if (sNamingScreen->textBuffer[i] != CHAR_SPACE && sNamingScreen->textBuffer[i] != EOS)
+@@ -2099,6 +2162,31 @@
+ 
+     FillWindowPixelBuffer(sNamingScreen->windows[WIN_TEXT_ENTRY], PIXEL_FILL(1));
+ 
++#if defined(PLATFORM_3DS) && defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
++    for (i = 0; i < maxChars; )
++    {
++        u8 ch = sNamingScreen->textBuffer[i];
++
++        if (ch == EOS)
++            break;
++        if (i + 1 < maxChars && CtrZh_IsPair(ch, sNamingScreen->textBuffer[i + 1]))
++        {
++            u8 zhTemp[3];
++
++            zhTemp[0] = ch;
++            zhTemp[1] = sNamingScreen->textBuffer[i + 1];
++            zhTemp[2] = EOS;
++            AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY], FONT_NORMAL, zhTemp, i * 8 + x + 2, 1, TEXT_SKIP_DRAW, NULL);
++            i += 2;
++            continue;
++        }
++        temp[0] = ch;
++        temp[1] = gText_ExpandedPlaceholder_Empty[0];
++        extraWidth = (IsWideLetter(temp[0]) == TRUE) ? 2 : 0;
++        AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY], FONT_NORMAL, temp, i * 8 + x + extraWidth, 1, TEXT_SKIP_DRAW, NULL);
++        i++;
++    }
++#else
+     for (i = 0; i < maxChars; i++)
+     {
+         temp[0] = sNamingScreen->textBuffer[i];
+@@ -2107,6 +2195,7 @@
+ 
+         AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY], FONT_NORMAL, temp, i * 8 + x + extraWidth, 1, TEXT_SKIP_DRAW, NULL);
+     }
++#endif
+ 
+     TryDrawGenderIcon();
+     CopyWindowToVram(sNamingScreen->windows[WIN_TEXT_ENTRY], COPYWIN_GFX);
