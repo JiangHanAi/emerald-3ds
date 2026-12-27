@@ -37,6 +37,53 @@ MAGIC = b"ZPY1"
 VERSION = 1
 MAX_PINYIN_LEN = 6
 
+# 现代高频常用多音字（其非首选读音在日常与命名中极常见，保留较高权重；其余次读音封顶以防冷门古音抢占首页）
+COMMON_SECONDARY_READINGS: frozenset[tuple[str, str]] = frozenset({
+    ("长", "chang"), ("长", "zhang"),
+    ("重", "chong"), ("重", "zhong"),
+    ("乐", "yue"), ("乐", "le"),
+    ("行", "hang"), ("行", "xing"),
+    ("还", "huan"), ("还", "hai"),
+    ("觉", "jiao"), ("觉", "jue"),
+    ("弹", "tan"), ("弹", "dan"),
+    ("传", "zhuan"), ("传", "chuan"),
+    ("降", "xiang"), ("降", "jiang"),
+    ("藏", "zang"), ("藏", "cang"),
+    ("调", "diao"), ("调", "tiao"),
+    ("落", "la"), ("落", "luo"),
+    ("露", "lou"), ("露", "lu"),
+    ("着", "zhao"), ("着", "zhe"),
+    ("都", "du"), ("都", "dou"),
+    ("得", "dei"), ("得", "de"),
+    ("和", "huo"), ("和", "he"),
+    ("卡", "qia"), ("卡", "ka"),
+    ("系", "ji"), ("系", "xi"),
+    ("率", "shuai"), ("率", "lv"),
+    ("朝", "zhao"), ("朝", "chao"),
+    ("模", "mu"), ("模", "mo"),
+    ("血", "xie"), ("血", "xue"),
+    ("角", "jue"), ("角", "jiao"),
+    ("便", "pian"), ("便", "bian"),
+    ("漂", "piao"),
+    ("薄", "bao"), ("薄", "bo"),
+    ("将", "jiang"),
+    ("单", "shan"), ("单", "dan"),
+    ("解", "xie"), ("解", "jie"),
+    ("查", "zha"), ("查", "cha"),
+    ("曾", "zeng"), ("曾", "ceng"),
+    ("区", "ou"), ("区", "qu"),
+    ("仇", "qiu"), ("仇", "chou"),
+    ("绿", "lu"), ("绿", "lv"),
+    ("秘", "bi"), ("秘", "mi"),
+    ("奇", "ji"), ("奇", "qi"),
+    ("数", "shu"),
+    ("好", "hao"),
+    ("发", "fa"),
+    ("分", "fen"),
+    ("中", "zhong"),
+    ("干", "gan"),
+})
+
 
 def is_hanzi(ch: str) -> bool:
     cp = ord(ch)
@@ -116,11 +163,13 @@ def build_zpy1_bytes(charmap_path: Path, table_path: Path, require_full_coverage
         lead, trail, glyph_idx = charmap[ch]
         for rank, py in enumerate(pys):
             if rank == 0:
-                eff_w = weight
+                eff_w = 100000 + weight
+            elif (ch, py) in COMMON_SECONDARY_READINGS:
+                eff_w = 100000 + min(weight, 600)
             elif rank == 1:
-                eff_w = max(1, (weight * 2) // 3)
+                eff_w = max(1, min(weight // 6, 80))
             else:
-                eff_w = max(1, weight // 4)
+                eff_w = max(1, min(weight // 12, 20))
             prev = buckets[py].get(glyph_idx)
             if prev is None or eff_w > prev[0]:
                 buckets[py][glyph_idx] = (eff_w, glyph_idx, lead, trail)
