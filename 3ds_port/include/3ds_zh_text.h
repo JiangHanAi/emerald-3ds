@@ -47,6 +47,9 @@ unsigned CtrZh_GlyphHeight(unsigned fontId);
 /* 判断内部 glyphId（含 CTR_ZH_GLYPH_BASE 偏移或单字节标点）是否属于行首避头标点。 */
 bool CtrZh_IsNoLineStartGlyph(uint16_t glyphId);
 
+/* 按 UTF-8 从 `*cursor` 读取一个 Unicode 码点并前移指针；到串尾返回 0，非法字节序列返回 0xFFFD。 */
+uint32_t CtrZh_NextUtf8Codepoint(const char **cursor);
+
 /* 将原生 UI 英文原文映射为简体中文 UTF-8 字符串；未收录时原样返回。 */
 const char *CtrZh_TranslateUi(const char *text);
 

@@ -457,6 +457,16 @@ static void TestBattleHelpers(void)
         CHECK(color == (uint16_t)(24u | (4u << 5) | (26u << 10)));
         CHECK(blend > 0.62f && blend < 0.63f);
     }
+
+    /* 图鉴 2x 视窗缩放与高度钳制（防止超高神兽头顶超出上边框）。 */
+    {
+        float normal = CtrGen5_ComputeDexScale(60u, 120u, 60u);
+        float tall = CtrGen5_ComputeDexScale(110u, 120u, 10u);
+
+        CHECK(normal > 1.69f && normal < 1.71f);
+        CHECK((120.0f - 10.0f) * tall <= 128.01f);
+        CHECK(tall < 1.20f && tall > 1.10f);
+    }
 }
 
 int main(int argc, char **argv)

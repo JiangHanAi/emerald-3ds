@@ -474,7 +474,8 @@ def _resolve_convert_workers(pending_count: int, convert_workers: int | None) ->
 
 
 def build_section(fetcher: followers.Fetcher, progress=None,
-                  variants=VARIANTS, convert_workers: int | None = None) -> tuple[dict[str, bytes], dict]:
+                  variants=VARIANTS, convert_workers: int | None = None,
+                  stats_progress=None) -> tuple[dict[str, bytes], dict]:
     """Build the optional gen5_sprites/ pack section.
 
     Returns (files_dict, summary) where summary has {sprites, cached, missing, downloaded}.
@@ -489,19 +490,31 @@ def build_section(fetcher: followers.Fetcher, progress=None,
     files: dict[str, bytes] = {}
     missing: list[str] = []
     cached_hits = 0
+    converted_hits = 0
     done = 0
 
     def report_progress() -> None:
-        if progress and (done % 25 == 0 or done == total):
+        if done % 25 != 0 and done != total:
+            return
+        if progress:
             progress(done / max(total, 1))
+        if stats_progress:
+            stats_progress({
+                "done": done,
+                "total": total,
+                "cached": cached_hits,
+                "downloaded": fetcher.downloaded,
+                "converted": converted_hits,
+            })
 
     def record(entry: dict, blob: bytes | None) -> None:
-        nonlocal done
+        nonlocal done, converted_hits
         done += 1
         if blob is None:
             missing.append(entry["rel"])
         else:
             files[entry["rel"]] = blob
+            converted_hits += 1
         report_progress()
 
     pending: list[tuple[dict, Path | None]] = []

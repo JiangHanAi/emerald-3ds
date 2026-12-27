@@ -67,10 +67,13 @@ static const uint8_t sSupportedRomSha1[20] = {
     0xf3, 0xae, 0x08, 0x81, 0x81, 0xbf, 0x58, 0x3e, 0x55, 0xda,
     0xf9, 0x62, 0xa9, 0x2b, 0xb4, 0x6f, 0x4f, 0x1d, 0x07, 0xb7,
 };
-#define SUPPORTED_ROM_DETAIL CTR_TEXT_PT("Only Pokemon Emerald (USA, Europe) is\n" \
-                                         "supported. Run the builder with that ROM.", \
-                                         "So a ROM de Pokemon Emerald (USA,\n" \
-                                         "Europe) e aceita. Rode o builder com ela.")
+#define SUPPORTED_ROM_DETAIL CTR_TEXT_ZH( \
+    CTR_TEXT_PT("Only Pokemon Emerald (USA, Europe) is\n" \
+                "supported. Run the builder with that ROM.", \
+                "So a ROM de Pokemon Emerald (USA,\n" \
+                "Europe) e aceita. Rode o builder com ela."), \
+    "仅支持正版美/欧版绿宝石 ROM（USA, Europe）。\n" \
+    "请使用该版本 ROM 重新运行构建器。")
 #endif
 
 typedef struct
@@ -218,27 +221,33 @@ static bool OpenPak(void)
                                          FS_OPEN_READ, 0)))
     {
         sPakFile = 0;
-        SetError(CTR_TEXT("The game data pack was not found.", "The game data pack was not found.", "Le pack de donnees est introuvable.", "Pacchetto dati di gioco non trovato.", "O pacote de dados nao foi encontrado.", "Das Datenpaket wurde nicht gefunden.", "The game data pack was not found."),
-                 CTR_TEXT_FR_IT_PT_DE("Run the builder that came with this\n"
-                             "release with your own Pokemon Emerald\n"
-                             "ROM and install the data pack to:\n\n"
-                             "  /3ds/emerald3ds/emerald3ds.pak",
-                             "Lance le builder fourni avec cette\n"
-                             "version et ta ROM de Pokemon Emeraude,\n"
-                             "puis installe le pack de donnees ici :\n\n"
-                             "  /3ds/emerald3ds/emerald3ds.pak",
-                             "Avvia il builder fornito con questa\n"
-                             "versione usando la tua ROM di Pokemon\n"
-                             "Smeraldo e installa il pacchetto in:\n\n"
-                             "  /3ds/emerald3ds/emerald3ds.pak",
-                             "Rode o builder que veio com esta\n"
-                             "versao com a sua ROM de Pokemon\n"
-                             "Emerald e instale o pacote em:\n\n"
-                             "  /3ds/emerald3ds/emerald3ds.pak",
-                             "Starte den Builder dieser Version\n"
-                             "mit deinem eigenen Smaragd-ROM und\n"
-                             "installiere das Datenpaket nach:\n\n"
-                             "  /3ds/emerald3ds/emerald3ds.pak"));
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The game data pack was not found.", "The game data pack was not found.", "Le pack de donnees est introuvable.", "Pacchetto dati di gioco non trovato.", "O pacote de dados nao foi encontrado.", "Das Datenpaket wurde nicht gefunden.", "The game data pack was not found."),
+                     "未找到游戏数据包。"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT_FR_IT_PT_DE("Run the builder that came with this\n"
+                                 "release with your own Pokemon Emerald\n"
+                                 "ROM and install the data pack to:\n\n"
+                                 "  /3ds/emerald3ds/emerald3ds.pak",
+                                 "Lance le builder fourni avec cette\n"
+                                 "version et ta ROM de Pokemon Emeraude,\n"
+                                 "puis installe le pack de donnees ici :\n\n"
+                                 "  /3ds/emerald3ds/emerald3ds.pak",
+                                 "Avvia il builder fornito con questa\n"
+                                 "versione usando la tua ROM di Pokemon\n"
+                                 "Smeraldo e installa il pacchetto in:\n\n"
+                                 "  /3ds/emerald3ds/emerald3ds.pak",
+                                 "Rode o builder que veio com esta\n"
+                                 "versao com a sua ROM de Pokemon\n"
+                                 "Emerald e instale o pacote em:\n\n"
+                                 "  /3ds/emerald3ds/emerald3ds.pak",
+                                 "Starte den Builder dieser Version\n"
+                                 "mit deinem eigenen Smaragd-ROM und\n"
+                                 "installiere das Datenpaket nach:\n\n"
+                                 "  /3ds/emerald3ds/emerald3ds.pak"),
+                     "请使用本版本附带的构建器读取你自己的绿宝石\n"
+                     "GBA ROM，并将生成的数据包安装到 SD 卡：\n\n"
+                     "  /3ds/emerald3ds/emerald3ds.pak"));
         return false;
     }
     status = !R_FAILED(FSFILE_GetSize(sPakFile, &fileSize)) && fileSize >= sizeof(header)
@@ -250,65 +259,83 @@ static bool OpenPak(void)
     case CTR_PAK_TRUNCATED_INDEX:
         break;
     case CTR_PAK_BAD_MAGIC:
-        SetError(CTR_TEXT("This is not a game data pack.", "This is not a game data pack.", "Ce fichier n'est pas un pack de donnees.", "Questo non e' un pacchetto di dati.", "Isto nao e um pacote de dados.", "Das ist kein Datenpaket des Spiels.", "This is not a game data pack."),
-                 CTR_TEXT_FR_IT_PT_DE("/3ds/emerald3ds/emerald3ds.pak is not a\n"
-                             "data pack. Run the builder again.",
-                             "/3ds/emerald3ds/emerald3ds.pak n'est pas\n"
-                             "un pack de donnees. Relance le builder.",
-                             "/3ds/emerald3ds/emerald3ds.pak non e' un\n"
-                             "pacchetto di dati. Riavvia il builder.",
-                             "/3ds/emerald3ds/emerald3ds.pak nao e um\n"
-                             "pacote de dados. Rode o builder de novo.",
-                             "/3ds/emerald3ds/emerald3ds.pak ist kein\n"
-                             "Datenpaket. Starte den Builder erneut."));
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("This is not a game data pack.", "This is not a game data pack.", "Ce fichier n'est pas un pack de donnees.", "Questo non e' un pacchetto di dati.", "Isto nao e um pacote de dados.", "Das ist kein Datenpaket des Spiels.", "This is not a game data pack."),
+                     "该文件不是有效的游戏数据包。"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT_FR_IT_PT_DE("/3ds/emerald3ds/emerald3ds.pak is not a\n"
+                                 "data pack. Run the builder again.",
+                                 "/3ds/emerald3ds/emerald3ds.pak n'est pas\n"
+                                 "un pack de donnees. Relance le builder.",
+                                 "/3ds/emerald3ds/emerald3ds.pak non e' un\n"
+                                 "pacchetto di dati. Riavvia il builder.",
+                                 "/3ds/emerald3ds/emerald3ds.pak nao e um\n"
+                                 "pacote de dados. Rode o builder de novo.",
+                                 "/3ds/emerald3ds/emerald3ds.pak ist kein\n"
+                                 "Datenpaket. Starte den Builder erneut."),
+                     "/3ds/emerald3ds/emerald3ds.pak 不是有效的\n"
+                     "游戏数据包，请重新运行构建器生成。"));
         goto fail;
     case CTR_PAK_BAD_SCHEMA:
     case CTR_PAK_BAD_ABI:
         snprintf(detail, sizeof(detail),
-                 CTR_TEXT_FR_IT_PT_DE("It was generated for a different\n"
-                             "release. Run the builder that came\n"
-                             "with this release again.\n\n"
-                             "Engine ABI: %08lX (schema %u)\n"
-                             "Pack ABI:   %08lX (schema %lu)",
-                             "Ce pack a ete genere pour une autre\n"
-                             "version. Relance le builder fourni\n"
-                             "avec cette version.\n\n"
-                             "ABI du moteur : %08lX (schema %u)\n"
-                             "ABI du pack :   %08lX (schema %lu)",
-                             "Il pacchetto proviene da un'altra\n"
-                             "versione. Riavvia il builder fornito\n"
-                             "con questa versione.\n\n"
-                             "ABI motore:    %08lX (schema %u)\n"
-                             "ABI pacchetto: %08lX (schema %lu)",
-                             "Ele foi gerado para outra versao.\n"
-                             "Rode de novo o builder que veio\n"
-                             "com esta versao.\n\n"
-                             "ABI do motor:  %08lX (schema %u)\n"
-                             "ABI do pacote: %08lX (schema %lu)",
-                             "Es wurde fuer eine andere Version\n"
-                             "erstellt. Starte den Builder dieser\n"
-                             "Version erneut.\n\n"
-                             "Engine-ABI: %08lX (Schema %u)\n"
-                             "Paket-ABI:  %08lX (Schema %lu)"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT_FR_IT_PT_DE("It was generated for a different\n"
+                                 "release. Run the builder that came\n"
+                                 "with this release again.\n\n"
+                                 "Engine ABI: %08lX (schema %u)\n"
+                                 "Pack ABI:   %08lX (schema %lu)",
+                                 "Ce pack a ete genere pour une autre\n"
+                                 "version. Relance le builder fourni\n"
+                                 "avec cette version.\n\n"
+                                 "ABI du moteur : %08lX (schema %u)\n"
+                                 "ABI du pack :   %08lX (schema %lu)",
+                                 "Il pacchetto proviene da un'altra\n"
+                                 "versione. Riavvia il builder fornito\n"
+                                 "con questa versione.\n\n"
+                                 "ABI motore:    %08lX (schema %u)\n"
+                                 "ABI pacchetto: %08lX (schema %lu)",
+                                 "Ele foi gerado para outra versao.\n"
+                                 "Rode de novo o builder que veio\n"
+                                 "com esta versao.\n\n"
+                                 "ABI do motor:  %08lX (schema %u)\n"
+                                 "ABI do pacote: %08lX (schema %lu)",
+                                 "Es wurde fuer eine andere Version\n"
+                                 "erstellt. Starte den Builder dieser\n"
+                                 "Version erneut.\n\n"
+                                 "Engine-ABI: %08lX (Schema %u)\n"
+                                 "Paket-ABI:  %08lX (Schema %lu)"),
+                     "该数据包由其他版本的构建器生成。\n"
+                     "请使用当前版本附带的构建器重新打包。\n\n"
+                     "Engine ABI: %08lX (schema %u)\n"
+                     "Pack ABI:   %08lX (schema %lu)"),
                  (unsigned long)sEngineAbi, CTR_PAK_SCHEMA_VERSION,
                  (unsigned long)info.engineAbi, (unsigned long)info.schema);
-        SetError(CTR_TEXT("The data pack does not match this release.", "The data pack does not match this release.", "Le pack ne correspond pas a cette version.", "Il pacchetto non corrisponde alla versione.", "O pacote de dados nao e desta versao.", "Datenpaket passt nicht zu dieser Version.", "The data pack does not match this release."), detail);
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The data pack does not match this release.", "The data pack does not match this release.", "Le pack ne correspond pas a cette version.", "Il pacchetto non corrisponde alla versione.", "O pacote de dados nao e desta versao.", "Datenpaket passt nicht zu dieser Version.", "The data pack does not match this release."),
+                     "数据包与当前程序版本不匹配。"), detail);
         goto fail;
     case CTR_PAK_BAD_ROM:
-        SetError(CTR_TEXT("The data pack comes from another ROM.", "The data pack comes from another ROM.", "Le pack provient d'une autre ROM.", "Il pacchetto proviene da un'altra ROM.", "O pacote de dados veio de outra ROM.", "Datenpaket stammt von einem anderen ROM.", "The data pack comes from another ROM."), SUPPORTED_ROM_DETAIL);
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The data pack comes from another ROM.", "The data pack comes from another ROM.", "Le pack provient d'une autre ROM.", "Il pacchetto proviene da un'altra ROM.", "O pacote de dados veio de outra ROM.", "Datenpaket stammt von einem anderen ROM.", "The data pack comes from another ROM."),
+                     "数据包来自不受支持的 ROM 版本。"), SUPPORTED_ROM_DETAIL);
         goto fail;
     default:
-        SetError(CTR_TEXT("The data pack is damaged.", "The data pack is damaged.", "Le pack de donnees est endommage.", "Il pacchetto di dati e' danneggiato.", "O pacote de dados esta corrompido.", "Das Datenpaket ist beschaedigt.", "The data pack is damaged."),
-                 CTR_TEXT_FR_IT_PT_DE("It does not pass the integrity check.\n"
-                             "Run the builder again.",
-                             "Le controle d'integrite a echoue.\n"
-                             "Relance le builder.",
-                             "Errore nel controllo d'integrita'.\n"
-                             "Riavvia il builder.",
-                             "Ele nao passa na verificacao de\n"
-                             "integridade. Rode o builder de novo.",
-                             "Die Integritaetspruefung schlug fehl.\n"
-                             "Starte den Builder erneut."));
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The data pack is damaged.", "The data pack is damaged.", "Le pack de donnees est endommage.", "Il pacchetto di dati e' danneggiato.", "O pacote de dados esta corrompido.", "Das Datenpaket ist beschaedigt.", "The data pack is damaged."),
+                     "游戏数据包已损坏。"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT_FR_IT_PT_DE("It does not pass the integrity check.\n"
+                                 "Run the builder again.",
+                                 "Le controle d'integrite a echoue.\n"
+                                 "Relance le builder.",
+                                 "Errore nel controllo d'integrita'.\n"
+                                 "Riavvia il builder.",
+                                 "Ele nao passa na verificacao de\n"
+                                 "integridade. Rode o builder de novo.",
+                                 "Die Integritaetspruefung schlug fehl.\n"
+                                 "Starte den Builder erneut."),
+                     "数据包未能通过完整性校验，请重新运行构建器。"));
         goto fail;
     }
     if (status == CTR_PAK_OK)
@@ -319,23 +346,31 @@ static bool OpenPak(void)
     if (status != CTR_PAK_OK || index == NULL || sEntries == NULL
      || !PakReadAt(info.indexOffset, index, info.entryCount * CTR_PAK_ENTRY_BYTES))
     {
-        SetError(CTR_TEXT("The data pack could not be read.", "The data pack could not be read.", "Lecture du pack de donnees impossible.", "Impossibile leggere il pacchetto di dati.", "Nao foi possivel ler o pacote de dados.", "Das Datenpaket konnte nicht gelesen werden.", "The data pack could not be read."),
-                 CTR_TEXT("The SD card could not deliver its index.", "The SD card could not deliver its index.", "La carte SD n'a pas pu fournir l'index.", "Impossibile leggere l'indice\ndalla scheda SD.", "O cartao SD nao entregou o seu indice.", "Die SD-Karte lieferte kein Verzeichnis.", "The SD card could not deliver its index."));
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The data pack could not be read.", "The data pack could not be read.", "Lecture du pack de donnees impossible.", "Impossibile leggere il pacchetto di dati.", "Nao foi possivel ler o pacote de dados.", "Das Datenpaket konnte nicht gelesen werden.", "The data pack could not be read."),
+                     "无法读取游戏数据包。"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT("The SD card could not deliver its index.", "The SD card could not deliver its index.", "La carte SD n'a pas pu fournir l'index.", "Impossibile leggere l'indice\ndalla scheda SD.", "O cartao SD nao entregou o seu indice.", "Die SD-Karte lieferte kein Verzeichnis.", "The SD card could not deliver its index."),
+                     "SD 卡未能返回数据包索引，请检查存储卡是否松动或损坏。"));
         goto fail;
     }
     if (CtrPak_ParseIndex(index, &info, fileSize, sEntries) != CTR_PAK_OK)
     {
-        SetError(CTR_TEXT("The data pack is damaged.", "The data pack is damaged.", "Le pack de donnees est endommage.", "Il pacchetto di dati e' danneggiato.", "O pacote de dados esta corrompido.", "Das Datenpaket ist beschaedigt.", "The data pack is damaged."),
-                 CTR_TEXT_FR_IT_PT_DE("Its index does not pass the integrity\n"
-                             "check. Run the builder again.",
-                             "L'index a echoue au controle\n"
-                             "d'integrite. Relance le builder.",
-                             "Errore nel controllo d'integrita'\n"
-                             "dell'indice. Riavvia il builder.",
-                             "O indice nao passa na verificacao de\n"
-                             "integridade. Rode o builder de novo.",
-                             "Die Integritaetspruefung des Index\n"
-                             "schlug fehl. Starte den Builder erneut."));
+        SetError(CTR_TEXT_ZH(
+                     CTR_TEXT("The data pack is damaged.", "The data pack is damaged.", "Le pack de donnees est endommage.", "Il pacchetto di dati e' danneggiato.", "O pacote de dados esta corrompido.", "Das Datenpaket ist beschaedigt.", "The data pack is damaged."),
+                     "游戏数据包已损坏。"),
+                 CTR_TEXT_ZH(
+                     CTR_TEXT_FR_IT_PT_DE("Its index does not pass the integrity\n"
+                                 "check. Run the builder again.",
+                                 "L'index a echoue au controle\n"
+                                 "d'integrite. Relance le builder.",
+                                 "Errore nel controllo d'integrita'\n"
+                                 "dell'indice. Riavvia il builder.",
+                                 "O indice nao passa na verificacao de\n"
+                                 "integridade. Rode o builder de novo.",
+                                 "Die Integritaetspruefung des Index\n"
+                                 "schlug fehl. Starte den Builder erneut."),
+                     "数据包索引未能通过完整性校验，请重新运行构建器。"));
         goto fail;
     }
     free(index);
@@ -380,8 +415,12 @@ bool CtrData_Init(void)
     case 1:
         if (!FileExists(CTR_DATA_EMBEDDED_MARKER))
         {
-            SetError(CTR_TEXT("This build has no embedded game data.", "This build has no embedded game data.", "Cette version n'integre pas de donnees.", "Questa versione non include dati di gioco.", "Esta versao nao traz dados embutidos.", "Diese Version enthaelt keine Spieldaten.", "This build has no embedded game data."),
-                     CTR_TEXT("Install a data pack or loose data files.", "Install a data pack or loose data files.", "Installe un pack ou des fichiers separes.", "Installa un pacchetto o i file separati.", "Instale um pacote ou os dados soltos.", "Datenpaket oder lose Dateien installieren.", "Install a data pack or loose data files."));
+            SetError(CTR_TEXT_ZH(
+                         CTR_TEXT("This build has no embedded game data.", "This build has no embedded game data.", "Cette version n'integre pas de donnees.", "Questa versione non include dati di gioco.", "Esta versao nao traz dados embutidos.", "Diese Version enthaelt keine Spieldaten.", "This build has no embedded game data."),
+                         "当前程序未内嵌游戏数据。"),
+                     CTR_TEXT_ZH(
+                         CTR_TEXT("Install a data pack or loose data files.", "Install a data pack or loose data files.", "Installe un pack ou des fichiers separes.", "Installa un pacchetto o i file separati.", "Instale um pacote ou os dados soltos.", "Datenpaket oder lose Dateien installieren.", "Install a data pack or loose data files."),
+                         "请安装数据包或散装游戏数据文件。"));
             return false;
         }
         sBackend = CTR_DATA_ROMFS;

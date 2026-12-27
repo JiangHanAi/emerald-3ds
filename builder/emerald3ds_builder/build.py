@@ -360,9 +360,16 @@ def build_pack(rom_path: Path, payload: Payload, out_pak: Path | None, progress=
     if gen5_fetcher:
         report(0.91, "Fetching the Gen 5 sprites")
         start = time.perf_counter()
+
+        def on_gen5_stats(st: dict) -> None:
+            frac = st["done"] / max(st["total"], 1)
+            msg = "Gen 5 sprites %d/%d (cached %d, downloaded %d)" % (
+                st["done"], st["total"], st["cached"], st["downloaded"],
+            )
+            report(0.91 + 0.01 * frac, msg)
+
         g_files, gen5_info = gen5.build_section(
-            gen5_fetcher, report.span(0.91, 0.92, "Fetching the Gen 5 sprites"),
-            variants=gen5_variants)
+            gen5_fetcher, variants=gen5_variants, stats_progress=on_gen5_stats)
         optional.update(g_files)
         timings.append(("gen5", time.perf_counter() - start))
     if embedded_3dsx is not None:

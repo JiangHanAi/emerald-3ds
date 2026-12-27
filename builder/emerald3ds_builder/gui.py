@@ -2,18 +2,90 @@
 
 from __future__ import annotations
 
+import json
+import os
 import queue
+import re
+import subprocess
+import sys
 import tempfile
 import threading
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 
-from . import __version__, gen5
+from . import __version__, followers, gen5
 from .build import LANGUAGE_NAMES, Payload, build_pack, default_payload
 from .errors import BuilderError
 from .install import APP_DIR, find_sd_cards, install
 from .rom import load_rom
+
+PREF_KEYS = ("ui_lang", "rom", "sd", "language", "gen5_mode", "output_mode")
+
+_PROGRESS_ZH_MAP = {
+    "Checking the ROM": "正在校验 GBA ROM...",
+    "Extracting game data": "正在从 ROM 提取游戏数据...",
+    "Generating 3D voxel worlds": "正在生成 3D 体素世界地形...",
+    "Fetching the follower sprites": "正在获取宝可梦跟随贴图...",
+    "Fetching the Gen 5 sprites": "正在准备五代动态贴图（支持断点续传）...",
+    "Embedding game data into Emerald3DS.3dsx": "正在将游戏数据内嵌至 Emerald3DS.3dsx...",
+    "Writing the data pack": "正在写入数据包...",
+}
+
+
+def prefs_path() -> Path:
+    return followers.default_cache().parent / "gui_prefs.json"
+
+
+def load_gui_prefs(path: Path | None = None) -> dict[str, str]:
+    p = path or prefs_path()
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(raw, dict):
+        return {}
+    return {k: str(raw[k]) for k in PREF_KEYS if k in raw and isinstance(raw[k], str)}
+
+
+def save_gui_prefs(data: dict[str, str], path: Path | None = None) -> None:
+    p = path or prefs_path()
+    clean = {k: str(data[k]) for k in PREF_KEYS if k in data and data[k] is not None}
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_name("%s.%d.tmp" % (p.name, os.getpid()))
+        tmp.write_text(json.dumps(clean, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(p)
+    except OSError:
+        pass
+
+
+def format_progress_message(message: str, lang: str) -> str:
+    if lang != "zh":
+        return message
+    m = re.match(r"^Gen 5 sprites (\d+)/(\d+) \(cached (\d+), downloaded (\d+)\)$", message)
+    if m:
+        done, total, cached, downloaded = m.groups()
+        return "正在准备五代动态贴图 %s/%s（命中缓存 %s / 新下载 %s，支持断点续传）" % (
+            done, total, cached, downloaded
+        )
+    return _PROGRESS_ZH_MAP.get(message, message)
+
+
+def open_folder(path: Path) -> bool:
+    target = path if path.is_dir() else path.parent
+    if not target.is_dir():
+        return False
+    try:
+        if hasattr(os, "startfile"):
+            os.startfile(str(target))
+        elif sys.platform == "darwin":
+            subprocess.Popen(["open", str(target)])
+        else:
+            subprocess.Popen(["xdg-open", str(target)])
+        return True
+    except OSError:
+        return False
 
 UI_LANGS = [("zh", "简体中文"), ("en", "English")]
 
@@ -38,6 +110,8 @@ UI_TEXTS = {
         "sd_folder": "该目录不是 3DS SD 卡根目录，文件将写入此目录供手动拷贝。",
         "sd_missing": "错误  找不到该文件夹",
         "install_btn": "开始安装",
+        "open_dir_btn": "打开输出目录",
+        "ok_btn": "确定",
         "footer": "ROM 全程仅在本机处理，不会被上传或原样复制；仅写入生成的游戏数据。",
         "pick_rom_title": "选择绿宝石原版 GBA ROM",
         "pick_rom_types": [("GBA ROM", "*.gba *.zip"), ("所有文件", "*.*")],
@@ -72,6 +146,8 @@ UI_TEXTS = {
         "sd_folder": "This folder is not a 3DS SD card; the files will be written into it for you to copy.",
         "sd_missing": "X  Folder not found",
         "install_btn": "Install",
+        "open_dir_btn": "Open folder",
+        "ok_btn": "OK",
         "footer": "The ROM never leaves this computer and is not copied; only the generated data is written.",
         "pick_rom_title": "Pokemon Emerald ROM",
         "pick_rom_types": [("GBA ROM", "*.gba *.zip"), ("All files", "*.*")],
@@ -97,6 +173,12 @@ class App:
         self.warnings: list[str] = []   # 仅主线程读写，用于汇总非致命警告
         self.busy = False
         self.ui_lang = "zh"
+        self.last_dest: Path | None = None
+        prefs = load_gui_prefs()
+        saved_lang = prefs.get("ui_lang", "zh")
+        if saved_lang not in ("zh", "en"):
+            saved_lang = "zh"
+        self.ui_lang = saved_lang
 
         root.resizable(False, False)
         frame = ttk.Frame(root, padding=16)
@@ -110,7 +192,7 @@ class App:
         self.ui_lang_var = tk.StringVar()
         self.ui_lang_box = ttk.Combobox(top_bar, textvariable=self.ui_lang_var, state="readonly", width=12,
                                         values=[label for _, label in UI_LANGS])
-        self.ui_lang_box.current(0)
+        self.ui_lang_box.current(0 if self.ui_lang == "zh" else 1)
         self.ui_lang_box.pack(side="right")
         self.ui_lang_box.bind("<<ComboboxSelected>>", lambda _e: self.on_ui_lang_change())
 
@@ -161,15 +243,20 @@ class App:
         self.step = ttk.Label(frame, text="")
         self.step.grid(row=11, column=0, columnspan=2, sticky="w", pady=(2, 10))
 
-        self.button = ttk.Button(frame, text="", command=self.start)
-        self.button.grid(row=12, column=0, columnspan=2)
+        btn_bar = ttk.Frame(frame)
+        btn_bar.grid(row=12, column=0, columnspan=2)
+        self.button = ttk.Button(btn_bar, text="", command=self.start)
+        self.button.pack(side="left")
+        self.open_btn = ttk.Button(btn_bar, text="", command=self.on_open_output, state="disabled")
+        self.open_btn.pack(side="left", padx=(10, 0))
         self.footer_label = ttk.Label(frame, text="", foreground="#555", wraplength=460)
         self.footer_label.grid(row=13, column=0, columnspan=2, pady=(12, 0))
 
-        self.apply_ui_lang("zh", initial=True)
+        self.apply_ui_lang(self.ui_lang, initial=True)
         self.rom.trace_add("write", lambda *a: self.check_rom())
         self.sd.trace_add("write", lambda *a: self.check_sd())
         self.refresh_cards()
+        self.restore_prefs(prefs)
         root.after(100, self.poll)
 
     def t(self, key: str) -> str:
@@ -179,6 +266,7 @@ class App:
         idx = self.ui_lang_box.current()
         if 0 <= idx < len(UI_LANGS):
             self.apply_ui_lang(UI_LANGS[idx][0])
+            self.persist_prefs()
 
     def apply_ui_lang(self, lang: str, initial: bool = False):
         self.ui_lang = lang
@@ -193,6 +281,7 @@ class App:
         self.sd_label.config(text=txt["sd_label"])
         self.sd_browse.config(text=txt["browse"])
         self.button.config(text=txt["install_btn"])
+        self.open_btn.config(text=txt["open_dir_btn"])
         self.footer_label.config(text=txt["footer"])
 
         g5_idx = 0 if initial or self.gen5_box.current() < 0 else self.gen5_box.current()
@@ -260,16 +349,68 @@ class App:
         index = self.language_box.current() if len(self.language_codes) > 1 else -1
         return self.language_codes[index] if index >= 0 else None
 
+    def restore_prefs(self, prefs: dict[str, str]):
+        gen5_val = prefs.get("gen5_mode")
+        if gen5_val:
+            for i, (code, _) in enumerate(self.gen5_modes):
+                if code == gen5_val:
+                    self.gen5_box.current(i)
+                    break
+        out_val = prefs.get("output_mode")
+        if out_val:
+            for i, (code, _) in enumerate(self.output_modes):
+                if code == out_val:
+                    self.output_box.current(i)
+                    break
+        saved_sd = prefs.get("sd", "").strip()
+        if saved_sd and not self.sd.get().strip() and Path(saved_sd).is_dir():
+            self.sd.set(saved_sd)
+        saved_rom = prefs.get("rom", "").strip()
+        if saved_rom and Path(saved_rom).is_file():
+            self.rom.set(saved_rom)
+            saved_game_lang = prefs.get("language", "")
+            if saved_game_lang and saved_game_lang in self.language_codes:
+                self.language_box.current(self.language_codes.index(saved_game_lang))
+
+    def persist_prefs(self):
+        data = {
+            "ui_lang": self.ui_lang,
+            "rom": self.rom.get().strip(),
+            "sd": self.sd.get().strip(),
+            "language": self.chosen_language() or "",
+            "gen5_mode": self.chosen_gen5_mode(),
+            "output_mode": self.chosen_output_mode(),
+        }
+        save_gui_prefs(data)
+
+    def on_open_output(self):
+        target = self.last_dest
+        if target is None or not target.exists():
+            sd_str = self.sd.get().strip()
+            if sd_str:
+                cand = Path(sd_str) / APP_DIR
+                target = cand if cand.is_dir() else Path(sd_str)
+        if target is not None:
+            open_folder(target)
+
     def check_sd(self):
         path = Path(self.sd.get().strip()) if self.sd.get().strip() else None
         if path is None:
             self.sd_status.config(text="")
+            if not self.busy:
+                self.open_btn.state(["disabled"])
         elif (path / "Nintendo 3DS").is_dir():
             self.sd_status.config(text=self.t("sd_detected"), foreground="#1b7a1b")
+            if not self.busy:
+                self.open_btn.state(["!disabled"])
         elif path.is_dir():
             self.sd_status.config(text=self.t("sd_folder"), foreground="#8a6d00")
+            if not self.busy:
+                self.open_btn.state(["!disabled"])
         else:
             self.sd_status.config(text=self.t("sd_missing"), foreground="#b00020")
+            if not self.busy:
+                self.open_btn.state(["disabled"])
 
     # -- 后台构建与安装 -------------------------------------------------------
     def start(self):
@@ -284,9 +425,11 @@ class App:
         mode_note = self.t("mode_embedded" if output_mode == "embedded" else "mode_split")
         if not messagebox.askokcancel(self.t("title"), self.t("confirm").format(mode=mode_note, dest=dest)):
             return
+        self.persist_prefs()
         self.busy = True
         self.warnings = []
         self.button.state(["disabled"])
+        self.open_btn.state(["disabled"])
         threading.Thread(
             target=self.work,
             args=(Path(rom), Path(sd), self.chosen_language(), self.chosen_gen5_mode(),
@@ -344,12 +487,18 @@ class App:
                 event = self.events.get_nowait()
                 if event[0] == "progress":
                     self.bar["value"] = int(event[1] * 1000)
-                    self.step.config(text=event[2])
+                    self.step.config(text=format_progress_message(event[2], getattr(self, "ui_lang", "zh")))
                 elif event[0] == "warning":
                     self.warnings.append(event[1])
                 elif event[0] == "done":
                     self.finish()
                     txt = UI_TEXTS[getattr(self, "ui_lang", "zh")]
+                    dest_path = Path(event[1])
+                    if hasattr(self, "open_btn"):
+                        self.last_dest = dest_path
+                        self.open_btn.state(["!disabled"])
+                    if hasattr(self, "persist_prefs"):
+                        self.persist_prefs()
                     mode = event[2] if len(event) > 2 else "split"
                     key = "done_embedded" if mode == "embedded" else "done_split"
                     text = txt[key].format(dest=event[1])
@@ -368,6 +517,7 @@ class App:
     def finish(self):
         self.busy = False
         self.button.state(["!disabled"])
+        self.check_sd()
         self.step.config(text="")
         self.bar["value"] = 0
 

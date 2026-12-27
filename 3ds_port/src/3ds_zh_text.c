@@ -146,3 +146,41 @@ bool CtrZh_IsNoLineStartGlyph(uint16_t glyphId)
         return false;
     }
 }
+
+uint32_t CtrZh_NextUtf8Codepoint(const char **cursor)
+{
+    const unsigned char *p;
+    uint32_t c;
+    unsigned extra;
+
+    if (cursor == NULL || *cursor == NULL || **cursor == '\0')
+        return 0u;
+    p = (const unsigned char *)*cursor;
+    c = *p++;
+    extra = (c >= 0xC2u && c <= 0xDFu) ? 1u :
+            (c >= 0xE0u && c <= 0xEFu) ? 2u :
+            (c >= 0xF0u && c <= 0xF4u) ? 3u : 0u;
+    if (extra == 0u)
+    {
+        *cursor = (const char *)p;
+        return c < 0x80u ? c : 0xFFFDu;
+    }
+    {
+        uint32_t value = c & ((1u << (6u - extra)) - 1u);
+        uint32_t minVal = extra == 1u ? 0x80u : extra == 2u ? 0x800u : 0x10000u;
+        unsigned i;
+
+        for (i = 0u; i < extra && p[i] != '\0' && (p[i] & 0xC0u) == 0x80u; ++i)
+            value = (value << 6u) | (p[i] & 0x3Fu);
+        if (i == extra)
+        {
+            p += extra;
+            *cursor = (const char *)p;
+            if (value < minVal || (value >= 0xD800u && value <= 0xDFFFu) || value > 0x10FFFFu)
+                return 0xFFFDu;
+            return value;
+        }
+        *cursor = (const char *)(p + i);
+        return 0xFFFDu;
+    }
+}

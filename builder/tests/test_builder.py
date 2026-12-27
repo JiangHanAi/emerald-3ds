@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from emerald3ds_builder import pak, recipe as rcp, rom as romlib, vtree  # noqa: E402
+from emerald3ds_builder import gui, pak, recipe as rcp, rom as romlib, vtree  # noqa: E402
 from emerald3ds_builder.build import Payload, build_pack
 from emerald3ds_builder.errors import BuilderError  # noqa: E402
 from emerald3ds_builder.install import install  # noqa: E402
@@ -314,6 +314,41 @@ class VtreeTests(unittest.TestCase):
             self.assertEqual(m["bg_events"], [{"type": "sign", "x": 7, "y": 8, "elevation": 0}])
             self.assertIn("MB_JUMP_EAST = 56,",
                           (root / "include/constants/metatile_behaviors.h").read_text())
+
+
+class GuiHelpersTests(unittest.TestCase):
+    def test_prefs_roundtrip_and_corrupt_recovery(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "sub" / "gui_prefs.json"
+            self.assertEqual(gui.load_gui_prefs(p), {})
+            gui.save_gui_prefs({
+                "ui_lang": "zh",
+                "rom": "game.gba",
+                "sd": "sdroot",
+                "language": "zh_cn",
+                "gen5_mode": "all",
+                "output_mode": "embedded",
+                "ignored_extra": "drop_me",
+            }, p)
+            loaded = gui.load_gui_prefs(p)
+            self.assertEqual(loaded, {
+                "ui_lang": "zh",
+                "rom": "game.gba",
+                "sd": "sdroot",
+                "language": "zh_cn",
+                "gen5_mode": "all",
+                "output_mode": "embedded",
+            })
+            p.write_text("{broken json", encoding="utf-8")
+            self.assertEqual(gui.load_gui_prefs(p), {})
+
+    def test_progress_message_localization(self):
+        msg = "Gen 5 sprites 120/1676 (cached 100, downloaded 20)"
+        self.assertEqual(gui.format_progress_message(msg, "en"), msg)
+        zh = gui.format_progress_message(msg, "zh")
+        self.assertIn("120/1676", zh)
+        self.assertIn("100", zh)
+        self.assertIn("20", zh)
 
 
 if __name__ == "__main__":

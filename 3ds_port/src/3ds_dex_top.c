@@ -22,6 +22,7 @@
 #include "3ds_video.h"
 #include "3ds_log.h"
 #include "3ds_dex_top.h"
+#include "3ds_gen5_sprite.h"
 #ifdef CTR_STEREO_BATTLE
 #include "3ds_platform.h"
 #include "3ds_stereo_mon.h"
@@ -83,7 +84,7 @@ static bool sTexAllocated, sTexFailLogged;
  * short: a moment's shortage does not take the device away for the session. */
 #define TEX_RETRY_FRAMES 120
 static unsigned sTexRetry;
-static bool sPictureDirty, sBackdropDirty, sBackdropShown;
+static bool sPictureDirty, sBackdropDirty, sBackdropShown, sGen5Ready;
 static uint32_t sTick;
 /* The picture's pose (CtrDexTop_Pose). */
 static struct { int dx, dy; float a, b, c, d; bool hidden, second; } sPose = {0, 0, 1.0f, 0.0f, 0.0f, 1.0f, false, false};
@@ -307,6 +308,7 @@ void CtrDexTop_Upload(void)
 #ifdef CTR_STEREO_BATTLE
     PlanesUpdate();
 #endif
+    sGen5Ready = (sNational != 0 && CtrGen5_PrepareDex((uint16_t)sNational, 0u, false));
     if (sBackdropDirty)
     {
         uint16_t *texels = sBackdropTex.data;
@@ -328,6 +330,7 @@ void CtrDexTop_Idle(void)
     C3D_TexDelete(&sPictureTex);
     C3D_TexDelete(&sBackdropTex);
     sTexAllocated = false;
+    sGen5Ready = false;
 #ifdef CTR_STEREO_BATTLE
     if (sPlanesTexAllocated) C3D_TexDelete(&sPlanesTex);
     sPlanesTexAllocated = sPlanesTexFailed = false;
@@ -630,7 +633,12 @@ void CtrDexTop_DrawEye(float sign, float slider)
         }
         else
 #endif
-        DrawCard((C2D_Image){&sPictureTex, &tile}, x, y);
+        if (sGen5Ready)
+            CtrGen5_DrawDex((float)WIN_CX + EyeShift(sign, slider, PICTURE_DEPTH),
+                            PICTURE_CY + 52.0f, PICTURE_CY,
+                            sPose.dx, sPose.dy, sPose.a, sPose.b, sPose.c, sPose.d, sPose.hidden);
+        else
+            DrawCard((C2D_Image){&sPictureTex, &tile}, x, y);
     }
     C2D_Flush();
     C3D_SetScissor(GPU_SCISSOR_DISABLE, 0, 0, 0, 0);

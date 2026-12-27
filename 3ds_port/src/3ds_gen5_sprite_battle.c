@@ -133,6 +133,7 @@ static unsigned sBgMask;
 static uint32_t sBgAnimVersion;
 
 static Gen5Arena *sArena;
+static int sDexSlot = -1;
 static bool sDirMissing;
 static bool sLoggedCount;
 
@@ -602,6 +603,7 @@ void CtrGen5_OnSettingChanged(void)
 
 void CtrGen5_ClearBattlers(void)
 {
+    sDexSlot = -1;
     sLoggedCount = false;
     sBgMask = 0u;
     ++sBgAnimVersion;
@@ -830,6 +832,57 @@ static bool MatchMonBg(const CtrVideoMemory *mem, Gen5Slot *s, unsigned bg,
     return true;
 }
 
+static void AdvanceSlotClock(Gen5Slot *s, uint64_t nowMs)
+{
+    if (nowMs >= s->animLastMs)
+    {
+        uint64_t delta = nowMs - s->animLastMs;
+
+        if (delta > 250u)
+            delta = 250u;
+        s->animSubMs += (uint32_t)delta * (uint32_t)s->animSpeedPct;
+        s->animAccumMs += s->animSubMs / 100u;
+        s->animSubMs %= 100u;
+    }
+    s->animLastMs = nowMs;
+}
+
+static bool ComposeSlotFrame(unsigned slotIdx, Gen5Slot *s, bool *texWritten)
+{
+    unsigned animFrame;
+
+    if (s->asset == NULL)
+        return false;
+    animFrame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
+                                    s->animAccumMs,
+                                    s->asset->hdr.totalDurationMs);
+    if (s->composed && s->composedAsset == s->asset && s->composedFrame == animFrame)
+        return true;
+    {
+        unsigned tileX = (slotIdx % 2u) * CTR_GEN5_DIM;
+        unsigned tileY = (slotIdx / 2u) * CTR_GEN5_DIM;
+
+        if (!CtrGen5_DecodeFrameFromFile(s->asset->fileData, s->asset->fileSize,
+                                         &s->asset->hdr, s->asset->palette,
+                                         &s->asset->frames[animFrame],
+                                         sArena->scratchIndices, sTex.data,
+                                         CTR_GEN5_ATLAS_DIM, tileX, tileY))
+        {
+            if (s->monBg != 0)
+                sBgMask &= ~(1u << (unsigned)s->monBg);
+            ClearSlotAsset(s);
+            s->assetMissing = true;
+            return false;
+        }
+        s->composed = true;
+        s->composedAsset = s->asset;
+        s->composedFrame = animFrame;
+        if (texWritten != NULL)
+            *texWritten = true;
+    }
+    return true;
+}
+
 unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
 {
     const CtrVideoMemory *mem = memory;
@@ -1014,7 +1067,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
     {
         Gen5Slot *s = &sArena->slots[i];
-        unsigned animFrame;
+        bool frameWritten = false;
         uint16_t prevTintColor = s->slotTintColor;
         float prevTintBlend = s->slotTintBlend;
 
@@ -1022,17 +1075,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             continue;
 
         /* 按异常状态速率（冰冻 0%、睡眠 50%、麻痹 60%、正常 100%）平滑推进动画时钟。 */
-        if (nowMs >= s->animLastMs)
-        {
-            uint64_t delta = nowMs - s->animLastMs;
-
-            if (delta > 250u)
-                delta = 250u;
-            s->animSubMs += (uint32_t)delta * (uint32_t)s->animSpeedPct;
-            s->animAccumMs += s->animSubMs / 100u;
-            s->animSubMs %= 100u;
-        }
-        s->animLastMs = nowMs;
+        AdvanceSlotClock(s, nowMs);
 
         /* 检测当前槽位对应的实时调色板混色（受击闪白、中毒/烧伤/冰冻/收服着色）。 */
         s->slotTintColor = 0u;
@@ -1056,29 +1099,10 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         if (s->bgDraw && (s->slotTintColor != prevTintColor || fabsf(s->slotTintBlend - prevTintBlend) > 0.001f))
             bgAnimChanged = true;
 
-        animFrame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
-                                        s->animAccumMs,
-                                        s->asset->hdr.totalDurationMs);
-        if (!s->composed || s->composedAsset != s->asset || s->composedFrame != animFrame)
+        if (!ComposeSlotFrame(i, s, &frameWritten))
+            continue;
+        if (frameWritten)
         {
-            unsigned tileX = (i % 2u) * CTR_GEN5_DIM;
-            unsigned tileY = (i / 2u) * CTR_GEN5_DIM;
-
-            if (!CtrGen5_DecodeFrameFromFile(s->asset->fileData, s->asset->fileSize,
-                                             &s->asset->hdr, s->asset->palette,
-                                             &s->asset->frames[animFrame],
-                                             sArena->scratchIndices, sTex.data,
-                                             CTR_GEN5_ATLAS_DIM, tileX, tileY))
-            {
-                if (s->monBg != 0)
-                    sBgMask &= ~(1u << (unsigned)s->monBg);
-                ClearSlotAsset(s);
-                s->assetMissing = true;
-                continue;
-            }
-            s->composed = true;
-            s->composedAsset = s->asset;
-            s->composedFrame = animFrame;
             texWritten = true;
             if (s->bgDraw)
                 bgAnimChanged = true;
@@ -1133,6 +1157,45 @@ bool CtrGen5_ConsumeTexDirty(void)
     return dirty;
 }
 
+static void DrawTexTransformed(Tex3DS_SubTexture sub, float drawX, float drawY, float scale,
+                               bool effFlipX, bool effFlipY, bool useAffine,
+                               float ma, float mb, float mc, float md,
+                               float cx, float cy, const C2D_ImageTint *useTint)
+{
+    bool plain = !useAffine || (ma == 1.0f && mb == 0.0f && mc == 0.0f && md == 1.0f);
+
+    if (plain)
+    {
+        float dx = roundf(drawX * 2.0f) * 0.5f;
+        float dy = roundf(drawY * 2.0f) * 0.5f;
+
+        C2D_DrawImageAt((C2D_Image){&sTex, &sub}, dx, dy, 0.0f, useTint,
+                        effFlipX ? -scale : scale, effFlipY ? -scale : scale);
+        return;
+    }
+
+    {
+        float det = ma * md - mb * mc;
+        float m00 = md / det;
+        float m01 = -mb / det;
+        float m10 = -mc / det;
+        float m11 = ma / det;
+        float ox0 = drawX - cx;
+        float oy0 = drawY - cy;
+        C3D_Mtx saved, m, view;
+
+        C2D_ViewSave(&saved);
+        Mtx_Identity(&m);
+        m.r[0] = FVec4_New(m00 * scale, m01 * scale, 0.0f, cx + m00 * ox0 + m01 * oy0);
+        m.r[1] = FVec4_New(m10 * scale, m11 * scale, 0.0f, cy + m10 * ox0 + m11 * oy0);
+        Mtx_Multiply(&view, &saved, &m);
+        C2D_ViewRestore(&view);
+        C2D_DrawImageAt((C2D_Image){&sTex, &sub}, 0.0f, 0.0f, 0.0f, useTint, 1.0f, 1.0f);
+        C2D_Flush();
+        C2D_ViewRestore(&saved);
+    }
+}
+
 static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float y,
                              bool flipX, bool flipY, bool useAffine, bool maskOnly,
                              float ma, float mb, float mc, float md,
@@ -1143,7 +1206,7 @@ static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float
     const C2D_ImageTint *useTint = NULL;
     unsigned cutRowsGba, texH;
     float scale, backDrop, footX, footY, drawX, drawY;
-    bool plain, effFlipX, effFlipY;
+    bool effFlipX, effFlipY;
 
     if (s == NULL || s->asset == NULL)
         return;
@@ -1235,39 +1298,8 @@ static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float
         }
     }
 
-    plain = !useAffine || (ma == 1.0f && mb == 0.0f && mc == 0.0f && md == 1.0f);
-    if (plain)
-    {
-        float dx = roundf(drawX * 2.0f) * 0.5f;
-        float dy = roundf(drawY * 2.0f) * 0.5f;
-
-        C2D_DrawImageAt((C2D_Image){&sTex, &sub}, dx, dy, 0.0f, useTint,
-                        effFlipX ? -scale : scale, effFlipY ? -scale : scale);
-        return;
-    }
-
-    {
-        float det = ma * md - mb * mc;
-        float m00 = md / det;
-        float m01 = -mb / det;
-        float m10 = -mc / det;
-        float m11 = ma / det;
-        float cx = x + 32.0f;
-        float cy = y + 32.0f;
-        float ox0 = drawX - cx;
-        float oy0 = drawY - cy;
-        C3D_Mtx saved, m, view;
-
-        C2D_ViewSave(&saved);
-        Mtx_Identity(&m);
-        m.r[0] = FVec4_New(m00 * scale, m01 * scale, 0.0f, cx + m00 * ox0 + m01 * oy0);
-        m.r[1] = FVec4_New(m10 * scale, m11 * scale, 0.0f, cy + m10 * ox0 + m11 * oy0);
-        Mtx_Multiply(&view, &saved, &m);
-        C2D_ViewRestore(&view);
-        C2D_DrawImageAt((C2D_Image){&sTex, &sub}, 0.0f, 0.0f, 0.0f, useTint, 1.0f, 1.0f);
-        C2D_Flush();
-        C2D_ViewRestore(&saved);
-    }
+    DrawTexTransformed(sub, drawX, drawY, scale, effFlipX, effFlipY, useAffine,
+                       ma, mb, mc, md, x + 32.0f, y + 32.0f, useTint);
 }
 
 void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
@@ -1361,4 +1393,107 @@ void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
                              tintPtr, paletteFade, paletteFadeColor);
             return;
         }
+}
+
+bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
+{
+    Gen5Key key;
+    int slotIdx = -1;
+    Gen5Slot *s;
+    bool texWritten = false;
+
+    sDexSlot = -1;
+    if (!CtrGen5_Enabled() || !sTexAllocated || national == 0u || !EnsureArena())
+        return false;
+
+    DrainReadyQueue();
+    key = (Gen5Key){national, formId, false, isShiny};
+
+    /* 优先命中已缓存或刚刚捕获留存的战位资产，避免图鉴切换或捕获弹窗时重复加载。 */
+    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+    {
+        if (KeysEqual(sArena->slots[i].wantedKey, key)
+            && (sArena->slots[i].asset != NULL || sArena->slots[i].requestSent || sArena->slots[i].assetMissing))
+        {
+            slotIdx = (int)i;
+            break;
+        }
+    }
+    if (slotIdx < 0)
+    {
+        for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
+        {
+            if (!sArena->slots[i].set)
+            {
+                slotIdx = (int)i;
+                break;
+            }
+        }
+    }
+    if (slotIdx < 0)
+        return false;
+
+    s = &sArena->slots[(unsigned)slotIdx];
+    if (s->set)
+    {
+        if (s->asset != NULL && s->composed)
+        {
+            sDexSlot = slotIdx;
+            return true;
+        }
+        return false;
+    }
+
+    if (!KeysEqual(s->wantedKey, key))
+    {
+        s->wantedKey = key;
+        s->requestSent = false;
+        s->assetMissing = false;
+        s->animSpeedPct = 100u;
+        s->animAccumMs = 0u;
+        s->animSubMs = 0u;
+        s->animLastMs = CtrPlatform_Milliseconds();
+        s->cut = 0u;
+        s->slotTintBlend = 0.0f;
+        ++s->reqGen;
+        ClearSlotAsset(s);
+    }
+    if (!s->requestSent && !s->assetMissing && s->asset == NULL)
+        QueueLoad((unsigned)slotIdx, s);
+    if (s->asset == NULL)
+        return false;
+
+    AdvanceSlotClock(s, CtrPlatform_Milliseconds());
+    if (!ComposeSlotFrame((unsigned)slotIdx, s, &texWritten))
+        return false;
+    if (texWritten)
+    {
+        C3D_TexFlush(&sTex);
+        sTexDirty = true;
+    }
+    sDexSlot = slotIdx;
+    return true;
+}
+
+void CtrGen5_DrawDex(float footX, float footY, float poseCenterY,
+                     int dx, int dy, float a, float b, float c, float d, bool hidden)
+{
+    const Gen5Slot *s;
+    float scale, drawX, drawY;
+    bool useAffine;
+
+    if (hidden || !sTexAllocated || sArena == NULL
+        || sDexSlot < 0 || sDexSlot >= (int)CTR_GEN5_SLOTS)
+        return;
+    s = &sArena->slots[(unsigned)sDexSlot];
+    if (s->asset == NULL || !s->composed)
+        return;
+
+    scale = CtrGen5_ComputeDexScale(s->asset->spriteH, s->asset->hdr.baselineY, s->asset->minY);
+    drawX = footX + (float)dx * 2.0f - 64.0f * scale;
+    drawY = footY + (float)dy * 2.0f - (float)s->asset->hdr.baselineY * scale;
+    useAffine = fabsf(a * d - b * c) >= 0.00001f;
+    DrawTexTransformed(sSlotRects[(unsigned)sDexSlot], drawX, drawY, scale,
+                       false, false, useAffine, a, b, c, d,
+                       footX + (float)dx * 2.0f, poseCenterY + (float)dy * 2.0f, NULL);
 }

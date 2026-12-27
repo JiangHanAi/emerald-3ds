@@ -97,21 +97,25 @@ class Gen5BuilderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             cache = Path(td) / "cache"
             fetcher = gen5.Gen5Fetcher(sources, local=[], cache=cache, fetch=fake_fetch, workers=2)
-            files, info = gen5.build_section(fetcher)
+            stats_seen = []
+            files, info = gen5.build_section(fetcher, stats_progress=stats_seen.append)
             self.assertEqual(info["sprites"], 2)
             self.assertEqual(info["cached"], 0)
             self.assertEqual(info["downloaded"], 2)
             self.assertEqual(info["missing"], [])
+            self.assertEqual(stats_seen[-1], {"done": 2, "total": 2, "cached": 0, "downloaded": 2, "converted": 2})
             self.assertIn("gen5_sprites/0000/0025_00_front_normal.g5s", files)
             self.assertIn("gen5_sprites/sources.txt", files)
             self.assertTrue(any("cdn.jsdelivr.net" in u for u in calls))
 
             # Second run hits converted .g5s cache with network disabled
             offline = gen5.Gen5Fetcher(sources, local=[], cache=cache, network=False, workers=1)
-            files2, info2 = gen5.build_section(offline)
+            stats_cached = []
+            files2, info2 = gen5.build_section(offline, stats_progress=stats_cached.append)
             self.assertEqual(info2["sprites"], 2)
             self.assertEqual(info2["cached"], 2)
             self.assertEqual(info2["downloaded"], 0)
+            self.assertEqual(stats_cached[-1], {"done": 2, "total": 2, "cached": 2, "downloaded": 0, "converted": 0})
             self.assertEqual(files2["gen5_sprites/0000/0025_00_front_normal.g5s"],
                              files["gen5_sprites/0000/0025_00_front_normal.g5s"])
 

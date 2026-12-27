@@ -35,6 +35,7 @@ typedef struct
 } Gen5GameArena;
 
 static Gen5GameArena *sGame;
+static bool8 sWasInBattle;
 
 static void EnsureGameArena(void)
 {
@@ -90,9 +91,14 @@ static void BattleFrame(void)
     if (!gMain.inBattle || gMonSpritesGfxPtr == NULL
         || gBattleSpritesDataPtr == NULL || gBattleSpritesDataPtr->battlerData == NULL)
     {
-        CtrGen5_ClearBattlers();
+        if (sWasInBattle)
+        {
+            CtrGen5_ClearBattlers();
+            sWasInBattle = FALSE;
+        }
         return;
     }
+    sWasInBattle = TRUE;
 
     for (unsigned position = 0u; position < CTR_GEN5_SLOTS; ++position)
     {

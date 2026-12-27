@@ -15,6 +15,8 @@ static void RenderDexTop(bool stereo, float slider)
     C3D_DepthTest(false, GPU_ALWAYS, GPU_WRITE_COLOR);
     BlendForget();
     CtrDexTop_Upload();
+    if (CtrGen5_ConsumeTexDirty())
+        TexCacheClear();
     Blend(5, false, false);
     SceneOn(sTop);
     C2D_ViewReset();

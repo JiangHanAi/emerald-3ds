@@ -135,12 +135,41 @@ static void TestLineBreakAndUiTranslation(void)
     }
 }
 
+static void TestUtf8DecoderAndErrorStrings(void)
+{
+    const char *s = "A\xE4\xB8\xAD\xFF\xE6\x96"; /* "A" + "中" + invalid 0xFF + truncated 2-byte */
+    static const char *const zhSamples[] = {
+        "\xE6\x9C\xAA\xE6\x89\xBE\xE5\x88\xB0\xE6\xB8\xB8\xE6\x88\x8F\xE6\x95\xB0\xE6\x8D\xAE\xE5\x8C\x85", /* 未找到游戏数据包 */
+        "\xE6\x8C\x89 START \xE9\x94\xAE\xE9\x80\x80\xE5\x87\xBA", /* 按 START 键退出 */
+    };
+
+    CHECK(CtrZh_NextUtf8Codepoint(&s) == 'A');
+    CHECK(CtrZh_NextUtf8Codepoint(&s) == 0x4E2Du);
+    CHECK(CtrZh_NextUtf8Codepoint(&s) == 0xFFFDu);
+    CHECK(CtrZh_NextUtf8Codepoint(&s) == 0xFFFDu);
+    CHECK(CtrZh_NextUtf8Codepoint(&s) == 0u);
+
+    for (size_t i = 0; i < sizeof(zhSamples) / sizeof(zhSamples[0]); ++i)
+    {
+        const char *p = zhSamples[i];
+        uint32_t cp;
+
+        while ((cp = CtrZh_NextUtf8Codepoint(&p)) != 0u)
+        {
+            CHECK(cp != 0xFFFDu);
+            if (cp > 0x7Fu)
+                CHECK(CtrZh_CodepointToIndex(cp) >= 0);
+        }
+    }
+}
+
 int main(int argc, char **argv)
 {
     TestLeadAndTrailBoundaries();
     TestUnicodeRoundTrip();
     TestGeneratedHeaderConsistency();
     TestLineBreakAndUiTranslation();
+    TestUtf8DecoderAndErrorStrings();
 
     if (argc >= 2)
     {

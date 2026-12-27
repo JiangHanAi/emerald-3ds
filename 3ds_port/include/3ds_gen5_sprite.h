@@ -188,6 +188,9 @@ unsigned CtrGen5_SpriteHeight(const uint8_t *indices);
 /* 按前后视图与实体高度计算绘制缩放系数（自动对超大精灵做上限钳制）。 */
 float CtrGen5_ComputeScale(unsigned spriteHeight, bool isBack);
 
+/* 计算图鉴顶屏 2x 视窗中的五代贴图缩放系数（钳制顶部不超出视窗）。 */
+float CtrGen5_ComputeDexScale(unsigned spriteHeight, uint8_t baselineY, uint8_t minY);
+
 /* 按己方背面缩放后视觉高度计算自适应下沉量（GBA 像素），使全身脚底自然落入己方草坪。 */
 float CtrGen5_BackDropY(unsigned spriteHeight, float scale);
 
@@ -219,6 +222,11 @@ bool CtrGen5_BgShouldDraw(unsigned bg);
 uint32_t CtrGen5_BgAnimVersion(void);
 void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
                     const void *tintPtr, float paletteFade, uint16_t paletteFadeColor);
+
+/* 在图鉴顶屏准备并推进指定全国图鉴宝可梦的五代动态贴图（复用 128 KiB 线性图集，不占新 VRAM）。 */
+bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny);
+void CtrGen5_DrawDex(float footX, float footY, float poseCenterY,
+                     int dx, int dy, float a, float b, float c, float d, bool hidden);
 
 /* ── 游戏端每帧同步（3ds_gen5_sprite_game.c）───────────────────────────── */
 

@@ -479,6 +479,21 @@ float CtrGen5_ComputeScale(unsigned spriteHeight, bool isBack)
     return scale;
 }
 
+float CtrGen5_ComputeDexScale(unsigned spriteHeight, uint8_t baselineY, uint8_t minY)
+{
+    float scale = CtrGen5_ComputeScale(spriteHeight, false) * 2.0f;
+
+    if (baselineY > minY)
+    {
+        float headSpan = (float)(baselineY - minY);
+        float maxScale = 128.0f / headSpan;
+
+        if (scale > maxScale)
+            scale = maxScale;
+    }
+    return scale;
+}
+
 float CtrGen5_BackDropY(unsigned spriteHeight, float scale)
 {
     float visH = (float)spriteHeight * scale;
