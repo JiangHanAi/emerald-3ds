@@ -816,37 +816,34 @@ void CtrPlatform_ShowDataError(const char *title, const char *detail)
 {
 #if CTR_LANG_ZH_CN
     if (!DrawFatalChineseScreen(title, detail))
+#endif
     {
         PrintConsole console;
 
         consoleInit(GFX_TOP, &console);
         consoleSelect(&console);
         consoleClear();
-        printf("\x1b[2;2HEmerald 3DS\n\n\x1b[31m Game data pack missing or invalid.\x1b[0m\n\n");
-        printf(" Re-run the builder and install\n /3ds/emerald3ds/emerald3ds.pak\n\n Press START to exit.");
-    }
+        printf("\x1b[2;2HEmerald 3DS\n\n\x1b[31m %s\x1b[0m\n\n",
+               CTR_TEXT_ZH(title, "Game data pack missing or invalid."));
+#if CTR_LANG_ZH_CN
+        printf(" Re-run the builder and install\n /3ds/emerald3ds/emerald3ds.pak");
 #else
-    PrintConsole console;
-
-    consoleInit(GFX_TOP, &console);
-    consoleSelect(&console);
-    consoleClear();
-    printf("\x1b[2;2HEmerald 3DS\n\n\x1b[31m %s\x1b[0m\n\n", title);
-    for (const char *line = detail; line && *line;)
-    {
-        const char *end = strchr(line, '\n');
-        int length = end ? (int)(end - line) : (int)strlen(line);
-        printf(" %.*s\n", length, line);
-        line = end ? end + 1 : NULL;
-    }
-    printf("\n\n %s", CTR_TEXT("Press START to exit.",
-                                "Press START to exit.",
-                                "Appuie sur START pour quitter.",
-                                "Premi START per uscire.",
-                                "Aperte START para sair.",
-                                "Press START to exit.",
-                                "Press START to exit."));
+        for (const char *line = detail; line && *line;)
+        {
+            const char *end = strchr(line, '\n');
+            int length = end ? (int)(end - line) : (int)strlen(line);
+            printf(" %.*s\n", length, line);
+            line = end ? end + 1 : NULL;
+        }
 #endif
+        printf("\n\n %s", CTR_TEXT("Press START to exit.",
+                                    "Press START to exit.",
+                                    "Appuie sur START pour quitter.",
+                                    "Premi START per uscire.",
+                                    "Aperte START para sair.",
+                                    "Press START to exit.",
+                                    "Press START to exit."));
+    }
     while (aptMainLoop())
     {
         hidScanInput();
