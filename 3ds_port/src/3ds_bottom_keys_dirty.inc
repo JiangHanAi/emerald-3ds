@@ -45,6 +45,11 @@ static bool8 NamingDirty(const ViewState *now, const ViewState *shown, Rect *r)
     probe.nm.caret = shown->nm.caret;
     probe.nm.cursorX = shown->nm.cursorX;
     probe.nm.cursorY = shown->nm.cursorY;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (now->zhIme.active != shown->zhIme.active)
+        return FALSE;
+    probe.zhIme = shown->zhIme;
+#endif
     if (memcmp(&probe, shown, sizeof(probe)) != 0)
         return FALSE;
     RectInit(r);
@@ -52,6 +57,30 @@ static bool8 NamingDirty(const ViewState *now, const ViewState *shown, Rect *r)
      && !((now->pressed == HIT_NONE || RectAddPlate(r, now->pressed))
           && (shown->pressed == HIT_NONE || RectAddPlate(r, shown->pressed))))
         return FALSE;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    if (now->zhIme.active)
+    {
+        if (memcmp(now->nm.text, shown->nm.text, sizeof(now->nm.text)) != 0 || now->nm.caret != shown->nm.caret)
+        {
+            NameAddPlate(r, NAME_TITLE_X, NAME_ENTRY_Y, NAME_TITLE_W, NAME_ENTRY_H);
+            NameAddPlate(r, NAME_TITLE_X, NAME_PORTRAIT_Y, NAME_TITLE_W, NAME_TITLE_H);
+            RectAdd(r, 0, 114, W, 152);
+        }
+        if (memcmp(&now->zhIme, &shown->zhIme, sizeof(now->zhIme)) != 0)
+        {
+            bool8 keysStyleChanged = ((now->zhIme.pyLen == 0) != (shown->zhIme.pyLen == 0))
+                || ((now->zhIme.pyLen >= CTR_ZH_IME_MAX_PINYIN) != (shown->zhIme.pyLen >= CTR_ZH_IME_MAX_PINYIN));
+
+            if (keysStyleChanged)
+                RectAdd(r, 0, 114, W, 230);
+            else
+                RectAdd(r, 0, 114, W, 152);
+        }
+        if (now->nm.state != shown->nm.state)
+            RectAdd(r, 0, 114, W, 230);
+        return r->x0 < r->x1 && r->y0 < r->y1;
+    }
+#endif
     /* The ring is drawn in KEYS only: busy to keys or back is the cursor's plate, where it was and where it is. */
     if ((now->nm.cursorX != shown->nm.cursorX || now->nm.cursorY != shown->nm.cursorY
          || now->nm.state != shown->nm.state)

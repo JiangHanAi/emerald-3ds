@@ -90,6 +90,9 @@
 #include "3ds_daynight.h"
 #include "3ds_encounters.h"
 #include "3ds_locale_text.h"
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#include "3ds_zh_ime.h"
+#endif
 #ifdef CTR_STEREO_BATTLE
 #include "3ds_stereo_mon.h"
 #endif
@@ -457,6 +460,115 @@ typedef struct
     u8 flash[CTR_BLENDER_PLAYERS];          /* 0 none, else frames into it */
 } BlendAnim;
 
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+#define ZH_IME_CAND_PER_PAGE 7u
+
+/* 简体中文下屏全拼输入法 UI 快照（含在 ViewState 中参与 memcmp 增量重绘）。 */
+typedef struct
+{
+    u8 active;
+    u8 ready;
+    u8 pyLen;
+    char py[CTR_ZH_IME_MAX_PINYIN + 1];
+    u8 page;
+    u8 totalPages;
+    u8 candCount;
+    u8 candValid;
+    u8 canSingle;
+    CtrZhPinyinEntry cand[ZH_IME_CAND_PER_PAGE];
+} ZhImeView;
+
+static struct
+{
+    bool8 wasOpen;
+    bool8 active;
+    bool8 tried;
+    bool8 ready;
+    u8 pyLen;
+    u8 page;
+    char py[CTR_ZH_IME_MAX_PINYIN + 1];
+    CtrZhIme engine;
+} sZhIme;
+
+static void ZhIme_EnsureBound(void)
+{
+    u32 size = 0u;
+    const void *blob;
+
+    if (sZhIme.tried)
+        return;
+    sZhIme.tried = TRUE;
+    blob = Port_ChinesePinyinData(&size);
+    sZhIme.ready = (blob != NULL && CtrZhIme_Bind(&sZhIme.engine, (const uint8_t *)blob, (size_t)size));
+}
+
+static void ZhIme_ClearPinyin(void)
+{
+    sZhIme.pyLen = 0u;
+    sZhIme.py[0] = '\0';
+    sZhIme.page = 0u;
+}
+
+static void ZhIme_Closed(void)
+{
+    if (sZhIme.wasOpen)
+    {
+        sZhIme.wasOpen = FALSE;
+        ZhIme_ClearPinyin();
+    }
+}
+
+static void ZhIme_Snapshot(const struct CtrNamingView *nm, ZhImeView *out)
+{
+    memset(out, 0, sizeof(*out));
+    if (nm == NULL || nm->state == CTR_NAMING_VIEW_NONE || nm->state == CTR_NAMING_VIEW_MESSAGE)
+    {
+        if (!CtrNaming_IsOpen())
+            ZhIme_Closed();
+        return;
+    }
+    if (!sZhIme.wasOpen)
+    {
+        sZhIme.wasOpen = TRUE;
+        sZhIme.active = TRUE;
+        ZhIme_ClearPinyin();
+    }
+    ZhIme_EnsureBound();
+    out->active = sZhIme.active;
+    out->ready = sZhIme.ready;
+    out->pyLen = sZhIme.pyLen;
+    memcpy(out->py, sZhIme.py, sizeof(out->py));
+    {
+        u8 maxBytes = nm->maxChars < CTR_NAMING_TEXT ? nm->maxChars : CTR_NAMING_TEXT;
+
+        out->candValid = CtrZhIme_CanWriteAt(nm->text, maxBytes, nm->caret, 2u);
+        out->canSingle = CtrZhIme_CanWriteAt(nm->text, maxBytes, nm->caret, 1u);
+    }
+    if (out->active && out->ready && out->pyLen > 0u)
+    {
+        size_t total = 0u;
+        size_t totalPages;
+        size_t got = CtrZhIme_Query(&sZhIme.engine, out->py, out->cand, ZH_IME_CAND_PER_PAGE,
+                                    (size_t)sZhIme.page * ZH_IME_CAND_PER_PAGE, &total);
+
+        totalPages = total ? (total + ZH_IME_CAND_PER_PAGE - 1u) / ZH_IME_CAND_PER_PAGE : 0u;
+        if (totalPages > 255u)
+            totalPages = 255u;
+        if (totalPages == 0u)
+            sZhIme.page = 0u;
+        else if (sZhIme.page >= totalPages)
+        {
+            sZhIme.page = (u8)(totalPages - 1u);
+            got = CtrZhIme_Query(&sZhIme.engine, out->py, out->cand, ZH_IME_CAND_PER_PAGE,
+                                 (size_t)sZhIme.page * ZH_IME_CAND_PER_PAGE, &total);
+        }
+        out->page = sZhIme.page;
+        out->totalPages = (u8)totalPages;
+        out->candCount = (u8)got;
+    }
+}
+#endif
+
 /* Everything a redraw reads. Zeroed before every snapshot: memcmp-safe. */
 typedef struct
 {
@@ -562,6 +674,9 @@ typedef struct
     struct CtrDexView dx;
     /* MODE_NAMING: the naming screen, whole (3ds_bottom_naming.inc). */
     struct CtrNamingView nm;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    ZhImeView zhIme;
+#endif
     /* ... or the Union Room chat's (3ds_bottom_chat.inc). */
     struct CtrChatView ch;
     u8 chat;

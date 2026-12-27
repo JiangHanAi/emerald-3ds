@@ -1031,11 +1031,24 @@ static void Snapshot(ViewState *s, u8 mode, u8 pressed)
         s->screen = SCR_COUNT;
         s->chat = CtrChat_IsOpen();
         if (s->chat)
+        {
             CtrChat_GetView(&s->ch);
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+            ZhIme_Closed();
+#endif
+        }
         else
+        {
             CtrNaming_GetView(&s->nm);
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+            ZhIme_Snapshot(&s->nm, &s->zhIme);
+#endif
+        }
         return;
     }
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    ZhIme_Closed();
+#endif
     s->gender = gSaveBlock2Ptr->playerGender ? FEMALE : MALE;
     s->inBattle = gMain.inBattle;
     s->enabled = EnabledScreens();
