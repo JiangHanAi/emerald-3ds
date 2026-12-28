@@ -20,10 +20,10 @@
 ？？？：哎呀，这不是{PLAYER}{KUN}吗！\n你也到这里来了！$
 
 [BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay] 13d8dcf36c
-向导：哦！斯科特先生！\n先生，您好！$
+向导：哦！亚希达先生！\n先生，您好！$
 
 [BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere] c5229d937d
-斯科特：能在这里见到你太好了，\n真的！\p希望你慢慢来，\n到处都去看看。\p当然，我也希望你体验\n对战的纯粹本质。\p我在这里也有住处，\n有时间请随时来访。$
+亚希达：能在这里见到你太好了，\n真的！\p希望你慢慢来，\n到处都去看看。\p当然，我也希望你体验\n对战的纯粹本质。\p我在这里也有住处，\n有时间请随时来访。$
 
 [BattleFrontier_ReceptionGate_Text_YourGuideToFacilities] ceafbf7f46
 我是你在对战开拓区\n各个设施的向导。$
@@ -47,7 +47,7 @@
 对战工厂是离我们最近的\n那座大建筑。\p那里举办名为对战交换的\n活动。\p对战交换活动分为两种路线，\n用于单打和双打\l对战。$
 
 [BattleFrontier_ReceptionGate_Text_BattlePikeInfo] 342ed6388d
-对战管道是对战开拓区\n中偏左那座形状像\l宝可梦的建筑。\p那里举办名为对战选择的\n活动。$
+对战水管是对战开拓区\n中偏左那座形状像\l宝可梦的建筑。\p那里举办名为对战选择的\n活动。$
 
 [BattleFrontier_ReceptionGate_Text_BattlePyramidInfo] 238b5c95db
 对战金字塔是那座\n巨大的金字塔。\p那里举办名为冒险任务的\n活动。$
@@ -89,7 +89,7 @@
 对战开拓区有七个设施。\p凭借实力获得认可的训练家\n可能会得到各设施授予的\l象征。\p要获得象征，训练家可能需要\n连续击败其他训练家，\l也可能需要反复赢下活动。\p获得象征当然不容易。\n祝你好运！$
 
 [BattleFrontier_ReceptionGate_Text_RecordedBattleInfo] e9aa85c2b5
-你可以把一场对战记录在\n开拓区通行证上。\p你可以记录与朋友或\n朋友们的对战。\p也可以记录在对战开拓区进行的\n对战，但不包括\l对战管道和对战金字塔的\l比赛。\p你可以在对战结束时选择\n记录你的比赛。$
+你可以把一场对战记录在\n开拓区通行证上。\p你可以记录与朋友或\n朋友们的对战。\p也可以记录在对战开拓区进行的\n对战，但不包括\l对战水管和对战金字塔的\l比赛。\p你可以在对战结束时选择\n记录你的比赛。$
 
 [BattleFrontier_ReceptionGate_Text_BattlePointsInfo] 7587e37a85
 对战点数是对战开拓区中\n表现杰出的训练家获得的\l奖励。\p你可以在兑换服务中心\n用对战点数兑换\l奖品。$

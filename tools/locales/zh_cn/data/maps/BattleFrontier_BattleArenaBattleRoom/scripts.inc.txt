@@ -47,16 +47,16 @@
 要把你最近的对战记录到\n开拓区通行证上吗？$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon] 0536b85424
-我亲爱的挑战者！\p你的实力真是惊人！\p现在我们希望你面对我们的\n首领——竞技场大亨！$
+我亲爱的挑战者！\p你的实力真是惊人！\p现在我们希望你面对我们的\n首领——竞技场主将！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon] c69de26c74
-与竞技场大亨的对战！\n你准备好了吗？$
+与竞技场主将的对战！\n你准备好了吗？$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta] 9631d3d2b9
-裁判：竞技场大亨！\n有请葛蕾！$
+裁判：竞技场主将！\n有请黄瓜香！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger] 4dfcad078e
-葛蕾：嘿！\n你好啊！\p……等等，你就是挑战者？$
+黄瓜香：嘿！\n你好啊！\p……等等，你就是挑战者？$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight] 918cd5e473
 是吗？嗯……\n嗯嗯……$
@@ -68,7 +68,7 @@
 好！让我看看你点燃我\n对战的热情吧！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll] 5bca61ae65
-葛蕾：哎呀，等等！\n你果然很强！\p我喜欢你！\n让我看看你的开拓区通行证。$
+黄瓜香：哎呀，等等！\n你果然很强！\p我喜欢你！\n让我看看你的开拓区通行证。$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol] 35ba408aa4
 毅力象征被印在了\n开拓区通行证上！$
@@ -77,7 +77,7 @@
 嗯……\p下次一定会很有趣！\n我很期待！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain] 7947387fc2
-葛蕾：嘿！你好啊！\n你终于一路赢到我这里了！\p等你等得我都担心了！\n我一直很期待再见到你！$
+黄瓜香：嘿！你好啊！\n你终于一路赢到我这里了！\p等你等得我都担心了！\n我一直很期待再见到你！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady] 788370c5bb
 …………\n那么，准备好了吗？$
@@ -89,7 +89,7 @@
 来吧，裁判！\n让我们开始！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway] a77ed8c209
-葛蕾：啊啊！被吹飞了！\n让我看看你的开拓区通行证！$
+黄瓜香：啊啊！被吹飞了！\n让我看看你的开拓区通行证！$
 
 [BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine] 2be0fb28b2
 毅力象征散发出\n金色的光芒！$

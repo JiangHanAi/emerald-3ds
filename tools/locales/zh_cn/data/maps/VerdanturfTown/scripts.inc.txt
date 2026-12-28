@@ -11,19 +11,19 @@
 我和我的宝可梦一直\n连战连胜。\p所以我决定在这个镇子\n首次挑战对战帐篷。$
 
 [VerdanturfTown_Text_GuyTryingToBustThroughCave] e3d5a207d6
-你看到宝可梦商店旁边\n那个洞窟了吗？\p里面有个人正试着砸开巨石，\n想打通到另一边。\p要是能过去就好了……\n那样去卡那兹市就方便了。$
+你看到友好商店旁边\n那个洞窟了吗？\p里面有个人正试着砸开巨石，\n想打通到另一边。\p要是能过去就好了……\n那样去卡那兹市就方便了。$
 
 [VerdanturfTown_Text_EasyToGetToRustboroNow] 7641238aac
-宝可梦商店旁边的那个洞窟\n现在成了一条通往对面的隧道。\p太棒了——现在去卡那兹市\n买新得文产品很方便。$
+友好商店旁边的那个洞窟\n现在成了一条通往对面的隧道。\p太棒了——现在去卡那兹市\n买新得文产品很方便。$
 
 [VerdanturfTown_Text_TownSign] 8eb760fe45
-绿荫镇\p“微风习习的高地，\n带着青草的芬芳。”$
+绿茵镇\p“微风习习的高地，\n带着青草的芬芳。”$
 
 [VerdanturfTown_Text_WandasHouse] 8fa355439a
-旺达的家$
+满盈的家$
 
 [VerdanturfTown_Text_BattleTentSign] 6dc7fd188d
-对战帐篷 绿荫会场\n“尽情欣赏对战！”$
+对战帐篷 绿茵会场\n“尽情欣赏对战！”$
 
 [VerdanturfTown_Text_RusturfTunnelSign] 16a397d8cb
-卡绿隧道\n“连接卡那兹市与绿荫镇\p“隧道工程已经\n中止。”$
+卡绿隧道\n“连接卡那兹市与绿茵镇\p“隧道工程已经\n中止。”$

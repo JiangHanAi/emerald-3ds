@@ -35,7 +35,7 @@
 你已经收集到这么多……\n你的天赋真是惊人！$
 
 [gBirchDexRatingText_LessThan100] 28c6903bc9
-你去过狩猎区吗？\p我听说有些宝可梦\n只能在那里抓到。$
+你去过狩猎地带吗？\p我听说有些宝可梦\n只能在那里抓到。$
 
 [gBirchDexRatingText_LessThan110] d1a8b27e62
 你终于达到\n100种的大关了。\p这是一本令人赞叹的宝可梦图鉴！$

@@ -1786,6 +1786,7 @@
 楔 1 xie
 楚 21 chu
 楞 1 leng
+楠 48 nan
 楷 1 kai,jie
 楼 41 lou
 概 39 gai,gui,jie

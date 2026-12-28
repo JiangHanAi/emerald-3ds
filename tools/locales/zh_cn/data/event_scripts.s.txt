@@ -1,5 +1,5 @@
 [gText_PokemartSign] 505113cfca
-“为你精选的商品！”\n宝可梦商店$
+“为你精选的商品！”\n友好商店$
 
 [gText_PokemonCenterSign] 8c51d5ca41
 “让你疲惫的伙伴恢复活力！”\n宝可梦中心$

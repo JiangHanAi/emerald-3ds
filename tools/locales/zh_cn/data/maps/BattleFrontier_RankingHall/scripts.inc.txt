@@ -2,7 +2,7 @@
 这里是名人堂。\p在这里，我们纪念那些在对战\n开拓区各项活动中留下\l伟大纪录、永不磨灭的训练家。$
 
 [BattleFrontier_RankingHall_Text_DomePikeFactoryRecords] 289bb8af7f
-对战巨蛋、对战管道，\n以及对战工厂的纪录$
+对战巨蛋、对战水管，\n以及对战工厂的纪录$
 
 [BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords] a2ee2d958d
 对战宫殿、对战竞技场，\n以及对战金字塔的纪录$

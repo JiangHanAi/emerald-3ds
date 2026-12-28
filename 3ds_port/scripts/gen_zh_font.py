@@ -279,7 +279,7 @@ def load_charset(path: Path) -> list[str]:
         if ch not in seen:
             seen.add(ch)
             chars.append(ch)
-    chars.sort(key=ord)
+    # 字表顺序决定存档中的双字节编码，新字只追加到末尾。
     capacity = len(LEAD_BYTES) * GLYPHS_PER_PAGE
     if len(chars) > capacity:
         raise SystemExit(f"字符数 {len(chars)} 超出编码容量上限 {capacity}")
@@ -319,6 +319,7 @@ def build_font_sheet(chars: list[str], glyphs: dict[int, tuple[int, int, int, in
 
 
 def write_header(path: Path, chars: list[str]) -> None:
+    sorted_count = next((i for i in range(1, len(chars)) if chars[i] < chars[i - 1]), len(chars))
     lead_table: list[int] = []
     lead_index = {b: idx for idx, b in enumerate(LEAD_BYTES)}
     for b in range(256):
@@ -331,6 +332,7 @@ def write_header(path: Path, chars: list[str]) -> None:
         "/* 由 3ds_port/scripts/gen_zh_font.py 自动生成，请勿手工编辑。 */",
         "",
         f"#define CTR_ZH_GLYPH_COUNT {len(chars)}u",
+        f"#define CTR_ZH_SORTED_COUNT {sorted_count}u",
         f"#define CTR_ZH_PAGE_GLYPHS {GLYPHS_PER_PAGE}u",
         f"#define CTR_ZH_TRAIL_MIN 0x{TRAIL_MIN:02X}u",
         f"#define CTR_ZH_TRAIL_MAX 0x{TRAIL_MAX:02X}u",
@@ -351,7 +353,7 @@ def write_header(path: Path, chars: list[str]) -> None:
         lines.append("    " + vals + suffix)
     lines += [
         "",
-        "/* 严格按 Unicode 码点升序排列，与 chinese_normal/chinese_small.latfont 切片索引一一对应。 */",
+        "/* 按存档编码排列，前 CTR_ZH_SORTED_COUNT 项按 Unicode 升序，与 chinese_normal/chinese_small.latfont 切片索引一一对应。 */",
         "#define CTR_ZH_CODEPOINTS_INIT \\",
     ]
     for row in range(0, len(chars), 12):

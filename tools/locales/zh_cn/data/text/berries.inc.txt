@@ -95,7 +95,7 @@
 你好！\p你对花越用心，\n它们就开得越美。\p你会喜欢照料花的。我相信。\n这个给你。$
 
 [Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation] 5dd0fb483a
-树果植物生长期间，\n要用吼吼鲸洒水壶浇水。\p哦，还有一件事。\p如果很久不去摘，\n树果会掉到地上。\l但它们还会再发芽。\p是不是很了不起？\n就像它们也有活下去的意志。$
+树果植物生长期间，\n要用吼吼鲸喷壶浇水。\p哦，还有一件事。\p如果很久不去摘，\n树果会掉到地上。\l但它们还会再发芽。\p是不是很了不起？\n就像它们也有活下去的意志。$
 
 [Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers] 5bc25c3dc0
 我在学姐姐们的样子，\n也在种花！\p给你！\n这是给你的！$

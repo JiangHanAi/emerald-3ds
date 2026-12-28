@@ -14,19 +14,19 @@
 哇啊啊！\p你是宝可梦训练家吧？\n求你了，帮帮我！$
 
 [PetalburgWoods_Text_NoOneCrossesTeamAqua] e3eddd00e5
-嗯？你想干什么？\n怎么，你要保护他？\p敢碍水舰队的事，\n就算是小孩也绝不放过！\p来打一场吧！$
+嗯？你想干什么？\n怎么，你要保护他？\p敢碍海洋队的事，\n就算是小孩也绝不放过！\p来打一场吧！$
 
 [PetalburgWoods_Text_YoureKiddingMe] 149de01808
 开玩笑吧！你挺强的嘛！$
 
 [PetalburgWoods_Text_YouveGotSomeNerve] eafb24dd4d
-唔……你竟敢插手\n水舰队的事！\l再来打一场！\p我倒是想这么说，\n可是我的宝可梦已经……\p而且，我们水舰队\n在卡那兹市还有别的目标。\p今天就放过你！$
+唔……你竟敢插手\n海洋队的事！\l再来打一场！\p我倒是想这么说，\n可是我的宝可梦已经……\p而且，我们海洋队\n在卡那兹市还有别的目标。\p今天就放过你！$
 
 [PetalburgWoods_Text_ThatWasAwfullyClose] b04621e0a8
 呼……\n真是太险了！\p多亏了你，这些重要文件\n才没被抢走。\p我知道了，作为谢礼，\n这个超级球送给你！$
 
 [PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro] 1e1ca60ab8
-那个水舰队的家伙\n是不是说过\l他们也在卡那兹市找东西？$
+那个海洋队的家伙\n是不是说过\l他们也在卡那兹市找东西？$
 
 [PetalburgWoods_Text_ICantBeWastingTime] 11dcacc12b
 糟糕！这是紧急情况！\n我没时间耽搁了！$

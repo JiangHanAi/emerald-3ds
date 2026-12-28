@@ -5,4 +5,4 @@
 他们似乎不卖对战帐篷的\n必胜攻略……\p看来终究还是得靠\n自己的智慧……$
 
 [VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon] d26dddb4ef
-巢穴球对变弱的宝可梦\n效果更好。\p绿荫镇是唯一能\n买到它的地方。$
+巢穴球对变弱的宝可梦\n效果更好。\p绿茵镇是唯一能\n买到它的地方。$

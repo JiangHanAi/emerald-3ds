@@ -1,14 +1,14 @@
 [SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts] 6ec8b551d6
-是的？如果你找库斯诺吉，\n那就是我。\p啊！这一定是我从得文公司\n兹伏奇先生那里订的零件。\p谢谢你！太好了！\n这样就能准备探险了。$
+是的？如果你找楠木，\n那就是我。\p啊！这一定是我从得文公司\n兹伏奇先生那里订的零件。\p谢谢你！太好了！\n这样就能准备探险了。$
 
 [SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts] d4eccd2026
 嘿嘿嘿，站住！\n那些零件我们收下了！$
 
 [SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou] 211bdd8ca1
-库斯诺吉馆长：什、什么？\n你们是什么人？$
+楠木馆长：什、什么？\n你们是什么人？$
 
 [SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua] 7fe26240ce
-我们是水舰队！\p老大要那些零件！\n闭嘴，交出来！$
+我们是海洋队！\p老大要那些零件！\n闭嘴，交出来！$
 
 [SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat] 68b9db38b5
 呜哇！\n我被一个小孩打败了！$
@@ -29,16 +29,16 @@
 我来看看抢点零件怎么拖这么久，\n结果你们这些废物\l连个小孩都拦不住？$
 
 [SlateportCity_OceanicMuseum_2F_Text_ArchieWarning] 03e015637d
-我们是水舰队，\n我们热爱大海！\p而我是水舰队的首领，\n水梧桐！\p你为什么要妨碍我们？\p……不！不可能！\n你不是熔岩队的人吧？\p等等，那也不对。\n你的穿着不像。\p………………\n………………\p宝可梦、人类……一切生命\n都依赖大海。\p所以，水舰队致力于\n扩大海洋。\p你不觉得吗？我们做的\n是了不起的大事。\p唉，算了……\n你还太小，还不理解\l我们崇高的目标。\p但我警告你，别再想着\n妨碍我们的计划。\p否则你要付出\n惨重代价！\p别忘了！$
+我们是海洋队，\n我们热爱大海！\p而我是海洋队的首领，\n水梧桐！\p你为什么要妨碍我们？\p……不！不可能！\n你不是熔岩队的人吧？\p等等，那也不对。\n你的穿着不像。\p………………\n………………\p宝可梦、人类……一切生命\n都依赖大海。\p所以，海洋队致力于\n扩大海洋。\p你不觉得吗？我们做的\n是了不起的大事。\p唉，算了……\n你还太小，还不理解\l我们崇高的目标。\p但我警告你，别再想着\n妨碍我们的计划。\p否则你要付出\n惨重代价！\p别忘了！$
 
 [SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs] 7813d999cd
-库斯诺吉馆长：你是……\n啊，好，你是{PLAYER}{KUN}……\p总之，刚才真是紧张！\n谢谢你救了我们！\p哦，对了，我差点忘了\n你还从得文带来了零件！$
+楠木馆长：你是……\n啊，好，你是{PLAYER}{KUN}……\p总之，刚才真是紧张！\n谢谢你救了我们！\p哦，对了，我差点忘了\n你还从得文带来了零件！$
 
 [SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo] 5471c13519
-库斯诺吉馆长：哎呀！\n没时间浪费了！\p我们得马上出发\n进行海底探险。\p再次谢谢你，不过我\n得走了！\p你可以随意四处看看\n我们的设施。$
+楠木馆长：哎呀！\n没时间浪费了！\p我们得马上出发\n进行海底探险。\p再次谢谢你，不过我\n得走了！\p你可以随意四处看看\n我们的设施。$
 
 [SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip] 8935d9fce1
-我在这里看到过一艘船的模型。\p让我想起武斗镇附近的\n那艘废弃船……$
+我在这里看到过一艘船的模型。\p让我想起武斗镇附近的\n那艘弃船……$
 
 [SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum] 908e2d7343
 不准在博物馆里乱跑！$
@@ -65,7 +65,7 @@
 这是关于海水流动的展示。\p“在靠近海面的地方，\n海水被风驱动成洋流。”$
 
 [SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica] db4a6f1184
-“渡轮潮汐号\p“库斯诺吉造船厂正在建造的\n船只的比例模型。”$
+“渡轮破浪号\p“楠木造船厂正在建造的\n船只的比例模型。”$
 
 [SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica] bab17d01a9
 “潜水探险者1号\p“高性能海底探险潜水艇\n的复制品。”$

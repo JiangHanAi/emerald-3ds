@@ -2,7 +2,7 @@
 分类
 
 [sText_SkillsIVs] 31137d2580 width=84
-个体  (0-31)
+个体值 (0-31)
 
 [sText_SkillsEVs] e5d025e217 width=84
-努力  (0-255)
+努力值 (0-255)

@@ -5,7 +5,7 @@
 这里是对战工厂！\n去寻找最强硬的宝可梦吧！$
 
 [BattleFrontier_OutsideWest_Text_BattlePikeSign] 3b03472754
-这里是对战管道！\n从三条路中选一条！$
+这里是对战水管！\n从三条路中选一条！$
 
 [BattleFrontier_OutsideWest_Text_ThisIsBattleTower] d0190cd18e
 这里是对战塔。\p训练家带着他们培养得最好的\n宝可梦来参加淘汰赛。$
@@ -56,16 +56,16 @@
 那是对战工厂。\n你可以在那里租到强力的宝可梦。\p不过我不禁好奇。\n那些租借的宝可梦是谁培养的？$
 
 [BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper] 09c3cdab61
-因为饭匙蛇，我很怕\n进对战管道……\p可、可我大老远来到这里，\n所以我要征服一切！\l……发抖……$
+因为饭匙蛇，我很怕\n进对战水管……\p可、可我大老远来到这里，\n所以我要征服一切！\l……发抖……$
 
 [BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors] 8e00139050
 我们来玩石头剪刀布吧！\n一、二、三！\p………………$
 
 [BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge] 18b97bc305
-耶！我赢了！\n我要去挑战对战管道！$
+耶！我赢了！\n我要去挑战对战水管！$
 
 [BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge] 3b7994ca49
-哦，不……\n我输了。\p看来我今天运气不好。\n我把对战管道的挑战\l推迟到明天。$
+哦，不……\n我输了。\p看来我今天运气不好。\n我把对战水管的挑战\l推迟到明天。$
 
 [BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling] b01004c282
 我相信我是这里唯一一个\n不知为何会选择钓鱼\l而不是对战的人。\p嗯？这里什么都钓不到？\n真让人失望……$
@@ -92,16 +92,16 @@
 咔嚓，咔嚓……\p看来这个广场上挤满了\n厉害的人。\p咔嚓，咔嚓……$
 
 [BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike] 607f14ac38
-咔嚓，咔嚓……\p前一阵子，我在对战管道\n遇见一个大姐姐。\p她那双眼睛凶得\n让人害怕。\p咔嚓，咔嚓……\p她火冒三丈：“你能不能别吃了！”\n然后她把我揍了一顿。\p那经历确实让人\n吓得起鸡皮疙瘩。\p咔嚓，咔嚓……$
+咔嚓，咔嚓……\p前一阵子，我在对战水管\n遇见一个大姐姐。\p她那双眼睛凶得\n让人害怕。\p咔嚓，咔嚓……\p她火冒三丈：“你能不能别吃了！”\n然后她把我揍了一顿。\p那经历确实让人\n吓得起鸡皮疙瘩。\p咔嚓，咔嚓……$
 
 [BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet] c09167ccb4
 嗯？你在说什么？\n那算什么！\p上次我为他加油的时候，\n我们目光相接，火花四射！$
 
 [BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering] e4d2210b97
-什么——？！\n噗！\p那只是因为我正好\n坐在你旁边！\p巨蛋之星会看向我们这边，\n只是因为我的加油声最响！$
+什么——？！\n噗！\p那只是因为我正好\n坐在你旁边！\p巨蛋超级巨星会看向我们这边，\n只是因为我的加油声最响！$
 
 [BattleFrontier_OutsideWest_Text_DomeAceIsMine] 051e75c384
-哦，别说了！\n把声音放低点！\p你们这种随大流的粉丝\n还是去给道馆馆主加油吧！\p巨蛋之星是我的！\n是我唯一的偶像！$
+哦，别说了！\n把声音放低点！\p你们这种随大流的粉丝\n还是去给道馆馆主加油吧！\p巨蛋超级巨星是我的！\n是我唯一的偶像！$
 
 [BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers] 2c52d2cb53
 在那边吵吵闹闹的那些人……\p很难相信，但他们曾经\n也是训练家，而且很优秀。\p他们过去强得惊人，\n而且很有名。\p可他们在一场锦标赛上\n被某位训练家彻底击溃。\p他们被打得太惨，\n反而迷上了那位训练家。\p现在他们只是那位训练家的粉丝。\n他们每天都会去对战巨蛋\l为偶像加油。$

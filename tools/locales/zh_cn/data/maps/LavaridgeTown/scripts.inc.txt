@@ -2,13 +2,13 @@
 小遥：{PLAYER}{KUN}！好久不见！\p哦？我去泡温泉的时候，\n你拿到了釜炎道馆的徽章。\p你一定收集了\n不少好宝可梦……\l不，我相信你培养了不少。\p这个给你应该没问题。$
 
 [LavaridgeTown_Text_MayExplainGoGogglesChallengeDad] df8426b131
-小遥：有那副防沙护目镜，\n穿过111号道路附近的沙漠\l就没问题了。\p不过，哇，{PLAYER}{KUN}……\n你在挑战道馆……\p我猜你这么努力，\n是不想输给我吧！\p{PLAYER}{KUN}，我想我也该去\n挑战橙华道馆的你爸爸了。\p再见！$
+小遥：有那副GOGO护目镜，\n穿过111号道路附近的沙漠\l就没问题了。\p不过，哇，{PLAYER}{KUN}……\n你在挑战道馆……\p我猜你这么努力，\n是不想输给我吧！\p{PLAYER}{KUN}，我想我也该去\n挑战橙华道馆的你爸爸了。\p再见！$
 
 [LavaridgeTown_Text_BrendanNiceBadgesTakeThis] c3fe47a021
-祐树：{PLAYER}，嘿，好久不见。\n最近怎么样？\p嗯……\n徽章收得不错嘛。\p好吧。\n这个给你也无妨。$
+佑树：{PLAYER}，嘿，好久不见。\n最近怎么样？\p嗯……\n徽章收得不错嘛。\p好吧。\n这个给你也无妨。$
 
 [LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad] 43fbff5fa0
-祐树：如果打算去111号道路\n附近的沙漠，就带上这个吧。\p那里应该有只住在沙漠里的\n宝可梦。\l你可以去找找看。\p至于我……\n我在考虑去挑战橙华市的\l道馆馆主千里。\p{PLAYER}，和你不一样，\n你爸爸看起来真的很强。\p回头见！$
+佑树：如果打算去111号道路\n附近的沙漠，就带上这个吧。\p那里应该有只住在沙漠里的\n宝可梦。\l你可以去找找看。\p至于我……\n我在考虑去挑战橙华市的\l道馆馆主千里。\p{PLAYER}，和你不一样，\n你爸爸看起来真的很强。\p回头见！$
 
 [LavaridgeTown_Text_HaveEggWillYouTakeIt] dd944f0ccd
 我这里有一颗蛋。\p我本想把它埋在温泉边\n的热沙里孵化。\l但这样好像还不够……\p听说最好是让它和宝可梦\n待在一起，\l带着它到处走。\p你是训练家吧？\n而且你的宝可梦看起来很有活力。\p那么，怎么样？\n愿意把这颗蛋拿去孵化吗？$

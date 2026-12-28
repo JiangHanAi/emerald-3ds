@@ -68,7 +68,7 @@
 城市恢复了平静……$
 
 [SootopolisCity_Text_CaveOfOriginPleaseLeave] 5cf94beffe
-你是谁？\p这里是起源洞窟。\p据说在送火山安息的宝可梦的灵魂，\n会在这里重生。\p请离开吧。$
+你是谁？\p这里是觉醒神殿。\p据说在送神山安息的宝可梦的灵魂，\n会在这里重生。\p请离开吧。$
 
 [SootopolisCity_Text_LeadSuperiorTrainerToCave] 539aaeb98f
 拥有坚强意志和卓越才能的人……\p对各种各样的宝可梦拥有\n知识和经验的训练家……\p如果这样的人出现，米可利\n吩咐过我，要把那位\l训练家带到这里来。$
@@ -77,7 +77,7 @@
 哎呀……\p两只被唤醒的宝可梦的冲突，\n被第三只宝可梦的觉醒\l平息了……$
 
 [SootopolisCity_Text_CaveOfOriginSleepsToo] b53d497716
-这里是起源洞窟……\p危机过去之后，\n洞窟也要睡去了……$
+这里是觉醒神殿……\p危机过去之后，\n洞窟也要睡去了……$
 
 [SootopolisCity_Text_SootopolisSkyBeautiful] 8567c37788
 琉璃市是建在火山口里\n的城镇。\p抬头看天，也能看到\n火山口的边缘。\l所以看到的只是圆圆的一片天。\p但正因如此，琉璃市上方的\n天空才最美。$
@@ -104,7 +104,7 @@
 赤焰松：原来超级远古的宝可梦\n不只是固拉多和盖欧卡……\p我们白白谋划、拼命折腾，\n那只宝可梦却只是轻轻一动，\l就让一切恢复如初，\l仿佛什么都没发生过……\p呵……\n呵呵呵……$
 
 [SootopolisCity_Text_KyogreCalmDown] c37a04e39e
-水梧桐：盖欧卡！怎么了？！\n看这边！是朱红宝珠！\l冷静下来！盖欧卡！\p………………\n………………\p不行！\n它完全没有反应！$
+水梧桐：盖欧卡！怎么了？！\n看这边！是朱红色宝珠！\l冷静下来！盖欧卡！\p………………\n………………\p不行！\n它完全没有反应！$
 
 [SootopolisCity_Text_TryingMeaninglessToPokemon] 1762c1dbdc
 水梧桐：盖欧卡和固拉多\n都飞得不知去向了。\p丰缘的天气也恢复了\n正常……\p哈哈……\n哈哈哈……\p也许我们想做的事，\n对宝可梦来说微不足道，\l甚至毫无意义……$
@@ -128,13 +128,13 @@
 大吾：那就是烈空坐……\p两只暴走的宝可梦竟然\n吓得逃走了，真厉害……$
 
 [SootopolisCity_Text_MaxieArchieLeft] 02970c21cf
-大吾：看来赤焰松和水梧桐\n都去了什么地方。\p他们大概是去送火山\n还回那些宝珠……$
+大吾：看来赤焰松和水梧桐\n都去了什么地方。\p他们大概是去送神山\n还回那些宝珠……$
 
 [SootopolisCity_Text_HaventYouScaledSkyPillar] cbbcf03743
 米可利：哦？\n{PLAYER}{KUN}？\p你还没登上天空之柱吗？\p我相信你一定能到达\n天空之柱的顶端……$
 
 [SootopolisCity_Text_AquaMagmaDidntMeanHarm] ee9c261464
-米可利：{PLAYER}{KUN}……\p熔岩队和水舰队的首领，\n我想他们并不是出于恶意。\p听听他们自己怎么说，\n也没什么坏处。$
+米可利：{PLAYER}{KUN}……\p熔岩队和海洋队的首领，\n我想他们并不是出于恶意。\p听听他们自己怎么说，\n也没什么坏处。$
 
 [SootopolisCity_Text_ThankYouForHelpAcceptThis] 063e6ee999
 米可利：{PLAYER}{KUN}……\n我的眼睛没有看错。\p多亏你帮忙，琉璃市……\n不，整个丰缘都得救了。\p我代表大家谢谢你。\p这是我的一点心意。\n请收下。$

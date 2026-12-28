@@ -1,5 +1,5 @@
 [sText_MysteryGiftOldSeaMapForYou] 4a4ca5fd5c
-感谢你使用神秘\n礼物系统。\p让我确认一下——你是{PLAYER}吗？\p我们收到了这张寄给你的\n古代海图。$
+感谢你使用神秘\n礼物系统。\p让我确认一下——你是{PLAYER}吗？\p我们收到了这张寄给你的\n古航海图。$
 
 [sText_MysteryGiftOldSeaMapUseAtPort] 92253a72d5
 看起来是在水静市的港口\n使用的。\p何不去试试，看看\n那是什么？$

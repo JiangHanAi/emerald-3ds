@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Simplified Chinese: reviewed the approved terminology and associated dialogue,
+  including project-specific naming exceptions. Preserve existing save-name byte
+  assignments; append 楠 to the font map instead of reordering existing glyphs.
+- Localize battle, party and summary ailment badges (including all four battler
+  sprite sets), with full native HUD glyphs and original-size tile fallbacks.
+  Retain HP in battle labels and HP-related messages; leave other languages intact.
+- New synthetic status-art and font-mask checks exercise the localized render
+  paths without using a ROM or a save. Real console/emulator appearance still
+  requires acceptance.
+
 ## 0.6.2 — 2026-12-27
 
 - Audio: bundled open-source OpenDSP (`v1.3.1`, BSD 2-Clause) as an automatic

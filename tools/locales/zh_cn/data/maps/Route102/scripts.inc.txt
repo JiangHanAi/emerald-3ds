@@ -1,8 +1,8 @@
 [Route102_Text_WatchMeCatchPokemon] 9303851226
-小胜：{PLAYER}……\n宝可梦就藏在这样的高草里\l对吧？\p请看着我，看看我能不能\n好好地抓到一只。\p……哇！$
+小光：{PLAYER}……\n宝可梦就藏在这样的高草里\l对吧？\p请看着我，看看我能不能\n好好地抓到一只。\p……哇！$
 
 [Route102_Text_WallyIDidIt] f95a774234
-小胜：我做到了……这是我的……\n我的宝可梦！$
+小光：我做到了……这是我的……\n我的宝可梦！$
 
 [Route102_Text_LetsGoBack] 327758756f
 {PLAYER}，谢谢你！\n我们回道馆吧！$
@@ -14,7 +14,7 @@
 我要抓一大堆\n宝可梦！$
 
 [Route102_Text_RouteSignOldale] c5a61c3bcd
-102号道路\n{RIGHT_ARROW} 未白镇$
+102号道路\n{RIGHT_ARROW} 古玫镇$
 
 [Route102_Text_RouteSignPetalburg] ce92143b81
 102号道路\n{LEFT_ARROW} 橙华市$

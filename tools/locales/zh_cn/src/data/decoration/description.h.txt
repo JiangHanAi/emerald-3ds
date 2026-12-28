@@ -272,7 +272,7 @@
 夜巡灵玩偶，放在\n垫子或桌上。
 
 [DecorDesc_WYNAUT_DOLL] 88e47a6666 width=105
-果然宝宝玩偶，放\n在垫子或桌上。
+小果然玩偶，放\n在垫子或桌上。
 
 [DecorDesc_BALTOY_DOLL] cd23480422 width=105
 天秤偶玩偶，放在\n垫子或桌上。

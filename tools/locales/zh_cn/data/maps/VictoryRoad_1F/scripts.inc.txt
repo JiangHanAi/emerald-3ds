@@ -1,20 +1,20 @@
 [VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore] c3e52cdc42
-小胜：嗨！{PLAYER}！\p看到我在这里，你一定很吃惊吧！\p我能走到这里，\n全靠你！\p{PLAYER}，那次输给你\n让我变强了！\p但我不会再输了！\p我要赢！为了给过我\n勇气和力量的宝可梦！\p好……我来了！$
+小光：嗨！{PLAYER}！\p看到我在这里，你一定很吃惊吧！\p我能走到这里，\n全靠你！\p{PLAYER}，那次输给你\n让我变强了！\p但我不会再输了！\p我要赢！为了给过我\n勇气和力量的宝可梦！\p好……我来了！$
 
 [VictoryRoad_1F_Text_WallyEntranceDefeat] b37e8b9b15
 哇！\n{PLAYER}，你果然很强！$
 
 [VictoryRoad_1F_Text_WallyPostEntranceBattle] 4ea1efc8b4
-小胜：今天我没能赢你，\n{PLAYER}，但总有一天，\l我会追上你的！$
+小光：今天我没能赢你，\n{PLAYER}，但总有一天，\l我会追上你的！$
 
 [VictoryRoad_1F_Text_WallyIntro] 0c2fbb4706
-小胜：嗨！{PLAYER}！\p从那以后我变强了！\n我想让你看看，{PLAYER}！\p好……我来了！$
+小光：嗨！{PLAYER}！\p从那以后我变强了！\n我想让你看看，{PLAYER}！\p好……我来了！$
 
 [VictoryRoad_1F_Text_WallyDefeat] b37e8b9b15
 哇！\n{PLAYER}，你果然很强！$
 
 [VictoryRoad_1F_Text_WallyPostBattle] 97e13b6ff4
-小胜：这次我也没能赢你……\n但总有一天，{PLAYER}，\l我会追上你……\p然后去挑战宝可梦联盟！$
+小光：这次我也没能赢你……\n但总有一天，{PLAYER}，\l我会追上你……\p然后去挑战宝可梦联盟！$
 
 [VictoryRoad_1F_Text_EdgarIntro] 77821fe24b
 我走到这里好几次了，\n但最后一段路实在太长……$

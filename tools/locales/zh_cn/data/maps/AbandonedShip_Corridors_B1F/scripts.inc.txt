@@ -14,7 +14,7 @@
 门锁着。\p门上写着“储物室”。$
 
 [AbandonedShip_Corridors_B1F_Text_InsertedStorageKey] e0b2dc26ee
-{PLAYER}插入并转动了\n储物室钥匙。\p插进去的钥匙卡住了，\n但门开了。$
+{PLAYER}插入并转动了\n仓库钥匙。\p插进去的钥匙卡住了，\n但门开了。$
 
 [AbandonedShip_Text_TheDoorIsOpen] f4f785ca71
 门开着。$

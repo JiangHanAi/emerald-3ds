@@ -167,7 +167,7 @@
 呜哇啊啊啊啊！\p我本来有好多道具，可我一输，\n就全部弄丢了！\p呜哇啊啊啊啊！$
 
 [BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing] 763e281ffb
-欢迎回来！\n你做到了不可能的事！\p你击败了金字塔之王，\n征服了对战金字塔！$
+欢迎回来！\n你做到了不可能的事！\p你击败了金字塔法老，\n征服了对战金字塔！$
 
 [BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints] f3147bbdad
 年轻的探险家！\n为表彰你的勇气，\l我们授予你这些对战点数！$

@@ -1,5 +1,5 @@
 [Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened] ba8ed0c5f1
-{PLAYER}在门上写下了密码。\p“魔术大师很受欢迎。”\n……………………\p锁咔嗒一声开了！$
+{PLAYER}在门上写下了密码。\p“戏法大王很受欢迎。”\n……………………\p锁咔嗒一声开了！$
 
 [Route110_TrickHousePuzzle3_Text_JustinIntro] fb67f24854
 我又回到同一个地方了！$

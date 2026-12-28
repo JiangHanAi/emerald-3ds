@@ -74,7 +74,7 @@
 我站在老大这边……$
 
 [MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided] daa3e4c9b1
-赤焰松：我们没能让火山喷发……\p我们唤醒了固拉多\n却控制不住它……\p我们扩大陆地的目标\n难道是错的？\p………………\n………………\p如果……\n如果我们熔岩队错了……\l………………\p那么水舰队扩大海洋的目标\n是不是也同样错了？$
+赤焰松：我们没能让火山喷发……\p我们唤醒了固拉多\n却控制不住它……\p我们扩大陆地的目标\n难道是错的？\p………………\n………………\p如果……\n如果我们熔岩队错了……\l………………\p那么海洋队扩大海洋的目标\n是不是也同样错了？$
 
 [MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp] d22b689fe6
 赤焰松：好吧……\n我们放弃燃料……\p看来还有些更重要的\n事情需要我去弄清……$

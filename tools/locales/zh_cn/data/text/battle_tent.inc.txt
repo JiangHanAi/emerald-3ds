@@ -56,13 +56,13 @@
 我们一直期待\n你的到来。\p在带你去对战帐篷之前，\n我必须保存游戏。请稍等。$
 
 [VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent] 47bab0abb4
-欢迎来到对战帐篷\n绿荫会场！\p在这里，将考验训练家\n对宝可梦的信任。$
+欢迎来到对战帐篷\n绿茵会场！\p在这里，将考验训练家\n对宝可梦的信任。$
 
 [VerdanturfTown_BattleTentLobby_Text_TakeChallenge] 0481bf398e
-你想挑战绿荫\n对战帐篷吗？$
+你想挑战绿茵\n对战帐篷吗？$
 
 [VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent] 01f4953d92
-在绿荫对战帐篷，\n有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败\n三位训练家赢得这份荣誉，\l我们将赠予你一份奖品。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
+在绿茵对战帐篷，\n有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败\n三位训练家赢得这份荣誉，\l我们将赠予你一份奖品。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
 
 [VerdanturfTown_BattleTentLobby_Text_ReturnFortified] 9f6c41d309
 等你磨炼好内心和宝可梦，\n就必须回来。$
@@ -170,13 +170,13 @@
 凯那对战帐篷的宝可梦\n全部是租借的。\p所有租借宝可梦都\n保持在30级。$
 
 [VerdanturfTown_BattleTentLobby_Text_RulesAreListed2] b516a4ac2f
-这里列出了绿荫对战帐篷的规则。$
+这里列出了绿茵对战帐篷的规则。$
 
 [VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading] d059e37e85
 你想阅读哪一项？$
 
 [VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules] f4096c7288
-在绿荫对战帐篷，\n宝可梦必须自己思考和\l战斗。\p与野生的宝可梦不同，和人\n一起生活的宝可梦会\l因性格不同而有不同表现。$
+在绿茵对战帐篷，\n宝可梦必须自己思考和\l战斗。\p与野生的宝可梦不同，和人\n一起生活的宝可梦会\l因性格不同而有不同表现。$
 
 [VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules] a222d68ff9
 依性格不同，宝可梦可能\n无论何时都喜欢攻击。\p另一种宝可梦可能喜欢\n保护自己不受伤害。\p还有一种可能喜欢让对手\n烦恼或困惑。\p由于性格，宝可梦会有\n自己擅长使用的喜好招式。\p它也可能讨厌某些\n用起来不顺手的招式。$
@@ -194,4 +194,4 @@
 在这个对战帐篷，对手的等级\n会根据你宝可梦的\l等级进行调整。\p不过，你面对的任何训练家\n都不会有30级以下的宝可梦。$
 
 [VerdanturfTown_BattleTentLobby_Text_RulesAreListed] b516a4ac2f
-这里列出了绿荫对战帐篷的规则。$
+这里列出了绿茵对战帐篷的规则。$

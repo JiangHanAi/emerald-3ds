@@ -50,16 +50,16 @@
 小遥：接下来该去哪里\n找宝可梦呢？$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese] 9c2505532c
-祐树：哦……\n你也拿到图鉴了啊。\p那么，这个给你。\n拿去吧。$
+佑树：哦……\n你也拿到图鉴了啊。\p那么，这个给你。\n拿去吧。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls] b05a4b3f33
-祐树：宝可梦当然是\n越多越有意思。\p我要到处去探索，\n寻找各种不同的宝可梦。\p要是遇到帅气的宝可梦，\n我就用精灵球把它收服。$
+佑树：宝可梦当然是\n越多越有意思。\p我要到处去探索，\n寻找各种不同的宝可梦。\p要是遇到帅气的宝可梦，\n我就用精灵球把它收服。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull] 408786b5e6
 喂，你的背包满了。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext] a1fd04ce9e
-祐树：接下来该去哪里\n找宝可梦呢……$
+佑树：接下来该去哪里\n找宝可梦呢……$
 
 [LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine] 640ab90ecc
 是一台看起来很精密的机器。\n博士一定是用它来做研究的。$
@@ -80,7 +80,7 @@
 小遥：嘿嘿！\p连我的图鉴都能升级，\n真是太酷了！\p这都是因为你出去\n抓了那么多宝可梦，{PLAYER}{KUN}！$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe] b769261b8a
-祐树：我跑遍了整个丰缘地区\n去调查宝可梦。\p你能拿到全国模式的图鉴，\n可得谢谢我。\p没错，你运气不错，{PLAYER}！$
+佑树：我跑遍了整个丰缘地区\n去调查宝可梦。\p你能拿到全国模式的图鉴，\n可得谢谢我。\p没错，你运气不错，{PLAYER}！$
 
 [LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone] a0a9b41385
 小田卷博士：好，全都完成了！$
@@ -95,7 +95,7 @@
 小遥：我想暂时\n从实地考察中休息一下。\p这段时间我打算\n在这里帮博士的忙。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork] 64f338dce6
-祐树：暂时\n我不做实地考察了。\p我会在这里\n帮博士一阵子。$
+佑树：暂时\n我不做实地考察了。\p我会在这里\n帮博士一阵子。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon] 2a84ae34bf
 小田卷博士：哦，{PLAYER}{KUN}！\n让我看看你的图鉴。\p………………\n………………\p没错，毫无疑问。\p你真的完成了丰缘地区\n的图鉴。\p这已经不只是厉害了。\p我有件礼物要送给你。\p就当是我对你出色工作的\n一点谢意。\p我的礼物是一只只在其他地区\n才能见到的稀有宝可梦！\p这三只宝可梦，\n你可以任选一只！$
@@ -137,13 +137,13 @@
 小遥：{PLAYER}{KUN}，接下来……\n你打算怎么做？\p是要继续对战，\n磨练自己的实力？\p还是试着去填满\n全国图鉴？\p我打算留在这里\n帮博士的忙。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly] 2767217ac4
-祐树：比起收集宝可梦，\n我更喜欢慢慢地、\l踏实地培养自己选的那一只。$
+佑树：比起收集宝可梦，\n我更喜欢慢慢地、\l踏实地培养自己选的那一只。$
 
 [LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier] 53709b4a5b
 小遥：哦，你好，{PLAYER}{KUN}！\n你去过那个地方了吗，\l对战开拓区？$
 
 [LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier] 9366c25ae6
-祐树：嘿，{PLAYER}！\n你去过那个地方了吗，\l对战开拓区？$
+佑树：嘿，{PLAYER}！\n你去过那个地方了吗，\l对战开拓区？$
 
 [LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall] 526434d548
-………………\n…………滴！\p斯科特：嗨，嗨，{PLAYER}！\n是我，斯科特。\p我现在在潮汐号上。\n在海上真舒服！\p对了……\p有个地方，\n我想邀请你去看看。\p如果你有兴趣，\n就从凯那市或水静市\l坐渡轮过来吧。\p见面时我再详细跟你说。\n我等着你！\p………………\n…………咔嚓！$
+………………\n…………滴！\p亚希达：嗨，嗨，{PLAYER}！\n是我，亚希达。\p我现在在破浪号上。\n在海上真舒服！\p对了……\p有个地方，\n我想邀请你去看看。\p如果你有兴趣，\n就从凯那市或水静市\l坐渡轮过来吧。\p见面时我再详细跟你说。\n我等着你！\p………………\n…………咔嚓！$

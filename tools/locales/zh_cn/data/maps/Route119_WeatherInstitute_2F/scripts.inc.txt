@@ -5,16 +5,16 @@
 我们的计划被一个小孩\n搅了？$
 
 [Route119_WeatherInstitute_2F_Text_Grunt2PostBattle] 2456e04d31
-要是这里造出的宝可梦\n能自由控制天气，\l那我们水舰队就非得拿到不可！$
+要是这里造出的宝可梦\n能自由控制天气，\l那我们海洋队就非得拿到不可！$
 
 [Route119_WeatherInstitute_2F_Text_Grunt3Intro] e25bec02e8
-我们是水舰队！\n哪里出现稀有的东西，\l我们就出现在哪里！$
+我们是海洋队！\n哪里出现稀有的东西，\l我们就出现在哪里！$
 
 [Route119_WeatherInstitute_2F_Text_Grunt3Defeat] 116fba1ca0
 你厉害！$
 
 [Route119_WeatherInstitute_2F_Text_Grunt3PostBattle] 398349e4e8
-你根本不知道我们水舰队\n在做什么！\l别来碍事！$
+你根本不知道我们海洋队\n在做什么！\l别来碍事！$
 
 [Route119_WeatherInstitute_2F_Text_Grunt5Intro] d67afe5b2a
 你不会也是在找那只\n天气宝可梦吧？\p那可不行！\n我们是先来拿的！$
@@ -26,7 +26,7 @@
 哼，那又怎么样？\n我们想要的……\p我们真正想要的\n不在这里……\l嘻嘻嘻嘻……$
 
 [Route119_WeatherInstitute_2F_Text_ShellyIntro] 98b0c53255
-啊哈哈哈！\p你要插手水舰队的事？\p你要么是天不怕地不怕，\n要么就是无知，或者两者都有！\p你可爱得让人恶心！\n我就来收拾你，小鬼！$
+啊哈哈哈！\p你要插手海洋队的事？\p你要么是天不怕地不怕，\n要么就是无知，或者两者都有！\p你可爱得让人恶心！\n我就来收拾你，小鬼！$
 
 [Route119_WeatherInstitute_2F_Text_ShellyDefeat] 4c8b1a961b
 啊哈哈哈！\n你强得让人恶心！$
@@ -35,10 +35,10 @@
 熔岩队到处瞎折腾已经够糟了，\n现在还来一个你！\p你到底为什么\n要来打听我们的事？$
 
 [Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy] a99a086402
-有情况！\p一伙熔岩队刚刚经过了\n天气研究所。\p他们似乎正朝送火山\n去！$
+有情况！\p一伙熔岩队刚刚经过了\n天气研究所。\p他们似乎正朝送神山\n去！$
 
 [Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre] 11ad790b77
-什么？！\p我们不能再浪费时间了！\n我们也得赶紧去送火山！\p啊哈哈哈！\n熔岩队，你们等着！$
+什么？！\p我们不能再浪费时间了！\n我们也得赶紧去送神山！\p啊哈哈哈！\n熔岩队，你们等着！$
 
 [Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon] 158a53502e
 谢谢！\n多亏了你，我们安全了！\p这样谢你也许有点奇怪，\n不过这只宝可梦送给你。$
@@ -47,7 +47,7 @@
 嗯？你好像没有位置\n放这只宝可梦。$
 
 [Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform] 51d7c82551
-{PLAYER}得到了漂浮泡泡！$
+{PLAYER}得到了飘浮泡泡！$
 
 [Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather] 7fbfe34e55
 那只宝可梦会根据天气\n改变外形。\p研究所里还有很多——\n你就带走吧。$

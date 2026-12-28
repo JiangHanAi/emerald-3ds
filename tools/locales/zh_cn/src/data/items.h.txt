@@ -50,7 +50,7 @@
 解眠药
 
 [ITEM_PARALYZE_HEAL] d37d21c7a1
-麻痹药
+解麻药
 
 [ITEM_FULL_RESTORE] 14d3bd9853
 全复药
@@ -113,19 +113,19 @@ PP多项全补剂
 釜炎仙贝
 
 [ITEM_BLUE_FLUTE] f846f4bd34
-蓝色笛子
+蓝色玻璃哨
 
 [ITEM_YELLOW_FLUTE] e7455c6875
-黄色笛子
+黄色玻璃哨
 
 [ITEM_RED_FLUTE] dc2ff90d20
-红色笛子
+红色玻璃哨
 
 [ITEM_BLACK_FLUTE] 7b34ba411f
-黑色笛子
+黑色玻璃哨
 
 [ITEM_WHITE_FLUTE] 96801c2c4d
-白色笛子
+白色玻璃哨
 
 [ITEM_BERRY_JUICE] e533319698
 树果汁
@@ -527,7 +527,7 @@ PP极限提升剂
 不融冰
 
 [ITEM_SPELL_TAG] a2ba398796
-诅咒之符
+咒术之符
 
 [ITEM_TWISTED_SPOON] 80e6462ed5
 弯曲的汤匙
@@ -608,7 +608,7 @@ PP极限提升剂
 吼吼鲸喷壶
 
 [ITEM_DEVON_GOODS] 438001aaf4
-得文零件
+得文的物品
 
 [ITEM_SOOT_SACK] 5c84cd4082
 集灰袋
@@ -659,10 +659,10 @@ GOGO护目镜
 仓库钥匙
 
 [ITEM_ROOT_FOSSIL] 6c944b05fb
-根之化石
+根状化石
 
 [ITEM_CLAW_FOSSIL] e15d0df7b0
-爪之化石
+爪子化石
 
 [ITEM_DEVON_SCOPE] 6b17ecd7bf
 得文侦测镜
@@ -908,10 +908,10 @@ GOGO护目镜
 神秘船票
 
 [ITEM_AURORA_TICKET] 6c521847b8
-曙光船票
+极光船票
 
 [ITEM_POWDER_JAR] 037e2a6e28
-粉末罐
+粉末瓶
 
 [ITEM_RUBY] a09b4dd641
 红宝石
@@ -920,7 +920,7 @@ GOGO护目镜
 蓝宝石
 
 [ITEM_MAGMA_EMBLEM] 3cbdb34196
-熔岩徽章
+熔岩标志
 
 [ITEM_OLD_SEA_MAP] 59487d072d
-古代海图
+古航海图

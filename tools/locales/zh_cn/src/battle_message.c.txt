@@ -203,7 +203,7 @@
 {B_ATK_NAME_WITH_PREFIX}畏缩了！
 
 [sText_PkmnRegainedHealth] 9bd71d28ca
-{B_DEF_NAME_WITH_PREFIX}\n恢复了体力！
+{B_DEF_NAME_WITH_PREFIX}\n恢复了HP！
 
 [sText_PkmnHPFull] e1a8d1a4dd
 {B_DEF_NAME_WITH_PREFIX}的\nHP已经满了！
@@ -221,13 +221,13 @@
 {B_ATK_PREFIX2}的{B_CURRENT_MOVE}\n稍微提高了防御！
 
 [sText_PkmnCoveredByVeil] b1d4223826
-{B_ATK_PREFIX2}的队伍\n被神秘护身覆盖了！
+{B_ATK_PREFIX2}的队伍\n被神秘守护覆盖了！
 
 [sText_PkmnUsedSafeguard] c5cf6a35bf
-{B_DEF_NAME_WITH_PREFIX}的队伍\n受到了神秘护身的保护！
+{B_DEF_NAME_WITH_PREFIX}的队伍\n受到了神秘守护的保护！
 
 [sText_PkmnSafeguardExpired] 8cb0a2c3e0
-{B_ATK_PREFIX3}的队伍\n不再受到神秘护身的保护！
+{B_ATK_PREFIX3}的队伍\n不再受到神秘守护的保护！
 
 [sText_PkmnWentToSleep] 0782b48b11
 {B_ATK_NAME_WITH_PREFIX}\n睡着了！
@@ -266,7 +266,7 @@
 {B_DEF_NAME_WITH_PREFIX}\n被卷入漩涡中！
 
 [sText_PkmnTrappedBySandTomb] 5c72709001
-{B_DEF_NAME_WITH_PREFIX}\n被流沙地狱困住了！
+{B_DEF_NAME_WITH_PREFIX}\n被流沙深渊困住了！
 
 [sText_PkmnWrappedBy] 6ff71ee67a
 {B_DEF_NAME_WITH_PREFIX}被\n{B_ATK_NAME_WITH_PREFIX}的紧束缠住了！
@@ -314,7 +314,7 @@
 {B_DEF_NAME_WITH_PREFIX}\n躲开了攻击！
 
 [sText_PkmnSappedByLeechSeed] 2135ce99c5
-{B_ATK_NAME_WITH_PREFIX}的体力\n被寄生种子吸走了！
+{B_ATK_NAME_WITH_PREFIX}的HP\n被寄生种子吸走了！
 
 [sText_PkmnFastAsleep] 5a409269a9
 {B_ATK_NAME_WITH_PREFIX}\n睡得很熟。
@@ -431,10 +431,10 @@
 {B_ATK_NAME_WITH_PREFIX}\n被困在恶梦中！
 
 [sText_PkmnLaidCurse] 70b45c605f
-{B_ATK_NAME_WITH_PREFIX}削减自己的HP，\n对{B_DEF_NAME_WITH_PREFIX}施下了诅咒！
+{B_ATK_NAME_WITH_PREFIX}削减自己的HP，\n对{B_DEF_NAME_WITH_PREFIX}施下了咒术！
 
 [sText_PkmnAfflictedByCurse] 4918e44e50
-{B_ATK_NAME_WITH_PREFIX}\n受到了诅咒的折磨！
+{B_ATK_NAME_WITH_PREFIX}\n受到了咒术的折磨！
 
 [sText_SpikesScattered] 8f50cf0675
 对手的场地上\n布满了撒菱！
@@ -446,7 +446,7 @@
 {B_ATK_NAME_WITH_PREFIX}识破了\n{B_DEF_NAME_WITH_PREFIX}！
 
 [sText_PkmnPerishCountFell] 9e6c2b0814
-{B_ATK_NAME_WITH_PREFIX}的灭亡之歌\n倒数到{B_BUFF1}！
+{B_ATK_NAME_WITH_PREFIX}的终焉之歌\n倒数到{B_BUFF1}！
 
 [sText_PkmnBracedItself] f640a8731b
 {B_ATK_NAME_WITH_PREFIX}\n做好了准备！
@@ -554,10 +554,10 @@
 {B_ATK_NAME_WITH_PREFIX}封印了\n对手的招式！
 
 [sText_PkmnWantsGrudge] ade6c77671
-{B_ATK_NAME_WITH_PREFIX}想让\n对手背负怨恨！
+{B_ATK_NAME_WITH_PREFIX}想让\n对手背负怨念！
 
 [sText_PkmnLostPPGrudge] ad58c7b757
-{B_ATK_NAME_WITH_PREFIX}的{B_BUFF1}\n因怨恨而耗尽了PP！
+{B_ATK_NAME_WITH_PREFIX}的{B_BUFF1}\n因怨念而耗尽了PP！
 
 [sText_PkmnShroudedItself] 25bbfc5447
 {B_ATK_NAME_WITH_PREFIX}\n用{B_CURRENT_MOVE}裹住了自己！
@@ -569,7 +569,7 @@
 {B_ATK_NAME_WITH_PREFIX}在等待\n目标行动！
 
 [sText_PkmnSnatchedMove] 7101f145c9
-{B_DEF_NAME_WITH_PREFIX}抢夺了\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}的招式！
+{B_DEF_NAME_WITH_PREFIX}将\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}的招式化为己用！
 
 [sText_ElectricityWeakened] 2f7d14446a
 电气的力量\n被削弱了！
@@ -845,7 +845,7 @@
 它在混乱中\n伤害了自己！
 
 [sText_MirrorMoveFailed] 1b2caf4f88
-镜像招式失败了！
+鹦鹉学舌失败了！
 
 [sText_StartedToRain] d16a89ddc1
 下起了雨！
@@ -905,7 +905,7 @@
 金币散落了一地！
 
 [sText_TooWeakForSubstitute] ae9273c1e2
-体力太少，\n无法制造替身！
+HP太少，\n无法制造替身！
 
 [sText_SharedPain] cc15b8d3b2
 双方共享了\n彼此的伤痛！
@@ -1142,7 +1142,7 @@ HP
 {B_PLAYER_NAME}使用了\n{B_LAST_ITEM}！
 
 [sText_WallyUsedItem] 2872131b76
-小胜使用了\n{B_LAST_ITEM}！
+小光使用了\n{B_LAST_ITEM}！
 
 [sText_Trainer1UsedItem] 436e47f6ca
 {B_TRAINER1_CLASS}{B_TRAINER1_NAME}\n使用了{B_LAST_ITEM}！
@@ -1187,7 +1187,7 @@ HP
 某人的
 
 [sText_Lanettes] abc77eae00
-兰妮的
+真由美的
 
 [sText_PkmnDataAddedToDex] c485db84d8
 {B_OPPONENT_MON1_NAME}的数据\n被添加到图鉴了。\p
@@ -1229,7 +1229,7 @@ HP
 {B_SCR_ACTIVE_NAME_WITH_PREFIX}的{B_LAST_ITEM}\n恢复了正常状态！
 
 [sText_PkmnsItemRestoredHealth] 5d27b86e6f
-{B_SCR_ACTIVE_NAME_WITH_PREFIX}的{B_LAST_ITEM}\n恢复了体力！
+{B_SCR_ACTIVE_NAME_WITH_PREFIX}的{B_LAST_ITEM}\n恢复了HP！
 
 [sText_PkmnsItemRestoredPP] 44306013a8
 {B_SCR_ACTIVE_NAME_WITH_PREFIX}的{B_LAST_ITEM}\n恢复了{B_BUFF1}的PP！
@@ -1265,7 +1265,7 @@ HP
 {B_PLAYER_NAME}要\n做什么？
 
 [gText_WhatWillWallyDo] d7f6f490d9 width=112
-小胜要\n做什么？
+小光要\n做什么？
 
 [gText_LinkStandby] 2dd76b6229
 {PAUSE 16}连接待机…
@@ -1277,7 +1277,7 @@ HP
 投球{CLEAR_TO 48}丢方块\n靠近{CLEAR_TO 48}逃跑
 
 [gText_MoveInterfaceType] 23b582f48e
-系/
+属性/
 
 [gText_MoveInterfacePpType] 2fb76952e2 width=30
 {PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}PP\n系/
@@ -1550,7 +1550,7 @@ HP
 PP 
 
 [gText_BattleWallyName] 21d0090a84
-小胜
+小光
 
 [sText_SpaceIs] c24d775265
  是

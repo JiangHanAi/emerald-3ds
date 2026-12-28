@@ -39,6 +39,7 @@
 #include "3ds_platform.h"
 #if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
 #include "3ds_zh_text.h"
+#include "3ds_zh_status.h"
 #endif
 #include "../compat/port_platform.h"
 
@@ -611,6 +612,27 @@ static unsigned TilePixel(const uint8_t *tile, int x, int y)
     return x & 1 ? b >> 4 : b & 15;
 }
 
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+/* At native 3DS resolution the pill is 28x11; use the intact Chinese
+ * glyphs, rather than tracing the compressed six-pixel GBA badge. */
+static bool MakeZhStatusLabel(Label *label, unsigned status)
+{
+    uint8_t mask[CTR_ZH_STATUS_WIDTH * CTR_ZH_STATUS_HEIGHT];
+    if (!CtrZhStatusMask(status, Port_ChineseGlyph, mask))
+        return false;
+    label->x = label->y = 0;
+    label->w = CTR_ZH_STATUS_WIDTH;
+    label->h = CTR_ZH_STATUS_HEIGHT;
+    label->x0 = label->y0 = 0;
+    label->x1 = label->w;
+    label->y1 = label->h;
+    for (unsigned i = 0; i < sizeof(mask); ++i)
+        label->alpha[i] = mask[i] ? 255 : 0;
+    label->made = true;
+    return true;
+}
+#endif
+
 /* The game's labels, from its own graphics, once. */
 static void MakeLabels(const uint16_t *boxTileVram)
 {
@@ -637,6 +659,10 @@ static void MakeLabels(const uint16_t *boxTileVram)
 
         if (sPills[s].made || sPills[s].tries >= LABEL_TRIES)
             continue;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+        if (MakeZhStatusLabel(&sPills[s], s))
+            continue;
+#endif
         memset(bits, 0, sizeof(bits));
         for (int y = 1; y < 7; ++y)
             for (int x = 1; x < 19; ++x)

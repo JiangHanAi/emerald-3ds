@@ -1,5 +1,5 @@
 [Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened] 45421a543a
-{PLAYER}把暗号写在了\n门上。\p“戏法大师很酷。”\n……………………\p锁咔哒一声打开了！$
+{PLAYER}把暗号写在了\n门上。\p“戏法大王很酷。”\n……………………\p锁咔哒一声打开了！$
 
 [Route110_TrickHousePuzzle4_Text_CoraIntro] 13fada56de
 想这种谜题太麻烦了。\n我只想对战！$

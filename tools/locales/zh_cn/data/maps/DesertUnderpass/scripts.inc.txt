@@ -2,4 +2,4 @@
 {PLAYER}找到了根状化石。$
 
 [DesertUnderpass_Text_FoundClawFossil] 6f94187540
-{PLAYER}找到了爪状化石。$
+{PLAYER}找到了爪子化石。$

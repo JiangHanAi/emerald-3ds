@@ -608,8 +608,8 @@ build/opendsp_test$(EXESUFFIX): tests/opendsp_test.c src/3ds_opendsp_decode.c in
 	@mkdir -p $(@D)
 	$(HOSTCC) -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/opendsp_test.c src/3ds_opendsp_decode.c -o $@
 
-VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime
-.PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime
+VERIFY_HOST_CHECKS += verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime verify-zh-status
+.PHONY: verify-gen5-sprite verify-gen5-runtime verify-zh-text verify-zh-ime verify-zh-status
 verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
 	./build/gen5_sprite_test$(EXESUFFIX)
 	"$(PYTHON)" -B tests/gen5_sprites_test.py --c-bin ./build/gen5_sprite_test$(EXESUFFIX)
@@ -620,6 +620,9 @@ verify-gen5-runtime:
 verify-zh-text: build/zh_text_test$(EXESUFFIX)
 	./build/zh_text_test$(EXESUFFIX)
 	"$(PYTHON)" -B tests/zh_font_test.py --c-bin ./build/zh_text_test$(EXESUFFIX) --cc "$(HOSTCC)"
+
+verify-zh-status:
+	"$(PYTHON)" -B tests/zh_status_test.py --cc "$(HOSTCC)"
 
 verify-zh-ime: build/zh_ime_test$(EXESUFFIX) build/zh_pinyin.bin
 	./build/zh_ime_test$(EXESUFFIX) build/zh_pinyin.bin

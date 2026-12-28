@@ -893,7 +893,7 @@
 没有什么是一定的。
 
 [gText_MatchCallEliteFour_Phoebe_Intro1] 620e34657c width=147
-不知道在送火山的
+不知道在送神山的
 
 [gText_MatchCallEliteFour_Phoebe_Intro2] c4ad93b44e width=147
 奶奶还好吗？

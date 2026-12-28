@@ -2,13 +2,13 @@
 这一带被火山灰覆盖，\n呼—呼！\p我有特别的天赋，呼—呼。\p我用火山灰做玻璃，\n再做道具，呼—呼。\p拿上这个去收集灰吧，呼—呼。$
 
 [Route113_GlassWorkshop_Text_ExplainSootSack] ad6f874bec
-拿着那个煤灰袋走过\n成堆的灰，呼—呼。\p它就会装满火山灰，\n呼—呼。\p觉得收集得差不多了，\n就来找我，呼—呼。$
+拿着那个集灰袋走过\n成堆的灰，呼—呼。\p它就会装满火山灰，\n呼—呼。\p觉得收集得差不多了，\n就来找我，呼—呼。$
 
 [Route113_GlassWorkshop_Text_LetsSeeCollectedAshes] a76caadd8a
 你收集到灰了吗，呼—呼？\n让我看看，呼—呼。$
 
 [Route113_GlassWorkshop_Text_NotEnoughAshNeedX] bef7a33e8f
-嗯……\n这里的灰不够，呼—呼。\l这点灰做不了玻璃，呼—呼。\p让我算算……要做一支蓝色玻璃笛，\n你得走{STR_VAR_1}步，\l呼—呼。$
+嗯……\n这里的灰不够，呼—呼。\l这点灰做不了玻璃，呼—呼。\p让我算算……要做一个蓝色玻璃哨，\n你得走{STR_VAR_1}步，\l呼—呼。$
 
 [Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike] d26dd1385d
 哦！\n你收集了不少灰，呼—呼！\p我给你做个玻璃制品，呼—呼！\n你想要哪个，呼—呼？$
@@ -38,7 +38,7 @@
 哦？\n你的电脑里没空间了，呼—呼？\p我先替你保管，\n以后再来吧，呼—呼。$
 
 [Route113_GlassWorkshop_Text_HaventGotYourSootSack] 55b630d385
-哈？你没带着煤灰袋，\n呼—呼。\p要收集火山灰，\n就得一直带着它，呼—呼。$
+哈？你没带着集灰袋，\n呼—呼。\p要收集火山灰，\n就得一直带着它，呼—呼。$
 
 [Route113_GlassWorkshop_Text_FunToBlowGlassFlute] ca4af8ae09
 老板说话的时候，\n吹玻璃笛真好玩。\p呼—呼！呼—呼！$

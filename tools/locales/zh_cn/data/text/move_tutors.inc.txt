@@ -26,7 +26,7 @@
 在草里滚来滚去让我很开心。\n来吧，一起滚！$
 
 [MoveTutor_Text_FuryCutterTeach] 1ee74ac57a
-有一个招式，连续使用\n就会越来越强。\p那是虫属性的招式，\n酷得不得了。\p它叫连切。\n要我教给宝可梦吗？$
+有一个招式，连续使用\n就会越来越强。\p那是虫属性的招式，\n酷得不得了。\p它叫连斩。\n要我教给宝可梦吗？$
 
 [MoveTutor_Text_FuryCutterDeclined] e42957a909
 我们不在一个频道上。$

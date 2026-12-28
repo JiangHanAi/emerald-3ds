@@ -89,7 +89,7 @@
 第三项判定因素是“体”。\n这一项依据对战结束时\l剩余的HP。\p评分会考虑宝可梦在对战开始\n时的HP，以及结束时\l剩余的HP。$
 
 [BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon] 6e6ae94422
-从竞技场大亨手中夺得的胜利，\n以及横扫七位训练家！\p我们恭喜你完成了\n最精彩的挑战！$
+从竞技场主将手中夺得的胜利，\n以及横扫七位训练家！\p我们恭喜你完成了\n最精彩的挑战！$
 
 [BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints] b2c554f52f
 我亲爱的挑战者，为表彰你\n不屈不挠的斗志，请\l收下这些对战点数。$

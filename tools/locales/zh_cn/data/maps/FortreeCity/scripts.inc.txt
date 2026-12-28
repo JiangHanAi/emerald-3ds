@@ -23,10 +23,10 @@
 有看不见的东西挡着路。$
 
 [FortreeCity_Text_UnseeableUseDevonScope] ceb2773fa9
-有看不见的东西挡着路。\p要使用得文观测镜吗？$
+有看不见的东西挡着路。\p要使用得文侦测镜吗？$
 
 [FortreeCity_Text_UsedDevonScopePokemonFled] 1395ff5155
-{PLAYER}使用了得文观测镜。\p一只看不见的宝可梦\n完全显形了！\p那只受惊的宝可梦逃走了！$
+{PLAYER}使用了得文侦测镜。\p一只看不见的宝可梦\n完全显形了！\p那只受惊的宝可梦逃走了！$
 
 [FortreeCity_Text_CitySign] 4ad949026d
 茵郁市\n“与自然嬉戏的树冠之城。”$

@@ -5,7 +5,7 @@
 米可利：{PLAYER}{KUN}，你也许\n知道烈空坐现在在哪里？\p如果知道，请告诉我。$
 
 [CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin] 89eb687263
-米可利：起源洞窟？\n可那里就在这里啊！\l我得请你再好好想想！\p求你了，我需要你想想\n烈空坐现在可能在哪里。$
+米可利：觉醒神殿？\n可那里就在这里啊！\l我得请你再好好想想！\p求你了，我需要你想想\n烈空坐现在可能在哪里。$
 
 [CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat] 950cd87366
 米可利：送神山？\p可我早先在那里见到老婆婆时，\n她并没有提到。\p我很怀疑那位老婆婆会\n对我隐瞒什么……\p{PLAYER}{KUN}，能请你再\n仔细想想吗？$

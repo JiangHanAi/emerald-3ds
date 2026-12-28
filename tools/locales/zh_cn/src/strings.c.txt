@@ -38,7 +38,7 @@
 撤退
 
 [gText_MenuRest] cbaaa18133 width=42
-睡觉
+中断
 
 [gText_Son] f0cbc0ee7d width=72
 儿子
@@ -278,7 +278,7 @@
 {PLAYER}使用了\n{STR_VAR_2}。{PAUSE_UNTIL_PRESS}
 
 [gText_RepelEffectsLingered] 37dbd0dd2f width=208
-但是之前使用的驱虫喷雾\n效果还在。{PAUSE_UNTIL_PRESS}
+但是之前使用的除虫喷雾\n效果还在。{PAUSE_UNTIL_PRESS}
 
 [gText_UsedVar2WildLured] 322a9f6905 width=208
 {PLAYER}使用了\n{STR_VAR_2}。\p野生宝可梦会被吸引过来。{PAUSE_UNTIL_PRESS}
@@ -488,7 +488,7 @@
 信息
 
 [gPCText_Jump] bb0d79b578 width=90
-跳起
+跳转盒子
 
 [gPCText_Machine] 1d6e327716 width=90
 机械
@@ -500,7 +500,7 @@
 移动
 
 [gPCText_Name] a9d371451b width=90
-名字
+命名
 
 [gPCText_Place] 1127ccbfa2 width=90
 放置
@@ -1607,7 +1607,7 @@ Lv.
 ＨＰ增强剂{CLEAR_TO 0x64}1BP
 
 [gText_Leftovers48BP] 732eb17301 width=112
-剩饭{CLEAR_TO 0x5E}48BP
+吃剩的东西{CLEAR_TO 0x5E}48BP
 
 [gText_WhiteHerb48BP] 74f30e07be width=112
 白色香草{CLEAR_TO 0x5E}48BP
@@ -1643,13 +1643,13 @@ Lv.
 食梦{CLEAR_TO 0x4E}24BP
 
 [gText_MegaPunch24BP] 3bd6a6b399 width=104
-百万吨拳击{CLEAR_TO 0x4E}24BP
+百万吨重拳{CLEAR_TO 0x4E}24BP
 
 [gText_MegaKick48BP] 7d66aff79f width=104
-百万吨飞踢{CLEAR_TO 0x4E}48BP
+百万吨重踢{CLEAR_TO 0x4E}48BP
 
 [gText_BodySlam48BP] d25e02cd85 width=104
-压击{CLEAR_TO 0x4E}48BP
+泰山压顶{CLEAR_TO 0x4E}48BP
 
 [gText_RockSlide48BP] 7a8f1e6c0b width=104
 岩崩{CLEAR_TO 0x4E}48BP
@@ -1670,7 +1670,7 @@ Lv.
 打鼾{CLEAR_TO 0x4E}24BP
 
 [gText_MudSlap24BP] f0e6ec61ea width=104
-泥巴射击{CLEAR_TO 0x4E}24BP
+掷泥{CLEAR_TO 0x4E}24BP
 
 [gText_Swift24BP] 97b2dc07a7 width=104
 高速星星{CLEAR_TO 0x4E}24BP
@@ -1679,7 +1679,7 @@ Lv.
 冰冻之风{CLEAR_TO 0x4E}24BP
 
 [gText_Endure48BP] f3875fb2c0 width=104
-忍耐{CLEAR_TO 0x4E}48BP
+挺住{CLEAR_TO 0x4E}48BP
 
 [gText_PsychUp48BP] 0bd353b6ec width=104
 自我暗示{CLEAR_TO 0x4E}48BP
@@ -1694,19 +1694,19 @@ Lv.
 火焰拳{CLEAR_TO 0x4E}48BP
 
 [gText_BlueFlute] f846f4bd34 width=70
-蓝色笛子
+蓝色玻璃哨
 
 [gText_YellowFlute] e7455c6875 width=70
-黄色笛子
+黄色玻璃哨
 
 [gText_RedFlute] dc2ff90d20 width=70
-红色笛子
+红色玻璃哨
 
 [gText_WhiteFlute] 96801c2c4d width=70
-白色笛子
+白色玻璃哨
 
 [gText_BlackFlute] 7b34ba411f width=70
-黑色笛子
+黑色玻璃哨
 
 [gText_PrettyChair] 92c6e87bee width=70
 漂亮椅子
@@ -1733,7 +1733,7 @@ Lv.
 对战工厂
 
 [gText_BattlePike] 4afea876c4 width=80
-对战管道
+对战水管
 
 [gText_BattlePyramid] 15dd7c6ba8 width=80
 对战金字塔
@@ -1754,7 +1754,7 @@ Lv.
 南方孤岛
 
 [gText_NavelRock] 5deb0fc318 width=81
-脐之岩
+肚脐岩
 
 [gText_BirthIsland] 8d9285fdd2 width=81
 诞生之岛
@@ -2216,7 +2216,7 @@ BP
 对战工厂——知识象征
 
 [gText_BattlePikeLuckSymbol] b25830a685 width=232
-对战管道——运气象征
+对战水管——运气象征
 
 [gText_BattlePyramidBraveSymbol] 10fa863d25 width=232
 对战金字塔——勇气象征
@@ -2240,7 +2240,7 @@ BP
 对战工厂
 
 [gText_BattlePike2] 4afea876c4 width=80
-对战管道
+对战水管
 
 [gText_BattlePyramid2] 15dd7c6ba8 width=80
 对战金字塔
@@ -2726,7 +2726,7 @@ IDNo.
 这三只宝可梦可以吗？
 
 [gText_CantSelectSamePkmn] f3391bdf16 width=156
-不能选择相同的{PKMN}。
+不能选择相同的宝可梦。
 
 [gText_PkmnSwap] 6d1cf16f39 width=92
 宝可梦交换
@@ -2792,7 +2792,7 @@ IDNo.
 某人的电脑
 
 [gText_LanettesPC] dd7e4fca96 width=100
-兰妮的电脑
+真由美的电脑
 
 [gText_PlayersPC] f9bea2d0e2 width=100
 {PLAYER}的电脑
@@ -3026,7 +3026,7 @@ IDNo.
 全国
 
 [gText_PokedexDiploma] 6f3ff93d8d
-PLAYER：{CLEAR 0x10}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\n兹证明\n你已成功完成\n{STR_VAR_1}图鉴。\n\n{CLEAR_TO 0x42}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+玩家：{CLEAR 0x10}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\n兹证明\n你已成功完成\n{STR_VAR_1}图鉴。\n\n{CLEAR_TO 0x42}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
 
 [gText_HatchedFromEgg] e3342a99db width=208
 {STR_VAR_1}从蛋里孵出来了！
@@ -3872,13 +3872,13 @@ HP不够……
 信息
 
 [gText_FreshWaterAndPrice] 001285dc44 width=120
-美味水{CLEAR_TO 0x48}¥200
+美味之水{CLEAR_TO 0x48}¥200
 
 [gText_SodaPopAndPrice] 3c9c765194 width=120
-汽水{CLEAR_TO 0x48}¥300
+劲爽汽水{CLEAR_TO 0x48}¥300
 
 [gText_LemonadeAndPrice] a882260c4b width=120
-柠檬水{CLEAR_TO 0x48}¥350
+果汁牛奶{CLEAR_TO 0x48}¥350
 
 [gText_HowToRide] dfe778597a width=120
 骑行方法
@@ -4016,10 +4016,10 @@ HP不够……
 蓝色帐篷
 
 [gText_ClawFossil] e15d0df7b0 width=120
-爪之化石
+爪子化石
 
 [gText_RootFossil] 6c944b05fb width=120
-根之化石
+根状化石
 
 [gText_IllBattleNow] 957ac0833f width=120
 现在开始对战！
@@ -4166,7 +4166,7 @@ HP不够……
 水静市
 
 [gText_CaveOfOrigin] e8bcd346b2 width=120
-起源洞窟
+觉醒神殿
 
 [gText_MtPyre] a7894f88c0 width=120
 送神山
@@ -4226,19 +4226,19 @@ HP不够……
 丰缘
 
 [gText_BlueFlute2] f846f4bd34 width=120
-蓝色笛子
+蓝色玻璃哨
 
 [gText_YellowFlute2] e7455c6875 width=120
-黄色笛子
+黄色玻璃哨
 
 [gText_RedFlute2] dc2ff90d20 width=120
-红色笛子
+红色玻璃哨
 
 [gText_WhiteFlute2] 96801c2c4d width=120
-白色笛子
+白色玻璃哨
 
 [gText_BlackFlute2] 7b34ba411f width=120
-黑色笛子
+黑色玻璃哨
 
 [gText_GlassChair] 2f42d72c84 width=120
 玻璃椅
@@ -4286,7 +4286,7 @@ G模式
 红宝石
 
 [gText_ExpandedPlaceholder_Aqua] 1eff4dcb23 width=60
-水舰队
+海洋队
 
 [gText_ExpandedPlaceholder_Magma] f857e4e195 width=60
 熔岩队
@@ -4304,7 +4304,7 @@ G模式
 固拉多
 
 [gText_ExpandedPlaceholder_Brendan] 175d79e21e
-祐树
+佑树
 
 [gText_ExpandedPlaceholder_May] 18ae5317d4 width=60
 小遥
@@ -4568,7 +4568,7 @@ IDNo./
 芙蓉
 
 [gText_Glacia] 34fde6e635
-小枫
+波妮
 
 [gText_Littleroot] ee4061a1ce
 未白镇
@@ -4595,7 +4595,7 @@ IDNo./
 信息
 
 [gText_MrBriney] 41939c625f width=72
-布里尼先生
+哈奇先生
 
 [gText_TreeckoDollAndPrice] c0028eb260
 木守宫玩偶 1,000代币
@@ -4940,7 +4940,7 @@ TM13{CLEAR_TO 0x48}4,000代币
 罗伊
 
 [gText_Gabby] e58a9c1f98
-加比
+玛莉
 
 [gText_Anna] 7a914bfa4a
 安娜
@@ -4949,7 +4949,7 @@ TM13{CLEAR_TO 0x48}4,000代币
 大吾
 
 [gText_ScottMatchCallName] 7634fdc80a width=60
-斯科特
+亚希达
 
 [gText_NoWeather] a463a1c404
 无天气

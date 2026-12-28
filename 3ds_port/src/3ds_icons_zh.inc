@@ -5,12 +5,13 @@
  * 底色与调色板，擦除英文像素并复用内置 10px/12px 中文字库（Port_ChineseGlyph）
  * 与原版拉丁字库（Port_LatinGlyph）绘制对应简体中文标签。
  * 覆盖：17 属性牌子、5 华丽大赛类别、华丽大赛结算标题、招式标签、图鉴、领航员、
- * 电脑盒子、训练家卡片、商店零花钱。
+ * 电脑盒子、训练家卡片、商店零花钱、战斗及队伍异常状态（HP 原样保留）。
  */
 
 #include <stdbool.h>
 #include <stdint.h>
 #include "3ds_zh_text.h"
+#include "3ds_zh_status.h"
 #include "3ds_title_zh.inc"
 
 const unsigned char *Port_ChineseGlyph(bool small, uint16_t index);
@@ -806,6 +807,60 @@ static void ZhDrawSummaryTitle(unsigned char *tiles, unsigned tile, int width, c
         }
 }
 
+/* Two 9x9 glyphs have to fit the original six-row, 20x8 pill.
+ * Area-weighted sampling keeps thin strokes, without touching its border,
+ * outside tiles, battler-specific colour, or the preceding HP artwork. */
+static bool ZhStatusPixel(const uint8_t *mask, unsigned glyph, int dx, int dy)
+{
+    int weight = 0;
+    for (int sy = 0; sy < 9; ++sy)
+        for (int sx = 0; sx < 9; ++sx)
+        {
+            int x0 = sx * 8 > dx * 9 ? sx * 8 : dx * 9;
+            int x1 = (sx + 1) * 8 < (dx + 1) * 9 ? (sx + 1) * 8 : (dx + 1) * 9;
+            int y0 = sy * 6 > dy * 9 ? sy * 6 : dy * 9;
+            int y1 = (sy + 1) * 6 < (dy + 1) * 9 ? (sy + 1) * 6 : (dy + 1) * 9;
+            if (x1 > x0 && y1 > y0 && mask[sy * CTR_ZH_STATUS_WIDTH + glyph * 10 + sx])
+                weight += (x1 - x0) * (y1 - y0);
+        }
+    return weight >= 32;
+}
+
+static void ZhDrawStatusBadge(unsigned char *tiles, int x0, int y0, unsigned status)
+{
+    uint8_t mask[CTR_ZH_STATUS_WIDTH * CTR_ZH_STATUS_HEIGHT];
+    /* Missing font must leave the original badge intact. */
+    if (!CtrZhStatusMask(status, Port_ChineseGlyph, mask))
+        return;
+    /* The Pokérus row's original letters touch the bottom border and
+     * sometimes cover the usual background sample. Use the interior's
+     * dominant ground colour per row and clear its trailing ink too. */
+    for (int y = 1; y <= (status == 5 ? 7 : 6); ++y)
+    {
+        unsigned counts[16] = {0}, bg = 0;
+        for (int x = 1; x <= 18; ++x)
+        {
+            unsigned color = ZhSheetPixel(tiles, x0 + x, y0 + y);
+            if (color != 0 && color != 2)
+                ++counts[color];
+        }
+        for (unsigned c = 1; c < 16; ++c)
+            if (counts[c] > counts[bg])
+                bg = c;
+        if (bg == 0)
+            continue;
+        for (int x = 1; x <= 18; ++x)
+            if (ZhSheetPixel(tiles, x0 + x, y0 + y) == 2)
+                ZhSetPixel(tiles, x0 + x, y0 + y, bg);
+        if (y > 6)
+            continue;
+        for (unsigned g = 0; g < 2; ++g)
+            for (int x = 0; x < 8; ++x)
+                if (ZhStatusPixel(mask, g, x, y - 1))
+                    ZhSetPixel(tiles, x0 + 2 + (int)g * 9 + x, y0 + y, 2);
+    }
+}
+
 static int ZhEndsWith(const char *path, const char *suffix)
 {
     size_t n = strlen(path), m = strlen(suffix);
@@ -916,6 +971,25 @@ void Port_TransformAsset(const char *path, unsigned char *data, unsigned size)
             ZhDrawGameLabel(grid, &sZhPokenavHeaders[i].label);
             ZhSpritesToGrid(grid, data, isMain ? 8 : 4, isMain ? 4 : 2, isMain ? 2 : 4, 0);
         }
+    }
+    else if (ZhEndsWith(path, "__gHealthboxElementsGfxTable.bin") && size >= 116u * 32u)
+    {
+        /* Original GBA fallback covers all four battlers, not just the first.
+         * Each five-status group contains 15 tiles. HP tiles 1-2 stay HP. */
+        static const unsigned bases[] = {21, 71, 86, 101};
+        sZhTilesWide = 3;
+        for (unsigned b = 0; b < sizeof(bases) / sizeof(bases[0]); ++b)
+            for (i = 0; i < 5; ++i)
+                ZhDrawStatusBadge(data + bases[b] * 32u, 0, (int)i * 8, i);
+        sZhTilesWide = ZH_SHEET_W;
+    }
+    else if (ZhEndsWith(path, "interface/status_icons.4bpp") && size >= 7u * 4u * 32u)
+    {
+        /* The 20x8 pill occupies the middle of the 32x8 party/summary row. */
+        sZhTilesWide = 4;
+        for (i = 0; i < CTR_ZH_STATUS_COUNT; ++i)
+            ZhDrawStatusBadge(data, 6, (int)i * 8, i);
+        sZhTilesWide = ZH_SHEET_W;
     }
     else if (ZhEndsWith(path, "shop/money.4bpp") && size >= 8u * 32u)
     {

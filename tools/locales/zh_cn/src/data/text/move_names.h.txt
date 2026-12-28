@@ -32,7 +32,7 @@
 夹住
 
 [MOVE_GUILLOTINE] 6c344702ae
-断头钳
+极落钳
 
 [MOVE_RAZOR_WIND] 578778920a
 旋风刀
@@ -41,7 +41,7 @@
 剑舞
 
 [MOVE_CUT] d5dcaa3f50
-居合斩
+居合劈
 
 [MOVE_GUST] 889e3cdc0d
 起风
@@ -194,7 +194,7 @@
 啄钻
 
 [MOVE_SUBMISSION] 39563a1087
-地狱翻滚
+深渊翻滚
 
 [MOVE_LOW_KICK] bdfff71475
 踢倒
@@ -326,7 +326,7 @@
 奇异之光
 
 [MOVE_WITHDRAW] b4bcf59859
-取出
+缩入壳中
 
 [MOVE_DEFENSE_CURL] 1e16c25364
 变圆
@@ -356,7 +356,7 @@
 鹦鹉学舌
 
 [MOVE_SELF_DESTRUCT] 519c853641
-自爆
+玉石俱碎
 
 [MOVE_EGG_BOMB] 629a6eb3a5
 炸蛋
@@ -419,7 +419,7 @@
 投球
 
 [MOVE_LEECH_LIFE] ffb4a23bad
-吸血
+汲取
 
 [MOVE_LOVELY_KISS] efb4e34b6d
 恶魔之吻
@@ -470,7 +470,7 @@
 岩崩
 
 [MOVE_HYPER_FANG] 2f08a3357f
-必杀门牙
+终结门牙
 
 [MOVE_SHARPEN] 1b384eaafe
 棱角化
@@ -518,7 +518,7 @@
 打鼾
 
 [MOVE_CURSE] ff5a0c177f
-诅咒
+咒术
 
 [MOVE_FLAIL] 4d80a40b2c
 抓狂
@@ -533,7 +533,7 @@
 棉孢子
 
 [MOVE_REVERSAL] 7c2e167d7a
-起死回生
+绝处逢生
 
 [MOVE_SPITE] 079ebdcc89
 怨恨
@@ -548,7 +548,7 @@
 音速拳
 
 [MOVE_SCARY_FACE] 208ec7f20c
-鬼面
+可怕面孔
 
 [MOVE_FAINT_ATTACK] 9a06797738
 出奇一击
@@ -581,7 +581,7 @@
 同命
 
 [MOVE_PERISH_SONG] ad8af12b7e
-灭亡之歌
+终焉之歌
 
 [MOVE_ICY_WIND] 3e1615991d
 冰冻之风
@@ -779,7 +779,7 @@
 吹捧
 
 [MOVE_WILL_O_WISP] 9233637de0
-鬼火
+磷火
 
 [MOVE_MEMENTO] ec88dada0b
 临别礼物
@@ -863,7 +863,7 @@
 怨念
 
 [MOVE_SNATCH] 2e9da8a1da
-抢夺
+化为己用
 
 [MOVE_SECRET_POWER] 029deaa72e
 秘密之力
@@ -980,7 +980,7 @@
 冲天拳
 
 [MOVE_SAND_TOMB] a99660fbe3
-流沙地狱
+流沙深渊
 
 [MOVE_SHEER_COLD] e68f94bc4a
 绝对零度

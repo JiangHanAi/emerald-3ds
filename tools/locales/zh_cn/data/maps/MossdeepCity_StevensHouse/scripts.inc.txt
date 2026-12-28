@@ -5,7 +5,7 @@
 大吾：使用冲浪时，你\n应该会注意到深色的水域。\p遇到那样的深水就用潜水。\n你会沉到海底。\p想回来的时候，再潜水一次。\p不过在有些地方，你是\n无法浮出水面的。$
 
 [MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis] 23783e2a92
-大吾：据说在\n绿岭市和琉璃市之间\l有一个海底洞窟。\p就是库斯诺吉馆长乘坐潜水艇\n发现的那个。$
+大吾：据说在\n绿岭市和琉璃市之间\l有一个海底洞窟。\p就是楠木馆长乘坐潜水艇\n发现的那个。$
 
 [MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum] ae09bf8513
 {PLAYER}查看了精灵球。\p里面装着宝可梦\n铁哑铃。\p要拿走精灵球吗？$

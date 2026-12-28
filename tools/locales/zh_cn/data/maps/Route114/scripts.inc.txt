@@ -14,4 +14,4 @@
 化石狂的家\n“化石欢迎捐赠！”$
 
 [Route114_Text_LanettesHouse] 797db9c6ff
-兰奈特的家$
+真由美的家$

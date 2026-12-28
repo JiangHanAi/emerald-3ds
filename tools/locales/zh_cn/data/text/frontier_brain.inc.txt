@@ -17,7 +17,7 @@
 呜……\n搞什么……$
 
 [gText_TuckerWonGold] 2639e0f5cf
-我这巨蛋之星的名号可不是摆设！$
+我这巨蛋超级巨星的名号可不是摆设！$
 
 [gText_TuckerDefeatGold] 5b1ab1c182
 啊哈哈哈！\n你真是让人振奋！$

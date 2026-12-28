@@ -44,10 +44,10 @@
 奇鲁莉安使用了电磁波！$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp] 3711d68ae8
-奇鲁莉安使用了鬼火！$
+奇鲁莉安使用了磷火！$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp] 88a26af59e
-彷徨夜灵使用了鬼火！$
+彷徨夜灵使用了磷火！$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam] 42d48a1d7b
 彷徨夜灵使用了冰冻光束！$
@@ -80,13 +80,13 @@
 我建议你享受接下来的\n对战选择挑战……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen] 8a88432956
-我是露西……\n我是这里的法律……\l因为我是管道女王……\p你早就知道，但要想前进，\n你必须击败我……\p……我不喜欢闲聊。\n快点。来吧……$
+我是小蓟……\n我是这里的法律……\l因为我是水管皇后……\p你早就知道，但要想前进，\n你必须击败我……\p……我不喜欢闲聊。\n快点。来吧……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck] d6fd85019f
 你的运气……\n希望你没在这里用完……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass] 388798d093
-露西：………………\n让我看看你的开拓区通行证……$
+小蓟：………………\n让我看看你的开拓区通行证……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol] ca11d488f6
 运气象征被印在了\n开拓区通行证上！$
@@ -95,13 +95,13 @@
 ……就这些……\n快消失吧……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain] d45b8f8926
-露西：……又是你……\p………………\p……我踏过花朵、顶着风暴\n才走到今天……\p我可不想一直\n输给同一个对手……\p………………\n好吧……我来……$
+小蓟：……又是你……\p………………\p……我踏过花朵、顶着风暴\n才走到今天……\p我可不想一直\n输给同一个对手……\p………………\n好吧……我来……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn] b3aea0b29d
 来吧！\n上啊！$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass] 05b2fbed7b
-露西：………………\p……开拓区通行证……$
+小蓟：………………\p……开拓区通行证……$
 
 [BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine] 513feb02c2
 运气象征散发出\n金色的光芒！$

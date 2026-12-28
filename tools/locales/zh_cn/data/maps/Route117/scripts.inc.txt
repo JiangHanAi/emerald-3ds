@@ -8,7 +8,7 @@
 这里的空气真好喝！$
 
 [Route117_Text_RouteSignVerdanturf] 6c6fa951bd
-117号道路\n{LEFT_ARROW} 绿荫镇$
+117号道路\n{LEFT_ARROW} 绿茵镇$
 
 [Route117_Text_RouteSignMauville] 014f4f5db1
 117号道路\n{RIGHT_ARROW} 紫堇市$

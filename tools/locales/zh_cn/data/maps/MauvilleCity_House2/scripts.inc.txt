@@ -1,5 +1,5 @@
 [MauvilleCity_House2_Text_BuyHarborMailAtSlateport] 663e5adefe
-如果我有自行车，骑车去\n凯那市购物就轻松了。\p我就能在凯那市的宝可梦商店\n买到港口邮件……$
+如果我有自行车，骑车去\n凯那市购物就轻松了。\p我就能在凯那市的友好商店\n买到港口邮件……$
 
 [MauvilleCity_House2_Text_TradeHarborMailForCoinCase] 72c920eda8
 哦！你有港口邮件？\n你愿意用一枚代币盒和它交换吗？$

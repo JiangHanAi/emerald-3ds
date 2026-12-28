@@ -41,7 +41,7 @@
 呼……我累坏了……\p我从紫堇市走过来的。\n可是这城市真大啊。\p早知道就骑自行车来了。$
 
 [SlateportCity_Text_EveryoneCallsHimCaptStern] 0b9c1d6fe8
-建造博物馆的库斯诺吉，\n同时也是海底\l探查队的队长。\p所以大家都叫他库斯诺吉馆长。$
+建造博物馆的楠木，\n同时也是海底\l探查队的队长。\p所以大家都叫他楠木馆长。$
 
 [SlateportCity_Text_WhatsLongLineOverThere] b5b037d33e
 那边是什么？\n那么长的队伍……$
@@ -53,7 +53,7 @@
 喂！别推！\n这是队伍，看不见吗？$
 
 [SlateportCity_Text_AquaHasPolicy] 6737672a38
-水舰队的规矩是\n在行动地点\l集合和分散。$
+海洋队的规矩是\n在行动地点\l集合和分散。$
 
 [SlateportCity_Text_BossIsBrilliant] 5565801df2
 我们的首领很聪明。\p他现在想对博物馆\n做什么呢？$
@@ -107,13 +107,13 @@
 最近凯那市建起了\n对战帐篷。\p道馆很有趣，\n但对战帐篷也别有魅力。\p你该为对战帐篷\n去抓些强力的宝可梦！$
 
 [SlateportCity_Text_CaptSternBeingInterviewed] 15f6adefb6
-我还以为是哪位明星，\n想讨个签名。\p不过受访的是谁？\n那不是库斯诺吉馆长吗？$
+我还以为是哪位明星，\n想讨个签名。\p不过受访的是谁？\n那不是楠木馆长吗？$
 
 [SlateportCity_Text_InterviewerSoCool] 68fbac73bc
 那位女记者\n又酷又漂亮。\p我长大要当\n国际记者！$
 
 [SlateportCity_Text_SternSaysDiscoveredSomething] 50dd05c6c5
-库斯诺吉馆长说他们在\n海底发现了东西。\p是什么呢？\n会是什么呢？$
+楠木馆长说他们在\n海底发现了东西。\p是什么呢？\n会是什么呢？$
 
 [SlateportCity_Text_CaptainComeBackWithBigFish] 3635a40078
 这是在干什么？\p是馆长从海底\n带回了什么大发现吗？$
@@ -125,28 +125,28 @@
 电视采访！在这里！\n馆长成了名人！$
 
 [SlateportCity_Text_BigSmileForCamera] 6d035f13f5
-泰：好，库斯诺吉馆长，\n对着镜头笑一个！$
+达伊：好，楠木馆长，\n对着镜头笑一个！$
 
 [SlateportCity_Text_MostInvaluableExperience] 38165fc990
-加比：原来如此。\n真是一次宝贵的经历……$
+玛莉：原来如此。\n真是一次宝贵的经历……$
 
 [SlateportCity_Text_SternMoveAheadWithExploration] bc1327ac96
-库斯诺吉馆长：确实如此。\n我们打算继续推进探查。$
+楠木馆长：确实如此。\n我们打算继续推进探查。$
 
 [SlateportCity_Text_GabbyWonderfulThanksForInterview] a99a824d21
-加比：太棒了，库斯诺吉馆长！\n感谢您在百忙之中\l接受我们的采访。\p希望有新的发现时\n能再次采访您！$
+玛莉：太棒了，楠木馆长！\n感谢您在百忙之中\l接受我们的采访。\p希望有新的发现时\n能再次采访您！$
 
 [SlateportCity_Text_SternWhewFirstInterview] 352e8760ae
-库斯诺吉馆长：呼……\p这是我第一次\n上电视。真紧张。$
+楠木馆长：呼……\p这是我第一次\n上电视。真紧张。$
 
 [SlateportCity_Text_OhPlayerWeMadeDiscovery] fea9b399e1
 哦！{PLAYER}{KUN}！\n你看起来很有精神！\p上次海底探查中\n我们有了重大发现。\p我们在128号水路发现了\n一个海底洞窟。\p我们觉得那里栖息着一种\n据说早已灭绝的宝可梦。$
 
 [SlateportCity_Text_AquaWillAssumeControlOfSubmarine] 5cae993ad5
-呵呵……\n你就是库斯诺吉馆长吧。\p我们水舰队要接管\n你的潜水艇！\p你的反对毫无意义！\n请全面配合我们！\p呵呵……\n就看着吧，让你见识\l水舰队的计划！$
+呵呵……\n你就是楠木馆长吧。\p我们海洋队要接管\n你的潜水艇！\p你的反对毫无意义！\n请全面配合我们！\p呵呵……\n就看着吧，让你见识\l海洋队的计划！$
 
 [SlateportCity_Text_SternWhatWasAllThat] ad9df20ce3
-库斯诺吉馆长：那是怎么回事？\p好像有人在用\n扩音器……\p声音是从哪儿来的？$
+楠木馆长：那是怎么回事？\p好像有人在用\n扩音器……\p声音是从哪儿来的？$
 
 [SlateportCity_Text_FromHarborTryingToTakeSub] 33e234b2c0
 是从港口传来的！\p潜水艇！\n他们想抢走潜水艇！$
@@ -158,13 +158,13 @@
 对战帐篷 凯那会场\n“去找吧！究极的宝可梦！”$
 
 [SlateportCity_Text_SternsShipyardWantedSign] c24d1f5c23
-库斯诺吉造船厂\p“诚征能在任何水流中\n航行的水手。”$
+楠木造船厂\p“诚征能在任何水流中\n航行的水手。”$
 
 [SlateportCity_Text_SternsShipyardNearsCompletion] 00b2b84187
-库斯诺吉造船厂\p“往返凯那市与水静市\n的渡轮潮汐号\l即将完工。”$
+楠木造船厂\p“往返凯那市与水静市\n的渡轮破浪号\l即将完工。”$
 
 [SlateportCity_Text_SternsShipyardFerryComplete] 6ed10d30be
-库斯诺吉造船厂\p“凯那市—水静市的渡轮\n潮汐号，请在\l港口登船。”$
+楠木造船厂\p“凯那市—水静市的渡轮\n破浪号，请在\l港口登船。”$
 
 [SlateportCity_Text_PokemonFanClubSign] 14a372700a
 宝可梦粉丝俱乐部\n“召集所有宝可梦粉丝！”$
@@ -179,10 +179,10 @@
 凯那市场\n“别处找不到的独特商品！”$
 
 [SlateportCity_Text_HarborFerryUnderConstruction] 6e75eed133
-凯那港\p“渡轮潮汐号正在\n造船厂建造中。\p“即将开始\n运营。”$
+凯那港\p“渡轮破浪号正在\n造船厂建造中。\p“即将开始\n运营。”$
 
 [SlateportCity_Text_HarborSign] a21b2338d2
-凯那港\p“欢迎乘坐渡轮潮汐号\n享受愉快的航程。”$
+凯那港\p“欢迎乘坐渡轮破浪号\n享受愉快的航程。”$
 
 [SlateportCity_Text_NameRatersHouseSign] 804eb3093d
 姓名占卜师的家\n“为宝可梦的昵称评点。”$
@@ -215,19 +215,19 @@
 想用树果粉末换药的话，\n就再来吧。\p我在这里常年摆摊。\p你知道吗？$
 
 [SlateportCity_Text_YouDroveTeamAquaAway] 8bfe61f6d0
-斯科特：嗯？\n我好像在哪儿见过你。\p我自我介绍过了吗？\n没有的话，我叫斯科特。\p我刚才看到水舰队\n像被蜇了一样从这里逃走。\p让我猜猜——是你赶走他们的？$
+亚希达：嗯？\n我好像在哪儿见过你。\p我自我介绍过了吗？\n没有的话，我叫亚希达。\p我刚才看到海洋队\n像被蜇了一样从这里逃走。\p让我猜猜——是你赶走他们的？$
 
 [SlateportCity_Text_MaybeThisTrainer] 1d9f0850ff
-斯科特：嗯……\n说不定，这个训练家……$
+亚希达：嗯……\n说不定，这个训练家……$
 
 [SlateportCity_Text_LetsRegisterEachOther] 3e9c86ca3c
-斯科特：好吧！我觉得\n我们会成为好朋友。\p那我们互相登录\n到领航员里吧。\p………………$
+亚希达：好吧！我觉得\n我们会成为好朋友。\p那我们互相登录\n到领航员里吧。\p………………$
 
 [SlateportCity_Text_RegisteredScott] 1ff4c07ff8
-把这位斯科特\n登录到了领航员里。$
+把这位亚希达\n登录到了领航员里。$
 
 [SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou] a7b7765afb
-斯科特：我真想\n跟着你一起走，\l不过我也想看看\l其他人的才能。\p所以我要再去别的城镇\n转一转。\p再见了，{PLAYER}{KUN}！$
+亚希达：我真想\n跟着你一起走，\l不过我也想看看\l其他人的才能。\p所以我要再去别的城镇\n转一转。\p再见了，{PLAYER}{KUN}！$
 
 [SlateportCity_Text_TakingBattleTentChallenge] f6fab2d20d
-斯科特：哦，嘿！\n这不是{PLAYER}{KUN}吗！\p{PLAYER}{KUN}，让我猜猜——\n你是来挑战对战帐篷的吧？\p对！好主意！\n真是个好主意！\p毕竟强悍的训练家\n最适合对战帐篷！\p全力以赴吧！$
+亚希达：哦，嘿！\n这不是{PLAYER}{KUN}吗！\p{PLAYER}{KUN}，让我猜猜——\n你是来挑战对战帐篷的吧？\p对！好主意！\n真是个好主意！\p毕竟强悍的训练家\n最适合对战帐篷！\p全力以赴吧！$

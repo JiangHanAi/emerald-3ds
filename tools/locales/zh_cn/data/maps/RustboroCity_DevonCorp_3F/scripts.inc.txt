@@ -8,7 +8,7 @@
 {PLAYER}得到了领航员。$
 
 [RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp] f3a8017845
-兹伏奇：那个装置……\p是宝可梦导航器，\n简称领航员。\p对冒险中的训练家来说，\n它是必不可少的工具。\p里面有丰缘地区的地图。\p你可以轻松查看\n武斗镇和凯那市的位置！\p对了，我听说有一伙\n邪恶的罪犯——\l好像叫熔岩队和水舰队——\l在各地闹事。\p出发前，你最好\n先休息一下。$
+兹伏奇：那个装置……\p是宝可梦导航器，\n简称领航员。\p对冒险中的训练家来说，\n它是必不可少的工具。\p里面有丰缘地区的地图。\p你可以轻松查看\n武斗镇和凯那市的位置！\p对了，我听说有一伙\n邪恶的罪犯——\l好像叫熔岩队和海洋队——\l在各地闹事。\p出发前，你最好\n先休息一下。$
 
 [RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare] f3e5cdd8f6
 兹伏奇：那么，{PLAYER}{KUN}，\n路上小心！$
@@ -35,7 +35,7 @@
 请进。$
 
 [RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard] 06d65b9734
-如果你去凯那市的造船厂，\n就去见见库斯诺吉馆长吧。$
+如果你去凯那市的造船厂，\n就去见见楠木馆长吧。$
 
 [RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular] 8b1f47c38f
 得文的新产品重复球和计时球\n在训练家中大受欢迎。$

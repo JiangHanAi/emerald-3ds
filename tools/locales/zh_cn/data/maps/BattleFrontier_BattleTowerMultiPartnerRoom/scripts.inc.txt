@@ -116,7 +116,7 @@
 咦？你为什么拒绝我？\n你真是看人没眼光！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro] e35132b837
-我是{STR_VAR_3}，是个三项全能选手。\n我每天跑步、训练、说唱，忙得很。\p我正好也是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。$
+我是{STR_VAR_3}，铁人三项运动员。\n我每天跑步、训练、说唱，忙得很。\p我正好也是{STR_VAR_1}的\n第{STR_VAR_2}号学徒。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1] 7cd30538c9
 这是{STR_VAR_3}推荐的。\n一只会用{STR_VAR_1}的{STR_VAR_2}$
@@ -281,7 +281,7 @@
 嗯？你为什么要拒绝？\n你这是在开玩笑吗？$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro] 15cd54d5e2
-我是{STR_VAR_1}，是个少女！$
+我是迷你裙{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1] 82d8ca4823
 我带的是，一只会用{STR_VAR_1}的\n{STR_VAR_2}，还有$
@@ -341,7 +341,7 @@
 真让人失望！\p我们两个联手——一定会\n是最强的组合！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro] 014b4fa7e9
-哟！\p你知道我是谁吗？\n我是渔夫{STR_VAR_1}！$
+哟！\p你知道我是谁吗？\n我是垂钓者{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1] c1d848b68a
 我带着一支队伍，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
@@ -356,7 +356,7 @@
 我们本来还很般配的……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro] 4418104c8f
-很高兴认识你。\n我是{STR_VAR_1}，一位贵妇。$
+很高兴认识你。\n我是{STR_VAR_1}，一位千金小姐。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1] b43b80ee0d
 我身边带着一支队伍，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -371,7 +371,7 @@
 我敢说你一定会后悔\n没让我当你的搭档。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro] fe8a1f8b72
-我是三项全能选手{STR_VAR_1}！$
+我是铁人三项运动员{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1] c6482d3e8e
 我带的是……\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -401,7 +401,7 @@
 哎，我的宝可梦很厉害的。\n希望你别后悔！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro] e0bb2d859e
-你好！\n我是学生{STR_VAR_1}！$
+你好！\n我是补习班学生{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1] 83b3d38911
 我一直在培养的是，一只\n会用{STR_VAR_1}的{STR_VAR_2}$
@@ -491,7 +491,7 @@
 我本来很期待\n当你的搭档……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro] 18fa67e24b
-哦，你好！\n我是三项全能选手{STR_VAR_1}！$
+哦，你好！\n我是铁人三项运动员{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1] bc2f65652a
 想知道我跑步时带着什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -506,7 +506,7 @@
 你和我本来会是最强的组合。\n太可惜了……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro] 61c9ce7125
-嘿，你好！我叫{STR_VAR_1}！\n我是三项全能选手！$
+嘿，你好！我叫{STR_VAR_1}！\n我是铁人三项运动员！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1] 6dad8502f2
 我和我耐用的队伍一起跑步——\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -536,7 +536,7 @@
 我还以为和你一起能组成\n最强的双打队伍……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro] fe8a1f8b72
-我是三项全能选手{STR_VAR_1}！$
+我是铁人三项运动员{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1] 1b41185d33
 我一直带着一只会用{STR_VAR_1}的\n{STR_VAR_2}一起跑步$
@@ -551,7 +551,7 @@
 哎，太可惜了。我们本来会是\n最强的双打队伍！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro] 0bf4b10fba
-我？\n我是泳圈女孩{STR_VAR_1}！$
+我？\n我是泳圈男孩{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1] 338d614249
 我带着什么？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -596,7 +596,7 @@
 真是太不幸了……\p我期待下一次\n机会……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro] 8cbf5c03de
-你好，我是{STR_VAR_1}，\n是个宝可梦发烧友。$
+你好，我是{STR_VAR_1}，\n是个发烧友俱乐部成员。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1] 20c5d4a9a6
 我现在带着一只会用\n{STR_VAR_1}这个招式的{STR_VAR_2}\l，还有$
@@ -611,7 +611,7 @@
 我的宝可梦是一流的……\n你不能欣赏，真是太可惜了。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro] 0decf8e2ea
-嗯！\n我是{STR_VAR_1}，是个达人！$
+嗯！\n我是{STR_VAR_1}，是个高手！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1] 553d7736c4
 我锻炼出来的宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -626,7 +626,7 @@
 我希望你的选择\n确实是正确的……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro] a5399be2c1
-你好，你好。\n我是{STR_VAR_1}，是个达人。$
+你好，你好。\n我是{STR_VAR_1}，是个高手。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1] bdd9fecf66
 我彻底培养了我的宝可梦。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -671,7 +671,7 @@
 我和我的宝可梦都很强。\n真让人失望。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro] 57ac268117
-我是忍者少年{STR_VAR_1}！$
+我是忍者小子{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1] 7210b2f492
 我的宝可梦队伍是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
@@ -731,7 +731,7 @@
 我们本来能一路冲垮\n对手的！太可惜了！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro] 00e8f8971f
-嗨，我是{STR_VAR_1}。\n我是个收藏家。$
+嗨，我是{STR_VAR_1}。\n我是个宝可梦收藏家。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1] b8758d91f0
 我收藏中的珍宝是\n我那只会用{STR_VAR_1}的\l{STR_VAR_2}，和$
@@ -746,7 +746,7 @@
 唉，真让人不痛快。\n你不懂得欣赏我的宝可梦。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro] ceb4fd30d2
-你好，我是{STR_VAR_1}。\n我是个宝可梦护林员。$
+你好，我是{STR_VAR_1}。\n我是个宝可梦巡护员。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1] 925ffa9e73
 陪伴我的是，一只\n会用{STR_VAR_1}的{STR_VAR_2}，和$
@@ -761,7 +761,7 @@
 下次，选我的宝可梦，\n好吗？$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro] 99a04d237d
-我叫{STR_VAR_1}。\n我是个宝可梦护林员！$
+我叫{STR_VAR_1}。\n我是个宝可梦巡护员！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1] 3e36637b14
 让我说说我的队伍。我有\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -836,7 +836,7 @@
 我本以为我们会是\n一支强硬的队伍……$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro] 2b56ff67f8
-嘿哟！\n我是{STR_VAR_1}，宝可梦狂！$
+嘿哟！\n我是{STR_VAR_1}，怪兽狂！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1] 54929855fe
 像我这样的人有什么？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -851,7 +851,7 @@
 我的宝可梦很凶悍！\n你要是后悔可不怪我！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro] c147074163
-哟，你好！\n我是火花男{STR_VAR_1}！$
+哟，你好！\n我是营火专家{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1] d71d2598bd
 知道我训练出了什么吗？\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -881,7 +881,7 @@
 下次，好吗？\n我想加入你的队伍。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro] eb00638f08
-你好！\n我是{STR_VAR_1}，是个野餐少女！$
+你好！\n我是{STR_VAR_1}，是个野餐女孩！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1] 46c1340c23
 我一直带着的宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -926,7 +926,7 @@
 希望还能有机会\n结为同盟。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro] 16748205dc
-我是学生{STR_VAR_1}！$
+我是补习班学生{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1] b74a2d5c31
 一只会用{STR_VAR_1}的{STR_VAR_2}$
@@ -956,7 +956,7 @@
 下次你一定要和我组队，\n好吗？$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro] 4c17006d68
-我是{STR_VAR_1}，我很自豪地说\n我是个宝可梦发烧友。$
+我是{STR_VAR_1}，我很自豪地说\n我是个发烧友俱乐部成员。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1] 12182213a0
 我养的可爱宝可梦是，\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -971,7 +971,7 @@
 我可爱的宝可梦是最棒的，\n你听好了。真烦人！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro] 0246b809fc
-嗨，我是游泳选手{STR_VAR_1}。$
+嗨，我是比基尼姐姐{STR_VAR_1}。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1] b74a2d5c31
 一只会用{STR_VAR_1}的{STR_VAR_2}$
@@ -986,7 +986,7 @@
 如果再见面，你可欠我\n一场双打！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro] d171f214a5
-最近怎么样？\n我是{STR_VAR_1}，是个三项全能选手。$
+最近怎么样？\n我是铁人三项运动员{STR_VAR_1}。$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1] 987e029031
 我弄到了两只不错的宝可梦。\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -1001,7 +1001,7 @@
 我希望下次你会让我加入，\n怎么样？$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro] 7e45c6902c
-我是三项全能选手{STR_VAR_1}！$
+我是铁人三项运动员{STR_VAR_1}！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1] 37b014d369
 一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$
@@ -1016,7 +1016,7 @@
 你会再给我一次组队的\n机会吧？$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro] ff6b680a39
-嗨，你好！\n我是{STR_VAR_1}，是个游泳选手！$
+嗨，你好！\n我是{STR_VAR_1}，是个泳裤小伙子！$
 
 [BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1] 5b11fa0210
 看看我一直在培养的！\n一只会用{STR_VAR_1}的{STR_VAR_2}\l，和$

@@ -23,10 +23,10 @@
 哈欠……\n哦，我输了……$
 
 [AquaHideout_B1F_Text_Grunt5PostBattle] 2fd4cec9a0
-你要是乱跑，\n其他水舰队成员可能会抓住你。$
+你要是乱跑，\n其他海洋队成员可能会抓住你。$
 
 [AquaHideout_B1F_Text_Grunt7Intro] f55a376421
-喂！\n就是你！\p你觉得哪个更酷？\n水舰队的制服还是熔岩队的？$
+喂！\n就是你！\p你觉得哪个更酷？\n海洋队的制服还是熔岩队的？$
 
 [AquaHideout_B1F_Text_Grunt7Defeat] 41ffc9d690
 我输得很酷……$

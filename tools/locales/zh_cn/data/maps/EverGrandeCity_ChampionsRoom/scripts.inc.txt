@@ -14,10 +14,10 @@
 小遥：嗯？\n什、什么？\p{PLAYER}{KUN}……\n难道说……\l已经结束了？$
 
 [EverGrandeCity_ChampionsRoom_Text_BrendanAdvice] 27580c54cf
-祐树：{PLAYER}！\p在你挑战冠军之前，\n要不要听点建议？……$
+佑树：{PLAYER}！\p在你挑战冠军之前，\n要不要听点建议？……$
 
 [EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon] c3ed69e325
-祐树：{PLAYER}……\p你是想告诉我……\n你已经打败冠军了？$
+佑树：{PLAYER}……\p你是想告诉我……\n你已经打败冠军了？$
 
 [EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex] 1a3db433a1
 小田卷博士：看到了吧？\n我跟你说过吧，{RIVAL}？\p我不是说过，不用担心\n{PLAYER}{KUN}吗？\p……………………\n{PLAYER}{KUN}，你终于做到了。\p听说你在橙华道馆打败了\n自己的父亲时，\l我就觉得你或许有机会……\p可没想到你真的成了\n冠军！\p啊，对了！\p你的图鉴怎么样？\n来，让我看看。$
@@ -35,4 +35,4 @@
 小遥：唉……\p……………………\n……………………\p我开玩笑的！没关系！\n这是规定嘛！\p{PLAYER}{KUN}！\n真心恭喜你！$
 
 [EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations] a70e64f8eb
-祐树：什么？！……\n……………………\p既然是规定，那也没办法。\p{PLAYER}，干得好！\n恭喜你！$
+佑树：什么？！……\n……………………\p既然是规定，那也没办法。\p{PLAYER}，干得好！\n恭喜你！$

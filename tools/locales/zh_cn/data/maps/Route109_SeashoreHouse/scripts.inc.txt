@@ -5,13 +5,13 @@
 给我看点火热的比赛！\p我开这家海滨之家，\n就只为了这个！$
 
 [Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles] a7783ad500
-你真是火热！\n那些对战都燃起来了！\l我太满足了！\p为了感谢你让我看到这么热的表现，\n请你收下这些。\p是半打汽水！$
+你真是火热！\n那些对战都燃起来了！\l我太满足了！\p为了感谢你让我看到这么热的表现，\n请你收下这些。\p是半打劲爽汽水！$
 
 [Route109_SeashoreHouse_Text_BagFull] 7261e659e3
 哦，可是你的背包塞满了。\n我先替你保管这些。$
 
 [Route109_SeashoreHouse_Text_WantToBuySodaPop] 8adbad7391
-要买汽水吗？\n宝可梦都很喜欢！\p一瓶只要300元！\n来买吧！$
+要买劲爽汽水吗？\n宝可梦都很喜欢！\p一瓶只要300元！\n来买吧！$
 
 [Route109_SeashoreHouse_Text_HereYouGo] 68d044bdb3
 给您！$
@@ -29,7 +29,7 @@
 那真是场火热的对战！\n这样的失败我接受，伙计！$
 
 [Route109_SeashoreHouse_Text_DwaynePostBattle] dcc705ba6f
-每次到凯那市，我都喜欢\n火热的对战和冰凉的汽水！$
+每次到凯那市，我都喜欢\n火热的对战和冰凉的劲爽汽水！$
 
 [Route109_SeashoreHouse_Text_JohannaIntro] d140aab0f6
 无聊的对战不值得费力气。\p只有火热的对战才能\n让训练家和宝可梦变强！$
@@ -38,7 +38,7 @@
 太火热了！$
 
 [Route109_SeashoreHouse_Text_JohannaPostBattle] 876084c034
-呼，我渴了。\n来瓶汽水吧。$
+呼，我渴了。\n来瓶劲爽汽水吧。$
 
 [Route109_SeashoreHouse_Text_SimonIntro] d6cbdf582f
 我要让你看看我的宝可梦\n有多厉害，你可别哭！$

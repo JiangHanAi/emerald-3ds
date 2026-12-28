@@ -41,19 +41,19 @@
 好像出了某种错误。\n你的记录无法保存。$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay] 5c48a6e956
-打扰一下，不过……\p我们的首领，沙龙少女，正在\n赶来，希望与你对战。\p她应该很快就到。$
+打扰一下，不过……\p我们的首领，对战塔大君，正在\n赶来，希望与你对战。\p她应该很快就到。$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden] a9bb25739b
-你将面对沙龙少女。\n你准备好了吗？$
+你将面对对战塔大君。\n你准备好了吗？$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel] c10b61946d
-你好……\n我叫阿娜贝尔。\p我是沙龙少女，负责\n管理对战塔……\p我听过关于你的\n一些传闻……\p说实话，我听到的内容\n似乎一点都不讨喜……\p我来见你的原因……\n嗯，只有一个原因……$
+你好……\n我叫莉拉。\p我是对战塔大君，负责\n管理对战塔……\p我听过关于你的\n一些传闻……\p说实话，我听到的内容\n似乎一点都不讨喜……\p我来见你的原因……\n嗯，只有一个原因……$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent] a67734a08a
 让我看看你的才华\n全部展现出来……$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized] 007ac97642
-阿娜贝尔：呵呵呵，做得不错……\p请把你的开拓区通行证给我……\n你的才华将得到认可。$
+莉拉：呵呵呵，做得不错……\p请把你的开拓区通行证给我……\n你的才华将得到认可。$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol] 324e50483d
 能力象征被印在了\n开拓区通行证上！$
@@ -62,13 +62,13 @@
 ………………\p你对自己的宝可梦对战\n才华很有信心，对吧？\p我劝你继续对战，\n继续赢下去。\p我会等着你。\n直到我们下次相见……$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack] 887ced565f
-阿娜贝尔：你真的回来\n见我了……\p………………\p你连胜才来到我面前……\n我不用再对你留手了……\p已经太久了……\p太久没有能什么都不想\n地对战了……$
+莉拉：你真的回来\n见我了……\p………………\p你连胜才来到我面前……\n我不用再对你留手了……\p已经太久了……\p太久没有能什么都不想\n地对战了……$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe] 920e4412a6
 我们开始吧，好吗？$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease] 11584e1712
-阿娜贝尔：呵呵，恭喜你……\n请把你的开拓区通行证给我……$
+莉拉：呵呵，恭喜你……\n请把你的开拓区通行证给我……$
 
 [BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine] 58137a6577
 能力象征散发出\n金色的光芒！$

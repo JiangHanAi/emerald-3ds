@@ -1,5 +1,5 @@
 [Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened] 6cd887219b
-{PLAYER}把暗号写在了\n门上。\p“戏法大师我爱你。”\n……………………\p锁咔哒一声打开了！$
+{PLAYER}把暗号写在了\n门上。\p“戏法大王我爱你。”\n……………………\p锁咔哒一声打开了！$
 
 [Route110_TrickHousePuzzle8_Text_VincentIntro] 6250f343d9
 没多少训练家能\n走到这里。$
@@ -26,4 +26,4 @@
 我明白了……\n你有着非凡的风格。$
 
 [Route110_TrickHousePuzzle8_Text_LeroyPostBattle] 5d3a5795fb
-戏法大师看到你这样的人\n一定会很高兴。$
+戏法大王看到你这样的人\n一定会很高兴。$
