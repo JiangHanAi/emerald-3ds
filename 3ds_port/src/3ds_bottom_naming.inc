@@ -145,9 +145,9 @@ static void DrawNamePortrait(const ViewState *s)
     case NAMING_SCREEN_CAUGHT_MON:
     case NAMING_SCREEN_NICKNAME:
     {
-        int slot = v->species ? FrontPic(v->species, FALSE) : -1;
+        int slot = v->species ? FrontPic(v->species, v->shiny) : -1;
 
-        if (!DrawGen5Portrait(v->species, v->personality, FALSE, px, py, 64) && slot >= 0)
+        if (!DrawGen5PortraitForm(v->species, CtrGen5_ResolveForm(MenuGen5National(v->species),v->personality,0u,v->deoxysSpeed), v->shiny, px, py, 64) && slot >= 0)
             DrawSprite(sFronts[slot].tiles, 8, 8, px, py, sFronts[slot].pal.c);
         break;
     }

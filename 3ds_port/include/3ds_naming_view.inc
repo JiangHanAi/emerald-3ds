@@ -95,8 +95,20 @@ static struct {
     u32 frame;
 } sCtrTap;
 
+static bool8 sCtrPortraitShiny, sCtrPortraitSpeed;
+
+void CtrNaming_SetPortraitInfo(bool8 shiny, bool8 deoxysSpeed)
+{
+    if (sNamingScreen != NULL)
+    {
+        sCtrPortraitShiny = shiny;
+        sCtrPortraitSpeed = deoxysSpeed;
+    }
+}
+
 static void CtrNaming_Reset(void)
 {
+    sCtrPortraitShiny = sCtrPortraitSpeed = FALSE;
     sCtrCaret = CTR_NO_CARET;
     sCtrPageTarget = CTR_NO_PAGE;
     sCtrTitle[0] = EOS;
@@ -351,6 +363,8 @@ bool8 CtrNaming_GetView(struct CtrNamingView *view)
     view->gender = sNamingScreen->monGender;
     view->species = sNamingScreen->monSpecies;
     view->personality = sNamingScreen->monPersonality;
+    view->shiny = sCtrPortraitShiny;
+    view->deoxysSpeed = sCtrPortraitSpeed;
     switch (sNamingScreen->state)
     {
     case STATE_FADE_IN:

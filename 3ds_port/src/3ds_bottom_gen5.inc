@@ -87,6 +87,8 @@ static void BottomGen5Update(const ViewState *s)
     {
         species = s->nm.species;
         pid = s->nm.personality;
+        shiny = s->nm.shiny;
+        speedForm = s->nm.deoxysSpeed;
     }
     else if (s->mode == MODE_PAD && s->fac.screen && s->fac.loaded
              && s->fac.focus < s->fac.count)

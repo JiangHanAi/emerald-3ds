@@ -10,7 +10,7 @@ Baseline: v0.6.3. The old option only replaced four battle battlers and attempte
 | Native upper Pokédex / 顶屏图鉴 | Depth planes and Dex picture | Dex async result accepted; Gen 5 takes precedence when available |
 | Native bottom Pokédex list, entry, area, caught / 底屏列表、信息、区域、捕获 | FrontPic | Shared CPU preview; Size page remains a measurement silhouette |
 | Native summary / 精灵详情 | Live GBA picture, FrontPic fallback | Shared CPU preview, exact shiny/personality/Deoxys policy |
-| Native nickname / 昵称 | FrontPic | Shared CPU preview; original naming view does not expose trainer ID, so no inferred shiny |
+| Native nickname / 昵称 | FrontPic | Shared CPU preview; capture/hatch/party/box callers supply exact shiny and local form |
 | Native factory rental top / 对战工厂顶屏 | FrontPic cache and static card | Animated CPU preview, frame version participates in repaint |
 | Classic dex, credits, starter choice, professor, script PicBox, Hall of Fame, factory selection/swap, PokéNav ribbon summary | CreateMonPicSprite_HandleDeoxys / CreateMonPicSprite_Affine | Explicit registration in both shared constructors |
 | Classic summary / 经典详情 | CreateMonSprite, gMultiuseSpriteTemplate | Registered exact summary species, OT, PID and Deoxys policy |

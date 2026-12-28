@@ -375,11 +375,13 @@ struct CtrNamingView
     u8 gender;              /* a Pokémon's: MON_MALE, MON_FEMALE or MON_GENDERLESS */
     u16 species;            /* the Pokémon named; for the player's name, the player's gender */
     u32 personality;        /* its personality, for its colours */
+    bool8 shiny, deoxysSpeed;
     u8 title[CTR_VIEW_TEXT]; /* the question as the game prints it, expanded */
     u8 msg[CTR_VIEW_TEXT];  /* MESSAGE: what the game says */
 };
 
 bool8 CtrNaming_GetView(struct CtrNamingView *view);
+void CtrNaming_SetPortraitInfo(bool8 shiny, bool8 deoxysSpeed);
 /* A keyboard page as the player's name would show it (state KEYS, the game's language's keys and layout), with
  * no naming screen up: for its plates to be made ahead. FALSE for a page there is none of. */
 bool8 CtrNaming_WarmView(struct CtrNamingView *view, u8 page);
