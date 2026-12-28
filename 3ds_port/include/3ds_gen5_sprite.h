@@ -224,12 +224,32 @@ void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
                     const void *tintPtr, float paletteFade, uint16_t paletteFadeColor);
 
 /* 在图鉴顶屏准备并推进指定全国图鉴宝可梦的五代动态贴图（复用 128 KiB 线性图集，不占新 VRAM）。 */
+/* CPU-only portrait for native menus. Memory remains valid until the next
+ * preview request; no GPU texture writes or synchronous file I/O here. */
+typedef struct
+{
+    const uint8_t *indices;
+    const uint16_t *palette;
+    uint32_t version;
+    uint8_t baselineY;
+} CtrGen5Preview;
+bool CtrGen5_PreviewFrame(uint16_t national, uint8_t formId, bool isShiny,
+                          CtrGen5Preview *out);
 bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny);
 void CtrGen5_DrawDex(float footX, float footY, float poseCenterY,
                      int dx, int dy, float a, float b, float c, float d, bool hidden);
 
 /* ── 游戏端每帧同步（3ds_gen5_sprite_game.c）───────────────────────────── */
 
+#define CTR_GEN5_PORTRAIT_SLOTS 8u
+/* Only explicitly registered Pokemon art, not arbitrary 64x64 sprites. */
+void CtrGen5Game_RegisterPortrait(unsigned spriteId, uint16_t species, uint32_t otId,
+                                  uint32_t personality, bool isBack, bool speedForm);
+void CtrGen5Game_UpdatePortraitForm(unsigned spriteId, bool speedForm);
 void CtrGen5Game_Frame(void);
+void CtrGen5_SetPortraitSlot(unsigned slot, uint32_t identity, unsigned oam,
+                             uint16_t attr0, uint16_t attr1, uint16_t attr2,
+                             uint16_t national, uint8_t form, bool isBack, bool shiny);
+unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4]);
 
 #endif /* CTR_GEN5_SPRITE_H */

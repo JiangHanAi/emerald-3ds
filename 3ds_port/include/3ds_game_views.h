@@ -96,7 +96,7 @@ struct CtrSummaryView
     u8 page, minPage, maxPage;
     u8 movesMode;           /* CTR_SUM_MOVES_* */
     u8 firstMove, secondMove;
-    bool8 isEgg, shiny, canChangeMon;
+    bool8 isEgg, shiny, canChangeMon, deoxysSpeed;
     u8 level, gender, ailment, statsMode, ppBonuses;
     u16 species, picSpecies, ball, item, dexNum, otId;
     u32 pid, exp, toNextLevel;

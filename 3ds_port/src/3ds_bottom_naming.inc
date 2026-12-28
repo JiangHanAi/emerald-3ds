@@ -147,7 +147,7 @@ static void DrawNamePortrait(const ViewState *s)
     {
         int slot = v->species ? FrontPic(v->species, FALSE) : -1;
 
-        if (slot >= 0)
+        if (!DrawGen5Portrait(v->species, v->personality, FALSE, px, py, 64) && slot >= 0)
             DrawSprite(sFronts[slot].tiles, 8, 8, px, py, sFronts[slot].pal.c);
         break;
     }

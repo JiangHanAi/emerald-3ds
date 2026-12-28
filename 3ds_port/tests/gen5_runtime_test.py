@@ -484,9 +484,79 @@ int main(int argc, char **argv)
     assert(CtrGen5_Frame(&mem, true, skip) == 2u && (skip[0] & 3u) == 3u);
 
     /* 9. 关闭开关时释放在用缓冲，最终退出释放纹理。 */
+    /* A non-battler dex slot must accept the matching asynchronous result. */
+    CtrGen5_ClearBattlers();
+    assert(!CtrGen5_PrepareDex(25u, 0u, false));
+    PumpWorkerOnce();
+    assert(CtrGen5_PrepareDex(25u, 0u, false));
+    assert(CtrGen5_ConsumeTexDirty());
+    {
+        CtrGen5Preview p, q;
+        unsigned flushes = sTexFlushCalls;
+        assert(!CtrGen5_PreviewFrame(25u, 0u, false, &p) && !p.version);
+        PumpWorkerOnce();
+        assert(CtrGen5_PreviewFrame(25u, 0u, false, &p) && p.version);
+        assert(p.indices && p.palette && p.baselineY == 120u);
+        assert(CtrGen5_PreviewFrame(25u, 0u, false, &q) && q.version == p.version);
+        sNowMs += 55u;
+        assert(CtrGen5_PreviewFrame(25u, 0u, false, &q) && q.version != p.version);
+        assert(sTexFlushCalls == flushes); /* no GPU writes for CPU menus */
+        /* A late result for another key must never be reused. */
+        assert(!CtrGen5_PreviewFrame(1000u, 0u, false, &q));
+        assert(!CtrGen5_PreviewFrame(25u, 0u, true, &q));
+        PumpWorkerOnce();
+        assert(!CtrGen5_PreviewFrame(25u, 0u, true, &q) && !q.version);
+        assert(!CtrGen5_PreviewFrame(0u, 0u, false, &q));
+        assert(!CtrGen5_PreviewFrame(25u, 0u, false, &q));
+        PumpWorkerOnce();
+        assert(CtrGen5_PreviewFrame(25u, 0u, false, &q) && q.version);
+    }
+    /* Six simultaneously visible Hall-of-Fame-style portraits reuse the
+     * fixed atlas. A stale OAM attribute, mosaic or a disabled feature
+     * must never suppress the game's sprite. */
+    {
+        unsigned flushes = sTexFlushCalls;
+        for (unsigned i = 0; i < 6u; ++i)
+        {
+            oam[4*i] = (uint16_t)(i*2u);
+            oam[4*i+1] = (uint16_t)((3u<<14) | i*8u);
+            oam[4*i+2] = (uint16_t)(i*64u);
+            CtrGen5_SetPortraitSlot(i,i+1u,i,oam[4*i],oam[4*i+1],oam[4*i+2],
+                                    25u,0u,false,false);
+        }
+        assert(CtrGen5_Frame(&mem,false,skip)==0u);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==0u && !skip[0]);
+        PumpWorkerOnce();
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==6u && (skip[0]&63u)==63u);
+        assert(sTexInitCalls==1u && sTexFlushCalls==flushes+1u);
+        assert(sPortraitAtlas);
+        assert(sTexBuf[CtrVideo_Texel(32,30,256)]==0xf801u);
+        assert(sTexBuf[CtrVideo_Texel(96,94,256)]==0xf801u);
+        CtrGen5_Draw(4u,80.0f,40.0f,false,false,&tint,0.0f,0u);
+        assert(CtrGen5_Frame(&mem,false,skip)==0u);
+        oam[2] ^= 1u; /* exact latched OAM mismatch */
+        oam[4] |= 0x1000u; /* mosaic */
+        CtrGen5_SetPortraitSlot(1u,2u,1u,oam[4],oam[5],oam[6],25u,0u,false,false);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==4u && (skip[0]&3u)==0u);
+        CtrGen5_SetPortraitSlot(2u,99u,2u,oam[8],oam[9],oam[10],25u,0u,false,true);
+        assert(CtrGen5_Frame(&mem,false,skip)==0u);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==3u);
+        PumpWorkerOnce();
+        assert(CtrGen5_Frame(&mem,false,skip)==0u);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==3u); /* missing shiny falls back */
+        assert(CtrGen5_PrepareDex(25u,0u,false)); /* invalidated portrait tiles before dex draw */
+        assert(!sPortraitAtlas);
+        assert(sTexInitCalls==1u);
+        for (unsigned i=0;i<6u;++i)
+            CtrGen5_SetPortraitSlot(i,0u,128u,0u,0u,0u,0u,0u,false,false);
+    }
     sSettingGen5 = 0;
     CtrGen5_OnSettingChanged();
     assert(!CtrGen5_Enabled());
+    {
+        CtrGen5Preview p;
+        assert(!CtrGen5_PreviewFrame(25u, 0u, false, &p) && !p.version);
+    }
     CtrGen5_Shutdown();
     assert(sTexDeleteCalls == 1u && sTexInitCalls == 1u);
     puts("PASS gen5_runtime_test");

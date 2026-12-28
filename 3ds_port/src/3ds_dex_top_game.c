@@ -39,6 +39,7 @@
 #include "port_platform.h"
 #include "3ds_video.h"
 #include "3ds_dex_top.h"
+#include "3ds_gen5_sprite.h"
 
 /* pokedex.c */
 bool8 CtrPokedex_IsOpen(void);
@@ -325,11 +326,13 @@ static void Show(u16 national, bool8 battle)
 
     if (frames == 0)
     {
-        CtrDexTop_Show(0, NULL, 0, NULL);
+        CtrDexTop_Show(0, 0, NULL, 0, NULL);
         return;
     }
     AsciiName(species, name, sizeof(name));
-    CtrDexTop_Show(national, picture[0], frames, name);
+    CtrDexTop_Show(national, CtrGen5_ResolveForm(national,
+                   species == SPECIES_UNOWN ? gSaveBlock2Ptr->pokedex.unownPersonality : 0u,
+                   0u, FALSE), picture[0], frames, name);
     Backdrop(species, battle);
 }
 

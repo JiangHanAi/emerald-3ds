@@ -636,6 +636,8 @@ VIDEO_PIECE void FrameStereo(PresentFrame *f)
     if (f->dexTop) f->stereo = sTopRight && f->slider > 0.02f;
     else CtrDexTop_Idle();
     sGen5MonCount = CtrGen5_Frame(&sMemory, sBattle && !sTransition, sGen5MonSkip);
+    if (!sBattle && !sTransition && !f->dexTop)
+        sGen5MonCount += CtrGen5_PortraitFrame(&sMemory, true, sGen5MonSkip);
     sGen5BgMask = CtrGen5_BgMask();
 #ifdef CTR_STEREO_BATTLE
     /* Use the latched, effective slider after the render route is known.

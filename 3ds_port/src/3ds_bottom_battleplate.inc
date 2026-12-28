@@ -409,7 +409,6 @@ static bool8 sIconsReady;
  * on the frame they come in, for the captures' sake). */
 static bool8 sIconsIn;
 /* Icons come in for a native view: its area drawn again, not the screen. */
-static bool8 sAreaRedraw;
 /* Plates kept on screen this frame: one. All of them in the redraw that opens
  * the action menu was 17-18 ms on an Old 3DS; the rest follow on the blinks. */
 static u8 sShowCaptures;

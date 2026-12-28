@@ -637,10 +637,13 @@ static void DrawSummaryMon(const ViewState *s)
     oy = PlateEx(x, SUM_Y, SUM_LEFT_W, SUM_H, sEmerald, PLATE_STATE_NORMAL, SUM_LEFT_W - 14, 15, PlateCut(SUM_H), 0);
     if (v->loading)
         return;
-    if (v->picTiles)
-        DrawSummaryPicLive(v, x + 46, oy + 36, x + 2, SUM_Y + 2, x + SUM_LEFT_W - 2, min(oy + 70, SUM_PIC_BOTTOM));
-    else if ((slot = FrontPic(SummaryPicSpecies(v), v->shiny)) >= 0)
-        DrawSprite(sFronts[slot].tiles, 8, 8, x + 14, oy + 4, sFronts[slot].pal.c);
+    if (v->isEgg || !DrawGen5PortraitForm(v->species, CtrGen5_ResolveForm(MenuGen5National(v->species),v->pid,0u,v->deoxysSpeed), v->shiny, x + 14, oy + 4, 64))
+    {
+        if (v->picTiles)
+            DrawSummaryPicLive(v, x + 46, oy + 36, x + 2, SUM_Y + 2, x + SUM_LEFT_W - 2, min(oy + 70, SUM_PIC_BOTTOM));
+        else if ((slot = FrontPic(SummaryPicSpecies(v), v->shiny)) >= 0)
+            DrawSprite(sFronts[slot].tiles, 8, 8, x + 14, oy + 4, sFronts[slot].pal.c);
+    }
     StyledStr(FitFont(&sNormal, v->nick, 78), v->nick, x + 8, oy + 72, STYLE_INK);
     if (!v->isEgg)
     {
@@ -1352,8 +1355,10 @@ static void DrawLens(int cx, int cy, int r)
 
 static void DrawDexPic(u16 species, int cx, int cy)
 {
-    int slot = species ? FrontPic(species, FALSE) : -1;
-
+    int slot;
+    if (DrawGen5Portrait(species, MenuDexPersonality(species), FALSE, cx - 32, cy - 34, 64))
+        return;
+    slot = species ? FrontPic(species, FALSE) : -1;
     if (slot >= 0)
         DrawSprite(sFronts[slot].tiles, 8, 8, cx - 32, cy - 34, sFronts[slot].pal.c);
 }
