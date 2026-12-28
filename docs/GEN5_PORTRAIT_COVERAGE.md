@@ -1,10 +1,10 @@
 # Gen 5 animation coverage audit / 五代动态精灵覆盖审计
 
-Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. The follow-up presentation candidate addresses user-reported loading flashes and reduced visual size/clarity. The old option only replaced four battle battlers and attempted the native upper-screen Pokédex. In the latter, non-battler async results were discarded because the slot was not marked as an active battler. Stereo depth planes could also win over a ready Gen 5 picture. Both conditions are addressed in this candidate.
+Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. v0.6.5 addresses user-reported loading flashes and reduced visual size/clarity. The old option only replaced four battle battlers and attempted the native upper-screen Pokédex. In the latter, non-battler async results were discarded because the slot was not marked as an active battler. Stereo depth planes could also win over a ready Gen 5 picture. Both conditions are addressed in the v0.6.4 coverage and v0.6.5 presentation paths.
 
 ## Full-size picture routes (source audit)
 
-| Surface / 界面 | Original full-size route | Candidate route |
+| Surface / 界面 | Original full-size route | v0.6.5 route |
 | --- | --- | --- |
 | Battle front/back, single/double / 战斗 | Four battler slots | Native front and back silhouettes fitted directly to each original battler; validated OAM/BG2/BG1 cold loads suppress stale art, missing keys restore it. Fainting cuts, transforms, OBJ masks, tints and status clocks stay in the battle pipeline. |
 | Native upper Pokédex / 顶屏图鉴 | Depth planes and Dex picture | Dex async result accepted; Gen 5 takes precedence when available |
@@ -34,8 +34,25 @@ Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. The follow-up present
 
 ## Rendering and validation
 
-The game bridge registers exact species, OT, personality, back/front and form, preserving source sprite generation identity; the sorted OAM index is recorded at LoadOam VBlank handoff instead of guessed from attributes. Classic height comparison stays an original silhouette. The follow-up renderer distinguishes three states: pending (do not flash original art or display a previous Pokémon under the new selection), ready (draw matching animation), and unavailable/unsupported (deterministic original-art fallback). Native views share a CPU-only preview; draw calls do not read files synchronously. The sprite option off continues to draw original art.
+The game bridge registers exact species, OT, personality, back/front and form, preserving source sprite generation identity; the sorted OAM index is recorded at LoadOam VBlank handoff instead of guessed from attributes. Classic height comparison stays an original silhouette. The v0.6.5 renderer distinguishes three states: pending (do not flash original art or display a previous Pokémon under the new selection), ready (draw matching animation), and unavailable/unsupported (deterministic original-art fallback). Native views share a CPU-only preview; draw calls do not read files synchronously. The sprite option off continues to draw original art.
 
 Original opaque pixel bounds provide the horizontal center and lower visible anchor. Stable animation-union bounds remove transport padding without per-frame breathing; uniform fit preserves aspect ratio. Native Pokédex and rental views map to the original 2× cell and native summary preserves original pose, mirror, affine transform and clipping. The existing 256×256 RGBA5551 linear atlas remains 128 KiB: four full battle cells or up to eight classic portrait cells with 64/128px crop allocation and capacity-aware sampling. There is no extra VRAM allocation. Mode/slot layout changes invalidate composed pixels.
 
-Synthetic host regression exercises async dex and CPU preview, frame changes, stale requests, missing shiny, multiple simultaneous scene portraits, stale OAM, mosaic fallback, setting off, and restoration of battle/Dex atlas. Independent pixel-buffer comparisons cover source detail, original anchors, 1×/2× drawing, shifted/flipped/affine/rotated/clipped poses, and pending, missing or mismatched keys. Source audit and host checks are not a claim of actual device visual acceptance in every scene. Final candidate CI and emulator/device frame-sequence results must be stated separately.
+Synthetic host regression exercises async dex and CPU preview, frame changes, stale requests, missing shiny, multiple simultaneous scene portraits, stale OAM, mosaic fallback, setting off, and restoration of battle/Dex atlas. Independent pixel-buffer comparisons cover source detail, original anchors, 1×/2× drawing, shifted/flipped/affine/rotated/clipped poses, and pending, missing or mismatched keys. Source audit and host checks are not a claim of actual device visual acceptance in every scene.
+
+### v0.6.5 verification boundary
+
+- Host runtime, pixel-buffer and OAM lifetime/ownership regressions passed;
+  production source compiled for ARMv6K and separate mono/stereo routes.
+- Isolated native GPU probes on Windows Azahar exercised the real drawing code
+  with synthetic fixtures. The Dex probe recorded 1,190 frames per eye
+  (original and animated comparison boxes both 96×96), and the ordinary
+  battle probe recorded 1,120 frames (both 48×48 comparison boxes); the latter
+  includes same-original double-battle ownership, missing fallback and
+  transitions between OAM and BG. These sizes describe the comparison
+  fixtures, not a fixed size imposed on every species.
+- The old full v0.6.4 game reproduced its original-art flash when switching
+  species. A full linked new-game visual replay on the same save could not
+  be completed before the test machine went offline. Android Azahar and
+  physical 3DS acceptance remain unverified. The specialized GPU probes are
+  not complete v0.6.5 gameplay acceptance.

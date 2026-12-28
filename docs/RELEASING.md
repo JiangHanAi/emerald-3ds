@@ -19,7 +19,24 @@ contains a ROM, a data pack or anything extracted from the game.
 
 ## Fork release workflow
 
-For v0.6.4 run the workflow with `version=0.6.4`, `chinese=true` and `publish_release=false` to validate the exact candidate before publishing seven audited engine-only and builder assets. Retain previous tags. Compare both manifest ABIs to the previous release; require a full regeneration in the matching builder.
+For v0.6.5 run the workflow on the exact merged source with
+`version=0.6.5`, `chinese=true`, and `publish_release=false`. Only publish
+after both jobs pass and the seven intended engine-only/builder assets, both
+manifest ABIs and asset SHA-256s are independently checked. Retain previous
+tags and releases; never attach a generated ROM, data pack or standalone
+embedded game. Recommend regeneration with the matching builder in the same
+game language. Publish no macOS package or CIA from this workflow.
+
+### v0.6.5 presentation verification
+
+The render fixes include the native and classic full-size routes and the
+battle BG ownership regression. The source-level and host pixel/OAM tests,
+and Windows Azahar specialized native GPU frame probes passed; the complete
+new game on Windows, Android Azahar and real 3DS are not independently
+visually accepted. Do not present the synthetic/isolated probes as a
+full-device game test. See [coverage audit](GEN5_PORTRAIT_COVERAGE.md).
+Record the exact source, both CI and release workflow results, generated
+manifest ABIs and artifact checksums after the verified build.
 
 ### Published v0.6.4 evidence
 

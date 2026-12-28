@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.6.5 — 2026-12-29
+
+**Full update recommended:** use the matching builder to regenerate the game
+data pack or embedded executable in the same language. The released manifest
+determines the data ABI; do not mix engines and data from different versions.
+Back up existing saves. Pack schema and save encoding are unchanged.
+
+- Gen 5 portraits: fit stable animation bounds to each original visible
+  footprint and foot anchor, retaining aspect ratio and source-pixel detail.
+  Fix undersized, blurry images in the native upper/lower Pokédex, Summary,
+  nickname, factory, PC and other registered classic large portrait scenes.
+- Distinguish pending, ready and unavailable loads. Valid identities no longer
+  flash the original or show the last Pokémon while a matching asset loads;
+  missing/corrupt assets and unsupported effects retain the original fallback.
+- The classic sprite bridge records actual VBlank OAM provenance. Preserve
+  original affine transforms, mirrors, clipping, small icons and Size
+  silhouettes; include the classic newly caught Pokédex picture.
+- Fit ordinary battle fronts/backs in OAM and BG1/BG2 to their original
+  footprint, preserving battle effects; resolve identical original sprites
+  in double battles before consuming their BG. Missing or ambiguous ownership
+  safely retains the original art.
+- Retain existing G5S1 resource format, four battle slots and 128 KiB linear
+  atlas; no added VRAM. Update five locale indexes for the scene bridge.
+- [Portrait coverage and validation](docs/GEN5_PORTRAIT_COVERAGE.md):
+  host pixel, OAM and runtime checks passed; specialized native GPU probes in
+  Windows Azahar verified both Dex eyes (1,190 frames each) and battle
+  (1,120 frames). The complete new game, Android Azahar and physical 3DS have
+  not yet been independently visually accepted.
+
 ## 0.6.4 — 2026-12-28
 
 [Published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4) · [main CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314117453) · [release build](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314130208).
