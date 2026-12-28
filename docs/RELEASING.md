@@ -35,7 +35,10 @@ same two build/audit jobs for English and Chinese and a separate
 job checks the source branch/main commit and CI again, downloads the
 run-bound final artifact and independently checks its API size/digest,
 seven exact root assets, nested ZIP CRCs, Windows payload digests,
-web manifest and two engine/recipe ABIs. It rejects embedded game data,
+web manifest and two engine/recipe ABIs. It admits only the exact 19 English
+and 23 Simplified Chinese engine RomFS paths, validates their relocation,
+index and atlas formats and compares tracked source-derived engine references.
+Unexpected or embedded game data is refused; it
 requires both earlier build/audit jobs to succeed, creates a new exact
 commit tag/draft, checks all seven uploaded sizes/digests, and only then
 publishes as latest. Existing tags/releases are never overwritten by this

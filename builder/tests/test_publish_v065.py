@@ -26,22 +26,34 @@ def zipped(entries):
     return raw.getvalue()
 
 
-def engine(abi, extra=None):
+def engine(abi, language="en", extra=None):
     header = bytearray(256)
     struct.pack_into("<4sHHIIIIIIIII", header, 0, b"3DSX", 44, 0, 0, 0,
                      0, 0, 0, 0, 0, 0, len(header))
-    romfs = {"boot.txt": b"test", "engine/abi.bin": struct.pack("<I", abi),
-             "engine/opendsp.cdc": b"synthetic engine fixture"}
+    romfs = dict(pub.engine_reference_files(language))
+    romfs.update({
+        "engine/abi.bin": struct.pack("<I", abi), "engine/build_id.bin": b"h" * 32,
+        "shaders/voxel.shbin": b"synthetic shader", "voxel/trees.rgba5551": bytes(65536),
+        "assets/asset_index.bin": bytes(12), "assets/asset_map.txt": b"# addr size path\n00000000 00000000 test\n",
+        "assets/asset_ptr_index.bin": bytes(12), "assets/asset_ptr_map.txt": b"# ptr base offset\n00000000 00000000 00000000\n",
+        "scripts/scripts.rel": struct.pack("<4sIIIII", b"C3SB", 1, 4, 0, 0, 0),
+        "sound/songs.rel": struct.pack("<4sIIIII", b"C3AB", 1, 4, 0, 0, 0),
+        "gamedata/gamedata.rel": struct.pack("<4sIIIII", b"C3GD", 1, 4, 0, 0, 0),
+        "bottom/battle.bin": b"EM3DBTA1" + b"test",
+        "bottom/menu.bin": b"EM3DMNU1" + b"test",
+        "bottom/menu_top.bin": b"EM3DMNU1" + b"test",
+        "battle/hud.bin": b"EM3DHUD1" + b"test",
+    })
     romfs.update(extra or {})
     return bytes(header) + build_romfs_image(romfs)
 
 
 def fixture(extra=None, mutate=None):
     payload = {
-        "payload/Emerald3DS.3dsx": engine(1, extra),
+        "payload/Emerald3DS.3dsx": engine(1, extra=extra),
         "payload/Emerald3DS.smdh": b"synthetic icon",
         "payload/emerald3ds.recipe": Recipe(1, pub.ROM_SHA1, pub.TAG).to_bytes(),
-        "payload/zh/Emerald3DS.3dsx": engine(2),
+        "payload/zh/Emerald3DS.3dsx": engine(2, "zh"),
         "payload/zh/Emerald3DS.smdh": b"synthetic zh icon",
         "payload/zh/emerald3ds.recipe": Recipe(2, pub.ROM_SHA1, pub.TAG).to_bytes(),
     }
@@ -121,7 +133,8 @@ class ReleaseGateTests(unittest.TestCase):
             with self.subTest(mut=mut), self.assertRaises(ValueError):
                 self.verify(fixture(mutate=mut))
         for entry in ("data.embedded", "maps/layouts.bin", "sound/songs.bin",
-                      "gen5_sprites/test.g5s", "engine/surprise.wav"):
+                      "gen5_sprites/test.g5s", "engine/surprise.wav", "engine/secret.bin",
+                      "stereo/extra.bin", "engine/fonts/chinese_small.latfont"):
             with self.subTest(entry=entry), self.assertRaises(ValueError):
                 self.verify(fixture(extra={entry: b"synthetic forbidden payload"}))
 

@@ -8,6 +8,7 @@ this job independently checks the final exact public artifact and its assets.
 """
 from __future__ import annotations
 
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -27,7 +28,10 @@ sys.path.insert(0, str(ROOT / "builder"))
 from emerald3ds_builder.recipe import Recipe
 from emerald3ds_builder.romfs import read_romfs_entries
 from emerald3ds_builder.webmanifest import rom_variants, rom_language, validate
-from port_common.staging import is_engine
+sys.path.insert(0, str(ROOT / '3ds_port/scripts'))
+from collapse_stereo_planes import fill_pack
+from gen_zh_font import png_to_latfont
+from gen_zh_pinyin import build_zpy1_bytes
 
 VERSION = "0.6.5"
 TAG = "v" + VERSION
@@ -48,6 +52,44 @@ FORBIDDEN_SUFFIXES = {
     ".mid", ".midi", ".ogg", ".mp3", ".flac", ".opus", ".bcstm", ".bcwav",
 }
 FORBIDDEN_DIRS = {"followers", "gen5_sprites", "private_assets", "rom_bundle"}
+
+ENGINE_COMMON = {
+    "boot.txt", "shaders/voxel.shbin", "engine/abi.bin", "engine/build_id.bin",
+    "engine/opendsp.cdc", "assets/asset_index.bin", "assets/asset_map.txt",
+    "assets/asset_ptr_index.bin", "assets/asset_ptr_map.txt", "scripts/scripts.rel",
+    "sound/songs.rel", "gamedata/gamedata.rel", "voxel/trees.rgba5551",
+    "bottom/battle.bin", "bottom/menu.bin", "bottom/menu_top.bin",
+    "battle/hud.bin", "stereo/mons.bin", "stereo/backs.bin",
+}
+ENGINE_ZH = {
+    "engine/fonts/chinese_normal.latfont", "engine/fonts/chinese_small.latfont",
+    "engine/fonts/zh_pinyin.bin", "engine/fonts/OFL.txt",
+}
+
+
+@lru_cache(maxsize=2)
+def engine_reference_files(language):
+    """Recompute only tracked, project-owned/authorized engine art and metadata.
+    No cartridge, generated game content or original music is fetched or used.
+    """
+    port = ROOT / "3ds_port"
+    expected = {"boot.txt": (port / "romfs/boot.txt").read_bytes(),
+                "engine/opendsp.cdc": (port / "third_party/opendsp/opendsp.cdc").read_bytes()}
+    for name in ("mons.bin", "backs.bin"):
+        expected["stereo/" + name] = fill_pack((port / "assets/stereo" / name).read_bytes())
+    if language == "zh":
+        fonts = port / "assets/fonts"
+        prefix = "engine/fonts/"
+        expected[prefix + "OFL.txt"] = (fonts / "OFL.txt").read_bytes()
+        expected[prefix + "zh_pinyin.bin"] = build_zpy1_bytes(fonts / "charmap_zh.txt",
+                                                           fonts / "zh_pinyin_table.txt")
+        with tempfile.TemporaryDirectory() as td:
+            for font in ("chinese_normal", "chinese_small"):
+                target = Path(td) / (font + ".latfont")
+                png_to_latfont(fonts / (font + ".png"), target)
+                expected[prefix + target.name] = target.read_bytes()
+    return expected
+
 
 
 def require(condition, message):
@@ -118,25 +160,57 @@ def parse_sums(data):
     return sums
 
 
-def check_engine(raw, abi):
+def check_engine(raw, abi, language):
     header = struct.Struct("<4sHHIIIIIIIII")
-    require(len(raw) >= header.size, "Truncated 3DSX")
+    require(header.size <= len(raw) <= 64 * 1024 * 1024, "Truncated or oversized 3DSX")
     fields = header.unpack_from(raw)
     offset = fields[11]
     require(fields[0] == b"3DSX" and fields[1] >= header.size
             and fields[1] <= offset < len(raw), "Invalid engine-only 3DSX")
+    require(len(raw) - offset <= 32 * 1024 * 1024, "Oversized engine RomFS")
     entries = read_romfs_entries(raw[offset:])
     require(entries.get("engine/abi.bin") == struct.pack("<I", int(abi, 16)),
             "Engine RomFS ABI mismatch")
-    require("boot.txt" in entries and "engine/opendsp.cdc" in entries,
-            "Required engine resources absent")
+    expected = ENGINE_COMMON | (ENGINE_ZH if language == "zh" else set())
+    require(language in ("en", "zh") and set(entries) == expected,
+            "Unexpected/missing exact engine RomFS files")
     for name, data in entries.items():
         check_name(name)
-        require(is_engine(name), "Non-engine RomFS entry: " + name)
+        require(0 < len(data) <= 8 * 1024 * 1024, "Invalid engine file size: " + name)
         require(not data.startswith((b"EM3DPAK\0", b"G5S1", b"FMN1", b"BTX0")),
                 "Generated game data in engine: " + name)
-        require(not name.startswith("sound/") or name.endswith(".rel"),
-                "Song or sound bundle in engine")
+    for name, reference in engine_reference_files(language).items():
+        require(entries[name] == reference, "Engine reference differs: " + name)
+    require(len(entries["engine/build_id.bin"]) == hashlib.sha256().digest_size,
+            "Engine build ID must be a SHA-256")
+    # Two 128x128 RGBA5551 atlas pages, as produced by gen_voxel_trees.py.
+    require(len(entries["voxel/trees.rgba5551"]) == 2 * 128 * 128 * 2,
+            "Engine tree atlas extent mismatch")
+    for stem, map_header in (("asset", b"# addr size path\n"),
+                             ("asset_ptr", b"# ptr base offset\n")):
+        index = entries[f"assets/{stem}_index.bin"]
+        mapping = entries[f"assets/{stem}_map.txt"]
+        require(mapping.startswith(map_header) and mapping.endswith(b"\n")
+                and len(index) == (len(mapping.splitlines()) - 1) * struct.calcsize("<III"),
+                "Engine asset index/map shape mismatch: " + stem)
+        mapping.decode("ascii")  # the map format is textual metadata
+    for name, magic in (("scripts/scripts.rel", b"C3SB"), ("sound/songs.rel", b"C3AB"),
+                        ("gamedata/gamedata.rel", b"C3GD")):
+        rel = entries[name]
+        h = struct.Struct("<4sIIIII")
+        require(h.size <= len(rel), "Truncated engine relocation table: " + name)
+        ident, version, payload_size, _reference, internal, external = h.unpack_from(rel)
+        require(ident == magic and version == 1 and payload_size > 0
+                and len(rel) == h.size + 4 * (internal + external),
+                "Non-relocation content or malformed relocation table: " + name)
+        require(all(site + 4 <= payload_size for (site,) in struct.iter_unpack("<I", rel[h.size:])),
+                "Relocation outside declared payload: " + name)
+    for name, magic in (("bottom/battle.bin", b"EM3DBTA1"),
+                        ("bottom/menu.bin", b"EM3DMNU1"),
+                        ("bottom/menu_top.bin", b"EM3DMNU1"),
+                        ("battle/hud.bin", b"EM3DHUD1")):
+        require(entries[name].startswith(magic) and len(entries[name]) > len(magic) + 2,
+                "Malformed project engine art: " + name)
 
 
 def verify_artifact(archive, output, expected_size, expected_digest, *, strict=True):
@@ -221,7 +295,7 @@ def verify_artifact(archive, output, expected_size, expected_digest, *, strict=T
             recipe = Recipe.from_bytes(web.read(web_entries[subdir + "emerald3ds.recipe"]))
             require(recipe.rom_sha1 == ROM_SHA1 and recipe.release == TAG
                     and "%08x" % recipe.engine_abi == abis[language], "Recipe ABI mismatch")
-            check_engine((output / engine).read_bytes(), abis[language])
+            check_engine((output / engine).read_bytes(), abis[language], language)
 
     if strict:
         auditor = ROOT / "tools/release_audit.py"
