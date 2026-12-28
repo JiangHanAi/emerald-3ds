@@ -19,7 +19,42 @@ contains a ROM, a data pack or anything extracted from the game.
 
 ## Fork release workflow
 
-For v0.6.4 run the workflow with `version=0.6.4`, `chinese=true` and `publish_release=false` to validate the exact candidate before publishing seven audited engine-only and builder assets. Retain previous tags. Compare both manifest ABIs to the previous release; require a full regeneration in the matching builder.
+For v0.6.5 run the workflow on the exact merged source with
+`version=0.6.5`, `chinese=true`, and `publish_release=false`. Only publish
+after both jobs pass and the seven intended engine-only/builder assets, both
+manifest ABIs and asset SHA-256s are independently checked. Retain previous
+tags and releases; never attach a generated ROM, data pack or standalone
+embedded game. Recommend regeneration with the matching builder in the same
+game language. Publish no macOS package or CIA from this workflow.
+
+The one-off, authorized v0.6.5 alternative to manual dispatch is to create
+the branch `release/build-v0.6.5` at the exact verified main commit, only
+after its CI has all five jobs successful. The create event triggers the
+same two build/audit jobs for English and Chinese and a separate
+`publish-v065` job; all other create events skip these jobs. That final
+job checks the source branch/main commit and CI again, downloads the
+run-bound final artifact and independently checks its API size/digest,
+seven exact root assets, nested ZIP CRCs, Windows payload digests,
+web manifest and two engine/recipe ABIs. It admits only the exact 19 English
+and 23 Simplified Chinese engine RomFS paths, validates their relocation,
+index and atlas formats and compares tracked source-derived engine references.
+Unexpected or embedded game data is refused; it
+requires both earlier build/audit jobs to succeed, creates a new exact
+commit tag/draft, checks all seven uploaded sizes/digests, and only then
+publishes as latest. Existing tags/releases are never overwritten by this
+automatic path; a failed draft/tag is preserved for inspection. The
+ordinary manual dispatch controls remain available.
+
+### v0.6.5 presentation verification
+
+The render fixes include the native and classic full-size routes and the
+battle BG ownership regression. The source-level and host pixel/OAM tests,
+and Windows Azahar specialized native GPU frame probes passed; the complete
+new game on Windows, Android Azahar and real 3DS are not independently
+visually accepted. Do not present the synthetic/isolated probes as a
+full-device game test. See [coverage audit](GEN5_PORTRAIT_COVERAGE.md).
+Record the exact source, both CI and release workflow results, generated
+manifest ABIs and artifact checksums after the verified build.
 
 ### Published v0.6.4 evidence
 

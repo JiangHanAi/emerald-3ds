@@ -8,10 +8,10 @@ on an SD card, in that ROM's language - or, from the English ROM, in Brazilian
 Portuguese (`payload/pt/`, `docs/PORTUGUESE.md`) or Simplified Chinese
 (`payload/zh/`, `docs/TECHNICAL_ZH.md`) when the release has them.
 
-The fork's [latest release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) bundles English and Simplified Chinese variants from the English BPEE ROM. For v0.6.4 use the matching builder to regenerate the pack or embedded executable. The installer preserves and backs up existing saves. Do not mix old game data and new engines. See the [upgrade guide](../docs/INSTALLATION.md#update-an-existing-installation).
+The fork's [latest release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) bundles English and Simplified Chinese variants from the English BPEE ROM. For v0.6.5 use the matching builder to regenerate the pack or embedded executable. The installer preserves and backs up existing saves. Do not mix old game data and new engines. See the [upgrade guide](../docs/INSTALLATION.md#update-an-existing-installation).
 
 Release users get a standalone Windows executable (no Python needed, with
-bilingual `简体中文 / English` UI and optional Gen 5 animated battle sprites;
+bilingual `简体中文 / English` UI and optional Gen 5 animated battle and large portrait sprites;
 a macOS standalone package can also be built with `tools/build_release.py --platform macOS`).
 From source (any OS, Python 3.11+ and Pillow):
 
@@ -44,7 +44,7 @@ data ABI.
 | `pak.py` | writes and reads the data pack |
 | `build.py` | ROM → data pack or standalone embedded `.3dsx` (`romfs.py`) |
 | `followers.py` | fetches and converts optional HGSS follower sprites (+ `followers_zh.bin` for `zh`) |
-| `gen5.py` | fetches and converts optional Gen 5 animated battle/Pokédex sprites (`.g5s`, cached under `g5s_v1` with cache/download progress stats) |
+| `gen5.py` | fetches and converts optional Gen 5 animated battle/large portrait sprites (`.g5s`, cached under `g5s_v1` with cache/download progress stats) |
 | `romfs.py` | builds/merges RomFS v1 images into standalone `Emerald3DS.3dsx` while preserving `engine/*` |
 | `install.py` | SD card detection and installation |
 | `cli.py`, `gui.py` | the two desktop front ends (`gui.py` persists last paths/options to `gui_prefs.json`, localizes progress messages, and includes an *Open folder* button) |

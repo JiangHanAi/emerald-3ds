@@ -1,6 +1,6 @@
 # Emerald 3DS 简体中文增强版技术说明文档
 
-本文档基于 `v0.6.4` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化与离线拼音命名**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
+本文档基于 `v0.6.5` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化与离线拼音命名**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
 
 ---
 
@@ -93,7 +93,8 @@
 - 通过独立后台线程异步读盘解码，区分 pending（未完成时仅对已确认身份和原图位置抑制原版，不显示上一物种）、ready（动态帧）与 unavailable（文件确实缺失、校验失败或不支持时安全回退）；训练家、蛋、替身玩偶等专用资源保持原版。
 - **普通战斗正背面与原版大图对齐**：普通 OAM、经原图身份匹配的 BG1/BG2 使用原图边界和脚底锚点映射，冷加载不先闪原版；保留四个 128 像素战斗槽、倒地裁切、变身、仿射、遮罩、受击染色和状态动画时钟。资源缺失或特殊效果按原有管线处理。
 - **图鉴顶屏动态精灵渲染**：[`3ds_dex_top.c`](../3ds_port/src/3ds_dex_top.c) 通过 `CtrGen5_PrepareDex()` / `CtrGen5_DrawDex()` 复用原有 128 KiB 线性堆槽位图集，不增加 VRAM；按原版 64×64 单元的可见像素边界、2× 显示比例和姿态映射，保留脚底锚点并去除动画素材透明留白。加载中不画原版或上一个物种，资源确实缺失才安全回退。`CtrGen5_ConsumeTexDirty()` 确保写入后纹理缓存失效。
-- **v0.6.4 多界面动态大图覆盖**：图鉴底屏与原生详情使用 CPU-only 异步预览；经典菜单和演出经精灵身份登记，复用 128 KiB 图集中的 8 个 64×64 槽位，回战斗时恢复 4 个 128×128 槽位。修复图鉴异步结果丢弃与立体层优先级；普通/异色/形态按源身份确定。图片缺失、陈旧 OAM、特殊效果保留原版，不增加 VRAM。详见 [覆盖审计与验证边界](GEN5_PORTRAIT_COVERAGE.md)。 后续视觉修正统一 pending / ready / unavailable 三态；经典大图从稳定透明裁剪后的源图分配 64/128 像素图集槽位，原生详情保留原版仿射、镜像、位移和裁剪，原生 2× 显示路径保留源素材可用细节。图鉴分布页不额外增加大图。正式 v0.6.4 发布及历史验证证据仍在下文，后续候选需单独验收。
+- **v0.6.4 覆盖、v0.6.5 呈现修正**：图鉴底屏与原生详情使用 CPU-only 异步预览；经典菜单和演出经精灵身份登记，通过 `0118-gen5-portrait-oam-provenance.patch` 绑定 VBlank 实际 OAM 索引及生命周期而不是猜测属性。经典大图按稳定动画透明边界选择 64/128 像素槽，128 KiB 图集支持最多 8 个经典肖像槽或 4 个完整战斗槽。原生详情保留原版仿射、镜像、位移和裁剪，原生 2× 显示路径保留源素材可用细节。普通/异色/形态按源身份确定；图鉴分布页、体型对比剪影和小图标不增加动态大图。特殊效果及无法匹配的旧 OAM 保留原版。详见 [覆盖审计与验证边界](GEN5_PORTRAIT_COVERAGE.md)。
+- **v0.6.5 双打 BG 归属**：确认原图一致的所有战斗者身份（包含动态素材确实缺失的对象），再决定 BG1/BG2 是否由动态图接管；同图但位置、OAM 来源无法明确归属时保持原版 BG，不会误吞另一战斗者的原图。
 - 底部触屏 `ENHANCEMENTS` 菜单提供 **`GEN 5 SPRITES`** 开关（键名 `battle_gen5`），由 `3ds_settings.c` 异步持久化至 `sdmc:/3ds/emerald3ds/settings.txt`。
 - 构建器侧（[`gen5.py`](../builder/emerald3ds_builder/gen5.py)）采用多进程并发转码，写入本机用户目录共享的原子 SHA-256 缓存（`g5s_v1`），并通过 `stats_progress` 回调实时向界面汇报缓存命中与新增下载进度，支持中断后断点续传。
 
@@ -128,7 +129,12 @@
   - [`release.yml`](../.github/workflows/release.yml)：手动触发 `Build Release` 时在锁定 Docker 环境编译英文与 `--chinese` 中文引擎、配方与预编译体素，再在 Windows Runner 打包 `Emerald3DS-Builder.exe`，执行携带真实基准 ROM 的 `release_audit.py --strict --rom` 审计并输出 `SHA256SUMS.txt` 与 GitHub Release 资产。
 
 
-### 5.1 v0.6.4 发布与升级验收
+### 5.1 v0.6.5 发布与升级验收
+
+- [覆盖审计](GEN5_PORTRAIT_COVERAGE.md) 与 [更新日志](../CHANGELOG.md#065--2026-12-29)。候选生产 C 渲染路径已通过宿主回归、ARMv6K 编译和 Windows Azahar 专项 GPU 帧序列：图鉴左右眼各 1,190 帧、战斗 1,120 帧（含相同原图、缺失资产及 OBJ/BG 转移边界）。新版完整游戏、Android Azahar 和物理 3DS 的视觉验收未独立完成。
+- 正式构建完成后记录所构建源码、发行工作流、实际英文／简体中文数据 ABI 及附件哈希。升级建议使用新版本同语言构建器全量生成，不混用旧数据包；存档编码保持原样。
+
+#### v0.6.4
 
 - [正式 Release v0.6.4](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4)，发行源码 `05b48f950a0f98d0db6f7afd333035060a45e63d`。[主线 CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314117453) 5/5、[发行构建](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314130208) 2/2；7 个附件及 37 个 Windows payload 哈希校验通过。英文 ABI `584086c6` → `6270d1cb`，简体中文 `f45befa6` → `c7966dc6`（pack schema 1），必须全量重新生成数据；真机画面尚未独立验收。
 

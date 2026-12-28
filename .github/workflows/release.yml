@@ -1,12 +1,14 @@
 name: Build Release
 
 on:
+  # One authorized v0.6.5 release; other branch/tag creations do nothing.
+  create:
   workflow_dispatch:
     inputs:
       version:
         description: "Release version (must match 3ds_port/Makefile APP_VERSION)"
         required: true
-        default: "0.6.4"
+        default: "0.6.5"
       chinese:
         description: "Include Simplified Chinese (--chinese) variant"
         type: boolean
@@ -19,13 +21,26 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: read
+
+env:
+  RELEASE_VERSION: ${{ github.event_name == 'workflow_dispatch' && inputs.version || '0.6.5' }}
 
 jobs:
   build-engine:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'create' && github.ref_type == 'branch' && github.ref_name == 'release/build-v0.6.5') }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
+
+      - name: Check authorized automatic build source
+        if: ${{ github.event_name == 'create' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/release/build-v0.6.5" --jq .object.sha)" = "$GITHUB_SHA"
 
       - name: Check release secrets
         env:
@@ -77,9 +92,11 @@ jobs:
 
       - name: Build 3DSX, recipes, precompiled voxels, and WebPayload in container
         env:
-          VERSION: ${{ inputs.version }}
-          CHINESE: ${{ inputs.chinese }}
+          VERSION: ${{ env.RELEASE_VERSION }}
+          CHINESE: ${{ github.event_name == 'create' || inputs.chinese }}
         run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           CH_FLAG=""
           if [ "$CHINESE" = "true" ]; then
             CH_FLAG="--chinese"
@@ -100,7 +117,7 @@ jobs:
         with:
           name: engine-dist
           path: |
-            build/release-tree/dist/Emerald3DS-v${{ inputs.version }}-Windows/
+            build/release-tree/dist/Emerald3DS-v${{ env.RELEASE_VERSION }}-Windows/
             build/release-tree/dist/Emerald3DS*.3dsx
             build/release-tree/dist/Emerald3DS.smdh
             build/release-tree/dist/Emerald3DS-WebPayload.zip
@@ -108,7 +125,11 @@ jobs:
           retention-days: 7
 
   package-windows:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'create' && github.ref_type == 'branch' && github.ref_name == 'release/build-v0.6.5') }}
     needs: build-engine
+    outputs:
+      artifact_id: ${{ steps.final_assets.outputs.artifact-id }}
+      artifact_digest: ${{ steps.final_assets.outputs.artifact-digest }}
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7.0.1
@@ -158,7 +179,7 @@ jobs:
 
       - name: Bundle Windows Builder EXE, zip release, audit, and checksum
         env:
-          VERSION: ${{ inputs.version }}
+          VERSION: ${{ env.RELEASE_VERSION }}
           PYTHONUTF8: "1"
         shell: bash
         run: |
@@ -196,11 +217,12 @@ jobs:
         run: rm -rf "$RUNNER_TEMP/rom_bundle"
 
       - name: Upload final release assets
+        id: final_assets
         uses: actions/upload-artifact@v4
         with:
-          name: Emerald3DS-v${{ inputs.version }}-Release
+          name: Emerald3DS-v${{ env.RELEASE_VERSION }}-Release
           path: |
-            dist/Emerald3DS-v${{ inputs.version }}-Windows.zip
+            dist/Emerald3DS-v${{ env.RELEASE_VERSION }}-Windows.zip
             dist/Emerald3DS*.3dsx
             dist/Emerald3DS*.smdh
             dist/Emerald3DS-WebPayload.zip
@@ -208,11 +230,24 @@ jobs:
             dist/SHA256SUMS.txt
           retention-days: 30
 
+  publish-manual:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_release }}
+    needs: package-windows
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: Emerald3DS-v${{ env.RELEASE_VERSION }}-Release
+          path: dist
       - name: Create GitHub Release (optional)
-        if: ${{ inputs.publish_release }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VERSION: ${{ inputs.version }}
+          VERSION: ${{ env.RELEASE_VERSION }}
         shell: bash
         run: |
           TAG="v${VERSION}"
@@ -229,3 +264,25 @@ jobs:
           else
             gh release create "$TAG" --title "Emerald 3DS $TAG" --generate-notes "${ASSETS[@]}"
           fi
+
+  publish-v065:
+    if: ${{ github.event_name == 'create' && github.ref_type == 'branch' && github.ref_name == 'release/build-v0.6.5' }}
+    needs: [build-engine, package-windows]
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    concurrency:
+      group: release-publish-v0.6.5
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify exact CI, artifact, contents, checksums and publish
+        timeout-minutes: 22
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FINAL_ARTIFACT_ID: ${{ needs.package-windows.outputs.artifact_id }}
+          FINAL_ARTIFACT_DIGEST: ${{ needs.package-windows.outputs.artifact_digest }}
+        run: python3 tools/publish_v065.py
