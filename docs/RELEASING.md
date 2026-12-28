@@ -27,6 +27,21 @@ tags and releases; never attach a generated ROM, data pack or standalone
 embedded game. Recommend regeneration with the matching builder in the same
 game language. Publish no macOS package or CIA from this workflow.
 
+The one-off, authorized v0.6.5 alternative to manual dispatch is to create
+the branch `release/build-v0.6.5` at the exact verified main commit, only
+after its CI has all five jobs successful. The create event triggers the
+same two build/audit jobs for English and Chinese and a separate
+`publish-v065` job; all other create events skip these jobs. That final
+job checks the source branch/main commit and CI again, downloads the
+run-bound final artifact and independently checks its API size/digest,
+seven exact root assets, nested ZIP CRCs, Windows payload digests,
+web manifest and two engine/recipe ABIs. It rejects embedded game data,
+requires both earlier build/audit jobs to succeed, creates a new exact
+commit tag/draft, checks all seven uploaded sizes/digests, and only then
+publishes as latest. Existing tags/releases are never overwritten by this
+automatic path; a failed draft/tag is preserved for inspection. The
+ordinary manual dispatch controls remain available.
+
 ### v0.6.5 presentation verification
 
 The render fixes include the native and classic full-size routes and the

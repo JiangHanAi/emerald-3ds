@@ -7,11 +7,13 @@ This download does NOT contain the game. You need your own dump of your own
 Pokémon Emerald (USA, Europe), Pokémon Esmeralda (Spain), Pokémon Émeraude
 (France), Pokémon Smeraldo (Italy), Pokémon Smaragd (Germany) or Pocket
 Monsters Emerald (Japan) cartridge; the game is built in that ROM's language.
-From the English ROM it can also be built in Brazilian Portuguese, a fan
-translation by this project: choose it under "Game language". The builder reads that
+From the English ROM it can also be built in Brazilian Portuguese or Simplified
+Chinese when the matching variant is included: choose it under "Game language".
+The JiangHanAi v0.6.5 release includes English and Simplified Chinese. The builder reads that
 ROM on this computer and generates the game's data pack from it. The ROM is
 not uploaded, copied or modified. An Internet connection is only used to
-download the optional follower sprites.
+download optional follower and Gen 5 sprite resources. This release contains
+no original game data; do not distribute the game data pack or embedded game.
 
 What you need
 -------------
@@ -25,8 +27,8 @@ What you need
     Pokémon Smaragd (Germany)        61c2eb2b380b1a75f0c94b767a2d4c26cd7ce4e3
     Pocket Monsters Emerald (Japan)  d7cf8f156ba9c455d164e1ea780a6bf1945465c2
   A release builds the languages it was made with (its payload folder has
-  one subfolder per language besides English: es, fr, it, de, ja, pt).
-  Portuguese is built from the English ROM. The Japanese game is
+  one subfolder per language besides English: es, fr, it, de, ja, pt, zh).
+  Portuguese and Simplified Chinese variants are built from the English ROM. The Japanese game is
   experimental.
 - The console's SD card in this computer (or any folder, to copy by hand).
 
@@ -38,7 +40,9 @@ Install
    from Terminal in the extracted folder.
 3. Choose your ROM. The builder checks that it is the supported one.
    With the English ROM, choose the game language too (English or
-   Português (Brasil)).
+   Português (Brasil) or 简体中文, if present). Select standard split or
+   standalone embedded output. To enable animated large Pokémon portraits,
+   enable Gen 5 sprites in the builder and in the game's ENHANCEMENTS menu.
 4. Choose your SD card (it is detected when it has a "Nintendo 3DS" folder)
    or any folder.
 5. Press Install. It writes:
@@ -49,7 +53,11 @@ Install
    Homebrew Launcher.
 
 Saves are kept in /3ds/emerald3ds/emerald3ds.sav. Reinstalling or updating
-never touches it.
+never touches it. The installer backs up existing saves and companion files.
+For v0.6.5 use its matching builder to regenerate the game in the same language;
+do not mix the older game data with the new engine. For embedded output,
+replace the entire locally generated single-file game. The public engine-only
+executable is not a standalone game.
 
 Command line
 ------------
