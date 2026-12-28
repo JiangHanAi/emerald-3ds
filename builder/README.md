@@ -8,7 +8,7 @@ on an SD card, in that ROM's language - or, from the English ROM, in Brazilian
 Portuguese (`payload/pt/`, `docs/PORTUGUESE.md`) or Simplified Chinese
 (`payload/zh/`, `docs/TECHNICAL_ZH.md`) when the release has them.
 
-The fork's [latest release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) bundles English and Simplified Chinese variants from the English BPEE ROM. For v0.6.5 use the matching builder to regenerate the pack or embedded executable. The installer preserves and backs up existing saves. Do not mix old game data and new engines. See the [upgrade guide](../docs/INSTALLATION.md#update-an-existing-installation).
+The fork's [v0.6.5 published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) and its [Windows ZIP](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/Emerald3DS-v0.6.5-Windows.zip) bundle English and Simplified Chinese variants from the English BPEE ROM. A full rebuild of the local pack or embedded executable is required: English data ABI `6270d1cb` → `536d9129`; Simplified Chinese `c7966dc6` → `fa3c7fa8` (schema 1). The installer preserves and backs up existing saves. Do not mix old game data and new engines. The Chinese follower text is bundled in this Windows payload; the published WebPayload omits that optional desktop text. See the [upgrade guide](../docs/INSTALLATION.md#update-an-existing-installation).
 
 Release users get a standalone Windows executable (no Python needed, with
 bilingual `简体中文 / English` UI and optional Gen 5 animated battle and large portrait sprites;

@@ -2,10 +2,21 @@
 
 ## 0.6.5 — 2026-12-29
 
-**Full update recommended:** use the matching builder to regenerate the game
-data pack or embedded executable in the same language. The released manifest
-determines the data ABI; do not mix engines and data from different versions.
-Back up existing saves. Pack schema and save encoding are unchanged.
+[Published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) · [main CI 5/5](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52354801288) · [release build #15](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52357055400) · [verified recovery publication](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52376075980).
+
+**Full update required from v0.6.4:** English `6270d1cb` → `536d9129`,
+Simplified Chinese `c7966dc6` → `fa3c7fa8`; pack schema 1. Regenerate the
+game data pack or embedded executable with the matching builder in the
+same game language. Back up existing saves; save encoding is unchanged.
+
+Both build jobs in #15 passed; the independent recovery audit verified
+the original untouched final artifact and published all seven assets
+against the original built source. The original publisher stopped before
+tag creation on the known Windows-only translated follower text, which
+the recovery independently reproduced and verified byte for byte.
+37 Windows payload hashes, 54 web manifest file hashes, strict audits
+of the 120-file Windows ZIP and 55-file WebPayload ZIP, and every
+published asset SHA-256/size were verified. See [release evidence](docs/RELEASING.md#published-v065-evidence).
 
 - Gen 5 portraits: fit stable animation bounds to each original visible
   footprint and foot anchor, retaining aspect ratio and source-pixel detail.

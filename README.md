@@ -21,22 +21,22 @@
 
 本仓库基于上游 **[ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds)** 构建，在原版双屏 3D 体素、昼夜光照与触屏交互特性之外，重点新增并维护以下内容：
 
-**[最新公开发行版与 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** · [v0.6.5 更新日志](CHANGELOG.md#065--2026-12-29) · [历史版本 v0.6.4](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4)
+**[v0.6.5 正式发行版](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) · [Windows 构建器直接下载](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/Emerald3DS-v0.6.5-Windows.zip)** · [更新日志](CHANGELOG.md#065--2026-12-29) · [历史版本 v0.6.4](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4)
 
 - **离线中文拼音输入法（v0.6.3）**：中文命名界面默认打开下屏拼音页，支持触屏 QWERTY、候选字翻页、退格、光标编辑及双字节汉字预览。沿用原版存档字节预算：主角名 7B、箱子名 8B、宝可梦昵称 10B（汉字占 2B）。
 - **译名与异常状态（v0.6.3）**：审校已确认的 154 项术语及关联对白，保留指定译名例外及已有字库编码；战斗、队伍、详情页的中毒、麻痹、睡眠、冰冻、烧伤、病毒、濒死等状态标识根据界面汉化，血量统一保留 `HP`。
-- **简体中文完整汉化**：采用双字库字模引擎渲染，涵盖简体中文标题 Logo 与流光窗口特效、剧情脚本、宝可梦/招式/特性/道具/图鉴文本、下屏 3DS 原生效用界面、**759 条跟随宝可梦互动台词**，以及数据包缺失/版本不匹配时的**顶屏简体中文异常报错界面**。
+- **简体中文完整汉化**：采用双字库字模引擎渲染，涵盖简体中文标题 Logo 与流光窗口特效、剧情脚本、宝可梦/招式/特性/道具/图鉴文本、下屏 3DS 原生效用界面、**759 条跟随宝可梦互动台词**，以及数据包缺失/版本不匹配时的**顶屏简体中文异常报错界面**。跟随互动台词随 Windows 构建器提供。
 - **五代动态精灵（`.g5s`，v0.6.5 呈现修复）**：战斗正背面、图鉴双屏、精灵详情、仓库预览、命名、选择初始精灵、进化、孵化、交换、华丽大赛、领航员和名人堂等大图沿用 v0.6.4 覆盖；现按各界面原图可见范围、脚底锚点等比适配，保留可用像素细节。加载等待时保持空位，不闪回原版或串入上一只；缺失或不支持时安全回退，双打相同原图也不会误吞 BG。128 KiB 线性堆图集复用，普通、异色和形态独立；小图标、体型剪影、训练家及未孵化的蛋保留原样。[覆盖与验证清单](docs/GEN5_PORTRAIT_COVERAGE.md)
 - **双语桌面构建器（`Emerald3DS-Builder.exe`）**：支持 **简体中文 / English** 界面切换，支持 **标准拆分包**（`Emerald3DS.3dsx` + `emerald3ds.pak`）与 **单文件直玩版**（内嵌游戏数据 `Emerald3DS.3dsx`）；自动记忆上次路径与选项配置、实时显示五代贴图本地缓存命中与断点续传进度，并提供“打开输出目录”快捷按钮。
 - **开箱即响的音频兜底（OpenDSP）**：引擎内置开源 **OpenDSP**（BSD 2-Clause）作为自动兜底方案；已配置 `SD:/3ds/dspfirm.cdc` 时优先使用原有固件，全新模拟器（如 Azahar）或未导出固件的实机在缺少 `dspfirm.cdc` 时也会自动发声。
 
-> v0.6.5 已通过宿主回归和 Windows Azahar 专项 GPU 帧序列验证；完整新版游戏、Android Azahar 和 3DS 真机视觉尚未独立验收。
+> v0.6.5 正式发行已通过[主线 CI 5/5](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52354801288)、[双语引擎与 Windows 打包](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52357055400)、[最终附件恢复审计与发布](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52376075980)，7 个公开附件的 SHA-256 与大小全部核验一致。宿主回归和 Windows Azahar 专项 GPU 帧序列已通过；完整新版 Windows 模拟器实景、Android Azahar 和 3DS 真机视觉尚未独立验收。
 >
 > 完整实现细节与扩展规范请参阅 **[简体中文增强版技术说明文档（docs/TECHNICAL_ZH.md）](docs/TECHNICAL_ZH.md)**。
 
 ### 中文版安装与打包步骤
 
-新版同时提供英语和简体中文引擎。升级到 v0.6.5 时，请使用对应版本的构建器**完整重新生成同语言游戏数据包或单文件版**，不要混用旧数据包及新引擎。安装器会备份现有存档及相关进度；建议先备份 SD 卡存档。数据 ABI 以正式构建清单为准（pack schema 仍为 1）。[详细安装与升级指南](docs/INSTALLATION.md)
+新版同时提供英语和简体中文引擎。升级到 v0.6.5 时，请使用对应版本的构建器**完整重新生成同语言游戏数据包或单文件版**，不要混用旧数据包及新引擎。安装器会备份现有存档及相关进度；建议先备份 SD 卡存档。**本次数据 ABI 已变更**：英语 `6270d1cb` → `536d9129`，简体中文 `c7966dc6` → `fa3c7fa8`，pack schema 仍为 1。[正式数据清单](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/web-manifest.json) · [详细安装与升级指南](docs/INSTALLATION.md)
 
 1. 前往 **[Releases 下载页面](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** 下载最新的 **`Emerald3DS-vX.Y.Z-Windows.zip`** 并完整解压到同一文件夹。
 2. 自行准备合法提取的原版美/欧版《宝可梦 绿宝石》GBA ROM（`Pokémon Emerald (USA, Europe)`，SHA-1：`f3ae088181bf583e55daf962a92bb46f4f1d07b7`）。

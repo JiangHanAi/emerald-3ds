@@ -19,17 +19,19 @@ contains a ROM, a data pack or anything extracted from the game.
 
 ## Fork release workflow
 
-For v0.6.5 run the workflow on the exact merged source with
-`version=0.6.5`, `chinese=true`, and `publish_release=false`. Only publish
-after both jobs pass and the seven intended engine-only/builder assets, both
-manifest ABIs and asset SHA-256s are independently checked. Retain previous
-tags and releases; never attach a generated ROM, data pack or standalone
-embedded game. Recommend regeneration with the matching builder in the same
-game language. Publish no macOS package or CIA from this workflow.
+v0.6.5 is already [published](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5). Do not rerun, overwrite the
+release or recreate its one-off branches. For future versions, run the
+workflow on the exact merged source, use `publish_release=false` for
+independent review, and use a **new** tag. Publish only after both build
+jobs pass and the intended engine-only/builder assets, manifest ABIs and
+artifact/asset SHA-256s are verified. Retain previous tags and releases;
+never attach a generated ROM, data pack or standalone embedded game.
+v0.6.5 requires regeneration with the matching builder in the same game
+language. This release contains no macOS package or CIA.
 
-The one-off, authorized v0.6.5 alternative to manual dispatch is to create
-the branch `release/build-v0.6.5` at the exact verified main commit, only
-after its CI has all five jobs successful. The create event triggers the
+For v0.6.5, the one-off authorized alternative to manual dispatch created
+the branch `release/build-v0.6.5` at the exact verified source after its CI
+passed all five jobs. That create event triggered the
 same two build/audit jobs for English and Chinese and a separate
 `publish-v065` job; all other create events skip these jobs. That final
 job checks the source branch/main commit and CI again, downloads the
@@ -58,8 +60,8 @@ and character map. The verifier allows that single extra Windows file
 only if its exact size, SHA-256, FMT1 format and independently regenerated
 bytes match; all other file-set and hash rules are unchanged.
 
-The one-off `release/recover-v0.6.5` branch triggers a separate
-`Recover v0.6.5 Release` workflow. It admits only the original preserved
+The one-off `release/recover-v0.6.5` branch triggered a separate
+`Recover v0.6.5 Release` workflow. It admitted only the original preserved
 artifact 18081681977 (53,463,374 bytes, SHA-256
 `809aee44dba601b9c90cb4bfeaf1927bd8cd202043c5c89a165b603303a0e2d2`),
 checks the original exact-main five CI jobs and both successful build
@@ -80,8 +82,42 @@ and Windows Azahar specialized native GPU frame probes passed; the complete
 new game on Windows, Android Azahar and real 3DS are not independently
 visually accepted. Do not present the synthetic/isolated probes as a
 full-device game test. See [coverage audit](GEN5_PORTRAIT_COVERAGE.md).
-Record the exact source, both CI and release workflow results, generated
-manifest ABIs and artifact checksums after the verified build.
+### Published v0.6.5 evidence
+
+- [Public release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) (release ID 501413179) was
+  published as latest at 2026-12-28 20:11:34 UTC, with seven attachments and
+  neither draft nor prerelease status. The exact v0.6.5 tag points to
+  `dce424010dff73d7162742e1205c8ad5315738d1`. Historical v0.6.2–v0.6.4
+  releases remain published.
+- [Original main CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52354801288) 5/5. [Build Release #15](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52357055400)
+  successfully completed both build-engine and package-windows jobs,
+  including private-reference strict audits. Its original publication job
+  stopped before tag creation on the known Windows-only translation file.
+  [Recovery main CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52373670385) 5/5 for verifier
+  `d039b400f91104e4a90f317470a3667ea0cb52e5`; [Recover v0.6.5 Release](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52376075980)
+  1/1 successfully verified the preserved artifact, created and verified
+  the exact built-source tag/draft, and published without rebuilding.
+- Final artifact 18081681977: 53,463,374 bytes, SHA-256
+  `809aee44dba601b9c90cb4bfeaf1927bd8cd202043c5c89a165b603303a0e2d2`.
+  Both ABI variants, exact 19/23 engine RomFS members, nested ZIP CRCs,
+  120 Windows ZIP files, 55 WebPayload ZIP files, 37 Windows payload
+  hashes and 54 web manifest hashes passed strict and equivalence checks.
+  All seven public root assets independently match the artifact.
+- [Published manifest](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/web-manifest.json) and [SHA256SUMS.txt](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/SHA256SUMS.txt).
+  English ABI `6270d1cb` → `536d9129`; Simplified Chinese ABI
+  `c7966dc6` → `fa3c7fa8`; pack schema remains 1. **Full regeneration
+  required**. Complete new-game Windows/Android/physical-hardware visual
+  acceptance remains pending.
+
+| Asset | Bytes | SHA-256 |
+|---|---:|---|
+| Emerald3DS-v0.6.5-Windows.zip | 36422447 | `4eff764f2dc075dde25d391fb835ce925696bcbd38ded10981fe9c328c93a76e` |
+| Emerald3DS-WebPayload.zip | 10985605 | `3d67f9a947c671a525785a0e00eb2ac560a37b30bbfae54e2e1f24226d6cd3a3` |
+| Emerald3DS.3dsx | 8216984 | `908f0e9b9bd72d7c06c5675f86635a2ff7bdd0c40650a795920e4401eedbbc9c` |
+| Emerald3DS-zh.3dsx | 8845820 | `0cd86a8791749ec83a27196e7526addaa76e29228eb22475bd1d3c96c711d6e4` |
+| Emerald3DS.smdh | 14016 | `a4b1f9c6c4e4c5066441b6ec70136cf99b83f7107042d0216587af950fe26c10` |
+| web-manifest.json | 11919 | `0f18f7f06a61c188efadadf47fd47179d627a1c66ba06a97fc2f0e47c64ceefa` |
+| SHA256SUMS.txt | 4494 | `797f54d033002d6c54410b7035330b9a63448a0311007c433547544e03303a49` |
 
 ### Published v0.6.4 evidence
 
