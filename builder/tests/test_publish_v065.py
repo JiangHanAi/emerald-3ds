@@ -13,6 +13,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import publish_v065 as pub
+import recover_v065 as recovery
 from build_web_payload import make_manifest
 from emerald3ds_builder.recipe import Recipe
 from emerald3ds_builder.romfs import build_romfs_image
@@ -48,7 +49,7 @@ def engine(abi, language="en", extra=None):
     return bytes(header) + build_romfs_image(romfs)
 
 
-def fixture(extra=None, mutate=None):
+def fixture(extra=None, mutate=None, win_text=True, win_extra=None):
     payload = {
         "payload/Emerald3DS.3dsx": engine(1, extra=extra),
         "payload/Emerald3DS.smdh": b"synthetic icon",
@@ -61,7 +62,13 @@ def fixture(extra=None, mutate=None):
     if mutate:
         mutate(manifest)
     mraw = json.dumps(manifest).encode("utf-8")
-    win = {pub.WINDOWS + "/" + name: data for name, data in payload.items()}
+    windows_payload = dict(payload)
+    if win_text is True:
+        windows_payload[pub.WINDOWS_ONLY_TEXT] = pub.chinese_follower_text()
+    elif win_text is not False:
+        windows_payload[pub.WINDOWS_ONLY_TEXT] = win_text
+    windows_payload.update(win_extra or {})
+    win = {pub.WINDOWS + "/" + name: data for name, data in windows_payload.items()}
     for required in ("Emerald3DS-Builder.exe", "emerald3ds-builder-cli.exe",
                      "README.txt", "LICENSES/opendsp-LICENSE.txt"):
         win[pub.WINDOWS + "/" + required] = b"synthetic placeholder"
@@ -73,7 +80,7 @@ def fixture(extra=None, mutate=None):
         "Emerald3DS-WebPayload.zip": zipped({**payload, "web-manifest.json": mraw}),
         "web-manifest.json": mraw,
     }
-    checksums = {name: pub.sha256(data) for name, data in {**roots, **payload}.items()}
+    checksums = {name: pub.sha256(data) for name, data in {**roots, **windows_payload}.items()}
     roots["SHA256SUMS.txt"] = ("\n".join(digest + "  " + name for name, digest in checksums.items())
                               + "\n").encode("ascii")
     return roots
@@ -94,7 +101,18 @@ class ReleaseGateTests(unittest.TestCase):
         report = self.verify(fixture())
         self.assertEqual(report["abis"], {"en": "00000001", "zh": "00000002"})
         self.assertEqual(set(report["assets"]), pub.NAMES)
-        self.assertEqual(report["windows_payload_count"], 6)
+        self.assertEqual(report["windows_payload_count"], 7)
+
+    def test_exact_windows_only_text_requires_source_identity(self):
+        original = pub.chinese_follower_text()
+        self.assertEqual(len(original), 21834)
+        self.assertEqual(pub.sha256(original), pub.WINDOWS_ONLY_SHA)
+        changed = original[:-1] + bytes([original[-1] ^ 1])
+        for roots in (fixture(win_text=False), fixture(win_text=changed),
+                      fixture(win_extra={"payload/zh/extra.bin": b"unexpected"}),
+                      fixture(win_extra={"payload/zh/Emerald3DS.smdh": b"mismatch"})):
+            with self.assertRaises(ValueError):
+                self.verify(roots)
 
     def test_bad_transport_and_root_members(self):
         for case in ("size", "digest", "extra", "missing", "traversal"):
@@ -166,6 +184,26 @@ class ReleaseGateTests(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 pub.verify_draft(bad, sha, 42, facts, draft=True)
 
+    def test_draft_waits_for_digest_but_never_wrong_bytes(self):
+        facts = self.verify(fixture())
+        sha = "a" * 40
+        draft = {"id": 42, "tag_name": pub.TAG, "target_commitish": sha,
+                 "draft": True, "prerelease": False,
+                 "assets": [{"name": name, "state": "uploaded", "size": v["size"],
+                             "digest": "sha256:" + v["sha256"]}
+                            for name, v in facts["assets"].items()]}
+        pending = copy.deepcopy(draft)
+        pending["assets"][0]["digest"] = None
+        wrong = copy.deepcopy(draft)
+        wrong["assets"][0]["digest"] = "sha256:" + "0" * 64
+        with patch.object(pub, "api", side_effect=[pending, draft]) as api, patch.object(pub.time, "sleep"):
+            pub.wait_verified_draft(sha, 42, facts)
+            self.assertEqual(api.call_count, 2)
+        with patch.object(pub, "api", return_value=wrong) as api, patch.object(pub.time, "sleep"):
+            with self.assertRaises(ValueError):
+                pub.wait_verified_draft(sha, 42, facts)
+            self.assertEqual(api.call_count, 1)
+
     def test_exact_main_ci_refuses_mismatched_or_failed_run(self):
         sha = "a" * 40
         run = {"id": 9, "head_sha": sha, "head_branch": "main", "event": "push",
@@ -178,6 +216,73 @@ class ReleaseGateTests(unittest.TestCase):
                 api.side_effect = [{"workflow_runs": [{**run, **changed}]}]
                 with self.subTest(changed=changed), self.assertRaises(ValueError):
                     pub.exact_main_ci(sha, wait=False)
+
+
+class RecoveryProvenanceTests(unittest.TestCase):
+    def test_original_ci_pinned(self):
+        run = {"id": recovery.CI_RUN, "head_sha": recovery.SOURCE,
+               "head_branch": "main", "event": "push", "name": "CI",
+               "status": "completed", "conclusion": "success"}
+        jobs = [{"name": name, "status": "completed", "conclusion": "success"}
+                for name in recovery.CI_JOBS]
+        recovery.assert_original_ci(run, jobs)
+        for wrong in ({"id": 0}, {"head_sha": "a"*40}, {"conclusion": "failure"}):
+            with self.assertRaises(ValueError):
+                recovery.assert_original_ci({**run, **wrong}, jobs)
+        bad = copy.deepcopy(jobs)
+        bad[0]["conclusion"] = "failure"
+        with self.assertRaises(ValueError):
+            recovery.assert_original_ci(run, bad)
+
+    def test_original_build_pinned_and_strict_success(self):
+        run = {"id": int(recovery.BUILD_RUN), "head_sha": recovery.SOURCE,
+               "head_branch": pub.BRANCH, "event": "create", "name": "Build Release",
+               "status": "completed", "conclusion": "failure"}
+        def step(name):
+            return {"name": name, "status": "completed", "conclusion": "success"}
+        jobs = [
+            {"name": "build-engine", "status": "completed", "conclusion": "success",
+             "steps": list(map(step, ["Check authorized automatic build source",
+                                     "Build 3DSX, recipes, precompiled voxels, and WebPayload in container",
+                                     "Clean temporary ROM bundle", "Upload engine and WebPayload artifacts"]))},
+            {"name": "package-windows", "status": "completed", "conclusion": "success",
+             "steps": list(map(step, ["Bundle Windows Builder EXE, zip release, audit, and checksum",
+                                     "Clean temporary ROM bundle", "Upload final release assets"]))},
+            {"name": "publish-v065", "status": "completed", "conclusion": "failure"},
+            {"name": "publish-manual", "status": "completed", "conclusion": "skipped"},
+        ]
+        recovery.assert_original_build(run, jobs)
+        for wrong in ({"id": 0}, {"head_sha": "a"*40}, {"head_branch": "other"}):
+            with self.assertRaises(ValueError):
+                recovery.assert_original_build({**run, **wrong}, jobs)
+        bad = copy.deepcopy(jobs)
+        bad[1]["steps"][0]["conclusion"] = "failure"
+        with self.assertRaises(ValueError):
+            recovery.assert_original_build(run, bad)
+
+    def test_original_artifact_all_identifiers_and_digest(self):
+        meta = {"id": int(recovery.ARTIFACT_ID), "name": pub.ARTIFACT, "expired": False,
+                "size_in_bytes": recovery.ARTIFACT_SIZE, "digest": "sha256:" + recovery.ARTIFACT_DIGEST,
+                "workflow_run": {"id": int(recovery.BUILD_RUN), "head_sha": recovery.SOURCE,
+                                 "head_branch": pub.BRANCH}}
+        recovery.assert_artifact(meta)
+        for wrong in ({"id": 0}, {"size_in_bytes": 1}, {"expired": True},
+                      {"digest": "sha256:" + "0"*64}, {"workflow_run": {"id": 0}}):
+            with self.assertRaises(ValueError):
+                recovery.assert_artifact({**meta, **wrong})
+
+    def test_recovery_source_scope_and_existing_release_fail_closed(self):
+        with patch.object(recovery.subprocess, "run"), patch.object(recovery.subprocess, "check_output") as out:
+            out.return_value = "\n".join(sorted(recovery.RECOVERY_FILES))
+            recovery.assert_recovery_tree("a"*40)
+            out.return_value += "\n3ds_port/src/game.c"
+            with self.assertRaises(ValueError):
+                recovery.assert_recovery_tree("a"*40)
+        with patch.object(pub, "tag_refs", return_value=[{"already": "present"}]), patch.object(pub, "api") as api:
+            with self.assertRaises(ValueError):
+                pub.publish_audited(None, {}, {}, recovery.SOURCE, recovery.CI_RUN,
+                                    recovery.BUILD_RUN, lambda: None)
+            api.assert_not_called()
 
 
 if __name__ == "__main__":
