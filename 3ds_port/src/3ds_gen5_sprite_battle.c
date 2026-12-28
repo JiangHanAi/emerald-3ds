@@ -44,12 +44,7 @@ typedef struct
     CtrGen5Header hdr;
     uint16_t palette[CTR_GEN5_MAX_COLORS];
     CtrGen5FrameInfo frames[CTR_GEN5_MAX_FRAMES];
-    CtrGen5Box bounds; /* stable opaque union for menus; battle keeps its original rest pose */
-    unsigned spriteH;
-    uint8_t minX;
-    uint8_t maxX;
-    uint8_t minY;
-    uint8_t maxY;
+    CtrGen5Box bounds; /* stable opaque union of all animation frames */
 } Gen5Asset;
 
 typedef struct
@@ -62,8 +57,6 @@ typedef struct
     uint8_t monPicture[CTR_GEN5_GBA_FRAME_BYTES];
     bool hasMonPicture;
     bool silhouetteOk;
-    float gbaCenterX;
-    float gbaBottomY;
 
     uint32_t reqGen;
     Gen5Key wantedKey;
@@ -138,7 +131,6 @@ typedef struct
 } Gen5Result;
 
 static C3D_Tex sTex;
-static Tex3DS_SubTexture sSlotRects[CTR_GEN5_SLOTS];
 static bool sTexAllocated;
 static bool sTexFailed;
 static bool sTexDirty;
@@ -416,11 +408,6 @@ static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
         const CtrGen5FrameInfo *f = &asset->frames[n];
         if (!CtrGen5_DecompressFrame(buf+f->offset,f->packedSize,f->codec,pixels,CTR_GEN5_PIXELS))
         { free(pixels); FreeAsset(asset); return false; }
-        if (!n)
-        {
-            CtrGen5_SpriteBounds(pixels,&asset->minX,&asset->maxX,&asset->minY,&asset->maxY);
-            asset->spriteH = (unsigned)asset->maxY - asset->minY + 1u;
-        }
         for (unsigned j=0; j<CTR_GEN5_PIXELS; ++j)
         {
             uint8_t idx=pixels[j];
@@ -536,8 +523,6 @@ static bool EnsureArena(void)
     {
         sArena->slots[i].oam = -1;
         sArena->slots[i].objWinOam = -1;
-        sArena->slots[i].gbaCenterX = 32.0f;
-        sArena->slots[i].gbaBottomY = 56.0f;
         sArena->slots[i].animSpeedPct = 100u;
     }
     return true;
@@ -602,22 +587,6 @@ void CtrGen5_Reserve(void)
     memset(sTex.data, 0, CTR_GEN5_ATLAS_BYTES);
     C3D_TexFlush(&sTex);
 
-    for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
-    {
-        float x = (float)((i % 2u) * CTR_GEN5_DIM);
-        float y = (float)((i / 2u) * CTR_GEN5_DIM);
-        float d = (float)CTR_GEN5_DIM;
-        float w = (float)CTR_GEN5_ATLAS_DIM;
-
-        sSlotRects[i] = (Tex3DS_SubTexture){
-            (u16)CTR_GEN5_DIM,
-            (u16)CTR_GEN5_DIM,
-            x / w,
-            1.0f - y / w,
-            (x + d) / w,
-            1.0f - (y + d) / w,
-        };
-    }
     sTexAllocated = true;
     CtrLog_Write(CTR_LOG_VIDEO, "gen5 sprites: reserved %ux%u linear atlas (%u KiB, linear free=%lu)",
                  CTR_GEN5_ATLAS_DIM, CTR_GEN5_ATLAS_DIM, CTR_GEN5_ATLAS_BYTES / 1024u,
@@ -710,8 +679,6 @@ void CtrGen5_ClearBattlers(void)
         s->set = false;
         s->hasMonPicture = false;
         s->silhouetteOk = false;
-        s->gbaCenterX = 32.0f;
-        s->gbaBottomY = 56.0f;
         s->hasUnfadedPal = false;
         s->slotTintColor = 0u;
         s->slotTintBlend = 0.0f;
@@ -816,16 +783,8 @@ void CtrGen5_SetSlot(unsigned position, unsigned tileNum, const uint8_t *buffer,
     if (bufferChanged || picChanged || keyChanged || !s->set)
         s->silhouetteOk = s->hasMonPicture
             && CtrGen5_SilhouetteMatches(s->buffer[s->refFrame], s->monPicture);
-    if (picChanged || !s->set)
-    {
-        if (s->hasMonPicture)
-            CtrGen5_GbaBounds(s->monPicture, &s->gbaCenterX, &s->gbaBottomY);
-        else
-        {
-            s->gbaCenterX = 32.0f;
-            s->gbaBottomY = 56.0f;
-        }
-    }
+    if (picChanged || keyChanged || !s->set)
+        s->reference = CtrGen5_TileBounds(s->hasMonPicture ? s->monPicture : NULL);
 
     s->set = true;
     s->tileNum = tileNum;
@@ -1017,7 +976,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
 
         matched[i] = -1;
         matchedObjWin[i] = -1;
-        if (!s->set || !s->silhouetteOk || s->asset == NULL)
+        if (!s->set || !s->silhouetteOk || s->assetMissing || !CtrGen5_BoxValid(s->reference))
             continue;
 
         for (unsigned o = 0u; o < 128u && (s->oam < 0 || s->objWinOam < 0); ++o)
@@ -1128,10 +1087,13 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             unsigned expectedBg;
             int rank;
 
-            if (!s->set || !s->silhouetteOk || s->asset == NULL || s->monBg != 0)
+            if (!s->set || !s->silhouetteOk || s->assetMissing || !CtrGen5_BoxValid(s->reference) || s->monBg != 0)
                 continue;
             if (!MatchMonBg(mem, s, bg, &bx, &by, &bcut, &bpal))
                 continue;
+            /* Never hide a transition/mask or partial fainting sheet before
+             * a valid dynamic replacement exists. */
+            if (!s->asset && (bcut || s->cut || s->objWinOam>=0)) continue;
             expectedBg = (i == 1u || i == 2u) ? 1u : 2u;
             rank = (s->oam < 0 ? 2 : 0) + (bg == expectedBg ? 1 : 0);
             if (rank > bestRank)
@@ -1143,6 +1105,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
                 bestCut = bcut;
                 bestPalBank = bpal;
             }
+            else if (rank == bestRank) bestSlot = -1; /* ambiguous ownership */
         }
         if (bestSlot >= 0)
         {
@@ -1166,8 +1129,19 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         uint16_t prevTintColor = s->slotTintColor;
         float prevTintBlend = s->slotTintBlend;
 
-        if ((s->oam < 0 && !s->bgDraw && s->objWinOam < 0) || s->asset == NULL)
+        if (s->oam < 0 && !s->bgDraw && s->objWinOam < 0) continue;
+        if (!s->asset)
+        {
+            bool claim=s->bgDraw; /* fully matched mon BG, no mask or tile cuts */
+            if (s->oam>=0 && !s->cut && s->objWinOam<0 &&
+                !(mem->oam[s->oam*4u] & 0x0C00u))
+            {
+                skip[s->oam>>5] |= 1u<<(s->oam&31);
+                claim=true;
+            }
+            if (claim) ++found;
             continue;
+        }
 
         /* 按异常状态速率（冰冻 0%、睡眠 50%、麻痹 60%、正常 100%）平滑推进动画时钟。 */
         AdvanceSlotClock(s, nowMs);
@@ -1477,6 +1451,21 @@ static void DrawTexTransformed(Tex3DS_SubTexture sub, float drawX, float drawY, 
     }
 }
 
+/* Full-resolution battle tiles share the same source silhouette and actual
+ * target silhouette as the menus. All battle effects keep their existing
+ * geometry transforms, origin, palette/timing and validated sprite owner. */
+static float BattlePlacement(const Gen5Slot *s, bool flipX, bool flipY, float *left, float *top)
+{
+    CtrGen5Box ref=s->reference, src=s->asset->bounds;
+    float sw=src.x1-src.x0, sh=src.y1-src.y0;
+    float scale=fminf((ref.x1-ref.x0)/sw,(ref.y1-ref.y0)/sh);
+    *left=((ref.x0+ref.x1)-sw*scale)*0.5f;
+    *top=ref.y1-sh*scale;
+    if (flipX) *left=64.0f-*left-sw*scale;
+    if (flipY) *top=64.0f-ref.y1;
+    return scale;
+}
+
 static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float y,
                              bool flipX, bool flipY, bool useAffine, bool maskOnly,
                              float ma, float mb, float mc, float md,
@@ -1485,51 +1474,26 @@ static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float
     Tex3DS_SubTexture sub;
     C2D_ImageTint tint;
     const C2D_ImageTint *useTint = NULL;
-    unsigned cutRowsGba, texH;
-    float scale, backDrop, footX, footY, drawX, drawY;
-    bool effFlipX, effFlipY;
-
-    if (s == NULL || s->asset == NULL)
-        return;
-
-    scale = CtrGen5_ComputeScale(s->asset->spriteH, s->wantedKey.isBack);
-    backDrop = s->wantedKey.isBack ? CtrGen5_BackDropY(s->asset->spriteH, scale) : 0.0f;
-    footX = x + s->gbaCenterX;
-    footY = y + s->gbaBottomY + backDrop;
-    drawX = footX - 64.0f * scale;
-    drawY = footY - (float)s->asset->hdr.baselineY * scale;
-
-    cutRowsGba = (s->cut / 256u) * 8u;
-    if (cutRowsGba >= CTR_GEN5_GBA_DIM)
-        return;
-    if (cutRowsGba == 0u)
+    float scale, drawX, drawY;
+    if (!s || !s->asset || !CtrGen5_BoxValid(s->reference)) return;
+    CtrGen5Box src=s->asset->bounds;
+    scale=BattlePlacement(s,flipX,flipY,&drawX,&drawY);
+    if (scale<=0.0f) return;
+    unsigned cutRows=(s->cut/256u)*8u;
+    int h=src.y1-src.y0;
+    if (cutRows)
     {
-        texH = CTR_GEN5_DIM;
+        int visible=(int)ceilf((64.0f-cutRows-drawY)/scale);
+        if (visible<=0) return;
+        if (visible<h) h=visible;
     }
-    else
-    {
-        float clipBottomY = y + (float)(CTR_GEN5_GBA_DIM - cutRowsGba);
-        float visTexH = (clipBottomY - drawY) / scale;
-
-        if (visTexH <= 0.0f)
-            return;
-        texH = (unsigned)ceilf(visTexH);
-        if (texH > CTR_GEN5_DIM)
-            texH = CTR_GEN5_DIM;
-    }
-
-    sub = sSlotRects[slotIdx];
-    sub.height = (u16)texH;
-    {
-        float slotY = (float)((slotIdx / 2u) * CTR_GEN5_DIM);
-        float w = (float)CTR_GEN5_ATLAS_DIM;
-
-        sub.top = 1.0f - slotY / w;
-        sub.bottom = 1.0f - (slotY + (float)texH) / w;
-    }
-    effFlipX = flipX;
-    effFlipY = flipY;
-
+    unsigned tx=(slotIdx%2u)*128u, ty=(slotIdx/2u)*128u;
+    int first=flipY?src.y1-h:src.y0;
+    int last=first+h;
+    sub=(Tex3DS_SubTexture){(u16)(src.x1-src.x0),(u16)h,
+        (tx+src.x0)/256.0f,1.0f-(ty+first)/256.0f,
+        (tx+src.x1)/256.0f,1.0f-(ty+last)/256.0f};
+    drawX+=x; drawY+=y;
     if (tintPtr != NULL)
     {
         tint = *(const C2D_ImageTint *)tintPtr;
@@ -1579,7 +1543,7 @@ static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float
         }
     }
 
-    DrawTexTransformed(sub, drawX, drawY, scale, effFlipX, effFlipY, useAffine,
+    DrawTexTransformed(sub, drawX, drawY, scale, flipX, flipY, useAffine,
                        ma, mb, mc, md, x + 32.0f, y + 32.0f, useTint);
 }
 
@@ -1602,9 +1566,10 @@ void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
                 float left=(s->reference.x0+s->reference.x1-scale*s->texW)*0.5f;
                 float top=dst.y1-scale*s->texH;
                 /* Flip around the center of the same 64px object as the GBA,
-                 * including its asymmetric margins. Never use negative size. */
-                if (flipX) { float t=sub.left; sub.left=sub.right; sub.right=t; left=64.0f-left-scale*s->texW; }
-                if (flipY) { float t=sub.top; sub.top=sub.bottom; sub.bottom=t; top=64.0f-dst.y1; }
+                 * including its asymmetric margins. Reversed V would signal
+                 * a rotated Tex3DS tile: use the normal C2D mirror instead. */
+                if (flipX) left=64.0f-left-scale*s->texW;
+                if (flipY) top=64.0f-dst.y1;
                 C2D_ImageTint fade;
                 const C2D_ImageTint *tint = tintPtr;
                 if (paletteFade > 0.0f && (!tint || tint->corners[0].blend == 0.0f))
@@ -1613,7 +1578,7 @@ void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
                     C2D_PlainImageTint(&fade, C2D_Color32(rgba>>24,rgba>>16,rgba>>8,255),paletteFade);
                     tint = &fade;
                 }
-                DrawTexTransformed(sub, x+left, y+top, scale, false, false, true,
+                DrawTexTransformed(sub, x+left, y+top, scale, flipX, flipY, true,
                                    s->ma,s->mb,s->mc,s->md,x+32.0f,y+32.0f,tint);
                 return;
             }
@@ -1650,26 +1615,23 @@ void CtrGen5_ExpandObjWinBounds(int *x0, int *y0, int *x1, int *y1)
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
     {
         const Gen5Slot *s = &sArena->slots[i];
-        float scale, backDrop, drawX, drawY, tx0, tx1, ty0, ty1;
-        int bx0, bx1, by0, by1;
-
-        if (s->objWinOam < 0 || !s->composed || s->asset == NULL)
-            continue;
-        scale = CtrGen5_ComputeScale(s->asset->spriteH, s->wantedKey.isBack);
-        backDrop = s->wantedKey.isBack ? CtrGen5_BackDropY(s->asset->spriteH, scale) : 0.0f;
-        drawX = (float)s->objWinX + s->gbaCenterX - 64.0f * scale;
-        drawY = (float)s->objWinY + s->gbaBottomY + backDrop - (float)s->asset->hdr.baselineY * scale;
-
-        /* 给动画帧间摆动留出 6 像素安全余量，同时保持紧致以契合 128x128 OBJ 窗口表面。 */
-        tx0 = s->asset->minX > 6u ? (float)(s->asset->minX - 6u) : 0.0f;
-        tx1 = (unsigned)s->asset->maxX + 7u < CTR_GEN5_DIM ? (float)((unsigned)s->asset->maxX + 7u) : (float)CTR_GEN5_DIM;
-        ty0 = s->asset->minY > 6u ? (float)(s->asset->minY - 6u) : 0.0f;
-        ty1 = (unsigned)s->asset->maxY + 7u < CTR_GEN5_DIM ? (float)((unsigned)s->asset->maxY + 7u) : (float)CTR_GEN5_DIM;
-
-        bx0 = (int)floorf(drawX + tx0 * scale);
-        bx1 = (int)ceilf(drawX + tx1 * scale);
-        by0 = (int)floorf(drawY + ty0 * scale);
-        by1 = (int)ceilf(drawY + ty1 * scale);
+        if (s->objWinOam<0 || !s->composed || !s->asset || !CtrGen5_BoxValid(s->reference)) continue;
+        float lx,ly,scale=BattlePlacement(s,s->objWinFlipX,s->objWinFlipY,&lx,&ly);
+        CtrGen5Box src=s->asset->bounds;
+        float det=s->owMa*s->owMd-s->owMb*s->owMc;
+        if (fabsf(det)<0.00001f) continue;
+        float minx=100000,maxx=-100000,miny=100000,maxy=-100000;
+        for (unsigned c=0;c<4;++c)
+        {
+            float dx=lx-32.0f+((c&1)?(src.x1-src.x0)*scale:0.0f);
+            float dy=ly-32.0f+((c&2)?(src.y1-src.y0)*scale:0.0f);
+            float px=s->objWinX+32.0f+(s->owMd*dx-s->owMb*dy)/det;
+            float py=s->objWinY+32.0f+(-s->owMc*dx+s->owMa*dy)/det;
+            minx=fminf(minx,px); maxx=fmaxf(maxx,px);
+            miny=fminf(miny,py); maxy=fmaxf(maxy,py);
+        }
+        int bx0=(int)floorf(minx), bx1=(int)ceilf(maxx);
+        int by0=(int)floorf(miny), by1=(int)ceilf(maxy);
         if (bx0 < *x0) *x0 = bx0;
         if (by0 < *y0) *y0 = by0;
         if (bx1 > *x1) *x1 = bx1;

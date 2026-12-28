@@ -6,7 +6,7 @@ Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. The follow-up present
 
 | Surface / 界面 | Original full-size route | Candidate route |
 | --- | --- | --- |
-| Battle front/back, single/double / 战斗 | Four battler slots | Existing 128px animation and battle effects retained |
+| Battle front/back, single/double / 战斗 | Four battler slots | Native front and back silhouettes fitted directly to each original battler; validated OAM/BG2/BG1 cold loads suppress stale art, missing keys restore it. Fainting cuts, transforms, OBJ masks, tints and status clocks stay in the battle pipeline. |
 | Native upper Pokédex / 顶屏图鉴 | Depth planes and Dex picture | Dex async result accepted; Gen 5 takes precedence when available |
 | Native bottom Pokédex list, entry, cry, caught / 底屏列表、信息、区域、捕获 | FrontPic | Shared CPU preview; area map has no large portrait, Size page remains a measurement silhouette |
 | Native summary / 精灵详情 | Live GBA picture, FrontPic fallback | Shared CPU preview, exact shiny/personality/Deoxys policy |
