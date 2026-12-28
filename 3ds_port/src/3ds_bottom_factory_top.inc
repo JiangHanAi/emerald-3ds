@@ -383,7 +383,8 @@ static void FactoryTopFrame(const ViewState *s)
     {
         FacTopSigOf(&sig, v, slot >= 0);
         if (MenuGen5Matches(v->species[v->focus], v->personality[v->focus], v->shiny))
-            sig.gen5Version = sMenuGen5.version;
+            sig.gen5Version = (sMenuGen5.pending || !CtrGen5_BoxValid(sMenuRef))
+                            ? UINT32_MAX : sMenuGen5.version;
         if (sFacTopKind != FTOP_CARD || memcmp(&sig, &sFacTopShown, sizeof(sig)) != 0)
         {
             FactoryTopWarm();

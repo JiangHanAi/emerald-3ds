@@ -224,6 +224,51 @@ void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
                     const void *tintPtr, float paletteFade, uint16_t paletteFadeColor);
 
 /* 在图鉴顶屏准备并推进指定全国图鉴宝可梦的五代动态贴图（复用 128 KiB 线性图集，不占新 VRAM）。 */
+/* Half-open opaque pixel rectangles; the reference is in the original
+ * 64x64 sprite cell. The source is the stable union of animation frames,
+ * not the padded transport canvas or a breathing per-frame crop. */
+typedef struct { int x0, y0, x1, y1; } CtrGen5Box;
+static inline bool CtrGen5_BoxValid(CtrGen5Box b)
+{
+    return b.x0 < b.x1 && b.y0 < b.y1;
+}
+static inline void CtrGen5_Include(CtrGen5Box *b, int x, int y)
+{
+    if (x < b->x0) b->x0 = x;
+    if (y < b->y0) b->y0 = y;
+    if (x >= b->x1) b->x1 = x + 1;
+    if (y >= b->y1) b->y1 = y + 1;
+}
+static inline CtrGen5Box CtrGen5_TileBounds(const uint8_t *tiles)
+{
+    CtrGen5Box b = {64,64,0,0};
+    if (tiles != NULL)
+        for (int y=0; y<64; ++y)
+            for (int x=0; x<64; x+=2)
+            {
+                uint8_t v = tiles[((y>>3)*8+(x>>3))*32+(y&7)*4+((x&7)>>1)];
+                if (v & 15) CtrGen5_Include(&b,x,y);
+                if (v >> 4) CtrGen5_Include(&b,x+1,y);
+            }
+    return b;
+}
+/* Uniform contain, centered horizontally and grounded at the original
+ * visible foot. Round once on the destination pixel grid. */
+static inline CtrGen5Box CtrGen5_FitPortrait(CtrGen5Box src, CtrGen5Box ref)
+{
+    int w=ref.x1-ref.x0, h=ref.y1-ref.y0, sw=src.x1-src.x0, sh=src.y1-src.y0;
+    if (w<=0 || h<=0 || sw<=0 || sh<=0) return (CtrGen5Box){0,0,0,0};
+    if (w*sh <= h*sw) h=(w*sh+sw/2)/sw;
+    else w=(h*sw+sh/2)/sh;
+    if (!w) w=1;
+    if (!h) h=1;
+    int x=ref.x0+(ref.x1-ref.x0-w)/2;
+    return (CtrGen5Box){x,ref.y1-h,x+w,ref.y1};
+}
+static inline int CtrGen5_SampleAxis(int d,int dw,int sw)
+{
+    return (2*d+1)*sw/(2*dw);
+}
 /* CPU-only portrait for native menus. Memory remains valid until the next
  * preview request; no GPU texture writes or synchronous file I/O here. */
 typedef struct
@@ -232,11 +277,14 @@ typedef struct
     const uint16_t *palette;
     uint32_t version;
     uint8_t baselineY;
+    bool pending;
+    CtrGen5Box bounds;
 } CtrGen5Preview;
 bool CtrGen5_PreviewFrame(uint16_t national, uint8_t formId, bool isShiny,
                           CtrGen5Preview *out);
 bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny);
-void CtrGen5_DrawDex(float footX, float footY, float poseCenterY,
+bool CtrGen5_DexPending(void);
+void CtrGen5_DrawDex(float x, float y, float cellScale, CtrGen5Box ref,
                      int dx, int dy, float a, float b, float c, float d, bool hidden);
 
 /* ── 游戏端每帧同步（3ds_gen5_sprite_game.c）───────────────────────────── */

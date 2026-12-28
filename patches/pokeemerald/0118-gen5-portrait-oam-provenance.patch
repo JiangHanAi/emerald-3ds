@@ -1,0 +1,87 @@
+--- a/src/sprite.c
++++ b/src/sprite.c
+@@ -15,6 +15,7 @@
+ #endif
+ #ifdef PORT_BRIDGE
+ #include "port_platform.h"
++#include "3ds_gen5_portrait_oam.h"
+ #endif
+
+ #define MAX_SPRITE_COPY_REQUESTS 64
+@@ -646,6 +647,9 @@
+     bool8 wideStage = CtrIntro_Scene() != CTR_INTRO_NONE;
+ #endif
+
++#ifdef PORT_BRIDGE
++    CtrGen5Game_BeginPortraitOam();
++#endif
+ #if defined(PLATFORM_3DS)
+     CtrVideo_ClearOamAnchors();
+     CtrVideo_ClearScreenOam();
+@@ -669,6 +673,10 @@
+         {
+             u8 first = oamIndex;
+             bool8 full = AddSpriteToOamBuffer(sprite, &oamIndex);
++#ifdef PORT_BRIDGE
++            if (oamIndex == first + 1 && (!sprite->subspriteTables || sprite->subspriteMode == SUBSPRITES_OFF))
++                CtrGen5Game_RecordPortraitOam(sSpriteOrder[i], first);
++#endif
+ #if defined(PLATFORM_3DS)
+             CtrVideo_SetOamAnchor(first, oamIndex, sprite->y + sprite->y2 + sprite->centerToCornerVecY
+                                   + (sprite->coordOffsetEnabled ? gSpriteCoordOffsetY : 0));
+@@ -895,7 +903,12 @@
+ void LoadOam(void)
+ {
+     if (!gMain.oamLoadDisabled)
++    {
+         CpuCopy32(gMain.oamBuffer, (void *)OAM, sizeof(gMain.oamBuffer));
++#ifdef PORT_BRIDGE
++        CtrGen5Game_LoadPortraitOam();
++#endif
++    }
+ }
+
+ void ClearSpriteCopyRequests(void)
+--- a/src/pokedex.c
++++ b/src/pokedex.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "battle_main.h"
+ #include "bg.h"
+ #include "data.h"
+@@ -3995,6 +3998,10 @@
+         break;
+     case 6:
+         spriteId = CreateMonSpriteFromNationalDexNumber(sPokedexListItem->dexNum, 88, 56, 1);
++#ifdef PORT_BRIDGE
++        // This screen compares silhouettes at calibrated game-specific scales.
++        CtrGen5Game_RegisterPortrait(spriteId, SPECIES_NONE, 0, 0, FALSE, FALSE);
++#endif
+         gSprites[spriteId].oam.affineMode = ST_OAM_AFFINE_NORMAL;
+         gSprites[spriteId].oam.matrixNum = 2;
+         gSprites[spriteId].oam.priority = 0;
+@@ -4344,6 +4351,10 @@
+         personality = ((u16)gTasks[taskId].tPersonalityHi << 16) | (u16)gTasks[taskId].tPersonalityLo;
+         paletteNum = gSprites[gTasks[taskId].tMonSpriteId].oam.paletteNum;
+         lzPaletteData = GetMonSpritePalFromSpeciesAndPersonality(species, otId, personality);
++#ifdef PORT_BRIDGE
++        // The caught entry uses its ordinary dex picture until this palette change.
++        CtrGen5Game_RegisterPortrait(gTasks[taskId].tMonSpriteId, species, otId, personality, FALSE, TRUE);
++#endif
+         LoadCompressedPalette(lzPaletteData, OBJ_PLTT_ID(paletteNum), PLTT_SIZE_4BPP);
+         DestroyTask(taskId);
+     }
+--- a/src/battle_factory_screen.c
++++ b/src/battle_factory_screen.c
+@@ -4137,7 +4137,7 @@
+     personality = GetMonData(mon, MON_DATA_PERSONALITY, NULL);
+     otId = GetMonData(mon, MON_DATA_OT_ID, NULL);
+
+-#ifdef BUGFIX
++#if defined(BUGFIX) || defined(PORT_BRIDGE)
+     sFactorySwapScreen->monPic.monSpriteId = CreateMonPicSprite_HandleDeoxys(species, otId, personality, TRUE, 88, 32, 15, TAG_NONE);
+ #else
+     sFactorySwapScreen->monPic.monSpriteId = CreateMonPicSprite_HandleDeoxys(species, personality, otId, TRUE, 88, 32, 15, TAG_NONE);

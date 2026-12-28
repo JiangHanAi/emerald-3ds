@@ -44,6 +44,7 @@ typedef struct
     CtrGen5Header hdr;
     uint16_t palette[CTR_GEN5_MAX_COLORS];
     CtrGen5FrameInfo frames[CTR_GEN5_MAX_FRAMES];
+    CtrGen5Box bounds; /* stable opaque union for menus; battle keeps its original rest pose */
     unsigned spriteH;
     uint8_t minX;
     uint8_t maxX;
@@ -97,6 +98,8 @@ typedef struct
     bool flipY;
     float ma, mb, mc, md;
 
+    CtrGen5Box reference;
+    unsigned atlasX, atlasY, atlasSide, texW, texH;
     bool composed;
     const Gen5Asset *composedAsset;
     unsigned composedFrame;
@@ -108,7 +111,7 @@ typedef struct
     uint8_t scratchIndices[CTR_GEN5_PIXELS];
     /* One CPU-only preview, independent of all four GPU battle slots. */
     Gen5Slot preview;
-    /* 8 scene portraits use 64x64 subtiles of the existing atlas, never
+    /* 8 scene portraits pack opaque crops in 64/128px cells of the existing atlas, never
      * new GPU memory. Identity and exact OAM attributes are supplied by
      * the game bridge; slot generations protect asynchronous results. */
     Gen5Slot portraits[CTR_GEN5_PORTRAIT_SLOTS];
@@ -144,6 +147,7 @@ static uint32_t sBgAnimVersion;
 
 static Gen5Arena *sArena;
 static int sDexSlot = -1;
+static bool sDexPending;
 static uint32_t sPreviewVersion;
 #define GEN5_PREVIEW_SLOT CTR_GEN5_SLOTS
 #define GEN5_PORTRAIT_FIRST (GEN5_PREVIEW_SLOT + 1u)
@@ -217,6 +221,7 @@ static void ClearSlotAsset(Gen5Slot *s)
     FreeAsset(s->asset);
     s->asset = NULL;
     s->assetMissing = false;
+    s->reference = (CtrGen5Box){0,0,0,0};
     s->composed = false;
     s->composedAsset = NULL;
     s->composedFrame = 0u;
@@ -395,30 +400,37 @@ static bool LoadAssetFromSd(Gen5Key key, Gen5Asset **outAsset)
         free(asset);
         return false;
     }
+    unsigned wantedFlags=(key.isBack?CTR_GEN5_FLAG_BACK:0u)|(key.isShiny?CTR_GEN5_FLAG_SHINY:0u);
+    if (asset->hdr.speciesId!=key.species || asset->hdr.formId!=key.form ||
+        (asset->hdr.flags&(CTR_GEN5_FLAG_BACK|CTR_GEN5_FLAG_SHINY))!=wantedFlags)
+    { free(buf); free(asset); return false; }
     asset->fileData = buf;
     asset->fileSize = fileSize;
-    asset->spriteH = 64u;
-    asset->minX = 32u;
-    asset->maxX = 95u;
-    asset->minY = 56u;
-    asset->maxY = 119u;
+    /* Validate palette indices and measure once on the I/O worker, not in
+     * either eye's draw or each menu frame. Preserve internal motion. */
+    asset->bounds = (CtrGen5Box){128,128,0,0};
+    uint8_t *pixels = malloc(CTR_GEN5_PIXELS);
+    if (!pixels) { FreeAsset(asset); return false; }
+    for (unsigned n=0; n<asset->hdr.frameCount; ++n)
     {
-        uint8_t *frame0 = malloc(CTR_GEN5_PIXELS);
-
-        if (frame0 != NULL)
+        const CtrGen5FrameInfo *f = &asset->frames[n];
+        if (!CtrGen5_DecompressFrame(buf+f->offset,f->packedSize,f->codec,pixels,CTR_GEN5_PIXELS))
+        { free(pixels); FreeAsset(asset); return false; }
+        if (!n)
         {
-            const CtrGen5FrameInfo *f0 = &asset->frames[0];
-
-            if (f0->offset <= fileSize && f0->packedSize <= fileSize - f0->offset
-                && CtrGen5_DecompressFrame(buf + f0->offset, f0->packedSize, f0->codec,
-                                           frame0, CTR_GEN5_PIXELS))
-            {
-                CtrGen5_SpriteBounds(frame0, &asset->minX, &asset->maxX, &asset->minY, &asset->maxY);
-                asset->spriteH = (unsigned)asset->maxY - (unsigned)asset->minY + 1u;
-            }
-            free(frame0);
+            CtrGen5_SpriteBounds(pixels,&asset->minX,&asset->maxX,&asset->minY,&asset->maxY);
+            asset->spriteH = (unsigned)asset->maxY - asset->minY + 1u;
+        }
+        for (unsigned j=0; j<CTR_GEN5_PIXELS; ++j)
+        {
+            uint8_t idx=pixels[j];
+            if (idx >= asset->hdr.paletteColors) { free(pixels); FreeAsset(asset); return false; }
+            if (idx && (asset->palette[idx]&1u))
+                CtrGen5_Include(&asset->bounds,(int)(j%CTR_GEN5_DIM),(int)(j/CTR_GEN5_DIM));
         }
     }
+    free(pixels);
+    if (!CtrGen5_BoxValid(asset->bounds)) { FreeAsset(asset); return false; }
     *outAsset = asset;
     return true;
 }
@@ -538,9 +550,26 @@ static void QueueLoad(unsigned slotIdx, Gen5Slot *s)
     if (s->wantedKey.species == 0u)
         return;
     if (!EnsureWorker())
+    {
+        s->assetMissing = true; /* no worker: use the authentic picture */
         return;
+    }
 
     CtrLock_Lock(&sQueueLock);
+    /* Fast scrolling: replace an outstanding, not-yet-started request for
+     * this slot instead of decoding every species that just scrolled past. */
+    for (unsigned n=sReqHead; n!=sReqTail; ++n)
+    {
+        Gen5Req *req=&sReqQueue[n%GEN5_QUEUE_CAP];
+        if (req->slot==slotIdx)
+        {
+            req->gen=s->reqGen;
+            req->key=s->wantedKey;
+            s->requestSent=true;
+            CtrLock_Unlock(&sQueueLock);
+            return;
+        }
+    }
     queued = (sReqTail - sReqHead) < GEN5_QUEUE_CAP;
     if (queued)
     {
@@ -1264,6 +1293,39 @@ void CtrGen5_SetPortraitSlot(unsigned slot, uint32_t identity, unsigned oam,
         QueueLoad(GEN5_PORTRAIT_FIRST + slot, s);
 }
 
+/* Pack opaque crops rather than padded 128px canvases. Small source sprites
+ * fit natively in a 64px cell. Big ones get 128px cells while capacity
+ * permits; even eight registered portraits fit the original 128 KiB atlas.
+ * Repacking invalidates changed cells even when the animation frame is held. */
+static void LayoutPortraitAtlas(void)
+{
+    unsigned total=0, large=0, li=0, si=0;
+    bool useLarge[CTR_GEN5_PORTRAIT_SLOTS]={false};
+    for (unsigned i=0;i<CTR_GEN5_PORTRAIT_SLOTS;++i)
+        if (sArena->portraits[i].set) ++total;
+    unsigned capacity=(16u-total)/3u;
+    for (unsigned i=0;i<CTR_GEN5_PORTRAIT_SLOTS && large<capacity;++i)
+    {
+        Gen5Slot *s=&sArena->portraits[i];
+        if (s->set && s->asset)
+        {
+            CtrGen5Box b=s->asset->bounds;
+            if (b.x1-b.x0>64 || b.y1-b.y0>64) { useLarge[i]=true; ++large; }
+        }
+    }
+    for (unsigned i=0;i<CTR_GEN5_PORTRAIT_SLOTS;++i)
+    {
+        Gen5Slot *s=&sArena->portraits[i];
+        if (!s->set) continue;
+        unsigned q=useLarge[i]?li++:large+si/4u;
+        unsigned x=q%2u*128u, y=q/2u*128u, side=useLarge[i]?128u:64u;
+        if (!useLarge[i]) { x+=(si%2u)*64u; y+=((si/2u)%2u)*64u; ++si; }
+        if (s->atlasX!=x || s->atlasY!=y || s->atlasSide!=side)
+            s->composed=false;
+        s->atlasX=x; s->atlasY=y; s->atlasSide=side;
+    }
+}
+
 unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4])
 {
     const CtrVideoMemory *mem = memory;
@@ -1273,15 +1335,16 @@ unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4]
         || !(mem->regs[0] & 0x1000u) || !(mem->regs[0] & 0x40u))
         return 0;
     DrainReadyQueue();
+    LayoutPortraitAtlas();
     for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
     {
         Gen5Slot *s = &sArena->portraits[i];
         unsigned o = sArena->portraitOam[i], frame;
         const uint16_t *attr = sArena->portraitAttrs[i];
         const CtrGen5FrameInfo *f;
-        unsigned tileX = (i % 4u) * 64u, tileY = (i / 4u) * 64u;
+        unsigned tileX=s->atlasX, tileY=s->atlasY;
         s->oam = -1;
-        if (!s->set || !s->asset || o >= 128u || (skip[o / 32u] & (1u << (o % 32u)))
+        if (!s->set || s->assetMissing || o >= 128u || (skip[o / 32u] & (1u << (o % 32u)))
             || mem->oam[o * 4u] != attr[0] || mem->oam[o * 4u + 1u] != attr[1]
             || mem->oam[o * 4u + 2u] != attr[2])
             continue;
@@ -1303,7 +1366,20 @@ unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4]
             if (fabsf(s->ma*s->md - s->mb*s->mc) < 0.00001f)
                 continue;
         }
+        /* Read this object's actual reference frame only after the bridge and
+         * latched OAM agree. Keep it stable across the original animation. */
+        if (!CtrGen5_BoxValid(s->reference))
+            s->reference=CtrGen5_TileBounds(mem->vram+0x10000u+(attr[2]&1023u)*32u);
+        if (!CtrGen5_BoxValid(s->reference)) continue;
         AtlasMode(true);
+        if (!s->asset)
+        {
+            /* Pending, exact key/identity/OAM only. Leave the layer transparent,
+             * never expose a GBA frame or the previous species under its name. */
+            skip[o/32u] |= 1u << (o%32u);
+            ++found;
+            continue;
+        }
         AdvanceSlotClock(s, CtrPlatform_Milliseconds());
         frame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
                                     s->animAccumMs, s->asset->hdr.totalDurationMs);
@@ -1324,13 +1400,27 @@ unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4]
                 s->assetMissing = true;
                 continue;
             }
-            for (unsigned y = 0; y < 64u; ++y)
-                for (unsigned x = 0; x < 64u; ++x)
+            CtrGen5Box src=s->asset->bounds;
+            int sw=src.x1-src.x0, sh=src.y1-src.y0;
+            s->texW=sw; s->texH=sh;
+            if ((unsigned)sw>s->atlasSide || (unsigned)sh>s->atlasSide)
+            {
+                CtrGen5Box fit=CtrGen5_FitPortrait(src,(CtrGen5Box){0,0,(int)s->atlasSide,(int)s->atlasSide});
+                s->texW=fit.x1-fit.x0; s->texH=fit.y1-fit.y0;
+            }
+            unsigned xmap[CTR_GEN5_DIM];
+            for (unsigned x=0;x<s->texW;++x)
+                xmap[x]=src.x0+CtrGen5_SampleAxis(x,s->texW,sw);
+            for (unsigned y=0;y<s->texH;++y)
+            {
+                int sy=src.y0+CtrGen5_SampleAxis(y,s->texH,sh);
+                for (unsigned x=0;x<s->texW;++x)
                 {
-                    int sy = (int)y * 2 + (int)s->asset->hdr.baselineY - 120;
-                    uint8_t idx = sy >= 0 && sy < 128 ? sArena->scratchIndices[sy*128u+x*2u] : 0;
-                    texels[CtrVideo_Texel(tileX+x, tileY+y, CTR_GEN5_ATLAS_DIM)] = s->asset->palette[idx];
+                    unsigned sx=xmap[x];
+                    texels[CtrVideo_Texel(tileX+x,tileY+y,CTR_GEN5_ATLAS_DIM)]=
+                        s->asset->palette[sArena->scratchIndices[sy*CTR_GEN5_DIM+sx]];
                 }
+            }
             s->composed = true;
             s->composedAsset = s->asset;
             s->composedFrame = frame;
@@ -1503,9 +1593,18 @@ void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
             const Gen5Slot *s = &sArena->portraits[i];
             if (s->oam == (int)oam && s->composed)
             {
-                float tx = (float)((i%4u)*64u), ty = (float)((i/4u)*64u);
-                Tex3DS_SubTexture sub = {64,64,tx/256.0f,1.0f-ty/256.0f,
-                                                (tx+64.0f)/256.0f,1.0f-(ty+64.0f)/256.0f};
+                CtrGen5Box dst=CtrGen5_FitPortrait(s->asset->bounds,s->reference);
+                float tx=s->atlasX, ty=s->atlasY;
+                Tex3DS_SubTexture sub = {(u16)s->texW,(u16)s->texH,tx/256.0f,1.0f-ty/256.0f,
+                    (tx+s->texW)/256.0f,1.0f-(ty+s->texH)/256.0f};
+                float scale=fminf((float)(s->reference.x1-s->reference.x0)/s->texW,
+                                  (float)(s->reference.y1-s->reference.y0)/s->texH);
+                float left=(s->reference.x0+s->reference.x1-scale*s->texW)*0.5f;
+                float top=dst.y1-scale*s->texH;
+                /* Flip around the center of the same 64px object as the GBA,
+                 * including its asymmetric margins. Never use negative size. */
+                if (flipX) { float t=sub.left; sub.left=sub.right; sub.right=t; left=64.0f-left-scale*s->texW; }
+                if (flipY) { float t=sub.top; sub.top=sub.bottom; sub.bottom=t; top=64.0f-dst.y1; }
                 C2D_ImageTint fade;
                 const C2D_ImageTint *tint = tintPtr;
                 if (paletteFade > 0.0f && (!tint || tint->corners[0].blend == 0.0f))
@@ -1514,7 +1613,7 @@ void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
                     C2D_PlainImageTint(&fade, C2D_Color32(rgba>>24,rgba>>16,rgba>>8,255),paletteFade);
                     tint = &fade;
                 }
-                DrawTexTransformed(sub, x, y, 1.0f, flipX, flipY, true,
+                DrawTexTransformed(sub, x+left, y+top, scale, false, false, true,
                                    s->ma,s->mb,s->mc,s->md,x+32.0f,y+32.0f,tint);
                 return;
             }
@@ -1643,7 +1742,10 @@ bool CtrGen5_PreviewFrame(uint16_t national, uint8_t formId, bool isShiny,
     if (!s->requestSent && !s->assetMissing && s->asset == NULL)
         QueueLoad(GEN5_PREVIEW_SLOT, s);
     if (s->asset == NULL)
+    {
+        out->pending = !s->assetMissing;
         return false;
+    }
     AdvanceSlotClock(s, CtrPlatform_Milliseconds());
     frame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
                                 s->animAccumMs, s->asset->hdr.totalDurationMs);
@@ -1662,6 +1764,7 @@ bool CtrGen5_PreviewFrame(uint16_t national, uint8_t formId, bool isShiny,
         if (++sPreviewVersion == 0u)
             ++sPreviewVersion;
     }
+    out->bounds = s->asset->bounds;
     out->indices = sArena->previewIndices;
     out->palette = s->asset->palette;
     out->baselineY = s->asset->hdr.baselineY;
@@ -1673,6 +1776,8 @@ invalid:
     return false;
 }
 
+bool CtrGen5_DexPending(void) { return sDexPending; }
+
 bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
 {
     Gen5Key key;
@@ -1681,6 +1786,7 @@ bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
     bool texWritten = false;
 
     sDexSlot = -1;
+    sDexPending = false;
     AtlasMode(false);
     if (!CtrGen5_Enabled() || !sTexAllocated || national == 0u || !EnsureArena())
         return false;
@@ -1720,6 +1826,7 @@ bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
             sDexSlot = slotIdx;
             return true;
         }
+        sDexPending = !s->assetMissing;
         return false;
     }
 
@@ -1740,7 +1847,10 @@ bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
     if (!s->requestSent && !s->assetMissing && s->asset == NULL)
         QueueLoad((unsigned)slotIdx, s);
     if (s->asset == NULL)
+    {
+        sDexPending = !s->assetMissing;
         return false;
+    }
 
     AdvanceSlotClock(s, CtrPlatform_Milliseconds());
     if (!ComposeSlotFrame((unsigned)slotIdx, s, &texWritten))
@@ -1754,25 +1864,24 @@ bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
     return true;
 }
 
-void CtrGen5_DrawDex(float footX, float footY, float poseCenterY,
+void CtrGen5_DrawDex(float x, float y, float cellScale, CtrGen5Box ref,
                      int dx, int dy, float a, float b, float c, float d, bool hidden)
 {
-    const Gen5Slot *s;
-    float scale, drawX, drawY;
-    bool useAffine;
-
-    if (hidden || !sTexAllocated || sArena == NULL
-        || sDexSlot < 0 || sDexSlot >= (int)CTR_GEN5_SLOTS)
+    if (hidden || !sTexAllocated || !sArena || sDexSlot<0 || sDexSlot>=(int)CTR_GEN5_SLOTS)
         return;
-    s = &sArena->slots[(unsigned)sDexSlot];
-    if (s->asset == NULL || !s->composed)
-        return;
-
-    scale = CtrGen5_ComputeDexScale(s->asset->spriteH, s->asset->hdr.baselineY, s->asset->minY);
-    drawX = footX + (float)dx * 2.0f - 64.0f * scale;
-    drawY = footY + (float)dy * 2.0f - (float)s->asset->hdr.baselineY * scale;
-    useAffine = fabsf(a * d - b * c) >= 0.00001f;
-    DrawTexTransformed(sSlotRects[(unsigned)sDexSlot], drawX, drawY, scale,
-                       false, false, useAffine, a, b, c, d,
-                       footX + (float)dx * 2.0f, poseCenterY + (float)dy * 2.0f, NULL);
+    const Gen5Slot *s = &sArena->slots[(unsigned)sDexSlot];
+    if (!s->asset || !s->composed) return;
+    CtrGen5Box src=s->asset->bounds;
+    CtrGen5Box dst=CtrGen5_FitPortrait(src,ref);
+    if (!CtrGen5_BoxValid(dst)) return;
+    float scale=cellScale*fminf((float)(ref.x1-ref.x0)/(src.x1-src.x0),(float)(ref.y1-ref.y0)/(src.y1-src.y0));
+    x+=dx*cellScale; y+=dy*cellScale;
+    unsigned tx=((unsigned)sDexSlot%2u)*128u, ty=((unsigned)sDexSlot/2u)*128u;
+    Tex3DS_SubTexture sub = {(u16)(src.x1-src.x0),(u16)(src.y1-src.y0),
+        (tx+src.x0)/256.0f,1.0f-(ty+src.y0)/256.0f,
+        (tx+src.x1)/256.0f,1.0f-(ty+src.y1)/256.0f};
+    DrawTexTransformed(sub,x+((ref.x0+ref.x1)*cellScale-sub.width*scale)*0.5f,
+                       y+ref.y1*cellScale-sub.height*scale,scale,
+                       false,false,fabsf(a*d-b*c)>=0.00001f,a,b,c,d,
+                       x+32.0f*cellScale,y+32.0f*cellScale,NULL);
 }

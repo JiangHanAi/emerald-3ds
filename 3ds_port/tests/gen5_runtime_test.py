@@ -486,14 +486,14 @@ int main(int argc, char **argv)
     /* 9. 关闭开关时释放在用缓冲，最终退出释放纹理。 */
     /* A non-battler dex slot must accept the matching asynchronous result. */
     CtrGen5_ClearBattlers();
-    assert(!CtrGen5_PrepareDex(25u, 0u, false));
+    assert(!CtrGen5_PrepareDex(25u, 0u, false) && CtrGen5_DexPending());
     PumpWorkerOnce();
-    assert(CtrGen5_PrepareDex(25u, 0u, false));
+    assert(CtrGen5_PrepareDex(25u, 0u, false) && !CtrGen5_DexPending());
     assert(CtrGen5_ConsumeTexDirty());
     {
         CtrGen5Preview p, q;
         unsigned flushes = sTexFlushCalls;
-        assert(!CtrGen5_PreviewFrame(25u, 0u, false, &p) && !p.version);
+        assert(!CtrGen5_PreviewFrame(25u, 0u, false, &p) && !p.version && p.pending);
         PumpWorkerOnce();
         assert(CtrGen5_PreviewFrame(25u, 0u, false, &p) && p.version);
         assert(p.indices && p.palette && p.baselineY == 120u);
@@ -505,7 +505,7 @@ int main(int argc, char **argv)
         assert(!CtrGen5_PreviewFrame(1000u, 0u, false, &q));
         assert(!CtrGen5_PreviewFrame(25u, 0u, true, &q));
         PumpWorkerOnce();
-        assert(!CtrGen5_PreviewFrame(25u, 0u, true, &q) && !q.version);
+        assert(!CtrGen5_PreviewFrame(25u, 0u, true, &q) && !q.version && !q.pending);
         assert(!CtrGen5_PreviewFrame(0u, 0u, false, &q));
         assert(!CtrGen5_PreviewFrame(25u, 0u, false, &q));
         PumpWorkerOnce();
@@ -518,6 +518,7 @@ int main(int argc, char **argv)
         unsigned flushes = sTexFlushCalls;
         for (unsigned i = 0; i < 6u; ++i)
         {
+            memcpy(vram+0x10000u+i*2048u,monBuf,2048u);
             oam[4*i] = (uint16_t)(i*2u);
             oam[4*i+1] = (uint16_t)((3u<<14) | i*8u);
             oam[4*i+2] = (uint16_t)(i*64u);
@@ -525,13 +526,18 @@ int main(int argc, char **argv)
                                     25u,0u,false,false);
         }
         assert(CtrGen5_Frame(&mem,false,skip)==0u);
-        assert(CtrGen5_PortraitFrame(&mem,true,skip)==0u && !skip[0]);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==6u && (skip[0]&63u)==63u);
+        assert(CtrGen5_Frame(&mem,false,skip)==0u);
         PumpWorkerOnce();
         assert(CtrGen5_PortraitFrame(&mem,true,skip)==6u && (skip[0]&63u)==63u);
         assert(sTexInitCalls==1u && sTexFlushCalls==flushes+1u);
         assert(sPortraitAtlas);
-        assert(sTexBuf[CtrVideo_Texel(32,30,256)]==0xf801u);
-        assert(sTexBuf[CtrVideo_Texel(96,94,256)]==0xf801u);
+        for (unsigned i=0;i<6u;++i)
+        {
+            Gen5Slot *p=&sArena->portraits[i];
+            assert(CtrGen5_BoxValid(p->reference) && p->texW<=p->atlasSide);
+            assert(sTexBuf[CtrVideo_Texel(p->atlasX,p->atlasY,256)]==0xf801u);
+        }
         CtrGen5_Draw(4u,80.0f,40.0f,false,false,&tint,0.0f,0u);
         assert(CtrGen5_Frame(&mem,false,skip)==0u);
         oam[2] ^= 1u; /* exact latched OAM mismatch */
@@ -540,7 +546,7 @@ int main(int argc, char **argv)
         assert(CtrGen5_PortraitFrame(&mem,true,skip)==4u && (skip[0]&3u)==0u);
         CtrGen5_SetPortraitSlot(2u,99u,2u,oam[8],oam[9],oam[10],25u,0u,false,true);
         assert(CtrGen5_Frame(&mem,false,skip)==0u);
-        assert(CtrGen5_PortraitFrame(&mem,true,skip)==3u);
+        assert(CtrGen5_PortraitFrame(&mem,true,skip)==4u); /* new shiny key: pending, not old art */
         PumpWorkerOnce();
         assert(CtrGen5_Frame(&mem,false,skip)==0u);
         assert(CtrGen5_PortraitFrame(&mem,true,skip)==3u); /* missing shiny falls back */
