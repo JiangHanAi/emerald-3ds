@@ -1,0 +1,31 @@
+name: Recover v0.6.5 Release
+
+# One-off recovery of the already-built exact v0.6.5 artifact. No game
+# input secrets, build jobs or existing-release replacement.
+on:
+  create:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  verify-and-publish:
+    if: ${{ github.event_name == 'create' && github.ref_type == 'branch' && github.ref_name == 'release/recover-v0.6.5' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    concurrency:
+      group: release-publish-v0.6.5
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify preserved build, artifact, both CI runs and publish exact original source
+        timeout-minutes: 22
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/recover_v065.py

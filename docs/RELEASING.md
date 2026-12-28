@@ -45,6 +45,33 @@ publishes as latest. Existing tags/releases are never overwritten by this
 automatic path; a failed draft/tag is preserved for inspection. The
 ordinary manual dispatch controls remain available.
 
+### Preserved v0.6.5 artifact recovery
+
+The original build and Windows package jobs both succeeded on source
+`dce424010dff73d7162742e1205c8ad5315738d1` (CI run 52354801288, release
+run 52357055400). The final verification stopped before tag creation:
+the desktop variant intentionally includes the extra Chinese follower
+text at `payload/zh/followers_zh.bin`, whereas the existing WebPayload
+contract contains the other 36 shared payload files. This is not a
+cartridge asset: it is fully reproduced from the tracked Chinese text
+and character map. The verifier allows that single extra Windows file
+only if its exact size, SHA-256, FMT1 format and independently regenerated
+bytes match; all other file-set and hash rules are unchanged.
+
+The one-off `release/recover-v0.6.5` branch triggers a separate
+`Recover v0.6.5 Release` workflow. It admits only the original preserved
+artifact 18081681977 (53,463,374 bytes, SHA-256
+`809aee44dba601b9c90cb4bfeaf1927bd8cd202043c5c89a165b603303a0e2d2`),
+checks the original exact-main five CI jobs and both successful build
+jobs (including strict private-reference audits), and independently
+verifies every asset again. The recovery source must differ from the
+original only in the verifier, tests, this document and the recovery
+workflow, and pass its own exact-main CI. No ROM/secret download is
+needed. The new tag binds to the original built commit, never the
+recovery commit; all seven uploaded attachments are verified before
+making the draft public. Any existing v0.6.5 tag/release causes an
+explicit failure instead of overwriting it.
+
 ### v0.6.5 presentation verification
 
 The render fixes include the native and classic full-size routes and the

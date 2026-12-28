@@ -25,6 +25,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "builder"))
+from emerald3ds_builder.followers import convert_zh_texts
 from emerald3ds_builder.recipe import Recipe
 from emerald3ds_builder.romfs import read_romfs_entries
 from emerald3ds_builder.webmanifest import rom_variants, rom_language, validate
@@ -45,6 +46,25 @@ NAMES = {
     "SHA256SUMS.txt",
 }
 ROM_SHA1 = "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+# The desktop producer explicitly emits the tracked Chinese follower text.
+# The existing WebPayload contract contains only executable/icon/recipe and
+# shared voxel code for localized variants. This one specific generated text
+# is the only Windows-only member permitted for the preserved v0.6.5 artifact.
+WINDOWS_ONLY_TEXT = "payload/zh/followers_zh.bin"
+WINDOWS_ONLY_SHA = "6ad6ea2b92414cf5e09af6c54bd01d13d529f42988e302368620c753b653dc89"
+WINDOWS_ONLY_SIZE = 21834
+
+
+@lru_cache(maxsize=1)
+def chinese_follower_text():
+    lines = (ROOT / "tools/locales/zh_cn_followers.txt").read_text(encoding="utf-8").splitlines()
+    mapping = (ROOT / "3ds_port/assets/fonts/charmap_zh.txt").read_text(encoding="utf-8")
+    data = convert_zh_texts(lines, mapping)
+    require(len(lines) == 759 and len(data) == WINDOWS_ONLY_SIZE
+            and data.startswith(b"FMT1") and sha256(data) == WINDOWS_ONLY_SHA,
+            "Tracked Chinese follower text does not match v0.6.5")
+    return data
+
 DIGEST = re.compile(r"[0-9a-f]{64}")
 FORBIDDEN_SUFFIXES = {
     ".gba", ".agb", ".nds", ".3ds", ".cci", ".cia", ".cxi", ".sav",
@@ -266,14 +286,22 @@ def verify_artifact(archive, output, expected_size, expected_digest, *, strict=T
             require(prefix + required in win_entries, "Missing Windows package file: " + required)
         payload = {name[len(prefix):]: entry for name, entry in win_entries.items()
                    if name.startswith(prefix + "payload/")}
-        require(set(payload) == {name for name in listed if name.startswith("payload/")},
-                "Windows and web payload file sets differ")
+        web_payload = {name for name in listed if name.startswith("payload/")}
+        require(WINDOWS_ONLY_TEXT not in web_payload
+                and set(payload) == web_payload | {WINDOWS_ONLY_TEXT},
+                "Unexpected Windows and web payload file set difference")
         require(set(checksums) == (NAMES - {"SHA256SUMS.txt"}) | set(payload),
                 "Unexpected/missing SHA256SUMS entries")
         for name, entry in payload.items():
-            require(hash_entry(windows, entry) == checksums[name] == listed[name]["sha256"],
-                    "Windows payload hash mismatch: " + name)
-            require(entry.file_size == listed[name]["size"], "Windows payload size mismatch: " + name)
+            actual = hash_entry(windows, entry)
+            require(actual == checksums[name], "Windows payload hash mismatch: " + name)
+            if name == WINDOWS_ONLY_TEXT:
+                require(entry.file_size == WINDOWS_ONLY_SIZE and actual == WINDOWS_ONLY_SHA
+                        and windows.read(entry) == chinese_follower_text(),
+                        "Unrecognized Chinese follower translation text")
+            else:
+                require(actual == listed[name]["sha256"], "Windows/web payload hash mismatch: " + name)
+                require(entry.file_size == listed[name]["size"], "Windows payload size mismatch: " + name)
 
         for language, variant in by_lang.items():
             subdir = "payload/" if language == "en" else "payload/zh/"
@@ -318,16 +346,16 @@ def api(path, *args):
     return json.loads(gh("api", path, *args))
 
 
-def current_source(sha):
-    for branch in ("main", BRANCH):
+def current_source(sha, release_branch=BRANCH):
+    for branch in ("main", release_branch):
         ref = api(f"repos/{REPO}/git/ref/heads/{branch}")
         require(ref["object"]["type"] == "commit" and ref["object"]["sha"] == sha,
                 "Source branch moved: " + branch)
 
 
-def exact_main_ci(sha, wait=True):
+def exact_main_ci(sha, wait=True, release_branch=BRANCH):
     for attempt in range(21 if wait else 1):
-        current_source(sha)
+        current_source(sha, release_branch)
         runs = api(f"repos/{REPO}/actions/workflows/ci.yml/runs",
                    "--method", "GET", "-f", f"head_sha={sha}", "-f", "event=push")
         candidates = [run for run in runs["workflow_runs"]
@@ -400,6 +428,30 @@ def verify_draft(release, sha, release_id, facts, *, draft):
                 "GitHub asset digest or size mismatch: " + asset["name"])
 
 
+
+def wait_verified_draft(sha, release_id, facts):
+    for attempt in range(12):
+        release = api(f"repos/{REPO}/releases/{release_id}")
+        require(release["id"] == release_id and release["tag_name"] == TAG
+                and release["draft"] is True and not release["prerelease"],
+                "Release identity changed while verifying uploads")
+        assets = release["assets"]
+        seen = {asset["name"] for asset in assets}
+        require(len(seen) == len(assets) and seen <= NAMES,
+                "Unexpected newly uploaded asset")
+        for asset in assets:
+            expected = facts["assets"][asset["name"]]
+            require(asset["size"] == expected["size"], "Wrong uploaded asset size")
+            require(not asset.get("digest") or asset["digest"] == "sha256:" + expected["sha256"],
+                    "Wrong uploaded asset digest")
+        if seen == NAMES and all(a.get("digest") and a["state"] == "uploaded" for a in assets):
+            verify_draft(release, sha, release_id, facts, draft=True)
+            return
+        if attempt < 11:
+            time.sleep(5)
+    raise ValueError("GitHub did not report all seven uploaded digests")
+
+
 def main():
     sha = os.environ["GITHUB_SHA"]
     run_id = os.environ["GITHUB_RUN_ID"]
@@ -422,62 +474,75 @@ def main():
                                     os.environ["FINAL_ARTIFACT_DIGEST"])
         output = work / "audited"
         facts = verify_artifact(archive, output, artifact["size_in_bytes"], artifact["digest"])
-        # Verify again before any release write. Creating the new exact-SHA tag
-        # is atomic; if it or a release exists, stop rather than overwrite.
-        current_source(sha)
-        require(exact_main_ci(sha, wait=False) == ci_id, "Main CI changed since audit")
-        require(not tag_refs() and not existing_releases(), "Existing release/tag; refusing overwrite")
-        tag = api(f"repos/{REPO}/git/refs", "--method", "POST", "-f", "ref=refs/tags/" + TAG,
-                  "-f", "sha=" + sha)
-        require(tag["ref"] == "refs/tags/" + TAG and tag["object"]["sha"] == sha,
-                "Tag did not bind to verified commit")
-        releases = existing_releases()
-        require(not releases, "Release unexpectedly created during preflight")
-        # Create a draft via REST with exact target_commitish and upload only
-        # the audited files to this new tag. No clobber or destructive retry.
-        changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-        notes = re.search(r"^## 0\.6\.5[^\n]*\n(.*?)(?=^## )", changelog, re.M | re.S)
-        require(notes is not None, "Missing exact release changelog")
-        facts.update(source=sha, ci_run_id=ci_id, release_run_id=run_id,
-                     artifact_id=artifact["id"], artifact_sha256=digest_value(artifact["digest"]))
-        body = notes.group(1).strip() + ("\n\nVerified source: `%s`\n"
-                "- [Main CI](https://github.com/%s/actions/runs/%s)\n"
-                "- [Publication build](https://github.com/%s/actions/runs/%s)\n"
-                "- Pack schema 1: English `%s`, Simplified Chinese `%s`\n"
-                "- Final artifact SHA-256: `%s`\n"
-                "- Seven root assets and %d Windows payload hashes independently checked.\n"
-                % (sha, REPO, ci_id, REPO, run_id, facts["abis"]["en"], facts["abis"]["zh"],
-                   facts["artifact_sha256"], facts["windows_payload_count"]))
-        draft = api(f"repos/{REPO}/releases", "--method", "POST", "-f", "tag_name=" + TAG,
-                    "-f", "target_commitish=" + sha, "-f", "name=Emerald 3DS " + TAG,
-                    "-f", "body=" + body, "-F", "draft=true", "-F", "prerelease=false")
-        release_id = draft["id"]
-        require(draft["draft"] and draft["tag_name"] == TAG and not draft["assets"],
-                "Unexpected newly created draft")
-        gh("release", "upload", TAG, *[str(output / name) for name in sorted(NAMES)],
-           "--repo", REPO)
-        release = api(f"repos/{REPO}/releases/{release_id}")
-        verify_draft(release, sha, release_id, facts, draft=True)
-        require(exact_main_ci(sha, wait=False) == ci_id, "Main changed before publish")
-        refs = tag_refs()
-        require(len(refs) == 1 and refs[0]["object"]["type"] == "commit"
-                and refs[0]["object"]["sha"] == sha, "Tag changed before publish")
-        api(f"repos/{REPO}/releases/{release_id}", "--method", "PATCH",
-            "-F", "draft=false", "-f", "make_latest=true")
-        release = api(f"repos/{REPO}/releases/{release_id}")
-        verify_draft(release, sha, release_id, facts, draft=False)
-        refs = tag_refs()
-        require(len(refs) == 1 and refs[0]["object"]["sha"] == sha,
-                "Published tag mismatch")
-        require(api(f"repos/{REPO}/releases/latest")["id"] == release_id,
-                "Published release is not latest")
-        facts["release_id"] = release_id
-        facts["release_url"] = release["html_url"]
-        evidence = json.dumps(facts, ensure_ascii=False, indent=2, sort_keys=True)
-        print(evidence)
-        if "GITHUB_STEP_SUMMARY" in os.environ:
-            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-                summary.write("## Verified publication\n\n```json\n" + evidence + "\n```\n")
+        def validate_provenance():
+            current_source(sha)
+            require(exact_main_ci(sha, wait=False) == ci_id, "Main CI changed since audit")
+        publish_audited(output, facts, artifact, sha, ci_id, run_id, validate_provenance)
+
+
+def publish_audited(output, facts, artifact, sha, ci_id, run_id, validate_provenance,
+                    recovery_evidence=None):
+    """Only called with checked assets and a strict source/provenance validator."""
+    require(not tag_refs() and not existing_releases(), "Existing release/tag; refusing overwrite")
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    notes = re.search(r"^## 0\.6\.5[^\n]*\n(.*?)(?=^## )", changelog, re.M | re.S)
+    require(notes is not None, "Missing exact release changelog")
+    facts.update(source=sha, ci_run_id=ci_id, release_run_id=run_id,
+                 artifact_id=artifact["id"], artifact_sha256=digest_value(artifact["digest"]))
+    body = notes.group(1).strip() + ("\n\nVerified source: `%s`\n"
+            "- [Main CI](https://github.com/%s/actions/runs/%s)\n"
+            "- [Publication build](https://github.com/%s/actions/runs/%s)\n"
+            "- Pack schema 1: English `%s`, Simplified Chinese `%s`\n"
+            "- Final artifact SHA-256: `%s`\n"
+            "- Seven root assets and %d Windows payload hashes independently checked.\n"
+            % (sha, REPO, ci_id, REPO, run_id, facts["abis"]["en"], facts["abis"]["zh"],
+               facts["artifact_sha256"], facts["windows_payload_count"]))
+    if recovery_evidence:
+        facts.update(recovery_evidence)
+        body += ("- Verified recovery audit [run %s](https://github.com/%s/actions/runs/%s),"
+                 " validating the original untouched artifact; verifier commit `%s`.\n"
+                 % (facts["recovery_run_id"], REPO, facts["recovery_run_id"], facts["recovery_source"]))
+    # Verify again before any release write. Creating the new exact-SHA tag
+    # is atomic; if it or a release exists, stop rather than overwrite.
+    validate_provenance()
+    require(not tag_refs() and not existing_releases(), "Existing release/tag; refusing overwrite")
+    tag = api(f"repos/{REPO}/git/refs", "--method", "POST", "-f", "ref=refs/tags/" + TAG,
+              "-f", "sha=" + sha)
+    require(tag["ref"] == "refs/tags/" + TAG and tag["object"]["sha"] == sha,
+            "Tag did not bind to verified commit")
+    releases = existing_releases()
+    require(not releases, "Release unexpectedly created during preflight")
+    # Create a draft via REST with exact target_commitish and upload only
+    # the audited files to this new tag. No clobber or destructive retry.
+    draft = api(f"repos/{REPO}/releases", "--method", "POST", "-f", "tag_name=" + TAG,
+                "-f", "target_commitish=" + sha, "-f", "name=Emerald 3DS " + TAG,
+                "-f", "body=" + body, "-F", "draft=true", "-F", "prerelease=false")
+    release_id = draft["id"]
+    require(draft["draft"] and draft["tag_name"] == TAG and not draft["assets"],
+            "Unexpected newly created draft")
+    gh("release", "upload", TAG, *[str(output / name) for name in sorted(NAMES)],
+       "--repo", REPO)
+    wait_verified_draft(sha, release_id, facts)
+    validate_provenance()
+    refs = tag_refs()
+    require(len(refs) == 1 and refs[0]["object"]["type"] == "commit"
+            and refs[0]["object"]["sha"] == sha, "Tag changed before publish")
+    api(f"repos/{REPO}/releases/{release_id}", "--method", "PATCH",
+        "-F", "draft=false", "-f", "make_latest=true")
+    release = api(f"repos/{REPO}/releases/{release_id}")
+    verify_draft(release, sha, release_id, facts, draft=False)
+    refs = tag_refs()
+    require(len(refs) == 1 and refs[0]["object"]["sha"] == sha,
+            "Published tag mismatch")
+    require(api(f"repos/{REPO}/releases/latest")["id"] == release_id,
+            "Published release is not latest")
+    facts["release_id"] = release_id
+    facts["release_url"] = release["html_url"]
+    evidence = json.dumps(facts, ensure_ascii=False, indent=2, sort_keys=True)
+    print(evidence)
+    if "GITHUB_STEP_SUMMARY" in os.environ:
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+            summary.write("## Verified publication\n\n```json\n" + evidence + "\n```\n")
 
 
 if __name__ == "__main__":
