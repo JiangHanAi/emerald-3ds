@@ -616,6 +616,8 @@ verify-gen5-sprite: build/gen5_sprite_test$(EXESUFFIX)
 
 verify-gen5-runtime:
 	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/gen5_runtime_test.py
+	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/gen5_portrait_pixels_test.py
+	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/gen5_portrait_oam_test.py
 
 verify-zh-text: build/zh_text_test$(EXESUFFIX)
 	./build/zh_text_test$(EXESUFFIX)

@@ -1,14 +1,14 @@
 # Gen 5 animation coverage audit / 五代动态精灵覆盖审计
 
-Baseline: v0.6.3. The old option only replaced four battle battlers and attempted the native upper-screen Pokédex. In the latter, non-battler async results were discarded because the slot was not marked as an active battler. Stereo depth planes could also win over a ready Gen 5 picture. Both conditions are addressed in this candidate.
+Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. The follow-up presentation candidate addresses user-reported loading flashes and reduced visual size/clarity. The old option only replaced four battle battlers and attempted the native upper-screen Pokédex. In the latter, non-battler async results were discarded because the slot was not marked as an active battler. Stereo depth planes could also win over a ready Gen 5 picture. Both conditions are addressed in this candidate.
 
 ## Full-size picture routes (source audit)
 
 | Surface / 界面 | Original full-size route | Candidate route |
 | --- | --- | --- |
-| Battle front/back, single/double / 战斗 | Four battler slots | Existing 128px animation and battle effects retained |
+| Battle front/back, single/double / 战斗 | Four battler slots | Native front and back silhouettes fitted directly to each original battler; validated OAM/BG2/BG1 cold loads suppress stale art, missing keys restore it. Fainting cuts, transforms, OBJ masks, tints and status clocks stay in the battle pipeline. |
 | Native upper Pokédex / 顶屏图鉴 | Depth planes and Dex picture | Dex async result accepted; Gen 5 takes precedence when available |
-| Native bottom Pokédex list, entry, area, caught / 底屏列表、信息、区域、捕获 | FrontPic | Shared CPU preview; Size page remains a measurement silhouette |
+| Native bottom Pokédex list, entry, cry, caught / 底屏列表、信息、区域、捕获 | FrontPic | Shared CPU preview; area map has no large portrait, Size page remains a measurement silhouette |
 | Native summary / 精灵详情 | Live GBA picture, FrontPic fallback | Shared CPU preview, exact shiny/personality/Deoxys policy |
 | Native nickname / 昵称 | FrontPic | Shared CPU preview; capture/hatch/party/box callers supply exact shiny and local form |
 | Native factory rental top / 对战工厂顶屏 | FrontPic cache and static card | Animated CPU preview, frame version participates in repaint |
@@ -24,6 +24,8 @@ Baseline: v0.6.3. The old option only replaced four battle battlers and attempte
 | Pokéblock selection / 能量方块选择 | LoadMonInfo, UpdateMonPic | Metadata travels with each preloaded buffer |
 | Pokémon Jump / 宝可梦跳绳 | Jump sprite | Explicitly registered each multiplayer Pokémon |
 
+**Double battles:** establish the owner of a sprite moved onto BG1/BG2 from all matching original pictures, including missing Gen V assets. A live OBJ at a different position does not claim another battler's BG. Equally plausible owners keep the GBA layer; a confirmed missing winner cannot hide it. This is verified with two battlers sharing identical original tile bytes, including coincident positions.
+
 ## Intentional exceptions / 保留原版
 
 - 32px party, box, encounter and menu icons: specialized thumbnails, not large portraits. Trainer sprites, substitute dolls, unrevealed dex entries, unhatched eggs, size-chart silhouettes and stylized contest paintings retain their original art.
@@ -32,6 +34,8 @@ Baseline: v0.6.3. The old option only replaced four battle battlers and attempte
 
 ## Rendering and validation
 
-The game bridge registers exact species, OT, personality, back/front and form, and keeps the source sprite's existing generation identity. Scene matches must agree with the latched OAM attributes. The renderer reuses the existing 256×256 RGBA5551 linear atlas: four 128px battle slots, or up to eight 64px scene portraits. A CPU-only native UI preview shares the asynchronous loader. No additional VRAM allocation or synchronous SD file reads in drawing. The atlas is invalidated on mode change.
+The game bridge registers exact species, OT, personality, back/front and form, preserving source sprite generation identity; the sorted OAM index is recorded at LoadOam VBlank handoff instead of guessed from attributes. Classic height comparison stays an original silhouette. The follow-up renderer distinguishes three states: pending (do not flash original art or display a previous Pokémon under the new selection), ready (draw matching animation), and unavailable/unsupported (deterministic original-art fallback). Native views share a CPU-only preview; draw calls do not read files synchronously. The sprite option off continues to draw original art.
 
-Synthetic host regression exercises async dex and CPU preview, frame changes, stale requests, missing shiny, six simultaneous scene portraits, stale OAM, mosaic fallback, setting off, and restoration of the battle/dex atlas. Local host Pokédex capture, party handoff and Chinese status fixtures were run. This is a source and synthetic-test matrix, not a claim of actual 3DS/emulator visual validation in every scene; CI compilation and visual/device regression remain separate gates.
+Original opaque pixel bounds provide the horizontal center and lower visible anchor. Stable animation-union bounds remove transport padding without per-frame breathing; uniform fit preserves aspect ratio. Native Pokédex and rental views map to the original 2× cell and native summary preserves original pose, mirror, affine transform and clipping. The existing 256×256 RGBA5551 linear atlas remains 128 KiB: four full battle cells or up to eight classic portrait cells with 64/128px crop allocation and capacity-aware sampling. There is no extra VRAM allocation. Mode/slot layout changes invalidate composed pixels.
+
+Synthetic host regression exercises async dex and CPU preview, frame changes, stale requests, missing shiny, multiple simultaneous scene portraits, stale OAM, mosaic fallback, setting off, and restoration of battle/Dex atlas. Independent pixel-buffer comparisons cover source detail, original anchors, 1×/2× drawing, shifted/flipped/affine/rotated/clipped poses, and pending, missing or mismatched keys. Source audit and host checks are not a claim of actual device visual acceptance in every scene. Final candidate CI and emulator/device frame-sequence results must be stated separately.

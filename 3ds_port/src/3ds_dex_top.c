@@ -72,6 +72,7 @@ static uint16_t sNational;
 static uint8_t sGen5Form;
 static unsigned sFrames;
 static uint16_t sPicture[FRAMES][DIM * DIM];
+static CtrGen5Box sReference;
 static char sName[CTR_DEX_TOP_NAME];
 static uint16_t sBackdrop[BACKDROP_H][BACKDROP_W];
 static unsigned sBackdropRows;
@@ -213,7 +214,13 @@ void CtrDexTop_Show(uint16_t national, uint8_t form, const uint16_t *picture, un
     sNational = picture != NULL && frames > 0 ? national : 0;
     sGen5Form = form;
     sFrames = sNational ? (frames > FRAMES ? FRAMES : frames) : 0;
-    if (sFrames) memcpy(sPicture, picture, sFrames * sizeof(sPicture[0]));
+    sReference = (CtrGen5Box){DIM,DIM,0,0};
+    if (sFrames)
+    {
+        memcpy(sPicture,picture,sFrames*sizeof(sPicture[0]));
+        for (unsigned i=0;i<DIM*DIM;++i)
+            if (picture[i]&1u) CtrGen5_Include(&sReference,i%DIM,i/DIM);
+    }
     snprintf(sName, sizeof(sName), "%s", sNational && name ? name : "");
     sPictureDirty = true;
     CtrDexTop_Pose(0, 0, 1.0f, 0.0f, 0.0f, 1.0f, false, false);
@@ -613,7 +620,7 @@ void CtrDexTop_DrawEye(float sign, float slider)
         const float y = PICTURE_CY - DIM / 2 * PICTURE_SCALE;
 
 #ifdef CTR_STEREO_BATTLE
-        if (!sGen5Ready && sPlanesGroups >= 2 && sPlanesTexAllocated && sPlanesNational == sNational && sign != 0.0f
+        if (!sGen5Ready && !CtrGen5_DexPending() && sPlanesGroups >= 2 && sPlanesTexAllocated && sPlanesNational == sNational && sign != 0.0f
          && slider > 0.0f && CtrStereoBattle_Enabled())
         {
             /* The stack of planes, each a whole screen pixel (half a GBA
@@ -636,10 +643,9 @@ void CtrDexTop_DrawEye(float sign, float slider)
         else
 #endif
         if (sGen5Ready)
-            CtrGen5_DrawDex((float)WIN_CX + EyeShift(sign, slider, PICTURE_DEPTH),
-                            PICTURE_CY + 52.0f, PICTURE_CY,
+            CtrGen5_DrawDex(x, y, PICTURE_SCALE, sReference,
                             sPose.dx, sPose.dy, sPose.a, sPose.b, sPose.c, sPose.d, sPose.hidden);
-        else
+        else if (!sNational || !CtrGen5_DexPending())
             DrawCard((C2D_Image){&sPictureTex, &tile}, x, y);
     }
     C2D_Flush();

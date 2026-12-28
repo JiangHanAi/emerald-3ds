@@ -26,6 +26,7 @@
 #include "port_platform.h"
 #include "3ds_log.h"
 #include "3ds_gen5_sprite.h"
+#include "3ds_gen5_portrait_oam.h"
 
 typedef struct
 {
@@ -194,6 +195,7 @@ static void BattleFrame(void)
 /* The game's sprite creation path supplies identity, species, personality,
  * OT and form. No full-screen or RGB heuristic can replace non-Pokemon art. */
 extern u32 gCtrSpriteId[MAX_SPRITES + 1];
+bool8 CtrPokedex_IsCaughtMonPage(void);
 struct Gen5RegisteredPortrait
 {
     u32 identity;
@@ -202,7 +204,7 @@ struct Gen5RegisteredPortrait
     bool8 back, shiny;
 };
 static struct Gen5RegisteredPortrait sRegistered[MAX_SPRITES];
-static u8 sPortraitOwners[CTR_GEN5_PORTRAIT_SLOTS];
+static u32 sPortraitOwners[CTR_GEN5_PORTRAIT_SLOTS];
 
 void CtrGen5Game_RegisterPortrait(unsigned spriteId, uint16_t species, uint32_t otId,
                                   uint32_t personality, bool isBack, bool speedForm)
@@ -234,57 +236,98 @@ static bool8 RegisteredLive(unsigned i)
         && gCtrSpriteId[i] == sRegistered[i].identity;
 }
 
+/* The game can free, reuse or move a sprite between the OAM sort and the
+ * next VBlank. Keep the *metadata* with the presented OAM, not live
+ * gSprites. Index each ordinary large OBJ as the sorter emits it; never
+ * infer ownership from coincident coordinates, tiles, palette or priority. */
+struct Gen5PortraitOutput
+{
+    struct Gen5RegisteredPortrait mon;
+    u16 attrs[3];
+    u8 oam;
+};
+static struct Gen5PortraitOutput sBuilt[CTR_GEN5_PORTRAIT_SLOTS], sShown[CTR_GEN5_PORTRAIT_SLOTS];
+static unsigned sBuiltCount, sShownCount;
+
+void CtrGen5Game_BeginPortraitOam(void)
+{
+    sBuiltCount = 0;
+}
+
+void CtrGen5Game_RecordPortraitOam(unsigned spriteId, unsigned oam)
+{
+    struct Gen5PortraitOutput *out;
+    if (sBuiltCount >= CTR_GEN5_PORTRAIT_SLOTS || spriteId >= MAX_SPRITES || oam >= 128u
+        || !RegisteredLive(spriteId))
+        return;
+    out = &sBuilt[sBuiltCount++];
+    out->mon = sRegistered[spriteId];
+    out->oam = oam;
+    memcpy(out->attrs, &gMain.oamBuffer[oam], sizeof(out->attrs));
+}
+
+void CtrGen5Game_LoadPortraitOam(void)
+{
+    /* Run only when LoadOam really copied gMain.oamBuffer into OBJ memory.
+     * A direct/partial rewrite after sorting may invalidate individual marks. */
+    sShownCount = 0;
+    for (unsigned i = 0; i < sBuiltCount; ++i)
+        if (!memcmp(sBuilt[i].attrs, &gMain.oamBuffer[sBuilt[i].oam], sizeof(sBuilt[i].attrs)))
+            sShown[sShownCount++] = sBuilt[i];
+}
+
 static void PortraitFrame(void)
 {
-    bool8 picked[MAX_SPRITES] = {0};
-    /* Battle sprites have their own four full-resolution slots; the classic
-     * summary opened from a battle can still use the menu renderer. */
-    bool8 active = !(gMain.inBattle && gMain.callback2 == BattleMainCB2);
-    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+    struct Gen5PortraitOutput candidates[CTR_GEN5_PORTRAIT_SLOTS];
+    unsigned count = 0, owner[CTR_GEN5_PORTRAIT_SLOTS] = {0};
+    bool8 picked[CTR_GEN5_PORTRAIT_SLOTS] = {0};
+    if (!(gMain.inBattle && gMain.callback2 == BattleMainCB2) || CtrPokedex_IsCaughtMonPage())
     {
-        unsigned i = sPortraitOwners[n] ? sPortraitOwners[n]-1u : MAX_SPRITES;
-        if (!active || i >= MAX_SPRITES || !RegisteredLive(i))
-            sPortraitOwners[n] = 0;
-        else
-            picked[i] = TRUE;
-    }
-    if (active)
-        for (unsigned i = 0; i < MAX_SPRITES; ++i)
-            if (!picked[i] && RegisteredLive(i))
-                for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
-                    if (!sPortraitOwners[n])
-                    {
-                        sPortraitOwners[n] = i+1u;
-                        break;
-                    }
-    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
-    {
-        unsigned i = sPortraitOwners[n] ? sPortraitOwners[n]-1u : MAX_SPRITES;
-        unsigned oam = 128u;
-        u16 attrs[3] = {0};
-        if (i >= MAX_SPRITES)
+        /* Visible portraits win over hidden prefetched candidates. Preserve
+         * the VBlank snapshot even if its live slot just became a trainer. */
+        count = sShownCount;
+        memcpy(candidates, sShown, count * sizeof(*candidates));
+        for (unsigned i = 0; i < MAX_SPRITES && count < CTR_GEN5_PORTRAIT_SLOTS; ++i)
         {
+            if (!RegisteredLive(i))
+                continue;
+            unsigned j = 0;
+            while (j < count && candidates[j].mon.identity != sRegistered[i].identity)
+                ++j;
+            if (j == count)
+                candidates[count++] = (struct Gen5PortraitOutput){.mon = sRegistered[i], .oam = 128u};
+        }
+    }
+    /* Keep loader/animation slots stable even when OAM sort order changes. */
+    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+        for (unsigned j = 0; j < count; ++j)
+            if (sPortraitOwners[n] == candidates[j].mon.identity)
+            {
+                owner[n] = j + 1u;
+                picked[j] = TRUE;
+                break;
+            }
+    for (unsigned j = 0; j < count; ++j)
+        if (!picked[j])
+            for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+                if (!owner[n])
+                {
+                    owner[n] = j + 1u;
+                    break;
+                }
+    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+    {
+        if (!owner[n])
+        {
+            sPortraitOwners[n] = 0;
             CtrGen5_SetPortraitSlot(n,0,128,0,0,0,0,0,false,false);
             continue;
         }
-        if (!gSprites[i].invisible && (!gSprites[i].subspriteTables || gSprites[i].subspriteMode == SUBSPRITES_OFF))
-        {
-            /* BuildOamBuffer may reorder sprites. Match the exact 6 attribute
-             * bytes, including coordinates, priority, palette and tile.
-             * Ambiguity falls back; native verifies they reached real OAM. */
-            memcpy(attrs, &gSprites[i].oam, sizeof(attrs));
-            for (unsigned o = 0; o < 128u; ++o)
-                if (memcmp(attrs, &gMain.oamBuffer[o], sizeof(attrs)) == 0)
-                {
-                    if (oam < 128u) { oam = 128u; break; }
-                    oam = o;
-                }
-        }
-        {
-            const struct Gen5RegisteredPortrait *p = &sRegistered[i];
-            CtrGen5_SetPortraitSlot(n,p->identity,oam,attrs[0],attrs[1],attrs[2],
-                                    p->national,p->form,p->back,p->shiny);
-        }
+        const struct Gen5PortraitOutput *out = &candidates[owner[n] - 1u];
+        const struct Gen5RegisteredPortrait *p = &out->mon;
+        sPortraitOwners[n] = p->identity;
+        CtrGen5_SetPortraitSlot(n,p->identity,out->oam,out->attrs[0],out->attrs[1],out->attrs[2],
+                                p->national,p->form,p->back,p->shiny);
     }
 }
 

@@ -585,14 +585,23 @@ static void DrawSummaryTabs(const ViewState *s)
  * mapped through the matrix back into the 64x64 picture - and kept to the
  * box (x0, y0)-(x1, y1).
  */
-static void DrawSummaryPicLive(const struct CtrSummaryView *v, int cx, int cy, int x0, int y0, int x1, int y1)
+static void DrawSummaryPicLive(const struct CtrSummaryView *v, bool8 gen5, int cx, int cy, int x0, int y0, int x1, int y1)
 {
     bool8 affine = v->picAffine & ST_OAM_AFFINE_ON_MASK;
     int half = v->picAffine == ST_OAM_AFFINE_DOUBLE ? 64 : 32;
     u16 pal[16];
-
-    for (int i = 0; i < 16; ++i)
-        pal[i] = Rgb565(v->picPal[i]);
+    CtrGen5Box src=sMenuGen5.bounds, dst=CtrGen5_FitPortrait(src,sMenuRef);
+    if (gen5 && (!sMenuGen5.version || !CtrGen5_BoxValid(dst))) return;
+    u8 xmap[64],ymap[64];
+    if (gen5)
+    {
+        for (int x=dst.x0;x<dst.x1;++x)
+            xmap[x]=src.x0+CtrGen5_SampleAxis(x-dst.x0,dst.x1-dst.x0,src.x1-src.x0);
+        for (int y=dst.y0;y<dst.y1;++y)
+            ymap[y]=src.y0+CtrGen5_SampleAxis(y-dst.y0,dst.y1-dst.y0,src.y1-src.y0);
+    }
+    else
+        for (int i=0;i<16;++i) pal[i]=Rgb565(v->picPal[i]);
     cx += v->picX;
     cy += v->picY;
     for (int py = -half; py < half; ++py)
@@ -620,6 +629,16 @@ static void DrawSummaryPicLive(const struct CtrSummaryView *v, int cx, int cy, i
                 tx = v->picHFlip ? 31 - px : px + 32;
                 ty = py + 32;
             }
+            if (gen5)
+            {
+                if (tx>=dst.x0 && tx<dst.x1 && ty>=dst.y0 && ty<dst.y1)
+                {
+                    int gx=xmap[tx],gy=ymap[ty];
+                    u16 c=sMenuGen5.palette[sMenuGen5.indices[gy*CTR_GEN5_DIM+gx]];
+                    if (c&1u) Put(x,y,(u16)((c&0xFFC0u)|((c>>5)&0x20u)|((c>>1)&0x1Fu)));
+                }
+                continue;
+            }
             byte = v->picTiles[((ty >> 3) * 8 + (tx >> 3)) * 32 + (ty & 7) * 4 + ((tx & 7) >> 1)];
             byte = tx & 1 ? byte >> 4 : byte & 15;
             if (byte)
@@ -637,12 +656,14 @@ static void DrawSummaryMon(const ViewState *s)
     oy = PlateEx(x, SUM_Y, SUM_LEFT_W, SUM_H, sEmerald, PLATE_STATE_NORMAL, SUM_LEFT_W - 14, 15, PlateCut(SUM_H), 0);
     if (v->loading)
         return;
-    if (v->isEgg || !DrawGen5PortraitForm(v->species, CtrGen5_ResolveForm(MenuGen5National(v->species),v->pid,0u,v->deoxysSpeed), v->shiny, x + 14, oy + 4, 64))
+    u8 form=CtrGen5_ResolveForm(MenuGen5National(v->species),v->pid,0u,v->deoxysSpeed);
+    bool8 gen5=!v->isEgg && MenuGen5MatchesForm(v->species,form,v->shiny);
+    if (v->picTiles)
+        DrawSummaryPicLive(v,gen5,x+46,oy+36,x+2,SUM_Y+2,x+SUM_LEFT_W-2,min(oy+70,SUM_PIC_BOTTOM));
+    else if (!gen5 || !DrawGen5PortraitForm(v->species,form,v->shiny,x+14,oy+4,64))
     {
-        if (v->picTiles)
-            DrawSummaryPicLive(v, x + 46, oy + 36, x + 2, SUM_Y + 2, x + SUM_LEFT_W - 2, min(oy + 70, SUM_PIC_BOTTOM));
-        else if ((slot = FrontPic(SummaryPicSpecies(v), v->shiny)) >= 0)
-            DrawSprite(sFronts[slot].tiles, 8, 8, x + 14, oy + 4, sFronts[slot].pal.c);
+        if ((slot=FrontPic(SummaryPicSpecies(v),v->shiny))>=0)
+            DrawSprite(sFronts[slot].tiles,8,8,x+14,oy+4,sFronts[slot].pal.c);
     }
     StyledStr(FitFont(&sNormal, v->nick, 78), v->nick, x + 8, oy + 72, STYLE_INK);
     if (!v->isEgg)
