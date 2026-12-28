@@ -24,6 +24,8 @@ Baseline: v0.6.3; v0.6.4 introduced large-portrait routes. The follow-up present
 | Pokéblock selection / 能量方块选择 | LoadMonInfo, UpdateMonPic | Metadata travels with each preloaded buffer |
 | Pokémon Jump / 宝可梦跳绳 | Jump sprite | Explicitly registered each multiplayer Pokémon |
 
+**Double battles:** establish the owner of a sprite moved onto BG1/BG2 from all matching original pictures, including missing Gen V assets. A live OBJ at a different position does not claim another battler's BG. Equally plausible owners keep the GBA layer; a confirmed missing winner cannot hide it. This is verified with two battlers sharing identical original tile bytes, including coincident positions.
+
 ## Intentional exceptions / 保留原版
 
 - 32px party, box, encounter and menu icons: specialized thumbnails, not large portraits. Trainer sprites, substitute dolls, unrevealed dex entries, unhatched eggs, size-chart silhouettes and stylized contest paintings retain their original art.

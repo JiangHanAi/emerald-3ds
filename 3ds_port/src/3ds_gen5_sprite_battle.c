@@ -976,7 +976,7 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
 
         matched[i] = -1;
         matchedObjWin[i] = -1;
-        if (!s->set || !s->silhouetteOk || s->assetMissing || !CtrGen5_BoxValid(s->reference))
+        if (!s->set || !s->silhouetteOk)
             continue;
 
         for (unsigned o = 0u; o < 128u && (s->oam < 0 || s->objWinOam < 0); ++o)
@@ -1084,18 +1084,29 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
             int bx = 0, by = 0;
             unsigned bcut = 0u;
             unsigned bpal = 0u;
-            unsigned expectedBg;
             int rank;
 
-            if (!s->set || !s->silhouetteOk || s->assetMissing || !CtrGen5_BoxValid(s->reference) || s->monBg != 0)
+            if (!s->set || !s->silhouetteOk || s->monBg != 0)
                 continue;
             if (!MatchMonBg(mem, s, bg, &bx, &by, &bcut, &bpal))
                 continue;
-            /* Never hide a transition/mask or partial fainting sheet before
-             * a valid dynamic replacement exists. */
-            if (!s->asset && (bcut || s->cut || s->objWinOam>=0)) continue;
-            expectedBg = (i == 1u || i == 2u) ? 1u : 2u;
-            rank = (s->oam < 0 ? 2 : 0) + (bg == expectedBg ? 1 : 0);
+            /* Ownership comes before availability. Use a co-located live
+             * OBJ (the one-frame handoff) or an OBJ absent from OAM
+             * (BG-only). Both are plausible: a tie keeps the GBA layer.
+             * A ready duplicate on the other side of the field
+             * must not erase the actual owner's missing/fallback BG. BG
+             * number alone cannot identify a battler during special moves. */
+            rank=2;
+            if (s->oam>=0)
+            {
+                unsigned a0=mem->oam[s->oam*4u], a1=mem->oam[s->oam*4u+1];
+                bool twice=(a0&0x300u)==0x300u;
+                int box=twice?128:64, ox=a1&511u, oy=a0&255u;
+                if (ox+box>512) ox-=512;
+                if (oy+box>256) oy-=256;
+                if (twice) { ox+=32; oy+=32; }
+                rank=(ox==bx && oy==by)?2:1;
+            }
             if (rank > bestRank)
             {
                 bestRank = rank;
@@ -1111,6 +1122,10 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         {
             Gen5Slot *s = &sArena->slots[bestSlot];
 
+            /* A real missing owner (or a tie above) leaves the authentic
+             * backdrop visible; a different ready sprite is not a substitute. */
+            if (s->assetMissing || !CtrGen5_BoxValid(s->reference) ||
+                (!s->asset && (bestCut || s->cut || s->objWinOam>=0))) continue;
             s->monBg = (int)bg;
             s->bgX = bestX;
             s->bgY = bestY;
@@ -1129,7 +1144,8 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
         uint16_t prevTintColor = s->slotTintColor;
         float prevTintBlend = s->slotTintBlend;
 
-        if (s->oam < 0 && !s->bgDraw && s->objWinOam < 0) continue;
+        if (s->assetMissing || !CtrGen5_BoxValid(s->reference) ||
+            (s->oam < 0 && !s->bgDraw && s->objWinOam < 0)) continue;
         if (!s->asset)
         {
             bool claim=s->bgDraw; /* fully matched mon BG, no mask or tile cuts */

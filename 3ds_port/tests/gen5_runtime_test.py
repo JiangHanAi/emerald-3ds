@@ -331,7 +331,7 @@ int main(int argc, char **argv)
     CtrGen5_OnSettingChanged();
     assert(CtrGen5_Enabled());
     CtrGen5_SetSlot(0u, 0u, monBuf, 2u, 0u, 25u, 0u, false, false, monBuf);
-    CtrGen5_SetSlot(1u, 64u, monBuf, 2u, 0u, 6u, 0u, true, false, monBuf);
+    CtrGen5_SetSlot(1u, 64u, subBuf, 2u, 0u, 6u, 0u, true, false, subBuf);
     assert(CtrGen5_Frame(&mem,true,skip)==1u && skip[0]==1u);
     CtrGen5_Draw(0u,0,0,false,false,NULL,0,0);
     assert(!sDrawCalls); /* exact cold OAM suppressed, no stale replacement */
@@ -413,6 +413,19 @@ int main(int argc, char **argv)
         assert(CtrGen5_Frame(&mem,true,skip)==1u && CtrGen5_BgMask()==(1u<<2));
         PumpWorkerOnce();
         assert(CtrGen5_Frame(&mem,true,skip)==0u && CtrGen5_BgMask()==0u);
+        /* Missing BG owner, identical ready sprite in a different OBJ. Never
+         * let resource availability arbitrate ownership: keep original BG. */
+        CtrGen5_SetSlot(1u,64u,monBuf,2u,0u,1025u,0u,true,true,monBuf);
+        memcpy(vram+0x10000u+64u*32u,monBuf,2048);
+        oam[4]=8; oam[5]=(3u<<14)|144u; oam[6]=64;
+        PumpWorkerOnce();
+        assert(CtrGen5_Frame(&mem,true,skip)==1u && skip[0]==2u &&
+               !CtrGen5_BgMask() && !CtrGen5_BgShouldDraw(2u));
+        oam[4]=52; oam[5]=(3u<<14)|24u; /* co-located handoff vs missing BG-only: ambiguous */
+        assert(CtrGen5_Frame(&mem,true,skip)==1u && skip[0]==2u && !CtrGen5_BgMask());
+        oam[4]=0x200; /* two equally plausible BG-only owners: no guess */
+        assert(CtrGen5_Frame(&mem,true,skip)==0u && !CtrGen5_BgMask());
+        CtrGen5_SetSlot(1u,0u,NULL,0,0,0,0,false,false,NULL);
         CtrGen5_SetSlot(0u,0u,monBuf,2u,0u,25u,0u,false,false,monBuf);
         PumpWorkerOnce();
         oam[0] = 0u;
