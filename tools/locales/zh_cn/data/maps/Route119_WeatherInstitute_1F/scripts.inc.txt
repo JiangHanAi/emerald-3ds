@@ -29,7 +29,7 @@
 在研究所二楼，\n我们研究丰缘地区的\l天气变化。\p我们最近注意到了一些\n短暂而局部的干旱\l和暴雨……$
 
 [Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo] e840449abc
-你好！\n多亏你，我们得救了！\p我不明白的是，水舰队\n到底想干什么。$
+你好！\n多亏你，我们得救了！\p我不明白的是，海洋队\n到底想干什么。$
 
 [Route119_WeatherInstitute_1F_Text_TakeRestInBed] b47a5c76d3
 有一张床……\n休息一下吧。$

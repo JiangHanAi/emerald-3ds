@@ -62,7 +62,7 @@
 这是跑步鞋的说明书。\p“穿上跑步鞋，按住B键\n就能奔跑。\p“系好跑步鞋的鞋带，\n在路上尽情奔跑吧！”$
 
 [PlayersHouse_1F_Text_TicketFromBrineyCameForYou] e628769b3f
-爸爸：嗯？\p哎呀，是{PLAYER}啊！\p好久不见，\n你看起来……变强壮了。\p我有这种感觉。\n不过你老爸我可还没认输！\p对了，有样东西要给你。\n是一位叫布里尼先生的老人\l托我转交给你的。$
+爸爸：嗯？\p哎呀，是{PLAYER}啊！\p好久不见，\n你看起来……变强壮了。\p我有这种感觉。\n不过你老爸我可还没认输！\p对了，有样东西要给你。\n是一位叫哈奇先生的老人\l托我转交给你的。$
 
 [PlayersHouse_1F_Text_PortsInSlateportLilycove] cddf85dae1
 爸爸：嗯，是渡轮的船票？\p我记得凯那市和水静市\n都有港口。$

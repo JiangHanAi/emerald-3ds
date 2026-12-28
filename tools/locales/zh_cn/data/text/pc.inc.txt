@@ -14,4 +14,4 @@
 访问了{PLAYER}的电脑。$
 
 [gText_AccessedLanettesPC] 5fce4284c5
-访问了兰奈特的电脑。$
+访问了真由美的电脑。$

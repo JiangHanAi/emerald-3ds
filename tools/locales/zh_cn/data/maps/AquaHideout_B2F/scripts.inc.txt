@@ -29,7 +29,7 @@
 说起来……我想不起\n大师球放哪儿了。\p要是我看丢了，\n老大会骂死我的……$
 
 [AquaHideout_B2F_Text_Grunt8Intro] c4e255ac27
-我加入水舰队时，\n首先要学的就是\l这些传送板怎么连接。$
+我加入海洋队时，\n首先要学的就是\l这些传送板怎么连接。$
 
 [AquaHideout_B2F_Text_Grunt8Defeat] 8f9007584d
 我光顾着想传送板的事，$

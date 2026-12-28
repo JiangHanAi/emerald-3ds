@@ -98,7 +98,7 @@
 要是我把这只宝可梦\n留作后备，我本来会赢的。\p你必须在选择出战宝可梦前\n仔细查看对手的宝可梦。$
 
 [BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker] dc8f71fc69
-恭喜！\p你击败了巨蛋之星，\n赢下了对战锦标赛！$
+恭喜！\p你击败了巨蛋超级巨星，\n赢下了对战锦标赛！$
 
 [BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints] be294312cb
 为表彰你的策略——\n那真是赏心悦目——\l我们授予你这些对战点数！$

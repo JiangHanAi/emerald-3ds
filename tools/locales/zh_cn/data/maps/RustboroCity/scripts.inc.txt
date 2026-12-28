@@ -17,10 +17,10 @@
 我挑战了道馆馆主，可是……\p用我的火属性宝可梦\n想赢可不容易……\p火属性宝可梦对上\n岩石属性宝可梦很吃亏……$
 
 [RustboroCity_Text_MrBrineyWalksInTheTunnel] fa72f78024
-老水手布里尼先生住在\n海边的屋子里。\p他经常到那条隧道里\n散步。$
+老水手哈奇先生住在\n海边的屋子里。\p他经常到那条隧道里\n散步。$
 
 [RustboroCity_Text_MrBrineyLovesPeeko] ba7d61d0e4
-……他说要去凯那市\n给他的小鸭嘴买东西。\p那位老水手，\n一定很疼那只小鸭嘴。$
+老水手哈奇先生\n住在海边的小屋里。\p他说要去凯那市\n给小皮买点东西。\p这位老水手，\n一定很疼爱小皮吧。$
 
 [RustboroCity_Text_WowYouHavePokemon] 669988b5b9
 哇，你也带着宝可梦。\p等我长大，我也要\n和宝可梦一起出门。$
@@ -44,13 +44,13 @@
 等等！求求你了！\p别抢走我的货物！$
 
 [RustboroCity_Text_HelpMeIWasRobbed] 6afa9a5855
-哦，是你！\p你就是那位在橙华森林\n帮过我的训练家！\p帮帮我！我被水舰队抢了！\n我得把得文货物拿回来！\p不然的话……\n我可就麻烦大了。$
+哦，是你！\p你就是那位在橙华森林\n帮过我的训练家！\p帮帮我！我被海洋队抢了！\n我得把得文的物品拿回来！\p不然的话……\n我可就麻烦大了。$
 
 [RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel] b19832e5dc
 那个可疑的家伙，\n好像往那边的隧道跑了。$
 
 [RustboroCity_Text_YouGotItThankYou] ac3b8f395e
-哦！怎么样了？\n得文货物呢？\p你做到了！\n你把它拿回来了！\p你真是了不起的训练家！\p我知道了！作为谢礼，\n我再送你一个超级球！$
+哦！怎么样了？\n得文的物品呢？\p你做到了！\n你把它拿回来了！\p你真是了不起的训练家！\p我知道了！作为谢礼，\n我再送你一个超级球！$
 
 [RustboroCity_Text_YoureLoadedWithItems] 5e06127f5f
 你的道具已经满了，\n这个超级球给不了你。$
@@ -65,7 +65,7 @@
 把小遥登录到了\n领航员里。$
 
 [RustboroCity_Text_MayPassedBrineyWantToBattle] 0e2d163eb1
-小遥：对了，我在橙华森林\n碰到了布里尼先生。\p他大概是回海边\n自己的小屋去吧。\p你的图鉴收集得怎么样了，\n{PLAYER}{KUN}？我的还算不错哦！\p那么……\n要不要来比一场？$
+小遥：对了，我在橙华森林\n碰到了哈奇先生。\p他大概是回海边\n自己的小屋去吧。\p你的图鉴收集得怎么样了，\n{PLAYER}{KUN}？我的还算不错哦！\p那么……\n要不要来比一场？$
 
 [RustboroCity_Text_MayOhHaventRaisedPokemonEnough] bea2ab92a3
 小遥：咦，怎么了？\p你还没怎么抓过或者\n培养过宝可梦吧？\p这样可不像个训练家哦！$
@@ -80,31 +80,31 @@
 哎呀！\n你比我想的厉害多了！$
 
 [RustboroCity_Text_MayMrBrineyHint] 0ce63aad9f
-小遥：对了，刚才我碰到的\n那位布里尼先生……\p{PLAYER}{KUN}，你刚搬来可能不知道，\n布里尼先生过去可是\l受人敬仰的老水手。$
+小遥：对了，刚才我碰到的\n那位哈奇先生……\p{PLAYER}{KUN}，你刚搬来可能不知道，\n哈奇先生过去可是\l受人敬仰的老水手。$
 
 [RustboroCity_Text_BrendanHiLetsRegister] 9346fff083
-祐树：哦，嘿，{PLAYER}！\p你的领航员装上了联络系统！\l不错嘛！\p我们把彼此登录进去，\n随时都能联系！\p………………$
+佑树：哦，嘿，{PLAYER}！\p你的领航员装上了联络系统！\l不错嘛！\p我们把彼此登录进去，\n随时都能联系！\p………………$
 
 [RustboroCity_Text_RegisteredBrendan] b315378813
-把祐树登录到了\n领航员里。$
+把佑树登录到了\n领航员里。$
 
 [RustboroCity_Text_BrendanPassedBrineyWantToBattle] e82d84e7f5
-祐树：对了，{PLAYER}，我在橙华森林\n遇到了布里尼先生。\p他肯定是回海边\n自己的小屋去。\p{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？\p我的可是很厉害。\p要不要打一场，\n试试你进步到什么程度了？$
+佑树：对了，{PLAYER}，我在橙华森林\n遇到了哈奇先生。\p他肯定是回海边\n自己的小屋去。\p{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？\p我的可是很厉害。\p要不要打一场，\n试试你进步到什么程度了？$
 
 [RustboroCity_Text_BrendanNoConfidenceInPokemon] 0754344c67
-祐树：怎么了？\n对自己的宝可梦没信心吗？$
+佑树：怎么了？\n对自己的宝可梦没信心吗？$
 
 [RustboroCity_Text_BrendanWantToBattle] d76835d346
-祐树：怎么了？\n要不要和我打一场？$
+佑树：怎么了？\n要不要和我打一场？$
 
 [RustboroCity_Text_BrendanIWontGoEasy] 5a8fe1842d
-祐树：我知道你才刚当上训练家，\n但我可不会手下留情！$
+佑树：我知道你才刚当上训练家，\n但我可不会手下留情！$
 
 [RustboroCity_Text_BrendanDefeat] 25c927ce95
 嗯……\n你还挺厉害的。$
 
 [RustboroCity_Text_BrendanMrBrineyHint] 1d6721a883
-祐树：对了，你知道\n布里尼先生吗？就是刚才那位。\p{PLAYER}，你刚搬来大概不知道，\n布里尼先生过去可是\l了不起的水手。$
+佑树：对了，你知道\n哈奇先生吗？就是刚才那位。\p{PLAYER}，你刚搬来大概不知道，\n哈奇先生过去可是\l了不起的水手。$
 
 [RustboroCity_Text_TunnelNearingCompletion] 922e4f681f
 “节省时间的隧道\n即将完工！”\p……牌子上是这么写的，\n但上面还被人用红漆\l画了一个大大的“X”……$
@@ -113,7 +113,7 @@
 得文公司\p“为了生活的一切，\n我们无所不做。”$
 
 [RustboroCity_Text_GymSign] 8323181cf8
-卡那兹市宝可梦道馆\n馆主：杜鹃\p“热爱岩石的优等生！”$
+卡那兹市宝可梦道馆\n馆主：杜娟\p“热爱岩石的优等生！”$
 
 [RustboroCity_Text_DevonCorpBranchOfficeSign] ba280dcc1b
 得文公司分社\p“仅限得文员工\n及相关人员进入。”$
@@ -125,7 +125,7 @@
 宝可梦训练家学校\p“关于宝可梦的一切，\n我们都教！”$
 
 [RustboroCity_Text_CuttersHouse] 247330f033
-居合斩之家$
+居合劈之家$
 
 [RustboroCity_Text_DevelopedNewPokenavFeature] e09aef509b
 我一直在给领航员开发\n一个新功能……\p结果做得非常成功！\p{PLAYER}，能让我看看那个领航员吗？\n就是社长给你的那个？$

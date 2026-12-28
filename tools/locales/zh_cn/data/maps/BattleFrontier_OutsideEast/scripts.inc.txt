@@ -32,7 +32,7 @@
 我一周没睡，然后\n组出了究极的队伍！\p我实在不觉得自己会输，真的。\n我们要冲进对战竞技场！$
 
 [BattleFrontier_OutsideEast_Text_DidScottBringYouHere] f44fa545a7
-斯科特也把你带到这里来了？\n那人到底怎么回事？\p听说他确实很会发现\n有才华的训练家，不过……\p我从没见过他本人\n亲自对战。$
+亚希达也把你带到这里来了？\n那人到底怎么回事？\p听说他确实很会发现\n有才华的训练家，不过……\p我从没见过他本人\n亲自对战。$
 
 [BattleFrontier_OutsideEast_Text_BelieveInYouBuddy] 2f74295828
 吉吉！\n我相信你，小伙伴！\p你要是赢了，我就给我的小吉吉\n做你最喜欢的点心！$
@@ -83,7 +83,7 @@
 哦，亲爱的，你真是太棒了！\p哦，我一刻也等不了了！\p我们现在就去\n多人对战房间！\p只要我们在对战沙龙会合，\n我们爱的力量就会战胜\l我们遇到的每一个人。\p为什么，在我们面前，亲爱的，\n一切都会像多米诺骨牌一样倒下！$
 
 [BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers] f3c32ce332
-对战开拓区并非只为\n强硬的训练家而设。\p看来许多拥有特殊能力的人\n也收到了邀请。\p那个男人斯科特……\p他建造这个地方，也许是为了\n实现一个更大的目标……$
+对战开拓区并非只为\n强硬的训练家而设。\p看来许多拥有特殊能力的人\n也收到了邀请。\p那个男人亚希达……\p他建造这个地方，也许是为了\n实现一个更大的目标……$
 
 [BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle] 65c9e658ef
 打扰一下，年轻人。\n你眼力好吗？\p这前面有一棵奇怪的树，\n在我这疲惫的眼里，它好像在动。$

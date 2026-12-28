@@ -29,7 +29,7 @@
 让宝可梦带上那条蓝色头巾吧。\p它的美丽会比现在\n更加突出！$
 
 [SlateportCity_PokemonFanClub_Text_ExplainPinkScarf] 4c5c1bc03c
-让宝可梦带上那条粉色头巾吧。\p它能更多地引出\n宝可梦的可爱！$
+让宝可梦带上那条粉红头巾吧。\p它能更多地引出\n宝可梦的可爱！$
 
 [SlateportCity_PokemonFanClub_Text_ExplainGreenScarf] 55b6db8d37
 让宝可梦带上那条绿色头巾吧。\p那会提升\n宝可梦的聪明！$
@@ -53,7 +53,7 @@
 要是你老让宝可梦在对战中\n倒下，它会渐渐怨恨你。\p很快，它就会越来越不信任\n训练家。\p也就是说，它肯定不会\n很喜欢你。$
 
 [SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein] 9b1a57d400
-宝可梦喜欢被人\n用道具吗？\p我给自己的喂活力剂时，\n它看起来很高兴。$
+宝可梦喜欢训练家给它用道具吗？\p我给自己的宝可梦用了攻击增强剂，\n它好像很开心。$
 
 [SlateportCity_PokemonFanClub_Text_Skitty] bac30747ce
 向尾喵：喵嗷呜……$

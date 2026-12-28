@@ -1,11 +1,11 @@
 [Route114_LanettesHouse_Text_EverythingClutteredKeepThis] 3e09114e39
-兰奈特：哦！{PLAYER}{KUN}！\p抱歉这里这么乱……\n我一钻进研究，\l就会变成这样……\p真不好意思……请替我\n保密，这个给你。$
+真由美：哦！{PLAYER}{KUN}！\p抱歉这里这么乱……\n我一钻进研究，\l就会变成这样……\p真不好意思……请替我\n保密，这个给你。$
 
 [Route114_LanettesHouse_Text_OrganizeYourBoxes] ec93e03d5c
 要我给点关于我的宝可梦\n存储系统的建议吗？\p你应该整理你的盒子，\n好知道里面都有哪些宝可梦。$
 
 [Route114_LanettesHouse_Text_ResearchNotesPage1] edccd8d715
-这是兰奈特的研究笔记。\n上面有关于盒子的信息。\p每个盒子设计成可容纳30只宝可梦。\p每位训练家应能在电脑系统上\n存储420只宝可梦。\p要继续读吗？$
+这是真由美的研究笔记。\n上面有关于盒子的信息。\p每个盒子设计成可容纳30只宝可梦。\p每位训练家应能在电脑系统上\n存储420只宝可梦。\p要继续读吗？$
 
 [Route114_LanettesHouse_Text_ResearchNotesPage2] 32fc8153e3
 应该加入标记系统，\n让宝可梦更容易整理。\p每个盒子的名称和壁纸设计\n都可以更改，以取悦\l存放的宝可梦。\p要继续读吗？$

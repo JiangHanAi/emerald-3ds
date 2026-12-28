@@ -1,5 +1,5 @@
 [SafariZone_Text_WouldYouLikeToExit] c15e7ffa73
-你想现在离开\n狩猎区吗？$
+你想现在离开\n狩猎地带吗？$
 
 [SafariZone_Text_TimesUp] 8110370278
 叮咚！时间到！\n你的狩猎游戏结束了。$
@@ -17,19 +17,19 @@
 {STR_VAR_1}被放到了\n{POKEBLOCK}喂食器上。$
 
 [Route121_SafariZoneEntrance_Text_WelcomeToSafariZone] 7a4aab9544
-欢迎来到狩猎区！\p在这里，你可以见到许多\n在丰缘难得一见的宝可梦。\p而且，你能在自然栖息地中看到\n它们野生、未经驯服的样子。\p更重要的是，我们向宝可梦\n训练家敞开了大门。\p我们鼓励你把宝可梦\n抓回去养！\p请进来尽情享受狩猎区吧！$
+欢迎来到狩猎地带！\p在这里，你可以见到许多\n在丰缘难得一见的宝可梦。\p而且，你能在自然栖息地中看到\n它们野生、未经驯服的样子。\p更重要的是，我们向宝可梦\n训练家敞开了大门。\p我们鼓励你把宝可梦\n抓回去养！\p请进来尽情享受狩猎地带吧！$
 
 [Route121_SafariZoneEntrance_Text_WelcomeFirstTime] f55bfe3d1f
-欢迎来到狩猎区！\n你是第一次来吗？$
+欢迎来到狩猎地带！\n你是第一次来吗？$
 
 [Route121_SafariZoneEntrance_Text_ComeInAndEnjoy] a468b44201
-请进来尽情享受狩猎区吧！$
+请进来尽情享受狩猎地带吧！$
 
 [Route121_SafariZoneEntrance_Text_FirstTimeInfo] ec7f234636
-进入狩猎区时，你会得到30个\n用来捕捉宝可梦的\l狩猎球。\p当狩猎球用尽，或者你走了\n500步时，狩猎游戏就结束。\p请进来尽情享受狩猎区吧！$
+进入狩猎地带时，你会得到30个\n用来捕捉宝可梦的\l狩猎球。\p当狩猎球用尽，或者你走了\n500步时，狩猎游戏就结束。\p请进来尽情享受狩猎地带吧！$
 
 [Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay] a0e7001d28
-欢迎来到狩猎区！\p只要500元就能尽情捕捉！\n你想玩一局狩猎游戏吗？$
+欢迎来到狩猎地带！\p只要500元就能尽情捕捉！\n你想玩一局狩猎游戏吗？$
 
 [Route121_SafariZoneEntrance_Text_PlayAnotherTime] 2a09795736
 好的。\n请下次再来玩！$
@@ -56,7 +56,7 @@
 抱歉！\n你似乎没有{POKEBLOCK}盒。\p如果使用{POKEBLOCK}，\n你的狩猎游戏会收获更多。\p请带着{POKEBLOCK}盒再来。\p你可以在水静市华丽大赛会场\n获得{POKEBLOCK}盒。$
 
 [SafariZone_South_Text_StillHaveTimeExit] 7687755868
-你还有剩余时间。\n你想现在离开狩猎区吗？$
+你还有剩余时间。\n你想现在离开狩猎地带吗？$
 
 [SafariZone_South_Text_EnjoyTheRestOfYourAdventure] 34a6e102d2
 请尽情享受剩下的野外\n探险！$
@@ -89,7 +89,7 @@
 我在{POKEBLOCK}喂食器上\n放了一个{POKEBLOCK}。\n可它好像不见了。\p我猜是在我没注意的时候\n被宝可梦吃掉了。$
 
 [Route121_SafariZoneEntrance_Text_TrainerTip] 011ea13456
-狩猎区训练家提示！\p朝野生宝可梦扔{POKEBLOCK}，\n能让它们不那么容易逃走。$
+狩猎地带训练家提示！\p朝野生宝可梦扔{POKEBLOCK}，\n能让它们不那么容易逃走。$
 
 [SafariZone_Southwest_Text_RestHouseSign] 4a553ea09f
 “让疲惫的双脚歇一歇。”\n休息屋$
@@ -107,7 +107,7 @@
 这一区域还在施工中。\n禁止进入，抱歉！$
 
 [SafariZone_Southeast_Text_ExpansionIsFinished] def91bd6f8
-狩猎区的扩建工程\n现在已经完成。\p希望你能喜欢新的区域。$
+狩猎地带的扩建工程\n现在已经完成。\p希望你能喜欢新的区域。$
 
 [SafariZone_South_Text_AreaOffLimits2] a599356c24
 这一区域还在施工中。\n禁止进入，抱歉！$

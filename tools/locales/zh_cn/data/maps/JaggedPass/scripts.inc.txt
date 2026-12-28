@@ -47,7 +47,7 @@
 在这么凹凸的地面上对战\n还是不容易……$
 
 [JaggedPass_Text_EthanPostRematch] 1d420c23aa
-我该去紫堇市找力先生\n买一辆越野自行车……$
+我该去紫堇市找风野先生\n买一辆越野自行车……$
 
 [JaggedPass_Text_GruntIntro] 15b3e57881
 哇！\n你在这里干什么？\p我为什么在这种地方？\p关你什么事？$
@@ -59,7 +59,7 @@
 好，好！\n我承认——你很强！\p不用管我。\n你想去哪就去哪吧！$
 
 [JaggedPass_Text_BoulderShakingInResponseToEmblem] e603fd3ab3
-哦！这块岩石\n对熔岩徽章起了反应！$
+哦！这块岩石\n对熔岩标志起了反应！$
 
 [JaggedPass_Text_JulioIntro] c5b68dd4e2
 呀啊！一口气冲下山\n太吓人了！$

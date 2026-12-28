@@ -28,7 +28,7 @@ bool CtrZh_IsPair(uint8_t lead, uint8_t trail);
 /* 将合法双字节解码为字库切片索引；非中文或越界返回 false。 */
 bool CtrZh_DecodePair(uint8_t lead, uint8_t trail, uint16_t *glyphIndexOut);
 
-/* 将 Unicode 码点二分查找为字库切片索引；不在字库中返回 -1。 */
+/* 将 Unicode 码点映射为字库切片索引；不在字库中返回 -1。 */
 int CtrZh_CodepointToIndex(uint32_t codepoint);
 
 /* 将 Unicode 码点编码为双字节游戏字符码；不在字库中返回 false。 */

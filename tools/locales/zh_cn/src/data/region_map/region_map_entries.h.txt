@@ -1,5 +1,5 @@
 [sMapName_ABANDONED_SHIP] 3d6407afad width=120
-废弃船
+弃船
 
 [sMapName_ALTERING_CAVE] a16da11bcf width=120
 变幻洞窟
@@ -8,10 +8,10 @@
 古代坟墓
 
 [sMapName_AQUA_HIDEOUT] 470f894261 width=120
-水舰队基地
+海洋队基地
 
 [sMapName_ARTISAN_CAVE] 1b4f07a9a1 width=120
-工匠洞窟
+工匠之穴
 
 [sMapName_BATTLE_FRONTIER] 50cfeb960e width=120
 对战开拓区
@@ -20,13 +20,13 @@
 诞生之岛
 
 [sMapName_CAVE_OF_ORIGIN] e8bcd346b2 width=120
-起源洞窟
+觉醒神殿
 
 [sMapName_DESERT_RUINS] 7bff2fc873 width=120
 沙漠遗迹
 
 [sMapName_DESERT_UNDERPASS] 9b5f36fab6 width=120
-沙漠地道
+沙漠的地下道
 
 [sMapName_DEWFORD_TOWN] 4cbe97e48a width=120
 武斗镇
@@ -41,7 +41,7 @@
 遥远小岛
 
 [sMapName_FIERY_PATH] 39df5f55b7 width=120
-炎热小径
+烈焰小径
 
 [sMapName_FORTREE_CITY] ee8b73d5a3 width=120
 茵郁市
@@ -53,10 +53,10 @@
 搬家卡车
 
 [sMapName_ISLAND_CAVE] 5b97b40355 width=120
-岛屿洞窟
+小岛洞穴
 
 [sMapName_JAGGED_PASS] 99413136e3 width=120
-崎岖山道
+凹凸山道
 
 [sMapName_LAVARIDGE_TOWN] e7c637b187 width=120
 釜炎镇
@@ -68,10 +68,10 @@
 未白镇
 
 [sMapName_MAGMA_HIDEOUT] 27f813f86a width=120
-熔岩队藏身处
+熔岩队基地
 
 [sMapName_MARINE_CAVE] ba5b1dfe35 width=120
-海之洞窟
+海之窟
 
 [sMapName_MAUVILLE_CITY] 8b1c0b129f width=120
 紫堇市
@@ -80,10 +80,10 @@
 流星瀑布
 
 [sMapName_MIRAGE_ISLAND] 586deee96f width=120
-幻影岛
+幻之岛
 
 [sMapName_MIRAGE_TOWER] 47c4f4c025 width=120
-幻影塔
+幻影之塔
 
 [sMapName_MOSSDEEP_CITY] bfb7ab18d9 width=120
 绿岭市
@@ -95,7 +95,7 @@
 送神山
 
 [sMapName_NAVEL_ROCK] 5deb0fc318 width=120
-脐之岩
+肚脐岩
 
 [sMapName_NEW_MAUVILLE] 6ef562a2f4 width=120
 新紫堇
@@ -104,7 +104,7 @@
 古玫镇
 
 [sMapName_PACIFIDLOG_TOWN] 7cbf6e80fe width=120
-比奇镇
+暮水镇
 
 [sMapName_PETALBURG_CITY] 6a9ef23e22 width=120
 橙华市
@@ -224,13 +224,13 @@
 狩猎地带
 
 [sMapName_SCORCHED_SLAB] def5b7f768 width=120
-焦岩
+天旱石窟
 
 [sMapName_SEAFLOOR_CAVERN] 467c314328 width=120
 海底洞窟
 
 [sMapName_SEALED_CHAMBER] 18e2fd5a4f width=120
-封印之间
+布告石室
 
 [sMapName_SECRET_BASE] ff13338a1b width=120
 秘密基地
@@ -251,7 +251,7 @@
 南方孤岛
 
 [sMapName_TERRA_CAVE] 2d2cab7415 width=120
-大地洞窟
+陆之窟
 
 [sMapName_TRAINER_HILL] 05b3f31a9b width=120
 训练家之丘
@@ -260,7 +260,7 @@
 海底
 
 [sMapName_VERDANTURF_TOWN] a17dc62c57 width=120
-绿荫镇
+绿茵镇
 
 [sMapName_VICTORY_ROAD] 9144369a52 width=120
 冠军之路

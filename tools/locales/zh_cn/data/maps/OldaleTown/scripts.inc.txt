@@ -23,7 +23,7 @@
 小遥：{PLAYER}{KUN}！\n这边！\l我们快回家吧！$
 
 [OldaleTown_Text_BrendanLetsGoBack] 5a799a30b3
-祐树：我现在要回\n爸爸的研究所了。\l{PLAYER}，你也快回去吧。$
+佑树：我现在要回\n爸爸的研究所了。\l{PLAYER}，你也快回去吧。$
 
 [OldaleTown_Text_TownSign] c61670e610
-古辰镇\n“万物始于此地。”$
+古玫镇\n“万物始于此地。”$

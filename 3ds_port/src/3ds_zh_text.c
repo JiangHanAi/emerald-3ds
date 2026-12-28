@@ -45,7 +45,7 @@ bool CtrZh_IsPair(uint8_t lead, uint8_t trail)
 int CtrZh_CodepointToIndex(uint32_t codepoint)
 {
     uint32_t lo = 0u;
-    uint32_t hi = CTR_ZH_GLYPH_COUNT;
+    uint32_t hi = CTR_ZH_SORTED_COUNT;
 
     while (lo < hi)
     {
@@ -58,6 +58,12 @@ int CtrZh_CodepointToIndex(uint32_t codepoint)
             lo = mid + 1u;
         else
             hi = mid;
+    }
+    /* 新字追加在有序区之后，避免旧存档中的字形索引偏移。 */
+    for (uint32_t i = CTR_ZH_SORTED_COUNT; i < CTR_ZH_GLYPH_COUNT; ++i)
+    {
+        if (sCodepoints[i] == codepoint)
+            return (int)i;
     }
     return -1;
 }

@@ -1,5 +1,5 @@
 [Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened] 6332d3d34d
-{PLAYER}把暗号写在了\n门上。\p“戏法大师就是我的命。”\n……………………\p锁咔哒一声打开了！$
+{PLAYER}把暗号写在了\n门上。\p“戏法大王就是我的命。”\n……………………\p锁咔哒一声打开了！$
 
 [Route110_TrickHousePuzzle6_Text_SophiaIntro] 913bbe29d6
 听说有座奇怪的房子时，\n我就非来看看不可。$

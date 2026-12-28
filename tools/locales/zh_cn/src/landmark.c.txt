@@ -5,10 +5,10 @@
 橙华森林
 
 [LandmarkName_MrBrineysCottage] 67206dfdbf width=117
-布里尼先生的小屋
+哈奇先生的小屋
 
 [LandmarkName_AbandonedShip] 3d6407afad width=117
-废弃船
+弃船
 
 [LandmarkName_SeashoreHouse] 5880984bd5 width=117
 海边小屋
@@ -32,7 +32,7 @@
 沙漠
 
 [LandmarkName_WinstrateFamily] 81183a4254 width=117
-温斯特一家
+连胜家族
 
 [LandmarkName_CableCar] 33ab0bcdc8 width=117
 缆车
@@ -56,7 +56,7 @@
 宝可梦寄养屋
 
 [LandmarkName_SafariZoneEntrance] 505e7bfa66 width=117
-狩猎区入口
+狩猎地带入口
 
 [LandmarkName_MtPyre] a7894f88c0 width=117
 送神山
@@ -74,13 +74,13 @@
 海流
 
 [LandmarkName_LanettesHouse] b20f1dc0b0 width=117
-兰奈特的家
+真由美的家
 
 [LandmarkName_FieryPath] 39df5f55b7 width=117
-炎热小径
+烈焰小径
 
 [LandmarkName_JaggedPass] 99413136e3 width=117
-崎岖山道
+凹凸山道
 
 [LandmarkName_SkyPillar] 23b9e5dd45 width=117
 天空之柱
@@ -89,19 +89,19 @@
 树果大师的家
 
 [LandmarkName_IslandCave] 5b97b40355 width=117
-岛屿洞窟
+小岛洞穴
 
 [LandmarkName_DesertRuins] 7bff2fc873 width=117
 沙漠遗迹
 
 [LandmarkName_ScorchedSlab] def5b7f768 width=117
-焦岩
+天旱石窟
 
 [LandmarkName_AncientTomb] 82be77fc48 width=117
 古代坟墓
 
 [LandmarkName_SealedChamber] 18e2fd5a4f width=117
-封印之间
+布告石室
 
 [LandmarkName_FossilManiacsHouse] 58766342dc width=117
 化石狂的家
@@ -110,16 +110,16 @@
 猎人的家
 
 [LandmarkName_MagmaHideout] 27f813f86a width=117
-熔岩队藏身处
+熔岩队基地
 
 [LandmarkName_MirageTower] 47c4f4c025 width=117
-幻影塔
+幻影之塔
 
 [LandmarkName_AlteringCave] a16da11bcf width=117
 变幻洞窟
 
 [LandmarkName_DesertUnderpass] 9b5f36fab6 width=117
-沙漠地道
+沙漠的地下道
 
 [LandmarkName_TrainerHill] 05b3f31a9b width=117
 训练家之丘

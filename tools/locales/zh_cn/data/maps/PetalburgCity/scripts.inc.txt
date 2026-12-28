@@ -1,5 +1,5 @@
 [PetalburgCity_Text_WhereIsWally] 12b55c9386
-我们家小胜跑到哪儿去了？\p我们马上就要\n搬去秋叶镇了……$
+我们家小光跑到哪儿去了？\p我们马上就要\n搬去绿茵镇了……$
 
 [PetalburgCity_Text_AreYouRookieTrainer] a0a4a80b64
 你好！你该不会……\n是个新人训练家吧？\p你知道宝可梦训练家\n到了新城镇会先做什么吗？\p他们会先去看看\n镇上有什么样的道馆。$
@@ -23,7 +23,7 @@
 橙华市\n“人与自然交融的城市。”$
 
 [PetalburgCity_Text_WallyHouseSign] 0df157bc3e
-小胜的家$
+小光的家$
 
 [PetalburgCity_Text_AreYouATrainer] 94f1b0e2a7
 打扰一下！\p我猜猜，看你的打扮，\n你是宝可梦训练家吧？$

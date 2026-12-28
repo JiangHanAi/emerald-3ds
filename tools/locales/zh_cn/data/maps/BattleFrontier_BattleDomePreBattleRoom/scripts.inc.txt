@@ -65,13 +65,13 @@
 要把你最近一场比赛记录到\n开拓区通行证上吗？$
 
 [BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver] ed30d35af7
-恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋之星达克。\p准备好了吗？$
+恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋超级巨星石南。\p准备好了吗？$
 
 [BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold] ed30d35af7
-恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋之星达克。\p准备好了吗？$
+恭喜你晋级\n决赛。\p在决赛中，你将挑战\n巨蛋超级巨星石南。\p准备好了吗？$
 
 [BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort] 91f58e3ce2
-接下来是你与达克的\n最后一战。准备好了吗？$
+接下来是你与石南的\n最后一战。准备好了吗？$
 
 [BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort] 91f58e3ce2
-接下来是你与达克的\n最后一战。准备好了吗？$
+接下来是你与石南的\n最后一战。准备好了吗？$

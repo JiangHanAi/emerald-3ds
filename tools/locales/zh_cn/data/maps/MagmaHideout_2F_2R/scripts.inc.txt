@@ -5,10 +5,10 @@
 我可能输了，不过……$
 
 [MagmaHideout_2F_2R_Text_Grunt15PostBattle] 6e102260a0
-我们挖出了难以置信的东西！\n而且拿到了靛蓝宝珠！\p剩下的就是老大……\n呵呵呵……哇哈哈！$
+我们挖出了难以置信的东西！\n而且拿到了靛蓝色宝珠！\p剩下的就是老大……\n呵呵呵……哇哈哈！$
 
 [MagmaHideout_2F_2R_Text_Grunt6Intro] bb1f525169
-我受不了热。也许我该\n去加入水舰队……$
+我受不了热。也许我该\n去加入海洋队……$
 
 [MagmaHideout_2F_2R_Text_Grunt6Defeat] 9d2c6689b0
 是啊，我可能真的不适合\n熔岩队……$
@@ -26,7 +26,7 @@
 这次只是碰巧你赢了，\n但那不重要。\p熔岩队的目标就要\n达成了！$
 
 [MagmaHideout_2F_2R_Text_Grunt8Intro] 3a887a74cd
-我们有个家伙因为弄丢了\n熔岩徽章而抓狂……\p等等！\n是你捡到的吗？$
+我们有个家伙因为弄丢了\n熔岩标志而抓狂……\p等等！\n是你捡到的吗？$
 
 [MagmaHideout_2F_2R_Text_Grunt8Defeat] 195926fbf3
 我真难以相信……$

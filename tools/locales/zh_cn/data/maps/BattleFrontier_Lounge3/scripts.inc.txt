@@ -35,7 +35,7 @@
 我正在找的是即将参加\n对战竞技场\l定点击倒锦标赛的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
 
 [BattleFrontier_Lounge3_Text_ChallengeBattlePike] bdb57d3b24
-我正在找的是即将参加\n对战管道的对战选择的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
+我正在找的是即将参加\n对战水管的对战选择的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
 
 [BattleFrontier_Lounge3_Text_ChallengeBattlePyramid] 140b4e08cf
 我正在找的是即将参加\n对战金字塔\l冒险任务的训练家。\p但到目前为止，我还没见过\n有那种必胜气质的训练家。$
@@ -86,7 +86,7 @@
 马上到对战竞技场的\n定点击倒锦标赛去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
 
 [BattleFrontier_Lounge3_Text_GetToBattlePike] 10869b19b6
-马上到对战管道的\n对战选择去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
+马上到对战水管的\n对战选择去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$
 
 [BattleFrontier_Lounge3_Text_GetToBattlePyramid] 963ee58b41
 马上到对战金字塔的\n冒险任务去！\p这是必胜的局面！\n别错失机会！\l我们俩的未来都靠你了！$

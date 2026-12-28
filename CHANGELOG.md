@@ -1,6 +1,20 @@
 # Changelog
 
-## Unreleased
+## 0.6.3 — 2026-12-28
+
+- Simplified Chinese: add offline Pinyin input and candidate paging for naming
+  screens, with double-byte entry, editing and top-screen preview. Existing
+  name encoding remains compatible; primary readings lead candidate order.
+
+- Simplified Chinese: reviewed the approved terminology and associated dialogue,
+  including project-specific naming exceptions. Preserve existing save-name byte
+  assignments; append 楠 to the font map instead of reordering existing glyphs.
+- Localize battle, party and summary ailment badges (including all four battler
+  sprite sets), with full native HUD glyphs and original-size tile fallbacks.
+  Retain HP in battle labels and HP-related messages; leave other languages intact.
+- New synthetic status-art and font-mask checks exercise the localized render
+  paths without using a ROM or a save. Real console/emulator appearance still
+  requires acceptance.
 
 ## 0.6.2 — 2026-12-27
 

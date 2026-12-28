@@ -51,6 +51,11 @@
 ## 4. 简体中文（`PORT_LANG=zh_cn`）与单文件直玩版规范
 
 - **双字库引擎与启动报错直绘**：`PORT_LANG=zh_cn` 生成 `romfs/engine/fonts/chinese_normal.latfont`、`chinese_small.latfont` 与 `OFL.txt`，不进入 `abi.bin`；双字节编解码、UTF-8 码点解码（`CtrZh_NextUtf8Codepoint`）与 UI 映射保留在纯 C99 模块 `3ds_port/src/3ds_zh_text.c` / `3ds_zh_ui.c`（通过 `verify-zh-text` 验证），`3ds_platform.c` 在数据包异常时直绘中文提示并保留英文控制台兜底。
-- **单文件直玩版（`--embedded`）**：`builder/emerald3ds_builder/romfs.py` 在合并数据包与可选资源重写 `.3dsx` RomFS 时，必须完整保留原 `Emerald3DS.3dsx` 中的 `engine/*`（含中文字库与 `opendsp.cdc`）并写入 `data.embedded` 标记；生成的内嵌文件严禁提交仓库或附带至公开 Release。
+- **下屏自研全拼输入法与命名边界**：
+  - **离线词库与零新增 VRAM**：`3ds_port/scripts/gen_zh_pinyin.py` 仅允许使用 Python 标准库，基于 `3ds_port/assets/fonts/charmap_zh.txt` 与 `zh_pinyin_table.txt` 生成 `romfs/engine/fonts/zh_pinyin.bin`（`ZPY1` 格式，归属 `engine/*`，**不修改 `abi.bin`**）；运行时复用既有常驻中文字库渲染候选字，严禁新增 VRAM。
+  - **纯 C99 核心与宿主校验**：检索与双字节安全编辑原语保留在无 `<3ds.h>` 的 `3ds_port/include/3ds_zh_ime.h` / `3ds_port/src/3ds_zh_ime.c`，并维持 `VERIFY_HOST_CHECKS`（`verify-zh-ime`）与 CI `host-tests` 校验。
+  - **存档兼容性与补丁约束**：严禁扩容原版命名字节上限（`PLAYER_NAME_LENGTH = 7`、`BOX_NAME_LENGTH = 8`、`POKEMON_NAME_LENGTH = 10`）；`patches/pokeemerald/0115-chinese-naming-ime.patch` 须隔离在 `PLATFORM_3DS && CTR_LANG_ZH_CN`（及 `DrawMonTextEntryBox` 的 `CTR_LANG_ZH_CN`）下；`CtrNaming_NativeTap()` 必须仅对 `CTR_NAMING_TAP_KEY` 执行 `b & 0x0F` / `b >> 4`，以保留 `CTR_NAMING_TAP_ZH_PAIR` 完整 8 位次字节。
+  - **`bottom_map_test.py` 切片红线**：修改 `3ds_port/src/3ds_bottom_naming.inc` 时，**禁止**改动原 `NAME_TABS`、`HIT_NAME_*` 枚举、`sNameTabPages`、`NameNextPage` 与 `NameTabOfPage` 定义；所有 `HIT_NAME_ZH_*`（`0x57`、`0x70..0x73`、`0x80..0x86`、`0x90..0xA9`）与 `ZhImeView` 逻辑须包裹在 `CTR_LANG_ZH_CN` 宏内。
+- **单文件直玩版（`--embedded`）**：`builder/emerald3ds_builder/romfs.py` 在合并数据包与可选资源重写 `.3dsx` RomFS 时，必须完整保留原 `Emerald3DS.3dsx` 中的 `engine/*`（含中文字库、`zh_pinyin.bin` 与 `opendsp.cdc`）并写入 `data.embedded` 标记；生成的内嵌文件严禁提交仓库或附带至公开 Release。
 
 > 更多实现细节与架构图参阅 [`docs/TECHNICAL_ZH.md`](docs/TECHNICAL_ZH.md)。

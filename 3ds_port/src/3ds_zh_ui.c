@@ -198,7 +198,7 @@ static const CtrZhUiEntry sUiEntries[] = {
     { "POW ", "威力 " },
     { "POWER", "威力" },
     { "Picks a new random seed.", "生成一组全新的随机种子数值。" },
-    { "Place a Pokéblock", "将能量方块" },
+    { "Place a Pokéblock", "将宝可方块" },
     { "Pokémon that evolve by trading evolve at level 40 instead.", "原本需要连接交换才能进化的宝可梦改为升至 40 级时自动进化。" },
     { "Puts the chosen items in your bag, if there is room.", "在背包有空位的前提下将选定道具放入背包。" },
     { "RANDOM BOOT SEED", "启动随机种子" },

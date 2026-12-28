@@ -65,10 +65,10 @@
 我还从未见过比你更优雅地\n指挥宝可梦的训练家……\p为了表彰你的实力，\n我把这枚道馆徽章送给你。$
 
 [FortreeCity_Gym_Text_ReceivedFeatherBadge] 94048dba86
-{PLAYER}从娜琪那里\n得到了羽翼徽章。$
+{PLAYER}从娜琪那里\n得到了白羽徽章。$
 
 [FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis] 74f051a03d
-有了羽翼徽章，70级以下的宝可梦，\n包括交换来的，\l都会听从你的命令。\p还能在对战之外\n使用秘传招式飞翔。\p还有这个……\n这是我送你的礼物。$
+有了白羽徽章，70级以下的宝可梦，\n包括交换来的，\l都会听从你的命令。\p还能在对战之外\n使用秘传招式飞翔。\p还有这个……\n这是我送你的礼物。$
 
 [FortreeCity_Gym_Text_ExplainAerialAce] 911c7f0292
 TM40里装着燕返。\p它的速度……\n没有宝可梦能躲开。\p………………$

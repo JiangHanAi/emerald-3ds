@@ -188,7 +188,7 @@
 带你进去之前，我会先\n保存游戏。请稍等。$
 
 [BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden] 5072367cde
-恭喜！\n你击败了沙龙少女，\l并横扫了七位训练家！$
+恭喜！\n你击败了对战塔大君，\l并横扫了七位训练家！$
 
 [BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints] 8cd55694a9
 为表彰你无穷的才华，\n我们授予你这些对战点数。$

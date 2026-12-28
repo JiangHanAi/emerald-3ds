@@ -25,20 +25,60 @@ static void CtrNaming_CaptureTitle(const u8 *title)
 // Removes the character before the caret and brings the rest of the text back one.
 static void CtrNaming_DeleteBeforeCaret(void)
 {
-    u8 i;
     u8 max = sNamingScreen->template->maxChars;
     u8 caret = sCtrCaret;
 
     if (caret == 0)
         return;
-    for (i = caret - 1; i + 1 < max; i++)
-        sNamingScreen->textBuffer[i] = sNamingScreen->textBuffer[i + 1];
-    sNamingScreen->textBuffer[max - 1] = EOS;
-    sCtrCaret = caret - 1;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    {
+        size_t pos = (size_t)caret;
+        size_t len;
+
+        if (!CtrZhIme_DeleteBefore(sNamingScreen->textBuffer, max, &pos))
+            return;
+        len = CtrZhIme_ByteLen(sNamingScreen->textBuffer, max);
+        sCtrCaret = pos < len ? (u8)pos : CTR_NO_CARET;
+    }
+#else
+    {
+        u8 i;
+
+        for (i = caret - 1; i + 1 < max; i++)
+            sNamingScreen->textBuffer[i] = sNamingScreen->textBuffer[i + 1];
+        sNamingScreen->textBuffer[max - 1] = EOS;
+        sCtrCaret = caret - 1;
+    }
+#endif
     DrawTextEntry();
     CopyBgTilemapBufferToVram(3);
     PlaySE(SE_BALL);
 }
+
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+/* 写入单个合法简体中文双字节字符；返回 TRUE 表示末尾追加后缓冲区已完全写满（需将光标移至确定）。 */
+static bool8 CtrNaming_InsertZhPair(u8 lead, u8 trail)
+{
+    u8 pair[2] = { lead, trail };
+    u8 max = sNamingScreen->template->maxChars;
+    bool8 atEnd = sCtrCaret >= max;
+    size_t caret = atEnd ? CtrZhIme_ByteLen(sNamingScreen->textBuffer, max) : (size_t)sCtrCaret;
+
+    if (!CtrZhIme_WriteAt(sNamingScreen->textBuffer, max, &caret, pair, 2u))
+        return FALSE;
+    if (!atEnd)
+    {
+        size_t len = CtrZhIme_ByteLen(sNamingScreen->textBuffer, max);
+
+        sCtrCaret = caret < len ? (u8)caret : CTR_NO_CARET;
+    }
+    DrawTextEntry();
+    CopyBgTilemapBufferToVram(3);
+    PlaySE(SE_SELECT);
+    SquishCursor();
+    return atEnd && CtrZhIme_ByteLen(sNamingScreen->textBuffer, max) >= max;
+}
+#endif
 
 bool8 CtrNaming_IsOpen(void)
 {
@@ -76,8 +116,17 @@ void CtrNaming_NativeTap(u8 kind, u8 a, u8 b)
     sCtrTap.pending = TRUE;
     sCtrTap.kind = kind;
     sCtrTap.a = a;
-    sCtrTap.b = b & 0x0F;
-    sCtrTap.page = b >> 4;
+    if (kind == CTR_NAMING_TAP_KEY)
+    {
+        sCtrTap.b = b & 0x0F;
+        sCtrTap.page = b >> 4;
+    }
+    else
+    {
+        /* 非键盘按键事件（如 CTR_NAMING_TAP_ZH_PAIR 的完整次字节 0x01..0xF6）须保留完整 8 位。 */
+        sCtrTap.b = b;
+        sCtrTap.page = 0;
+    }
     sCtrTap.frame = gMain.vblankCounter1;
 }
 
@@ -254,11 +303,33 @@ static bool8 CtrNaming_TakeTap(struct Task *task)
         task->tKeyboardEvent = INPUT_A_BUTTON;
         return TRUE;
     case CTR_NAMING_TAP_CELL:
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+        length = (u8)CtrZhIme_ByteLen(sNamingScreen->textBuffer, sNamingScreen->template->maxChars);
+        if (sCtrTap.a < length)
+        {
+            size_t snapped = CtrZhIme_SnapCharOffset(sNamingScreen->textBuffer, sNamingScreen->template->maxChars, sCtrTap.a);
+
+            sCtrCaret = snapped < length ? (u8)snapped : CTR_NO_CARET;
+        }
+        else
+            sCtrCaret = CTR_NO_CARET;
+#else
         // The text is whole from its start: a cell past its end is its end.
         while (length < sNamingScreen->template->maxChars && sNamingScreen->textBuffer[length] != EOS)
             length++;
         sCtrCaret = sCtrTap.a < length ? sCtrTap.a : CTR_NO_CARET;
+#endif
         return FALSE;
+#if defined(CTR_LANG_ZH_CN) && CTR_LANG_ZH_CN
+    case CTR_NAMING_TAP_ZH_PAIR:
+        task->tKeyboardEvent = INPUT_NONE;
+        if (CtrNaming_InsertZhPair(sCtrTap.a, sCtrTap.b))
+        {
+            SetInputState(INPUT_STATE_OVERRIDE);
+            sNamingScreen->state = STATE_MOVE_TO_OK_BUTTON;
+        }
+        return TRUE;
+#endif
     }
     return FALSE;
 }

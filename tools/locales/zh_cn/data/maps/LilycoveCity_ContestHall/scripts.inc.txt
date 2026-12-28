@@ -26,7 +26,7 @@
 来了！\p如果我的宝可梦接着使出\n聪明招式，观众的热情就会达到顶点！$
 
 [LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife] fc1f69a2a6
-哎呀，不好了！\p我宝贝超音蝠的吸血太可爱了，\n我忍不住一直用它！\p可这些没眼光的人\n一点都不欣赏！$
+哎呀，不好了！\p我宝贝超音蝠的汲取太可爱了，\n我忍不住一直用它！\p可这些没眼光的人\n一点都不欣赏！$
 
 [LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa] 32793cb3fe
 呀啊！爷爷你太美了！$
@@ -53,7 +53,7 @@
 哇啊！\p为了这次大赛，我仔细给宝可梦\n梳毛打理……\p可我做过头了……\n它的毛变得乱糟糟的……\p我该怎么办？$
 
 [LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam] 466c4ecc62
-这招极光光束太耀眼了，\n评审根本看不清。\p呃，等一下……\n那就毫无意义了！$
+这招极光束太耀眼了，\n评审根本看不清。\p呃，等一下……\n那就毫无意义了！$
 
 [LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe] c73beb8f03
 这只漂亮的宝可梦\n就像年轻时的我。\p我刚这么一说，我丈夫就把\n嘴里的咖啡喷了出来。\p我说了什么好笑的话吗？$
@@ -71,7 +71,7 @@
 主持人：哎呀！你好！\n我们正在比赛呢！\p请先去报名台登记，\n然后再出来，好吗？$
 
 [LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals] 30e59f5264
-评审：哦，多么迷人可爱的\n表演啊！\p天哪！这个水之游表演\n真是太可爱了！$
+评审：哦，多么迷人可爱的\n表演啊！\p天哪！这个玩水表演\n真是太可爱了！$
 
 [LilycoveCity_ContestHall_Text_MyAzurillWasDistracted] 7399dc74ae
 哦，不……我的小露力丽\n被别的宝可梦吸引走了。$

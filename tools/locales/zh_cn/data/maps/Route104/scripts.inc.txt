@@ -1,5 +1,5 @@
 [Route104_Text_BrineyLivesInSeasideCottage] cebd4e5b2b
-海边那栋小屋\n就是布里尼先生的家。\p他曾经是个了不起的水手，\n不管风浪多大都不怕海。$
+海边那栋小屋\n就是哈奇先生的家。\p他曾经是个了不起的水手，\n不管风浪多大都不怕海。$
 
 [Route104_Text_WhatsItLikeAtBottomOfSea] 95f3c05d5b
 大海啊……\p海底到底是什么样子呢？$
@@ -26,7 +26,7 @@
 这家花店最近开始\n卖树苗了。\p我高兴得买多了，\n一不小心就买过头了。该放哪儿呢？$
 
 [Route104_Text_MrBrineysCottage] a14f552347
-布里尼先生的小屋$
+哈奇先生的小屋$
 
 [Route104_Text_RouteSignPetalburg] c93e544ae4
 104号道路\n{RIGHT_ARROW}橙华市$
@@ -65,31 +65,31 @@
 哎呀！\n你比我想的厉害多了！$
 
 [Route104_Text_MayPostBattle] 94d676ced7
-小遥：看得出来，你指挥宝可梦\n已经很熟练了。\p不过别只顾着让它们战斗，\n要学学布里尼先生。\p和宝可梦成为朋友\n也很重要。$
+小遥：看得出来，你指挥宝可梦\n已经很熟练了。\p不过别只顾着让它们战斗，\n要学学哈奇先生。\p和宝可梦成为朋友\n也很重要。$
 
 [Route104_Text_BrendanWeShouldRegister] b8ddef6d97
-祐树：哦，嘿，{PLAYER}！\p不错嘛，你让得文公司\n在领航员上装了联络系统！\p我们把彼此登录进领航员，\n以后好保持联系。$
+佑树：哦，嘿，{PLAYER}！\p不错嘛，你让得文公司\n在领航员上装了联络系统！\p我们把彼此登录进领航员，\n以后好保持联系。$
 
 [Route104_Text_RegisteredBrendan] f8b2f9ac98
-{PLAYER}把祐树\n登录到了领航员里。$
+{PLAYER}把佑树\n登录到了领航员里。$
 
 [Route104_Text_BrendanHowsYourPokedex] d67a98903b
-祐树：{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？$
+佑树：{PLAYER}，你的图鉴怎么样？\n有没有填上几页了？$
 
 [Route104_Text_BrendanDoingGreatLetsBattle] f4571cb8ed
 我可是进展顺利！\p想不想试试我的对战实力？$
 
 [Route104_Text_BrendanNoConfidence] 0754344c67
-祐树：怎么了？\n对自己的宝可梦没信心吗？$
+佑树：怎么了？\n对自己的宝可梦没信心吗？$
 
 [Route104_Text_BrendanLetsBattle] d76835d346
-祐树：怎么了？\n要不要和我打一场？$
+佑树：怎么了？\n要不要和我打一场？$
 
 [Route104_Text_BrendanIntro] 5a8fe1842d
-祐树：我知道你才刚当上训练家，\n但我可不会手下留情！$
+佑树：我知道你才刚当上训练家，\n但我可不会手下留情！$
 
 [Route104_Text_BrendanDefeat] 25c927ce95
 嗯……\n你还挺厉害的。$
 
 [Route104_Text_BrendanPostBattle] 2c3971bfbb
-祐树：你指挥宝可梦\n已经很有一手了。\p不过，别只顾着\n让宝可梦战斗。\p要像布里尼先生那样，\n和宝可梦成为朋友才重要。$
+佑树：你指挥宝可梦\n已经很有一手了。\p不过，别只顾着\n让宝可梦战斗。\p要像哈奇先生那样，\n和宝可梦成为朋友才重要。$

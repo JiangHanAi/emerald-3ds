@@ -14,7 +14,7 @@
 主持人：哎呀呀！\n这只宝可梦真不错！\p请！快上来参加我们\n精彩的华丽大赛吧！\p你一定会表现得很出色！\n我有把握！我的眼光从没看错过！$
 
 [SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest] 06caaa970c
-评审：哦，你好啊！\n我看你是个训练家！\p那你可千万不能\n错过宝可梦华丽大赛！\p去绿荫镇拿一张华丽大赛通行证，\n随时都能参加！$
+评审：哦，你好啊！\n我看你是个训练家！\p那你可千万不能\n错过宝可梦华丽大赛！\p去绿茵镇拿一张华丽大赛参加证，\n随时都能参加！$
 
 [SlateportCity_ContestHall_Text_ItsAppealTime] c68114cc4e
 到表演时间了！\n我该先用什么招式？$

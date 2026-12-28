@@ -2,7 +2,7 @@
 勤奋
 
 [sLonelyNatureName] b7eb61e1fa width=80
-孤独
+怕寂寞
 
 [sBraveNatureName] 693cb59a5c width=80
 勇敢
@@ -38,7 +38,7 @@
 认真
 
 [sJollyNatureName] de216f5b17 width=80
-开朗
+爽朗
 
 [sNaiveNatureName] b0306dc551 width=80
 天真

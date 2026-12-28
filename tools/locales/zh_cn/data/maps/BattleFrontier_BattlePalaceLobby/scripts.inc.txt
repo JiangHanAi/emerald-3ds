@@ -77,7 +77,7 @@
 在对战宫殿里，有几个用于\n双打对战的场馆，\l叫做双打对战大厅。\p双打对战按常规方式进行，\n但有一条必须遵守的\l重要规则。\p训练家只能让自己的宝可梦\n上场和下场。\p除此之外，训练家被禁止\n指挥自己的宝可梦。\p宝可梦会依照自己的性格\n自行战斗。\p你必须信任你的宝可梦，\n并默默守护它们。\p如果你能连续击败七位训练家\n赢得这份荣誉，\l我们就会赠予你对战点数。\p如果你想中断挑战，\n请保存游戏。\p如果中断前没有保存，\n你将被取消资格。$
 
 [BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers] 9a8088a6e7
-击败宫殿达人\n并连续击败七位训练家……$
+击败宫殿守护者\n并连续击败七位训练家……$
 
 [BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints] d761f18744
 为纪念你与宝可梦之间的羁绊，\n我们赠予你\l这些对战点数。$

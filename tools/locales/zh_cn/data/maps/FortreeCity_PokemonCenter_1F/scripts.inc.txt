@@ -1,5 +1,5 @@
 [FortreeCity_PokemonCenter_1F_Text_GoToSafariZone] 6fdbba88af
-听着，孩子，你在做\n宝可梦图鉴吗？\p嗯……去狩猎区吧。\n这是我的建议。$
+听着，孩子，你在做\n宝可梦图鉴吗？\p嗯……去狩猎地带吧。\n这是我的建议。$
 
 [FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat] 026e3afe82
 你在记录角\n做过什么吗？\p那里挺不错的。它会混合并匹配\n训练家的记录。\p我不太清楚它是怎么运作的，\n但很酷。甚至很令人兴奋！$

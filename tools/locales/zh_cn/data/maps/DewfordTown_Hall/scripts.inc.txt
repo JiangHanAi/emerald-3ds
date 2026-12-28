@@ -71,7 +71,7 @@
 说得对，朋友！\p我们就是\n“{STR_VAR_1}”二人组！\p这形象不错吧？\n哈哈哈！$
 
 [DewfordTown_Hall_Text_GiveYouSludgeBomb] effd8edf9b
-对我来说，污泥攻击\n最流行。就是它了。\p嗯？你说你不知道\n污泥攻击？\p那真是太可怜了。\n我送你一个。$
+对我来说，污泥炸弹\n最流行。就是它了。\p嗯？你说你不知道\n污泥炸弹？\p那真是太可怜了。\n我送你一个。$
 
 [DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo] 982a6a630b
-我喜欢污泥攻击。\p但会“{STR_VAR_1}”这招\n的宝可梦也很流行。$
+我喜欢污泥炸弹。\p但会“{STR_VAR_1}”这招\n的宝可梦也很流行。$

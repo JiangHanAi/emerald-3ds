@@ -1,6 +1,6 @@
 # Emerald 3DS 简体中文增强版技术说明文档
 
-本文档基于 `v0.6.2` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
+本文档基于 `v0.6.3` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
 
 ---
 
@@ -22,7 +22,7 @@
 - **两类编译单元严格隔离**：
   - **游戏编译单元**以 `-DPORT_BRIDGE -DPLATFORM_3DS -DPORTABLE -DMODERN=1` 编译，严禁 `#include <3ds.h>`。
   - **原生编译单元**位于 `3ds_port/src/*.c`，开启 `-std=gnu99 -Wall -Wextra -Werror`。
-  - **宿主可测纯 C99 模块**（如 `3ds_pak.c`、`3ds_input_decode.c`、`3ds_video_decode.c`、`3ds_gen5_sprite_decode.c`、`3ds_zh_text.c`、`3ds_opendsp_decode.c`）：不依赖 `<3ds.h>`，全部注册于 [`3ds_port/Makefile`](../3ds_port/Makefile) 的 `VERIFY_HOST_CHECKS`，由宿主机以 `-std=c99 -Wall -Wextra -Werror` 编译验证。
+  - **宿主可测纯 C99 模块**（如 `3ds_pak.c`、`3ds_input_decode.c`、`3ds_video_decode.c`、`3ds_gen5_sprite_decode.c`、`3ds_zh_text.c`、`3ds_zh_ime.c`、`3ds_opendsp_decode.c`）：不依赖 `<3ds.h>`，全部注册于 [`3ds_port/Makefile`](../3ds_port/Makefile) 的 `VERIFY_HOST_CHECKS`，由宿主机以 `-std=c99 -Wall -Wextra -Werror` 编译验证。
 - **RomFS 资源三分法（[`tools/port_common/staging.py`](../tools/port_common/staging.py)）**：
   - `engine/*`、`shaders/*`、`*.rel` 等归类为 **引擎自有文件**：随 `Emerald3DS.3dsx` 分发，**不计入 `abi.bin` 数据包指纹**；
   - 由原版 ROM 提取/生成的脚本、地图、曲库、体素场景归类为 **游戏数据文件**：由 `emerald3ds.recipe` 描述、通过 `abi.bin` 强校验；
@@ -44,8 +44,32 @@
   - `chinese_small.latfont`（`10px` 宽，行高 `13px`，用于 `FONT_SMALL=0` 与 `FONT_SMALL_NARROW=8`）
   - 随附 `OFL.txt`
 - **标题画面与 UI 适配**：涵盖简体中文版标题 Logo、斜向流光 `OBJ` 窗口特效、下屏原生效用界面中文映射（[`3ds_zh_ui.c`](../3ds_port/src/3ds_zh_ui.c)），以及由 [`build.py`](../builder/emerald3ds_builder/build.py) 随构建打入的 `followers/text/zh.bin`（`759` 条跟随宝可梦中文互动台词）。
+- **战斗异常状态与 HP**：原生高清战斗框直接绘制中文字库的完整两字标签（中毒、麻痹、睡眠、冰冻、烧伤）；原生素材运行时重绘四个战斗者的异常状态以及队伍／详情页的病毒、濒死图标。保留原有边框、调色板、HP 字样和非中文语言。`verify-zh-status` 用合成素材和项目自有字库校验全部状态、原始 HP 图块、字库缺失和截断素材回退。
 - **启动期数据异常简体中文直绘**：[`3ds_data.c`](../3ds_port/src/3ds_data.c) 为数据包缺失、魔数错误、ABI 版本不匹配及 ROM 校验失败等启动异常补齐简体中文文案；[`3ds_platform.c`](../3ds_port/src/3ds_platform.c) 在 `CTR_LANG_ZH_CN` 下于 `CtrPlatform_ShowDataError()` 中直接加载 `romfs:/engine/fonts/chinese_normal.latfont` 并配合内置 5×7 ASCII 点阵（`sFatalAscii5x7`）与纯 C99 UTF-8 解码器 `CtrZh_NextUtf8Codepoint()` 向顶屏帧缓冲渲染清晰中文提示；仅当字库缺失等极端场景才安全回退至英文控制台输出。
 - **文本本地化流水线**：[`localize_chinese.py`](../tools/localize_chinese.py) 消费 [`tools/locales/zh_cn/`](../tools/locales/zh_cn)、[`charmap_zh.txt`](../3ds_port/assets/fonts/charmap_zh.txt) 与简体中文脚本/表格清单，并在 [`randomizer_locale_test.py`](../3ds_port/tests/randomizer_locale_test.py) 中维护补丁地址一致性校验。
+
+### 2.3 下屏自研全拼输入法与双字节命名（`feat/zh-naming-ime`）
+为在不依赖 3DS 系统区域软键盘（`swkbd`）、不改动 `.sav` 存档结构与不增加任何 VRAM 占用的前提下支持中文命名，本分支在 `PORT_LANG=zh_cn` 下内置下屏自研全拼输入法：
+- **存档字节预算（保持 `.sav` 兼容）**：双字节汉字占 `2 B`、单字节英数占 `1 B`。沿用原版上限：主角名 `PLAYER_NAME_LENGTH = 7 B`（最多 `3` 汉字 + `1` 单字节字符）、PC 箱子名 `BOX_NAME_LENGTH = 8 B`（最多 `4` 汉字）、宝可梦昵称 `POKEMON_NAME_LENGTH = 10 B`（最多 `5` 汉字）。
+- **`ZPY1` 二进制索引与离线构建（[`gen_zh_pinyin.py`](../3ds_port/scripts/gen_zh_pinyin.py)）**：
+  - 零外部依赖（纯 Python 标准库），由 [`charmap_zh.txt`](../3ds_port/assets/fonts/charmap_zh.txt) 与静态拼音字频表 [`zh_pinyin_table.txt`](../3ds_port/assets/fonts/zh_pinyin_table.txt) 编译输出至 `romfs/engine/fonts/zh_pinyin.bin`（归属 `engine/*`，**不修改 `abi.bin` 与 `emerald3ds.pak`**），由 `Port_PreloadLatinFonts()` 通过 `Port_ChinesePinyinData()` 预加载。
+  - 当前词库 `100%` 覆盖字库内全部 `3,926` 个汉字（`408` 个无声调音节、`5,408` 条多音字映射、`26,544` 字节，`v` 映射 `ü`），杜绝选出缺字。权重策略为首选读音 `100000 + weight`、常用多音字白名单 `COMMON_SECONDARY_READINGS` 取 `100000 + min(weight, 600)`、其余次读音严格封顶（`rank == 1` 上限 `80`、`rank >= 2` 上限 `20`），避免冷门古音抢占首页。
+  - 小端序布局：
+    - **文件头（`16 B`）**：Magic `"ZPY1"`、`version = 1`（`u16`）、`syllable_count`（`u16`）、`entry_count`（`u32`）、`reserved = 0`（`u32`）。
+    - **音节索引表（`N × 12 B`）**：`py[8]`（小写 ASCII 零填充、严格字典序升序、最长 `6` 位）、`offset`（`u16`）、`count`（`u16`）。
+    - **候选字表（`M × 4 B`）**：`lead`（`u8`）、`trail`（`u8`）、`glyph_index`（`u16`）。
+- **纯 C99 检索引擎与双字节安全编辑（[`3ds_zh_ime.h`](../3ds_port/include/3ds_zh_ime.h) / [`3ds_zh_ime.c`](../3ds_port/src/3ds_zh_ime.c)）**：
+  - 无 `<3ds.h>` 依赖，已注册至 `VERIFY_HOST_CHECKS`（`verify-zh-ime`）并通过 [`zh_ime_test.c`](../3ds_port/tests/zh_ime_test.c) 与 CI `host-tests` 校验。
+  - `CtrZhIme_Bind()` 严格校验魔数、版本、总字节长度、音节升序、区间边界及 `CtrZh_DecodePair()` 一致性；`CtrZhIme_Query()` 执行“精确音节优先 + 其余前缀音节按频位轮询”，使用 `504 B` 栈位集（`(CTR_ZH_GLYPH_COUNT + 7u) / 8u`）O(1) 去重，零堆分配，支持 `pageOffset` 分页与 `totalOut` 统计。
+  - 面向 `0xFF`（`EOS`）命名缓冲区的编辑原语：`CtrZhIme_ByteLen`、`CharCount`、`NextCharOffset`、`PrevCharOffset`、`SnapCharOffset`、`CanAppendZh`、`CanAppendSingle`、`CanWriteAt`、`WriteAt`、`DeleteBefore`、`SafeTruncate`。
+- **游戏侧桥接与 [`0115-chinese-naming-ime.patch`](../patches/pokeemerald/0115-chinese-naming-ime.patch)**：
+  - [`3ds_game_views.h`](../3ds_port/include/3ds_game_views.h) 新增 `CTR_NAMING_TAP_ZH_PAIR`（`a = lead`、`b = trail`）；[`3ds_naming_view.inc`](../3ds_port/include/3ds_naming_view.inc) 仅在 `kind == CTR_NAMING_TAP_KEY` 时拆解 `b & 0x0F` / `b >> 4`，为中文双字节事件保留完整 8 位次字节（`0x01..0xF6`），并新增 `CtrNaming_InsertZhPair()`、将 `CtrNaming_DeleteBeforeCaret()` 与 `CTR_NAMING_TAP_CELL` 对齐字符边界。
+  - `0115` 补丁在 `src/naming_screen.c` 中以最小钩子完成：`SpriteCB_Underscore` 双槽联动跳动；`DrawMonTextEntryBox` 对 `CTR_LANG_ZH_CN` 启用 `u8 buffer[48]` 与 `StringExpandPlaceholders()`（修复 `{STR_VAR_1}的昵称？` 占位符未展开）；`GetTextEntryPosition` / `DeleteTextCharacter` / `AddTextCharacter` / `BufferCharacter` / `SaveInputText` 全面接入 `CtrZhIme_*`；`DrawTextEntry` 将汉字按 `i * 8 + x + 2` 居中绘入连续 2 槽（`16px`），精灵名 `5` 汉字止于 `x = 104` 性别图标之前。
+- **下屏全拼触屏键盘与增量脏矩形**：
+  - [`3ds_bottom_ui.c`](../3ds_port/src/3ds_bottom_ui.c) 与 [`3ds_bottom_snapshot.inc`](../3ds_port/src/3ds_bottom_snapshot.inc) 在 `ViewState` 中纳入 `ZhImeView` 参与 `memcmp` 增量重绘，由 `ZhIme_Snapshot()` 在新开命名界面时默认切至**拼音**页并实时计算 `candValid`（2B 可写）与 `canSingle`（1B 可写），退出或转入聊天时由 `ZhIme_Closed()` 清理状态。
+  - [`3ds_bottom_naming.inc`](../3ds_port/src/3ds_bottom_naming.inc) 保持原 `NAME_TABS`、`HIT_NAME_*` 枚举与辅助函数不变以兼容 `tests/bottom_map_test.py` 文本切片；新增独立命中 ID：`HIT_NAME_ZH_TAB`（`0x57`）、`PREV`（`0x70`）、`NEXT`（`0x71`）、`CLEAR`（`0x72`）、`SPACE`（`0x73`）、`CAND`（`0x80..0x86`）、`LETTER`（`0x90..0xA9`）。
+  - 界面升级：`NameCount()` / `DrawNameTitle()` 改为字节计数（如 `6/7B`、`10/10B`）；`DrawNameEntry()` 合并双字节汉字为双倍宽单元格（`2 * cw`）；`DrawNameTabs()` 提供 `拼音 / ABC / abc / 123 !?` 四页切换；`DrawZhImeBar()` 复用常驻字库显示拼音或 `仅余1B`/`已满` 状态、`<`/`>` 翻页与 `7` 个候选字（缺匹配/缺词库显示 `无匹配`/`词库缺失`）；`DrawZhImeKeys()` 绘制 `26` 键 QWERTY、`空格`（经 `ZhImeSendSpace()` 复用当前底层页 `CHAR_SPACE`）与 `清空`；`DrawZhImeButtons()` 的 `退格` 采用二段语义（拼音非空先删字母，为空时调用 `CTR_NAMING_TAP_BACK` 整字删名）。
+  - [`3ds_bottom_keys_dirty.inc`](../3ds_port/src/3ds_bottom_keys_dirty.inc) 实现增量脏矩形：`active` 切换整屏重绘；`pyLen` 跨越 `0`/`6` 或 `state` 变动重绘 `y=114..230`；翻页或增删中间拼音仅重绘候选栏（`y=114..152`）；文本或光标变更联动刷新输入栏、标题计数与候选栏。
 
 ---
 
@@ -97,5 +121,5 @@
   - **GUI 体验增强**：自动原子保存与恢复上次使用的界面语言、ROM 路径、目标 SD 卡/输出目录、游戏语言、五代精灵选项及输出模式（存储于本地缓存目录下的 `gui_prefs.json`）；构建阶段提供完整简体中文进度提示（含五代贴图“命中缓存 / 新下载”断点续传统计），并新增 **“打开输出目录”** 按钮方便构建完成后一键定位文件。
   - **单文件直玩版（`--embedded` / [`romfs.py`](../builder/emerald3ds_builder/romfs.py)）**：读取发布包 `Emerald3DS.3dsx` 既有 RomFS（保留全部 `engine/*`，包括中文字库与 `opendsp.cdc`），合并由玩家 ROM 生成的游戏数据包、可选跟随精灵与五代贴图，并写入 `data.embedded` 标记生成单一可执行文件；运行时 [`3ds_data.c`](../3ds_port/src/3ds_data.c) 自动切换至 `CTR_DATA_ROMFS` 后端读取数据。
 - **云端 CI 与 Release 工作流（`.github/workflows/`）**：
-  - [`ci.yml`](../.github/workflows/ci.yml)：在每次推送运行 `release_audit.py --repo . --strict`、Python 3.11 / 3.15.2 构建器单元测试、`gcc -std=c99 -Werror` 宿主测试（含 `opendsp_test`、`zh_text_test`、`gen5_sprite_test`）以及 Docker 固定工具链下的全量 3DS 编译（同时验证 `STEREO_BATTLE=1` 与 `STEREO_BATTLE=0`）。
+  - [`ci.yml`](../.github/workflows/ci.yml)：在每次推送运行 `release_audit.py --repo . --strict`、Python 3.11 / 3.15.2 构建器单元测试、`gcc -std=c99 -Werror` 宿主测试（含 `opendsp_test`、`zh_text_test`、`verify-zh-ime`、`gen5_sprite_test`）以及 Docker 固定工具链下的全量 3DS 编译（同时验证 `STEREO_BATTLE=1` 与 `STEREO_BATTLE=0`）。
   - [`release.yml`](../.github/workflows/release.yml)：手动触发 `Build Release` 时在锁定 Docker 环境编译英文与 `--chinese` 中文引擎、配方与预编译体素，再在 Windows Runner 打包 `Emerald3DS-Builder.exe`，执行携带真实基准 ROM 的 `release_audit.py --strict --rom` 审计并输出 `SHA256SUMS.txt` 与 GitHub Release 资产。

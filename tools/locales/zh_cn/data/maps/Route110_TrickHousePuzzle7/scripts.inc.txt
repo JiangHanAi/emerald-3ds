@@ -1,8 +1,8 @@
 [Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened] 65cbe90ac5
-{PLAYER}在门上写下了密码。\p“魔术大师很好抱。”\n……………………\p锁咔嗒一声开了！$
+{PLAYER}在门上写下了密码。\p“戏法大王很好抱。”\n……………………\p锁咔嗒一声开了！$
 
 [Route110_TrickHousePuzzle7_Text_JoshuaIntro] 8481ab8fbc
-魔术大师总是像烟一样消失。\n他是怎么做到的？$
+戏法大王总是像烟一样消失。\n他是怎么做到的？$
 
 [Route110_TrickHousePuzzle7_Text_JoshuaDefeat] 6dc531a47a
 哎呀！你实在太强了！\n你是怎么做到的？$
@@ -26,7 +26,7 @@
 哦！\n那你就先走吧！$
 
 [Route110_TrickHousePuzzle7_Text_AlexisPostBattle] f94184c0f3
-你把机关屋里的谜题\n一个个解开了。我有这种感觉。$
+你把戏法屋里的谜题\n一个个解开了。我有这种感觉。$
 
 [Route110_TrickHousePuzzle7_Text_MarielaIntro] b7a0beb812
 嗯哼哼哼，终于到了！\n那就直接开始吧！$

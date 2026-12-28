@@ -26,22 +26,22 @@
 {PLAYER}{KUN}，你打算怎么做？\p是去挑战对战开拓区？\p还是完成你的图鉴？\p对战上也许我输给了你，\n但我会比你先完成图鉴！\p再见！$
 
 [LilycoveCity_Text_BrendanShoppingLetsBattle] 4142080439
-祐树：哦，嘿，是{PLAYER}啊。\p我在帮我爸爸办事。\n不，我不是来买玩偶的。\p总之，好久不见。\p来打一场吧，看看谁把宝可梦\n培养得更好？$
+佑树：哦，嘿，是{PLAYER}啊。\p我在帮我爸爸办事。\n不，我不是来买玩偶的。\p总之，好久不见。\p来打一场吧，看看谁把宝可梦\n培养得更好？$
 
 [LilycoveCity_Text_BrendanNoConfidence] 22bdc825e8
-祐树：哦，怎么了？\n没信心吗？$
+佑树：哦，怎么了？\n没信心吗？$
 
 [LilycoveCity_Text_BrendanBattleMe] 157519e19d
-祐树：要不要打一场，看看谁把\n宝可梦培养得更好？$
+佑树：要不要打一场，看看谁把\n宝可梦培养得更好？$
 
 [LilycoveCity_Text_BrendanWontBeBeaten] 171d6114ca
-祐树：哎，可你知道，\n我不会输给{PLAYER}的。$
+佑树：哎，可你知道，\n我不会输给{PLAYER}的。$
 
 [LilycoveCity_Text_BrendanDefeat] ca711e555c
 哼……\n你培养得真不少。\p有点扎心——我明明比你\n早当上训练家……$
 
 [LilycoveCity_Text_BrendanGoingBackToLittleroot] 53f577d93f
-祐树：我……\n我打算回未白镇去。\p你知道我在帮我爸爸做图鉴。\n进展还不错，所以想回去给他看看。$
+佑树：我……\n我打算回未白镇去。\p你知道我在帮我爸爸做图鉴。\n进展还不错，所以想回去给他看看。$
 
 [LilycoveCity_Text_BrendanYouGoingToCollectBadges] ee0cde6e6d
 {PLAYER}，你打算怎么做？\p收集所有道馆徽章，\n去挑战宝可梦联盟？\p说不定我也去试试……\p总之，加油吧！$
@@ -56,13 +56,13 @@
 呵呵呵……\p今天我们又把战利品\n搬进了秘密基地……\p你、你是谁？！\n我只是在自言自语！$
 
 [LilycoveCity_Text_ChanceToDoBigThings] d1a0c5b6ac
-我不过是个小兵，\n不知道老大在想什么……\p但加入了水舰队，我知道\n自己有机会干大事！\p你、你是谁？！\n我只是在自言自语！$
+我不过是个小兵，\n不知道老大在想什么……\p但加入了海洋队，我知道\n自己有机会干大事！\p你、你是谁？！\n我只是在自言自语！$
 
 [LilycoveCity_Text_DontGoNearCaveInCove] b31d0b0c99
 喂，你！\p别靠近小湾里的那个洞窟！\p为什么？不需要理由！\n我是大人，你听我的就行！$
 
 [LilycoveCity_Text_IfWorldBecomesOurs] 6c6dce654e
-如果整个世界都变成\n我们水舰队的，\l宝可梦也会更幸福。$
+如果整个世界都变成\n我们海洋队的，\l宝可梦也会更幸福。$
 
 [LilycoveCity_Text_WailmerLeapOutOfWater] 371a5d4051
 出来！吼吼鲸！\n从水里跳出来！$
@@ -83,13 +83,13 @@
 我是从关都来的。\p丰缘地区水多、绿意盎然，\n真美。\p嗯？等一下……\p会不会有只在这一带\n生活的稀有宝可梦？$
 
 [LilycoveCity_Text_TeamAquaBeenTrainingWailmer] aa122c1a00
-水舰队一直在小湾里\n训练他们的吼吼鲸。\p有他们在，我们这些水手\n出不了海！$
+海洋队一直在小湾里\n训练他们的吼吼鲸。\p有他们在，我们这些水手\n出不了海！$
 
 [LilycoveCity_Text_SomeonePuntedTeamAquaOut] cd4d987de0
-喂，你知道吗？\p有人帮我们把水舰队\n赶走了！\p小湾里的吼吼鲸也走了，\n我们的船又能出海了。$
+喂，你知道吗？\p有人帮我们把海洋队\n赶走了！\p小湾里的吼吼鲸也走了，\n我们的船又能出海了。$
 
 [LilycoveCity_Text_SomeoneStoleMyPokemon] d4987da1f9
-我在海边的旅馆听着浪声\n悠闲地打盹……\p结果宝可梦被人偷了！\p是谁干的？\n水舰队？是水舰队吗？$
+我在海边的旅馆听着浪声\n悠闲地打盹……\p结果宝可梦被人偷了！\p是谁干的？\n海洋队？是海洋队吗？$
 
 [LilycoveCity_Text_MissingPokemonCameBack] bc11f22a06
 我不见的宝可梦……\n不知不觉就自己回来了！$
@@ -104,10 +104,10 @@
 六十年前，我丈夫\n就是在这里向我求婚的。\l大海还是那么美。\p呼呼呼呼……$
 
 [LilycoveCity_Text_TeamAquaRenovatedCavern] 19395df18d
-嗯，你知道这个小湾里\n那个奇怪的洞窟吗？\p那本来是天然形成的，\n后来水舰队那帮人\l跑来改造了它。\p他们自称\n“热爱自然的水舰队”！\p可他们做的和说的\n完全不一样！$
+嗯，你知道这个小湾里\n那个奇怪的洞窟吗？\p那本来是天然形成的，\n后来海洋队那帮人\l跑来改造了它。\p他们自称\n“热爱自然的海洋队”！\p可他们做的和说的\n完全不一样！$
 
 [LilycoveCity_Text_TeamAquaLotGoneForGood] 604942010b
-小湾里的那个洞窟……\p我没马上注意到，\n但它现在空空如也。\p水舰队那帮人，\n一定是彻底走了。$
+小湾里的那个洞窟……\p我没马上注意到，\n但它现在空空如也。\p海洋队那帮人，\n一定是彻底走了。$
 
 [LilycoveCity_Text_CitySign] 0542cca470
 水静市\p“大地尽头，\n大海开始的地方。”$
@@ -125,10 +125,10 @@
 水静美术馆\p“{PLAYER}的宝可梦收藏\n正在展出！”$
 
 [LilycoveCity_Text_HarborSignUnderConstruction] 2e9e0bf990
-水静市港口\p“渡轮潮汐号正在\n凯那市建造中。\p“即将开始\n正式运营。”$
+水静市港口\p“渡轮破浪号正在\n凯那市建造中。\p“即将开始\n正式运营。”$
 
 [LilycoveCity_Text_HarborSign] 80a5d7e265
-水静市港口\p“来乘坐渡轮潮汐号\n享受愉快的航行吧。”$
+水静市港口\p“来乘坐渡轮破浪号\n享受愉快的航行吧。”$
 
 [LilycoveCity_Text_TrainerFanClubSign] c229d02ab0
 宝可梦训练家粉丝俱乐部\p牌子上密密麻麻写满了\n训练家的名字……$

@@ -356,6 +356,7 @@ enum
     CTR_NAMING_TAP_OK,      /* accept, as A on OK */
     CTR_NAMING_TAP_CELL,    /* a = a character cell of the text: the caret goes there */
     CTR_NAMING_TAP_MESSAGE, /* a tap on the message: on with it */
+    CTR_NAMING_TAP_ZH_PAIR, /* a = lead byte, b = trail byte (zh_cn double-byte character) */
 };
 
 struct CtrNamingView

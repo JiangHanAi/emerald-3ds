@@ -179,22 +179,22 @@
 这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家在家治疗宝可梦\n{STR_VAR_1}次！\p没有人比{STR_VAR_3}\n更爱待在家里了！$
 
 [MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle] cacc7eded0
-爱狩猎区训练家$
+爱狩猎地带训练家$
 
 [MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction] c87a3796ce
-进入狩猎区$
+进入狩猎地带$
 
 [MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory] e2becba6d6
-这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家进入狩猎区\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位在狩猎区\n才显露野性的训练家！$
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家进入狩猎地带\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位在狩猎地带\n才显露野性的训练家！$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle] 04c45a8a41
 砍树狂训练家$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedCutAction] 7c1e70d434
-使用了居合斩$
+使用了居合劈$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedCutStory] 5b073c966b
-这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用居合斩\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位\n非砍不可的训练家！$
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用居合劈\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位\n非砍不可的训练家！$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle] c5dad6381c
 碎岩训练家$
@@ -215,13 +215,13 @@
 这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家移动秘密基地\n{STR_VAR_1}次！\p{STR_VAR_3}是位喜欢\n经常搬家的训练家！$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle] 16a728c3f8
-爱水溅跃训练家$
+爱用跃起的训练家$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction] f532aae7d4
-使用了水溅跃$
+使用了跃起$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory] bf0e5ea524
-这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用水溅跃\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位喜欢\n到处扑腾的训练家！$
+这是一位名叫{STR_VAR_3}\n的训练家的故事。\p这位训练家使用跃起\n{STR_VAR_1}次！\p{STR_VAR_3}一定是位喜欢\n到处扑腾的训练家！$
 
 [MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle] 0231bc2000
 顽强训练家$

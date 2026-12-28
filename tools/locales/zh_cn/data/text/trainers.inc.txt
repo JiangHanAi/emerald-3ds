@@ -512,13 +512,13 @@
 和海里的宝可梦玩耍，\n是游泳的一大乐趣！$
 
 [Route108_Text_MatthewIntro] 15f8f0bf24
-哟！你也要去\n那艘废弃船吗？$
+哟！你也要去\n那艘弃船吗？$
 
 [Route108_Text_MatthewDefeated] d41f2a7ad9
 我要沉下去了！\n咕噜……咕噜……$
 
 [Route108_Text_MatthewPostBattle] 05bc7a6d47
-有些人还会进到\n那艘废弃船里面。$
+有些人还会进到\n那艘弃船里面。$
 
 [Route108_Text_TaraIntro] 8e89bb388d
 我那个骗子男朋友说\n我穿比基尼很好看……$
@@ -605,7 +605,7 @@
 我平时比这强多了！\n只是晕船晕得厉害！\p我明明是水手……$
 
 [Route109_Text_RickyIntro] 98f6539437
-我渴了……想去海边小屋\n喝杯汽水……$
+我渴了……想去海边小屋\n喝杯劲爽汽水……$
 
 [Route109_Text_RickyDefeated] c45054d69d
 哎……$
@@ -1136,7 +1136,7 @@
 唱得好不好、宝可梦强不强，\n都不重要。\p最开心的人才是赢家！$
 
 [Route112_Text_BryantIntro] 1c4b79100b
-我在火焰小径抓到了\n火热的宝可梦！看看！$
+我在烈焰小径抓到了\n火热的宝可梦！看看！$
 
 [Route112_Text_BryantDefeat] b8befcd572
 这一路可真颠簸！$
@@ -1229,7 +1229,7 @@
 多莉：我们输了……好无聊，\n我去再收集点火山灰。$
 
 [Route113_Text_ToriPostBattle] 54cbe2aea7
-多莉：我们有多少火山灰？\n希望够换一支白色笛子。$
+多莉：我们有多少火山灰？\n希望够换一支白色玻璃哨。$
 
 [Route113_Text_ToriNotEnoughMons] b99139e381
 多莉：我们要二对二。\n不然会输的！$
@@ -1241,7 +1241,7 @@
 蒂雅：我们赢不了……好无聊，\n我去再收集点火山灰。$
 
 [Route113_Text_TiaPostBattle] e36d1f5a58
-蒂雅：我们有很多火山灰！\n应该够换一支白色笛子！$
+蒂雅：我们有很多火山灰！\n应该够换一支白色玻璃哨！$
 
 [Route113_Text_TiaNotEnoughMons] 6a40d0b6fb
 蒂雅：我们要二对二。\n不然赢不了！$
@@ -1598,7 +1598,7 @@
 我在学校偷懒了……\n所以才输了。$
 
 [Route116_Text_JerryPostBattle] 2cb18560e3
-我得在训练家学校\n重修几门课。\l不然杜鹃会生气的。$
+我得在训练家学校\n重修几门课。\l不然杜娟会生气的。$
 
 [Route116_Text_JerryRegister1] 9e74e3609f
 我在训练家学校学到，\n领航员可以登录训练家。\p我不太懂那是什么意思，\n能试试看吗？$
@@ -1613,7 +1613,7 @@
 嗯？\n我明明认真学习过。$
 
 [Route116_Text_JerryPostRematch] 2cb18560e3
-我得在训练家学校\n重修几门课。\l不然杜鹃会生气的。$
+我得在训练家学校\n重修几门课。\l不然杜娟会生气的。$
 
 [Route116_Text_KarenIntro] e0c261d7b0
 我在学校学习，\n回家的路上也学习！$
@@ -1622,7 +1622,7 @@
 我震惊了——我输了？$
 
 [Route116_Text_KarenPostBattle] 020ddb8dd0
-哎呀，这样下去我永远成不了\n杜鹃那样优雅的训练家！$
+哎呀，这样下去我永远成不了\n杜娟那样优雅的训练家！$
 
 [Route116_Text_KarenRegister1] f9d6df1d57
 哦，哇！那不是领航员吗？\n我也有！请把我登录进去！$
@@ -1637,7 +1637,7 @@
 我震惊了。\n我又输了？$
 
 [Route116_Text_KarenPostRematch] d016a65335
-你打败了杜鹃？\n那我赢不了你。至少现在还不行。$
+你打败了杜娟？\n那我赢不了你。至少现在还不行。$
 
 [Route116_Text_SarahIntro] b1b4f02957
 告诉你，我从来没在\n任何事上输给过任何人。$
@@ -1760,13 +1760,13 @@
 我明天恢复训练。\n以后再见一次吧！$
 
 [Route117_Text_DerekIntro] 877da65939
-以前是捕虫少年！\n现在是虫子迷！\p但我对宝可梦的爱\n从未改变！$
+以前是捕虫少年！\n现在是昆虫狂！\p但我对宝可梦的爱\n从未改变！$
 
 [Route117_Text_DerekDefeat] 291e56e05e
 我的笨拙\n也没变……$
 
 [Route117_Text_DerekPostBattle] 920a75a460
-我只是随心而行，\n结果大家叫我虫子迷……\p不过我确实是虫宝可梦专家，\n所以被叫做\l虫子迷也很自然。$
+我只是随心而行，\n结果大家叫我昆虫狂……\p不过我确实是虫宝可梦专家，\n所以被叫做\l昆虫狂也很自然。$
 
 [Route117_Text_AnnaIntro] 5438d34e5e
 安娜：我和可爱的后辈\n组队。我得好好表现！$
@@ -2321,7 +2321,7 @@
 哦，你好大的胆子！\n别这么认真嘛！$
 
 [Route121_Text_JessicaPostBattle] 6fd98e2d44
-也许我该去狩猎区\n再抓些宝可梦。$
+也许我该去狩猎地带\n再抓些宝可梦。$
 
 [Route121_Text_JessicaRegister] 512f45f931
 这次我手下留情了！\n下次可不会！$
@@ -2333,7 +2333,7 @@
 哦，你好大的胆子！\n你还是不留情！$
 
 [Route121_Text_JessicaPostRematch] 6fd98e2d44
-也许我该去狩猎区\n再抓些宝可梦。$
+也许我该去狩猎地带\n再抓些宝可梦。$
 
 [Route121_Text_CristinIntro] 7610142136
 我有个习惯。\n每天打败五个训练家。\l你猜怎么着？你就是第五个！$
@@ -2615,7 +2615,7 @@
 奇怪……\n我又输了……$
 
 [Route124_Text_JennyPostRematch] 86dd6f718f
-这跟刚才的事无关，\n不过也许我该去机关屋看看。$
+这跟刚才的事无关，\n不过也许我该去戏法屋看看。$
 
 [Route124_Text_GraceIntro] d2832a39d7
 游泳游腻了……\n来打一场怎么样？$
@@ -3173,7 +3173,7 @@
 蕾莉：我们配合了\n还是赢不了……$
 
 [Route131_Text_ReliPostBattle] 4d97a4b2e9
-蕾莉：浮木镇的人\n从出生起就和大海、\l宝可梦在一起。$
+蕾莉：暮水镇的人\n从出生起就和大海、\l宝可梦在一起。$
 
 [Route131_Text_ReliNotEnoughMons] b1253ebcca
 蕾莉：你没有两只宝可梦？\n那就没法开心对战了。$
@@ -3185,7 +3185,7 @@
 伊安：我和姐姐都尽力了，\n可还是赢不了……$
 
 [Route131_Text_IanPostBattle] 927bcec178
-伊安：你知道浮木镇是\n漂在海上的小镇吧？\p所以，只要有海的地方，\n就是浮木镇的一部分！$
+伊安：你知道暮水镇是\n漂在海上的小镇吧？\p所以，只要有海的地方，\n就是暮水镇的一部分！$
 
 [Route131_Text_IanNotEnoughMons] 3d58b6d1f3
 伊安：你有两只宝可梦的话，\n我们就来打！$
@@ -3200,7 +3200,7 @@
 这附近有个奇怪的地方。\n那里有一座巨大的塔。\l你去看看吧？$
 
 [Route131_Text_KevinIntro] 6eb3e520e5
-浮木镇的人\n性情平和。\p从不发火。\n我也是。$
+暮水镇的人\n性情平和。\p从不发火。\n我也是。$
 
 [Route131_Text_KevinDefeat] 17f8a1266b
 哎呀！$

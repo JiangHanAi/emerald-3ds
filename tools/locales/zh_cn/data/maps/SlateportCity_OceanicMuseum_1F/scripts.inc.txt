@@ -11,7 +11,7 @@
 哦？你是刚才那批人的\n同伴吧？\p就你一个人来晚了。\n快去追上他们吧！$
 
 [SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll] d5206f6dd9
-我们水舰队，\n是为了大家的幸福而存在的！$
+我们海洋队，\n是为了大家的幸福而存在的！$
 
 [SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere] 8f87bdc1b1
 我们接到命令在这里集合，\n所以就来了，可是……\p我们的老大，最关键的那个人\n却没来。$
@@ -32,7 +32,7 @@
 我想了解大海，\n把学到的用在对战上。$
 
 [SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel] 7597dfe64f
-一看到大海我就\n心潮澎湃！\p对我来说，库斯诺吉馆长是\n第一号的榜样！$
+一看到大海我就\n心潮澎湃！\p对我来说，楠木馆长是\n第一号的榜样！$
 
 [SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow] adc8649d5f
 大海无边无际，\n深不可测……\p一定还有很多我们\n不知道的宝可梦。$
@@ -41,7 +41,7 @@
 我想要一只海洋宝可梦。\p我觉得抱起来一定\n又凉又舒服。$
 
 [SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis] 835c70397c
-呀啊！\n你在这里干什么？\p我？我就是之前在卡绿隧道\n被你揍过的那个水舰队成员，\l记得吗？\p来，收下这个！\n你就原谅我吧！$
+呀啊！\n你在这里干什么？\p我？我就是之前在卡绿隧道\n被你揍过的那个海洋队成员，\l记得吗？\p来，收下这个！\n你就原谅我吧！$
 
 [SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain] 951abfd15e
 那个招式学习器，\n给你比给我更合适。\p希望再也别见到你！\n哇哈哈哈！$

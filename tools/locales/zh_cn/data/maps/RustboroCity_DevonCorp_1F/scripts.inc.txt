@@ -11,7 +11,7 @@
 被抢走的那个包裹……\p虽然确实很重要，\n但也不是谁都能用的东西。\p依我看，那个抢劫犯\n一定不太聪明。$
 
 [RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered] 6d68b6bbb6
-听说被抢走的得文货物\n已经找回来了。$
+听说被抢走的得文的物品\n已经找回来了。$
 
 [RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter] 394555cf14
 抱歉，这里只有\n相关人员才能进入。$

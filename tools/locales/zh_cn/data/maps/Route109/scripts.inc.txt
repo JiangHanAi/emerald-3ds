@@ -1,23 +1,23 @@
 [DewfordTown_Text_BrineyLandedInSlateportDeliverGoods] dda70f0a9b
-布里尼先生：哟！\n我们在凯那市靠岸了！\p你是要去见库斯诺吉馆长，\n把得文货物送过去吧？$
+哈奇先生：哟！\n我们在凯那市靠岸了！\p你是要去见楠木馆长，\n把得文的物品送过去吧？$
 
 [Route109_Text_BrineySailToDewfordQuestion] 44a2181f72
-布里尼先生：我以为你是来送\n得文货物的。\p那要不要开回\n武斗镇去？$
+哈奇先生：你不是要把\n得文的物品送过去吗？\p那要不要开回\n武斗镇去？$
 
 [Route109_Text_BrineyDewfordItIs] 23a7c02289
-布里尼先生：那就去武斗镇！\p起锚！\n皮皮，我们出海了，我的宝贝！$
+哈奇先生：那就去武斗镇！\p起锚！\n皮皮，我们出海了，我的宝贝！$
 
 [Route109_Text_BrineyDeliverDevonGoods] e2636db108
-布里尼先生：那就去送得文货物吧。\n我等着你。$
+哈奇先生：那就去送得文的物品吧。\n我等着你。$
 
 [DewfordTown_Text_BrineyLandedInSlateport] 0f234c36db
-布里尼先生：哟！我们在凯那市\n靠岸了！\p想再出海的时候，\n随时告诉我！$
+哈奇先生：哟！我们在凯那市\n靠岸了！\p想再出海的时候，\n随时告诉我！$
 
 [Route109_Text_BrineyWhereAreWeBound] c0039783b1
-布里尼先生：哟！\n为了你，我随时都能出海！\p那么，朋友，要去哪里？$
+哈奇先生：哟！\n为了你，我随时都能出海！\p那么，朋友，要去哪里？$
 
 [Route109_Text_BrineyTellMeWhenYouNeedToSail] 29f54d80de
-布里尼先生：想再出海的时候，\n随时告诉我！$
+哈奇先生：想再出海的时候，\n随时告诉我！$
 
 [Route109_Text_ChillAtMyPapasSpot] 9ace4c38d5
 哟，训练家们！\n不管你是热血沸腾，\l还是冷静沉着，\l都到我老爸的店里凉快凉快！$

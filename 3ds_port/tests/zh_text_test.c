@@ -105,8 +105,13 @@ static void TestGeneratedHeaderConsistency(void)
     static const uint32_t cp[] = { CTR_ZH_CODEPOINTS_INIT };
 
     CHECK(sizeof(cp) / sizeof(cp[0]) == CTR_ZH_GLYPH_COUNT);
-    for (size_t i = 1; i < sizeof(cp) / sizeof(cp[0]); ++i)
+    CHECK(CTR_ZH_SORTED_COUNT <= CTR_ZH_GLYPH_COUNT);
+    for (size_t i = 1; i < CTR_ZH_SORTED_COUNT; ++i)
         CHECK(cp[i] > cp[i - 1]);
+    for (size_t i = 0; i < CTR_ZH_GLYPH_COUNT; ++i)
+        CHECK(CtrZh_CodepointToIndex(cp[i]) == (int)i);
+    CHECK(CtrZh_CodepointToIndex(0xFFE5u) == 4031); /* ￥，原字库末尾 */
+    CHECK(CtrZh_CodepointToIndex(0x6960u) == 4032); /* 楠 */
 }
 
 static void TestLineBreakAndUiTranslation(void)

@@ -5,25 +5,25 @@
 那个……我……\n我想得到一只宝可梦……$
 
 [PetalburgCity_Gym_Text_DadOhYoureWallyRight] cbf4cc61f4
-爸爸：嗯？你是……啊，对了。\n你就是小胜吧？$
+爸爸：嗯？你是……啊，对了。\n你就是小光吧？$
 
 [PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon] 75e9934147
-小胜：我要搬到秋叶镇的\n亲戚家去住。\p一个人去太寂寞了，\n所以想带一只宝可梦一起去。\p可是我从来没抓过宝可梦，\n不知道该怎么做……$
+小光：我要搬到绿茵镇的\n亲戚家去住。\p一个人去太寂寞了，\n所以想带一只宝可梦一起去。\p可是我从来没抓过宝可梦，\n不知道该怎么做……$
 
 [PetalburgCity_Gym_Text_DadHmISee] be184e10ad
 爸爸：嗯。我知道了。$
 
 [PetalburgCity_Gym_Text_DadPlayerGoWithWally] beec0a8d9f
-爸爸：{PLAYER}，你听到了吧？\p陪小胜一起去，\n让他安全地抓到一只宝可梦。$
+爸爸：{PLAYER}，你听到了吧？\p陪小光一起去，\n让他安全地抓到一只宝可梦。$
 
 [PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon] feba1e3e1d
-小胜，我把我的宝可梦\n借给你。\p小胜得到了蛇纹熊！$
+小光，我把我的宝可梦\n借给你。\p小光得到了蛇纹熊！$
 
 [PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall] 587b1b752a
-小胜：哇！\n是宝可梦！\p爸爸：嗯。我再给你一个精灵球。\n去吧！\p小胜得到了精灵球！$
+小光：哇！\n是宝可梦！\p爸爸：嗯。我再给你一个精灵球。\n去吧！\p小光得到了精灵球！$
 
 [PetalburgCity_Gym_Text_WallyOhWowThankYou] 795e7c6567
-小胜：哇！\n谢谢你！$
+小光：哇！\n谢谢你！$
 
 [PetalburgCity_Gym_Text_WouldYouReallyComeWithMe] 6f90af50f1
 {PLAYER}……你真的\n愿意陪我去吗？$
@@ -32,10 +32,10 @@
 爸爸：怎么样，顺利吗？$
 
 [PetalburgCity_Gym_Text_WallyThankYouBye] e72c3532df
-小胜：谢谢你，很顺利。\n你的宝可梦还给你。\p{PLAYER}，谢谢你陪我一起去。\p多亏了你们，我才能\n抓到自己的宝可梦。\p我保证会好好照顾它的。\p啊！妈妈在等我了，\n我得走了！\p再见，{PLAYER}！$
+小光：谢谢你，很顺利。\n你的宝可梦还给你。\p{PLAYER}，谢谢你陪我一起去。\p多亏了你们，我才能\n抓到自己的宝可梦。\p我保证会好好照顾它的。\p啊！妈妈在等我了，\n我得走了！\p再见，{PLAYER}！$
 
 [PetalburgCity_Gym_Text_DadGoCollectBadges] 06229e3a78
-爸爸：那么……\p{PLAYER}，如果你想成为\n强大的训练家，我给你个建议。\p穿过这座城镇，\n去卡那兹市吧。\p在那里，去挑战\n道馆馆主杜鹃。\p之后再去其他的宝可梦道馆，\n打败那里的馆主。\p从他们手里收集徽章，\n明白了吗？\p当然，我也是道馆馆主。\n总有一天我们会一决高下的，{PLAYER}。\p不过那要等你变得更强之后。$
+爸爸：那么……\p{PLAYER}，如果你想成为\n强大的训练家，我给你个建议。\p穿过这座城镇，\n去卡那兹市吧。\p在那里，去挑战\n道馆馆主杜娟。\p之后再去其他的宝可梦道馆，\n打败那里的馆主。\p从他们手里收集徽章，\n明白了吗？\p当然，我也是道馆馆主。\n总有一天我们会一决高下的，{PLAYER}。\p不过那要等你变得更强之后。$
 
 [PetalburgCity_Gym_Text_NormanGoToRustboro] 2a2c890792
 爸爸：嗯？你不是要去\n卡那兹市的宝可梦道馆吗？\p我可没兴趣\n和初出茅庐的训练家对战。\p{PLAYER}，等你变得更强之后\n再来挑战我吧。\p等你拿到4枚道馆徽章，\n我就和{PLAYER}对战，好吗？$
@@ -53,7 +53,7 @@
 ……\p我……我不敢相信，{PLAYER}……\p我输给了{PLAYER}？\p但是，规矩就是规矩！\n来，拿着这个。$
 
 [PetalburgCity_Gym_Text_ReceivedBalanceBadge] 298e73d87b
-{PLAYER}从爸爸那里\n得到了天平徽章！$
+{PLAYER}从爸爸那里\n得到了天秤徽章！$
 
 [PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis] 06678dcd83
 爸爸：有了这枚徽章，\n你所有宝可梦的防御都会提高。\p学会秘传招式冲浪的宝可梦，\n就能在水面上前进了。\p这是给你的礼物。{PLAYER}，\n我相信你能好好用它。$
