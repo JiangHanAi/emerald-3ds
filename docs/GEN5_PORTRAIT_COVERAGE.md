@@ -42,6 +42,12 @@ Synthetic host regression exercises async dex and CPU preview, frame changes, st
 
 ### v0.6.5 verification boundary
 
+- [Published v0.6.5](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) binds exactly to source
+  `dce424010dff73d7162742e1205c8ad5315738d1`. [Source CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52354801288) passed
+  all five jobs. Both original build jobs and [final independent recovery
+  publication](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52376075980) passed; the verified original seven release
+  assets were published without rebuilding or changing the game code.
+  See [release evidence](RELEASING.md#published-v065-evidence).
 - Host runtime, pixel-buffer and OAM lifetime/ownership regressions passed;
   production source compiled for ARMv6K and separate mono/stereo routes.
 - Isolated native GPU probes on Windows Azahar exercised the real drawing code

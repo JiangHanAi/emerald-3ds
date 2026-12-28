@@ -132,7 +132,9 @@
 ### 5.1 v0.6.5 发布与升级验收
 
 - [覆盖审计](GEN5_PORTRAIT_COVERAGE.md) 与 [更新日志](../CHANGELOG.md#065--2026-12-29)。候选生产 C 渲染路径已通过宿主回归、ARMv6K 编译和 Windows Azahar 专项 GPU 帧序列：图鉴左右眼各 1,190 帧、战斗 1,120 帧（含相同原图、缺失资产及 OBJ/BG 转移边界）。新版完整游戏、Android Azahar 和物理 3DS 的视觉验收未独立完成。
-- 正式构建完成后记录所构建源码、发行工作流、实际英文／简体中文数据 ABI 及附件哈希。升级建议使用新版本同语言构建器全量生成，不混用旧数据包；存档编码保持原样。
+- [正式 Release v0.6.5](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5) 已发布为 latest，发行源码（tag）`dce424010dff73d7162742e1205c8ad5315738d1`。[原主线 CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52354801288) 5/5、[正式构建 #15](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52357055400) 的 English/简中引擎构建与 Windows 打包两个 job 成功；原发布门禁对 Windows-only 中文跟随台词文本漏判而在创建 tag 前停止。恢复审计源码 `d039b400f91104e4a90f317470a3667ea0cb52e5`，[恢复主线 CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52373670385) 5/5、[最终恢复审计与发布](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52376075980) 成功，原构建附件未重包、tag 保持原构建 SHA。
+- 最终 artifact 18081681977，SHA-256 `809aee44dba601b9c90cb4bfeaf1927bd8cd202043c5c89a165b603303a0e2d2`。Windows ZIP 120 文件、WebPayload 55 文件严格审计零问题；37 个 Windows payload、54 个 Web manifest 文件与 7 个公开附件 SHA-256/大小均核验。英语/简中 engine-only RomFS 19/23 项精确白名单验证。Windows payload 的唯一额外文件为 759 条版本化简中跟随台词 FMT1，源重新转换逐字节比对；不是原游戏资源包。未发布 macOS 或新 CIA。详见 [发布验收证据](RELEASING.md#published-v065-evidence)。
+- **必须完整升级**：v0.6.4 → v0.6.5 英文数据 ABI `6270d1cb` → `536d9129`、简体中文 `c7966dc6` → `fa3c7fa8`（pack schema 1）。使用同语言新构建器全量生成数据或内嵌版，不能仅更新旧数据的引擎；存档编码保持原样。
 
 #### v0.6.4
 

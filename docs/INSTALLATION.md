@@ -1,8 +1,8 @@
 # Install and update Emerald 3DS
 
-These instructions target the fork's v0.6.5 version. Download the
-[latest published release](https://github.com/JiangHanAi/emerald-3ds/releases/latest)
-and keep its matching builder and payload together.
+These instructions target the fork's [published v0.6.5 release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.5).
+Download its matching [Windows builder](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/Emerald3DS-v0.6.5-Windows.zip)
+and keep the builder and payload together.
 The upstream [releases](https://github.com/ZallaxDev/emerald-3ds/releases/latest)
 and [website](https://emerald-3ds.com/) are separate; do not mix their files.
 Download the ZIP attached to the release, not the automatically generated
@@ -18,8 +18,8 @@ only needed for optional follower and Gen 5 sprite downloads.
 
 ## 简体中文安装与升级速查
 
-- 下载 [最新公开 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/latest)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
-- 选择标准拆分包或单文件直玩版，以 SD 卡根目录或输出目录安装。升级 v0.6.5 时使用同语言新版构建器完整重新生成数据或内嵌版；保留存档，建议先备份 SD 卡，不要只替换旧内嵌 `.3dsx`。
+- 下载 [v0.6.5 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/Emerald3DS-v0.6.5-Windows.zip)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
+- 选择标准拆分包或单文件直玩版，以 SD 卡根目录或输出目录安装。升级 v0.6.5 时两个语言的数据 ABI 都已变更（英文 `536d9129`，简体中文 `fa3c7fa8`），必须使用同语言新版构建器完整重新生成数据或内嵌版；保留存档，建议先备份 SD 卡，不能只替换 `.3dsx`。
 - 进入命名界面，下屏拼音页输入拼音并点击候选字，支持翻页、退格及英文/数字符号页；汉字占两个字节，主角名最多 7B、箱子名 8B、宝可梦昵称 10B。异常状态已汉化，HP 字样不变。
 - 五代动态精灵开启后，战斗、图鉴、精灵详情等注册大图按原版可见占位等比适配；首次异步等待不再闪回原版，实际缺资源时保留原图。关闭选项保持原版。
 - 发布包不含游戏 ROM、已生成的游戏数据或存档；连接网络仅用于可选精灵资源。无 `dspfirm.cdc` 时使用内置 OpenDSP 兜底。
@@ -82,7 +82,7 @@ icons and size silhouettes are not replaced; turning the option off restores
 original sprites. See the [coverage and test boundaries](GEN5_PORTRAIT_COVERAGE.md).
 
 The completed Windows Azahar GPU probes are specialized tests, not independent
-acceptance of the complete v0.6.5 game on Android Azahar or physical hardware.
+acceptance of the complete v0.6.5 game on desktop, Android Azahar or physical hardware.
 
 ### Sound
 
@@ -99,7 +99,7 @@ first without loading the fallback image.
 
 ## Update an existing installation
 
-**For v0.6.5, use the matching full builder to regenerate the data pack or embedded executable in the same game language.** The manifest of the formal build provides the data ABI (pack schema remains 1). Back up your save first. Do not use a bare engine-only executable as a replacement for an embedded game.
+**v0.6.4 → v0.6.5 requires a full update in both bundled languages.** The English data ABI changes from `6270d1cb` to `536d9129` and the Simplified Chinese data ABI from `c7966dc6` to `fa3c7fa8` (pack schema remains 1). The [published manifest](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.5/web-manifest.json) records these values. Use the matching full builder to regenerate the data pack or embedded executable in the same game language. Back up your save first. Do not use a bare engine-only executable as a replacement for an embedded game.
 
 Historical upgrade: v0.6.3 → v0.6.4 changed the English data ABI `584086c6` → `6270d1cb` and Simplified Chinese `f45befa6` → `c7966dc6`; pack schema 1. A full regeneration was required.
 
