@@ -17,10 +17,14 @@
   <a href="https://ko-fi.com/zallax"><img src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Buy Zallax a coffee on Ko-fi"></a>
 </p>
 
-## 简体中文增强版（五代动态战斗精灵 + 简体中文完整汉化）
+## 简体中文增强版 · v0.6.3（拼音输入、术语与异常状态优化）
 
 本仓库基于上游 **[ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds)** 构建，在原版双屏 3D 体素、昼夜光照与触屏交互特性之外，重点新增并维护以下内容：
 
+**当前正式版本：[v0.6.3（2026-12-28）](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3)** · [Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.3/Emerald3DS-v0.6.3-Windows.zip) · [更新日志](CHANGELOG.md#063--2026-12-28)
+
+- **离线中文拼音输入法（v0.6.3）**：中文命名界面默认打开下屏拼音页，支持触屏 QWERTY、候选字翻页、退格、光标编辑及双字节汉字预览。沿用原版存档字节预算：主角名 7B、箱子名 8B、宝可梦昵称 10B（汉字占 2B）。
+- **译名与异常状态（v0.6.3）**：审校已确认的 154 项术语及关联对白，保留指定译名例外及已有字库编码；战斗、队伍、详情页的中毒、麻痹、睡眠、冰冻、烧伤、病毒、濒死等状态标识根据界面汉化，血量统一保留 `HP`。
 - **简体中文完整汉化**：采用双字库字模引擎渲染，涵盖简体中文标题 Logo 与流光窗口特效、剧情脚本、宝可梦/招式/特性/道具/图鉴文本、下屏 3DS 原生效用界面、**759 条跟随宝可梦互动台词**，以及数据包缺失/版本不匹配时的**顶屏简体中文异常报错界面**。
 - **五代动态精灵（`.g5s`，战斗 + 图鉴顶屏）**：可选在构建时自动拉取并转码五代黑白风格动态贴图（支持普通与异色），在**战斗画面与图鉴顶屏视窗**均实时播放动态精灵；复用固定 128 KiB 线性堆槽位与后台异步只读加载（零新增 VRAM），缺图或特殊战斗图元自动静默回退原版 2D 贴图，并可在底部触屏 `ENHANCEMENTS` 菜单实时开关与持久化。
 - **双语桌面构建器（`Emerald3DS-Builder.exe`）**：支持 **简体中文 / English** 界面切换，支持 **标准拆分包**（`Emerald3DS.3dsx` + `emerald3ds.pak`）与 **单文件直玩版**（内嵌游戏数据 `Emerald3DS.3dsx`）；自动记忆上次路径与选项配置、实时显示五代贴图本地缓存命中与断点续传进度，并提供“打开输出目录”快捷按钮。
@@ -29,6 +33,8 @@
 > 完整实现细节与扩展规范请参阅 **[简体中文增强版技术说明文档（docs/TECHNICAL_ZH.md）](docs/TECHNICAL_ZH.md)**。
 
 ### 中文版安装与打包步骤
+
+新版同时提供英语和简体中文引擎。对于现有 v0.6.2 安装，v0.6.3 的英文与中文数据 ABI 均已变化，需要用新版构建器**完整重新生成游戏数据包或单文件版**，不能仅替换 `.3dsx`。安装器会备份现有存档及相关进度；建议先保留一份 SD 卡存档。[详细安装与升级指南](docs/INSTALLATION.md)
 
 1. 前往 **[Releases 下载页面](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** 下载最新的 **`Emerald3DS-vX.Y.Z-Windows.zip`** 并完整解压到同一文件夹。
 2. 自行准备合法提取的原版美/欧版《宝可梦 绿宝石》GBA ROM（`Pokémon Emerald (USA, Europe)`，SHA-1：`f3ae088181bf583e55daf962a92bb46f4f1d07b7`）。
@@ -44,7 +50,7 @@
 
 ## Get the latest version — directly in your browser (Upstream)
 
-**Visit [emerald-3ds.com](https://emerald-3ds.com/) to generate and download the latest version from your own supported ROM. No desktop builder or source code download is required.**
+**Visit the upstream [emerald-3ds.com](https://emerald-3ds.com/) web builder for upstream releases. For this fork's v0.6.3 Simplified Chinese release, download its [Windows Builder](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3).** The upstream website does not necessarily serve this fork's version or data ABI.
 
 The website includes the **complete installation and update instructions**, **sound setup** and **frequently asked questions**. Start there whether you are installing for the first time, updating or troubleshooting.
 
@@ -114,7 +120,8 @@ interface on the bottom screen replaces the START menu. Enable the optional
 | :--- | :--- |
 | **Native 3DS homebrew** | Runs directly on the console's ARM11 using libctru, Citro2D and Citro3D, without an emulator. |
 | **Two screens, one adventure** | The game on top, with a dedicated touch interface below in place of the START menu: party, bag, Pokédex and map, the game's own menus as buttons, a touch keyboard, and touch screens for the Berry Blender, contests, Easy Chat, the Battle Factory and the Safari Zone. |
-| **Eight languages** | English, Spanish, French, Italian, German (experimental) and Japanese (experimental), each built from your own cartridge of that language: texts, graphics and credits come from your ROM. Brazilian Portuguese and Simplified Chinese are fan translations built from the English cartridge. |
+| **Language support (upstream + fork)** | English, Spanish, French, Italian, German (experimental) and Japanese (experimental), each built from your own cartridge of that language: texts, graphics and credits come from your ROM. Brazilian Portuguese and Simplified Chinese are fan translations built from the English cartridge. |
+| **v0.6.3 Chinese enhancements** | The fork's Simplified Chinese variant includes offline Pinyin naming, reviewed Chinese terminology and dialogue, localized battle/party/summary status badges, and unchanged HP labels. This release bundles English and Simplified Chinese; other supported languages require upstream/source builds. |
 | **Optional voxel overworld** | Most of Hoenn modelled in 3D, inside and out: buildings, interiors, trees and terrain relief, with weather, real-time shadows, moonlit nights and real stereoscopic 3D on a New 3DS. |
 | **HD battle interface & Gen 5 sprites** | Info boxes and text box drawn at the top screen's full resolution; optional 3D battles over the voxel world, plus optional Gen 5 animated battle sprites (`.g5s`, normal + shiny) toggled in `ENHANCEMENTS`. |
 | **Follower Pokémon** | Optional: your lead Pokémon walks behind you with its HeartGold/SoulSilver overworld sprite and answers when you talk to it. |
@@ -176,7 +183,7 @@ bugs, and back up your save before trying it.
 
 ## Getting started
 
-### Recommended: use the website
+### Upstream website (for upstream releases)
 
 1. Open **[emerald-3ds.com](https://emerald-3ds.com/)** and follow the instructions for your console or emulator.
 2. Select your **own clean, supported Pokémon Emerald ROM** in the web builder (see [supported cartridges](#supported-cartridges)).
@@ -207,9 +214,9 @@ Other languages and ROM hacks are not supported.
 
 ### Updating or having trouble?
 
-**Use the [website's update instructions and FAQ](https://emerald-3ds.com/) as your first stop.** Follow the steps for the version you are installing, including regenerating the data pack when required.
+For the fork, use its [installation and update guide](docs/INSTALLATION.md). v0.6.3 requires a full update from v0.6.2 for both bundled languages (new data ABI); do not mix versions. The upstream [website's instructions and FAQ](https://emerald-3ds.com/) cover upstream releases.
 
-- **No sound?** Follow the sound setup instructions; the required DSP firmware file is separate from the generated game files.
+- **No sound?** See the sound setup instructions. The fork includes OpenDSP fallback since v0.6.2; a locally dumped firmware file, where available, takes precedence.
 - **Using an emulator?** Follow the emulator instructions and use its emulated SD card location.
 - **Missing or incompatible data pack?** Check the installation and update instructions and make sure your files match the release.
 - **Still stuck?** Check the FAQ before asking for help on Discord or opening an issue.
@@ -219,7 +226,7 @@ Other languages and ROM hacks are not supported.
 
 ### Windows
 
-1. Download `Emerald3DS-vX.Y.Z-Windows.zip` from the [latest GitHub release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) (for Simplified Chinese, Gen 5 battle sprites, bilingual UI, and standalone `.3dsx` support) or [upstream](https://github.com/ZallaxDev/emerald-3ds/releases/latest), and extract the whole ZIP.
+1. Download `Emerald3DS-vX.Y.Z-Windows.zip` from the [latest GitHub release](https://github.com/JiangHanAi/emerald-3ds/releases/latest) (for English/Simplified Chinese, offline Pinyin naming, Chinese status badges, Gen 5 battle sprites, bilingual UI and standalone `.3dsx` support) or [upstream](https://github.com/ZallaxDev/emerald-3ds/releases/latest), and extract the whole ZIP.
 2. Run `Emerald3DS-Builder.exe`, choose your supported ROM, language, optional Gen 5 battle sprites, output mode, and your SD card, then press **Install**.
 3. Follow the [installation guide](docs/INSTALLATION.md), including sound setup, and launch the game from the Homebrew Launcher.
 

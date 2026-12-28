@@ -7,6 +7,7 @@ contains a ROM, a data pack or anything extracted from the game.
 |---|---|
 | `Emerald3DS-vX.Y.Z-Windows.zip` | the Windows builder: builder, engine-only 3DSX, recipe, `README.txt`, `LICENSES/` |
 | `Emerald3DS.3dsx`, `Emerald3DS.smdh` | quick update of the executable when the data ABI did not change |
+| `Emerald3DS-zh.3dsx` | Simplified Chinese variant (install as `Emerald3DS.3dsx` only with a matching Chinese data pack) |
 | `Emerald3DS-es.3dsx` | the same for the Spanish variant (installed as `Emerald3DS.3dsx`) |
 | `Emerald3DS-fr.3dsx` | the same for the French variant (installed as `Emerald3DS.3dsx`) |
 | `Emerald3DS-it.3dsx` | the same for the Italian variant (installed as `Emerald3DS.3dsx`) |
@@ -16,9 +17,19 @@ contains a ROM, a data pack or anything extracted from the game.
 | `web-manifest.json` | the same manifest on its own, read by the website without downloading the payload |
 | `SHA256SUMS.txt` | SHA-256 of every asset above |
 
-The website (separate repository) discovers each new release through the
-GitHub API and uses these assets as they are: publishing the release is all it
-takes for the site and its web builder to offer the new version. The contract
+## Fork release workflow (v0.6.3)
+
+This fork's [v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) uses the `Build Release` workflow from `main` with `version=0.6.3`, `chinese=true`, and strict Windows/WebPayload audits. Its seven assets are the Windows ZIP, WebPayload ZIP, English and Chinese engine-only 3DSX, SMDH, manifest and SHA256SUMS. No macOS package, ROM, generated game data pack or CIA is included in this release.
+
+[CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247258825) passed 5/5 and [Build Release](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247302138) passed 2/2. For a new release, validate the final audit, the asset hashes and the manifest value `releaseTag`; publish using a new tag that points to the exact built commit, keeping historic releases intact. Verify the release's public status and attached assets. The independent macOS workflow did not complete; real hardware/emulator visual acceptance is not claimed.
+
+The English and Chinese data ABI both change in v0.6.3, so existing v0.6.2 users must perform a full update, rather than copying only the executable. See [INSTALLATION](INSTALLATION.md).
+
+## Upstream website integration
+
+The upstream website (separate repository) discovers each new release through the
+GitHub API for its configured repository. Publishing to this fork does not
+change the upstream site's configured release source. The contract
 between the two is `builder/emerald3ds_builder/webmanifest.py`; keep asset
 names as they are, or bump the manifest's `schemaVersion` together with the
 website.

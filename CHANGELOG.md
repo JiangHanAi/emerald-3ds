@@ -2,6 +2,10 @@
 
 ## 0.6.3 — 2026-12-28
 
+[Published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) · [CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247258825) · [Release build](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247302138).
+
+**Full update required from v0.6.2:** English and Simplified Chinese data ABI changed. Use the matching new builder to regenerate the split pack or embedded 3DSX; see [installation](docs/INSTALLATION.md#update-an-existing-installation). Existing save encoding is retained. Windows and WebPayload strict audits passed; seven release assets verified; no macOS or CIA package is attached. Real hardware/emulator appearance remains to be accepted.
+
 - Simplified Chinese: add offline Pinyin input and candidate paging for naming
   screens, with double-byte entry, editing and top-screen preview. Existing
   name encoding remains compatible; primary readings lead candidate order.

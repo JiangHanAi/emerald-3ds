@@ -1,6 +1,6 @@
 # Emerald 3DS 简体中文增强版技术说明文档
 
-本文档基于 `v0.6.3` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
+本文档基于 `v0.6.3` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化与离线拼音命名**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
 
 ---
 
@@ -44,11 +44,12 @@
   - `chinese_small.latfont`（`10px` 宽，行高 `13px`，用于 `FONT_SMALL=0` 与 `FONT_SMALL_NARROW=8`）
   - 随附 `OFL.txt`
 - **标题画面与 UI 适配**：涵盖简体中文版标题 Logo、斜向流光 `OBJ` 窗口特效、下屏原生效用界面中文映射（[`3ds_zh_ui.c`](../3ds_port/src/3ds_zh_ui.c)），以及由 [`build.py`](../builder/emerald3ds_builder/build.py) 随构建打入的 `followers/text/zh.bin`（`759` 条跟随宝可梦中文互动台词）。
+- **术语与字库兼容性（v0.6.3）**：审校用户确认的 154 项术语及关联对白，保留指定例外；423 个中文目录文件 / 16,752 条文本的校验与应用均为零错误。已有 4,032 个字形及编码保持不变，仅追加“楠”，不重排旧存档文字编码。
 - **战斗异常状态与 HP**：原生高清战斗框直接绘制中文字库的完整两字标签（中毒、麻痹、睡眠、冰冻、烧伤）；原生素材运行时重绘四个战斗者的异常状态以及队伍／详情页的病毒、濒死图标。保留原有边框、调色板、HP 字样和非中文语言。`verify-zh-status` 用合成素材和项目自有字库校验全部状态、原始 HP 图块、字库缺失和截断素材回退。
 - **启动期数据异常简体中文直绘**：[`3ds_data.c`](../3ds_port/src/3ds_data.c) 为数据包缺失、魔数错误、ABI 版本不匹配及 ROM 校验失败等启动异常补齐简体中文文案；[`3ds_platform.c`](../3ds_port/src/3ds_platform.c) 在 `CTR_LANG_ZH_CN` 下于 `CtrPlatform_ShowDataError()` 中直接加载 `romfs:/engine/fonts/chinese_normal.latfont` 并配合内置 5×7 ASCII 点阵（`sFatalAscii5x7`）与纯 C99 UTF-8 解码器 `CtrZh_NextUtf8Codepoint()` 向顶屏帧缓冲渲染清晰中文提示；仅当字库缺失等极端场景才安全回退至英文控制台输出。
 - **文本本地化流水线**：[`localize_chinese.py`](../tools/localize_chinese.py) 消费 [`tools/locales/zh_cn/`](../tools/locales/zh_cn)、[`charmap_zh.txt`](../3ds_port/assets/fonts/charmap_zh.txt) 与简体中文脚本/表格清单，并在 [`randomizer_locale_test.py`](../3ds_port/tests/randomizer_locale_test.py) 中维护补丁地址一致性校验。
 
-### 2.3 下屏自研全拼输入法与双字节命名（`feat/zh-naming-ime`）
+### 2.3 下屏自研全拼输入法与双字节命名（v0.6.3）
 为在不依赖 3DS 系统区域软键盘（`swkbd`）、不改动 `.sav` 存档结构与不增加任何 VRAM 占用的前提下支持中文命名，本分支在 `PORT_LANG=zh_cn` 下内置下屏自研全拼输入法：
 - **存档字节预算（保持 `.sav` 兼容）**：双字节汉字占 `2 B`、单字节英数占 `1 B`。沿用原版上限：主角名 `PLAYER_NAME_LENGTH = 7 B`（最多 `3` 汉字 + `1` 单字节字符）、PC 箱子名 `BOX_NAME_LENGTH = 8 B`（最多 `4` 汉字）、宝可梦昵称 `POKEMON_NAME_LENGTH = 10 B`（最多 `5` 汉字）。
 - **`ZPY1` 二进制索引与离线构建（[`gen_zh_pinyin.py`](../3ds_port/scripts/gen_zh_pinyin.py)）**：
@@ -121,5 +122,12 @@
   - **GUI 体验增强**：自动原子保存与恢复上次使用的界面语言、ROM 路径、目标 SD 卡/输出目录、游戏语言、五代精灵选项及输出模式（存储于本地缓存目录下的 `gui_prefs.json`）；构建阶段提供完整简体中文进度提示（含五代贴图“命中缓存 / 新下载”断点续传统计），并新增 **“打开输出目录”** 按钮方便构建完成后一键定位文件。
   - **单文件直玩版（`--embedded` / [`romfs.py`](../builder/emerald3ds_builder/romfs.py)）**：读取发布包 `Emerald3DS.3dsx` 既有 RomFS（保留全部 `engine/*`，包括中文字库与 `opendsp.cdc`），合并由玩家 ROM 生成的游戏数据包、可选跟随精灵与五代贴图，并写入 `data.embedded` 标记生成单一可执行文件；运行时 [`3ds_data.c`](../3ds_port/src/3ds_data.c) 自动切换至 `CTR_DATA_ROMFS` 后端读取数据。
 - **云端 CI 与 Release 工作流（`.github/workflows/`）**：
-  - [`ci.yml`](../.github/workflows/ci.yml)：在每次推送运行 `release_audit.py --repo . --strict`、Python 3.11 / 3.15.2 构建器单元测试、`gcc -std=c99 -Werror` 宿主测试（含 `opendsp_test`、`zh_text_test`、`verify-zh-ime`、`gen5_sprite_test`）以及 Docker 固定工具链下的全量 3DS 编译（同时验证 `STEREO_BATTLE=1` 与 `STEREO_BATTLE=0`）。
+  - [`ci.yml`](../.github/workflows/ci.yml)：在每次推送运行 `release_audit.py --repo . --strict`、Python 3.11 / 3.15.2 构建器单元测试、`gcc -std=c99 -Werror` 宿主测试（含 `opendsp_test`、`zh_text_test`、`verify-zh-ime`、`verify-zh-status`、`gen5_sprite_test`）以及 Docker 固定工具链下的全量 3DS 编译（同时验证 `STEREO_BATTLE=1` 与 `STEREO_BATTLE=0`）。
   - [`release.yml`](../.github/workflows/release.yml)：手动触发 `Build Release` 时在锁定 Docker 环境编译英文与 `--chinese` 中文引擎、配方与预编译体素，再在 Windows Runner 打包 `Emerald3DS-Builder.exe`，执行携带真实基准 ROM 的 `release_audit.py --strict --rom` 审计并输出 `SHA256SUMS.txt` 与 GitHub Release 资产。
+
+
+### 5.1 v0.6.3 发布与升级验收
+
+- [正式 Release v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3)，发行源码 `0e84308a1baeadfb909e01485872f1d668483300`。附英文、简体中文的 engine-only 3DSX、Windows Builder、WebPayload、SMDH、manifest、SHA256SUMS；未发布 macOS 包或新 CIA。
+- [主线 CI 52247258825](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247258825) 5/5、[发行构建 52247302138](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247302138) 2/2 通过；Windows ZIP 120 文件、WebPayload 55 文件的严格 ROM 审计均零问题；正式发行 7 个附件和 37 个 Windows payload 哈希校验通过。实际真机／模拟器画面仍待单独验收。
+- **必须完整升级**：v0.6.2 → v0.6.3 英文数据 ABI `dc1e4098` → `584086c6`，简体中文 ABI `1236133b` → `f45befa6`，pack schema 仍为 1。不能仅替换引擎可执行文件；用新版对应语言构建器重新生成数据包或内嵌版，保留现有存档。具体见 [安装指南](INSTALLATION.md)。

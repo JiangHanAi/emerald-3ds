@@ -8,6 +8,8 @@ on an SD card, in that ROM's language - or, from the English ROM, in Brazilian
 Portuguese (`payload/pt/`, `docs/PORTUGUESE.md`) or Simplified Chinese
 (`payload/zh/`, `docs/TECHNICAL_ZH.md`) when the release has them.
 
+The fork's [v0.6.3 release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) bundles English and Simplified Chinese variants from the English BPEE ROM. Existing v0.6.2 users must regenerate the pack or embedded executable because both language ABIs changed. The installer preserves and backs up existing saves. Do not copy only the new executable over the old pack. See the [upgrade guide](../docs/INSTALLATION.md#update-an-existing-installation).
+
 Release users get a standalone Windows executable (no Python needed, with
 bilingual `简体中文 / English` UI and optional Gen 5 animated battle sprites;
 a macOS standalone package can also be built with `tools/build_release.py --platform macOS`).
@@ -74,7 +76,7 @@ back to bundled open-source OpenDSP audio when `dspfirm.cdc` is absent).
 
 ## Web builder
 
-The website runs this same package in the browser (Pyodide, in a Web Worker)
+The upstream website or a web builder configured for the fork's matching payload runs this same package in the browser (Pyodide, in a Web Worker)
 from the release's `Emerald3DS-WebPayload.zip`, through
 `web.run_web_build(rom, payload, out_pak, progress, manifest, language)`
 (API 2: `language` picks the variant when the ROM makes more than one, as

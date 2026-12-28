@@ -1,18 +1,27 @@
 # Install and update Emerald 3DS
 
-These instructions apply to the latest
-[release](https://github.com/ZallaxDev/emerald-3ds/releases/latest).
+These instructions apply to the fork's latest
+[release](https://github.com/JiangHanAi/emerald-3ds/releases/latest), currently
+[v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3).
+The upstream [releases](https://github.com/ZallaxDev/emerald-3ds/releases/latest)
+and [website](https://emerald-3ds.com/) are separate; do not mix their files.
 Download the ZIP attached to the release, not the automatically generated
 source-code archives (those are only needed for the builder on Linux and
 macOS, below).
 
 The download **does not contain the game**. You need a clean dump of your own
-Pokémon Emerald (USA, Europe), Pokémon Esmeralda (Spain), Pokémon Émeraude
-(France) or Pokémon Smeraldo (Italy) cartridge; the game is built in its
-language. The builder generates the game's data pack locally from your ROM; it
-does not upload, copy or modify the ROM, and it needs an Internet connection
-only to download the optional follower sprites (without one, the game is built
-without them).
+Pokémon Emerald (USA, Europe) cartridge for this v0.6.3 release. Its builder
+supports English and Simplified Chinese from that ROM; other language variants
+are upstream/source options. The builder generates the game's data pack locally
+from your ROM; it does not upload, copy or modify the ROM. Internet access is
+only needed for optional follower and Gen 5 sprite downloads.
+
+## 简体中文安装与升级速查
+
+- 下载 [v0.6.3 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.3/Emerald3DS-v0.6.3-Windows.zip)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
+- 选择标准拆分包或单文件直玩版，以 SD 卡根目录或输出目录安装。已有 v0.6.2 时必须重新生成数据；保留存档，建议先备份 SD 卡，不能只替换 `.3dsx`。
+- 进入命名界面，下屏拼音页输入拼音并点击候选字，支持翻页、退格及英文/数字符号页；汉字占两个字节，主角名最多 7B、箱子名 8B、宝可梦昵称 10B。异常状态已汉化，HP 字样不变。
+- 发布包不含游戏 ROM、已生成的游戏数据或存档；连接网络仅用于可选精灵资源。无 `dspfirm.cdc` 时使用内置 OpenDSP 兜底。
 
 ## What you need
 
@@ -29,6 +38,8 @@ without them).
    **whole** ZIP to a folder.
 2. Run `Emerald3DS-Builder.exe` from the extracted folder.
 3. Select your ROM. The builder checks that it is the supported version.
+   Choose `简体中文` or `English` for the game language; optionally enable Gen 5 sprites.
+   Select standard split package or standalone embedded output.
 4. Select the root of your SD card (automatically detected if it contains a
    `Nintendo 3DS` folder), or select another folder.
 5. Press **Install**. The builder writes these files under the selected destination:
@@ -41,9 +52,22 @@ without them).
 
 6. If you selected a folder instead of the SD card, copy its `3ds` folder to
    the **root** of your SD card, merging it with the existing `3ds` folder.
-7. Make sure `SD:/3ds/dspfirm.cdc` is present for sound (see below). Put the
+   With standalone embedded output, the game data is included in the generated
+   `Emerald3DS.3dsx` instead of needing a separate `.pak`.
+7. OpenDSP fallback is bundled; a locally dumped `SD:/3ds/dspfirm.cdc` is optional
+   (see below). Put the
    card back in the console and launch **Emerald 3DS** from
    the Homebrew Launcher.
+
+### Simplified Chinese naming and status labels (v0.6.3)
+
+In a naming screen, select the bottom-screen `拼音` tab, type a Pinyin syllable,
+and tap a candidate. Use `<` and `>` to page candidates, `退格` to erase a typed
+letter or (when the Pinyin buffer is empty) a whole character, and `ABC`/`abc`/`123 !?`
+for single-byte input. Existing save encoding is retained: the player name is
+7 bytes, PC box name 8 bytes, Pokémon nickname 10 bytes; Chinese glyphs consume
+2 bytes each. Status badges use Chinese in the battle, party and summary views;
+HP remains HP.
 
 ### Sound
 
@@ -60,8 +84,15 @@ first without loading the fallback image.
 
 ## Update an existing installation
 
-There are two ways, depending on the release. The release notes say which one
-applies; the website <https://emerald-3ds.com> also tells you.
+**v0.6.2 → v0.6.3 requires a full update in both bundled languages.** The English
+ABI changes from `dc1e4098` to `584086c6`, and the Chinese ABI changes from
+`1236133b` to `f45befa6` (pack schema remains 1). Rebuild with the matching
+v0.6.3 builder and the same game language. Do not copy just the new executable
+onto the old data pack. The installer backs up the existing save and companion
+files; keep a complete backup before upgrading.
+
+For other releases, there are two ways, depending on the release's manifest.
+The upstream website can compare upstream releases, not necessarily this fork.
 
 **Quick Update: replace only `Emerald3DS.3dsx`.** When a release keeps the game's
 data format, you do not have to generate anything again: your
@@ -74,25 +105,26 @@ also refuses an incompatible pack when it starts.
 **Full update: generate the pack again.** When a release changes the data
 (most of them while the game is in beta):
 
-1. Either use the **web builder at <https://emerald-3ds.com>**, where you select your ROM
-   and the pack is built inside your browser: the ROM is read locally and never
-   leaves your computer. It gives you the ZIP to copy to the SD card, or download and extract the **new release's**
-   Windows ZIP.
+1. For this fork, download and extract the **new release's**
+   [Windows ZIP](https://github.com/JiangHanAi/emerald-3ds/releases/latest).
+   A web builder can be used only when configured for the matching fork payload;
+   the upstream site serves upstream builds.
 2. With the Windows builder: run its `Emerald3DS-Builder.exe` with your ROM and
    the same SD card (or another folder to copy to the card). Press **Install**
    again.
 3. If you installed to a folder, copy its `3ds` folder to the root of the SD
    card as above. Launch the updated game from the Homebrew Launcher.
 
-A full update always needs the builder (or web builder) of the release you are installing: regenerate `emerald3ds.pak` with the
-builder from the release you are installing: a data pack only works with its
-matching game version, and the game will tell you if they do not match. Your
+A full update needs the matching release's builder: regenerate `emerald3ds.pak`
+or the entire embedded executable. A data pack only works with the matching game version. Your
 save is stored at `SD:/3ds/emerald3ds/emerald3ds.sav`; installing or updating
 does not overwrite it.
 
 ## HOME Menu shortcut (optional)
 
-Releases after 0.1.2 include `Emerald3DS-Forwarder.cia`. Install it once with
+Some upstream releases include `Emerald3DS-Forwarder.cia`. This fork's v0.6.3
+release does not provide a new CIA; the existing compatible forwarder may be kept.
+If your release includes a forwarder, install it once with
 FBI (copy it to the SD card, or use FBI's *Remote Install → Scan QR Code* with
 the QR code on the website) and the game gets its own icon on the HOME Menu.
 The shortcut needs Luma3DS: it starts the installed
@@ -105,14 +137,14 @@ The Windows ZIP also includes `emerald3ds-builder-cli.exe`:
 
 ```text
 emerald3ds-builder-cli.exe build   --rom "Pokemon Emerald.gba" --output out
-emerald3ds-builder-cli.exe install --rom "Pokemon Emerald.gba" --sd E:\
+emerald3ds-builder-cli.exe install --rom "Pokemon Emerald.gba" --sd E:\ --language zh
 emerald3ds-builder-cli.exe verify  --pak E:\3ds\emerald3ds\emerald3ds.pak
 ```
 
 ### Linux and macOS
 
-The recommended option is the **web builder at <https://emerald-3ds.com>**.
-It runs in the browser without installing a builder.
+For this fork, run its matching source builder below; the v0.6.3 release has no
+standalone macOS package. The upstream web builder is a separate option for upstream releases.
 
 #### Run the builder from source (Linux and macOS)
 
@@ -120,7 +152,7 @@ It runs in the browser without installing a builder.
    You only need its `payload/` folder; it works on every system.
 2. Download the **source code** of the same release (*Source code (zip)* or
    *(tar.gz)* under the release's assets, or
-   `git clone --branch vX.Y.Z https://github.com/ZallaxDev/emerald-3ds`) and
+   `git clone --branch v0.6.3 https://github.com/JiangHanAi/emerald-3ds`) and
    extract it. The builder is its `builder/` folder. Use the source of the
    release you install: an older or newer builder does not match the payload.
 3. Install Python 3.11 or newer and Pillow, for example in a virtual
@@ -141,13 +173,13 @@ It runs in the browser without installing a builder.
    ```sh
    PYTHONPATH=builder python -m emerald3ds_builder \
        --payload /path/to/Emerald3DS-vX.Y.Z-Windows/payload \
-       install --rom /path/to/rom.gba --sd /media/$USER/3DS
+       install --rom /path/to/rom.gba --sd /media/$USER/3DS --language zh
    ```
 
    Generating the 3D scenery takes several minutes; let it finish.
 
 5. If you installed to a folder, copy its `3ds` folder to the root of the SD
-   card. Add `SD:/3ds/dspfirm.cdc` for sound (see [Sound](#sound)), eject the
+   card. OpenDSP is included; `SD:/3ds/dspfirm.cdc` is optional (see [Sound](#sound)), eject the
    card and launch **Emerald 3DS** from the Homebrew Launcher.
 
 #### Build the standalone package yourself (macOS)
