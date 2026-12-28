@@ -1284,7 +1284,7 @@ static bool8 Prefetch(const ViewState *s)
     /* The Pokémon being named, whole; the player's own picture is loaded already. */
     if (s->mode == MODE_NAMING && s->nm.species
         && (s->nm.use == NAMING_SCREEN_CAUGHT_MON || s->nm.use == NAMING_SCREEN_NICKNAME) && sIconBudget)
-        FrontPic(s->nm.species, FALSE);
+        FrontPic(s->nm.species, s->nm.shiny);
     /* The berries in the Berry Blender. */
     for (int i = 0; i < s->bl.numPlayers && i < CTR_BLENDER_PLAYERS && sIconBudget && s->mode == MODE_PAD && s->bl.state; ++i)
         ItemIcon(s->bl.items[i]);

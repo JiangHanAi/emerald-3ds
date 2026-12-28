@@ -16,6 +16,7 @@
 #include "data.h"
 #include "pokemon.h"
 #include "battle.h"
+#include "battle_main.h"
 #include "battle_anim.h"
 #include "graphics.h"
 #include "palette.h"
@@ -190,10 +191,108 @@ static void BattleFrame(void)
     }
 }
 
+/* The game's sprite creation path supplies identity, species, personality,
+ * OT and form. No full-screen or RGB heuristic can replace non-Pokemon art. */
+extern u32 gCtrSpriteId[MAX_SPRITES + 1];
+struct Gen5RegisteredPortrait
+{
+    u32 identity;
+    u16 national;
+    u8 form;
+    bool8 back, shiny;
+};
+static struct Gen5RegisteredPortrait sRegistered[MAX_SPRITES];
+static u8 sPortraitOwners[CTR_GEN5_PORTRAIT_SLOTS];
+
+void CtrGen5Game_RegisterPortrait(unsigned spriteId, uint16_t species, uint32_t otId,
+                                  uint32_t personality, bool isBack, bool speedForm)
+{
+    struct Gen5RegisteredPortrait *p;
+    if (spriteId >= MAX_SPRITES)
+        return;
+    p = &sRegistered[spriteId];
+    memset(p, 0, sizeof(*p));
+    if (!gSprites[spriteId].inUse || species == SPECIES_NONE || species == SPECIES_EGG || species >= NUM_SPECIES)
+        return;
+    p->identity = gCtrSpriteId[spriteId];
+    p->national = SpeciesToNationalPokedexNum(species);
+    p->form = CtrGen5_ResolveForm(p->national, personality, 0u, speedForm);
+    p->back = isBack;
+    p->shiny = IsShinyOtIdPersonality(otId, personality);
+}
+
+void CtrGen5Game_UpdatePortraitForm(unsigned spriteId, bool speedForm)
+{
+    if (spriteId < MAX_SPRITES && sRegistered[spriteId].identity == gCtrSpriteId[spriteId]
+        && sRegistered[spriteId].national == 386u)
+        sRegistered[spriteId].form = speedForm ? 3u : 0u;
+}
+
+static bool8 RegisteredLive(unsigned i)
+{
+    return sRegistered[i].national != 0 && gSprites[i].inUse
+        && gCtrSpriteId[i] == sRegistered[i].identity;
+}
+
+static void PortraitFrame(void)
+{
+    bool8 picked[MAX_SPRITES] = {0};
+    /* Battle sprites have their own four full-resolution slots; the classic
+     * summary opened from a battle can still use the menu renderer. */
+    bool8 active = !(gMain.inBattle && gMain.callback2 == BattleMainCB2);
+    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+    {
+        unsigned i = sPortraitOwners[n] ? sPortraitOwners[n]-1u : MAX_SPRITES;
+        if (!active || i >= MAX_SPRITES || !RegisteredLive(i))
+            sPortraitOwners[n] = 0;
+        else
+            picked[i] = TRUE;
+    }
+    if (active)
+        for (unsigned i = 0; i < MAX_SPRITES; ++i)
+            if (!picked[i] && RegisteredLive(i))
+                for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+                    if (!sPortraitOwners[n])
+                    {
+                        sPortraitOwners[n] = i+1u;
+                        break;
+                    }
+    for (unsigned n = 0; n < CTR_GEN5_PORTRAIT_SLOTS; ++n)
+    {
+        unsigned i = sPortraitOwners[n] ? sPortraitOwners[n]-1u : MAX_SPRITES;
+        unsigned oam = 128u;
+        u16 attrs[3] = {0};
+        if (i >= MAX_SPRITES)
+        {
+            CtrGen5_SetPortraitSlot(n,0,128,0,0,0,0,0,false,false);
+            continue;
+        }
+        if (!gSprites[i].invisible && (!gSprites[i].subspriteTables || gSprites[i].subspriteMode == SUBSPRITES_OFF))
+        {
+            /* BuildOamBuffer may reorder sprites. Match the exact 6 attribute
+             * bytes, including coordinates, priority, palette and tile.
+             * Ambiguity falls back; native verifies they reached real OAM. */
+            memcpy(attrs, &gSprites[i].oam, sizeof(attrs));
+            for (unsigned o = 0; o < 128u; ++o)
+                if (memcmp(attrs, &gMain.oamBuffer[o], sizeof(attrs)) == 0)
+                {
+                    if (oam < 128u) { oam = 128u; break; }
+                    oam = o;
+                }
+        }
+        {
+            const struct Gen5RegisteredPortrait *p = &sRegistered[i];
+            CtrGen5_SetPortraitSlot(n,p->identity,oam,attrs[0],attrs[1],attrs[2],
+                                    p->national,p->form,p->back,p->shiny);
+        }
+    }
+}
+
 void CtrGen5Game_Frame(void)
 {
     EnsureGameArena();
     if (sGame == NULL)
         return;
     BattleFrame();
+    PortraitFrame();
 }

@@ -48,6 +48,7 @@ static struct FacTopSig
     u16 item, moves[MAX_MON_MOVES];
     u16 species[CTR_FAC_MONS];
     u32 personality[CTR_FAC_MONS];
+    u32 gen5Version;
     u8 order[CTR_FAC_MONS];
 } sFacTopShown;
 
@@ -231,7 +232,8 @@ static void DrawFactoryTop(const ViewState *s, int slot)
     oy = Plate(FTOP_LEFT_X, 36, FTOP_LEFT_W, 148, sCreamPlate, PLATE_STATE_NORMAL);
     FacTopRing(FTOP_LEFT_X + FTOP_LEFT_W / 2, oy + 72, 64, 10, PackRgb(234, 222, 206));
     FacTopEllipse(FTOP_LEFT_X + FTOP_LEFT_W / 2, oy + 128, 52, 8, PackRgb(214, 200, 184));
-    if (slot >= 0)
+    if (!DrawGen5Portrait(species, v->personality[v->focus], v->shiny,
+                          FTOP_LEFT_X + FTOP_LEFT_W / 2 - 64, oy + 6, 128) && slot >= 0)
         DrawSprite2x(sFronts[slot].tiles, 8, 8, FTOP_LEFT_X + FTOP_LEFT_W / 2 - 64, oy + 6, sFronts[slot].pal.c);
     /* The three of the team: their icons in the order chosen, in three boxes
      * spaced evenly along the plate and in the middle of its height. */
@@ -380,6 +382,8 @@ static void FactoryTopFrame(const ViewState *s)
     else
     {
         FacTopSigOf(&sig, v, slot >= 0);
+        if (MenuGen5Matches(v->species[v->focus], v->personality[v->focus], v->shiny))
+            sig.gen5Version = sMenuGen5.version;
         if (sFacTopKind != FTOP_CARD || memcmp(&sig, &sFacTopShown, sizeof(sig)) != 0)
         {
             FactoryTopWarm();

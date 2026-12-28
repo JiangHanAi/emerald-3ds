@@ -2,7 +2,7 @@
 
 These instructions apply to the fork's latest
 [release](https://github.com/JiangHanAi/emerald-3ds/releases/latest), currently
-[v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3).
+[latest release](https://github.com/JiangHanAi/emerald-3ds/releases/latest).
 The upstream [releases](https://github.com/ZallaxDev/emerald-3ds/releases/latest)
 and [website](https://emerald-3ds.com/) are separate; do not mix their files.
 Download the ZIP attached to the release, not the automatically generated
@@ -10,7 +10,7 @@ source-code archives (those are only needed for the builder on Linux and
 macOS, below).
 
 The download **does not contain the game**. You need a clean dump of your own
-Pokémon Emerald (USA, Europe) cartridge for this v0.6.3 release. Its builder
+Pokémon Emerald (USA, Europe) cartridge for the v0.6.4 release. Its builder
 supports English and Simplified Chinese from that ROM; other language variants
 are upstream/source options. The builder generates the game's data pack locally
 from your ROM; it does not upload, copy or modify the ROM. Internet access is
@@ -18,7 +18,7 @@ only needed for optional follower and Gen 5 sprite downloads.
 
 ## 简体中文安装与升级速查
 
-- 下载 [v0.6.3 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.3/Emerald3DS-v0.6.3-Windows.zip)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
+- 下载 [v0.6.4 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/latest)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
 - 选择标准拆分包或单文件直玩版，以 SD 卡根目录或输出目录安装。已有 v0.6.2 时必须重新生成数据；保留存档，建议先备份 SD 卡，不能只替换 `.3dsx`。
 - 进入命名界面，下屏拼音页输入拼音并点击候选字，支持翻页、退格及英文/数字符号页；汉字占两个字节，主角名最多 7B、箱子名 8B、宝可梦昵称 10B。异常状态已汉化，HP 字样不变。
 - 发布包不含游戏 ROM、已生成的游戏数据或存档；连接网络仅用于可选精灵资源。无 `dspfirm.cdc` 时使用内置 OpenDSP 兜底。
@@ -84,7 +84,9 @@ first without loading the fallback image.
 
 ## Update an existing installation
 
-**v0.6.2 → v0.6.3 requires a full update in both bundled languages.** The English
+**For v0.6.4, use the matching full builder to regenerate the data pack or embedded executable in the same game language.** Never assume ABI compatibility with older versions; back up your save first.
+
+Previous release: **v0.6.2 → v0.6.3 requires a full update in both bundled languages.** The English
 ABI changes from `dc1e4098` to `584086c6`, and the Chinese ABI changes from
 `1236133b` to `f45befa6` (pack schema remains 1). Rebuild with the matching
 v0.6.3 builder and the same game language. Do not copy just the new executable
@@ -122,7 +124,7 @@ does not overwrite it.
 
 ## HOME Menu shortcut (optional)
 
-Some upstream releases include `Emerald3DS-Forwarder.cia`. This fork's v0.6.3
+Some upstream releases include `Emerald3DS-Forwarder.cia`. This fork's v0.6.4
 release does not provide a new CIA; the existing compatible forwarder may be kept.
 If your release includes a forwarder, install it once with
 FBI (copy it to the SD card, or use FBI's *Remote Install → Scan QR Code* with
@@ -143,7 +145,7 @@ emerald3ds-builder-cli.exe verify  --pak E:\3ds\emerald3ds\emerald3ds.pak
 
 ### Linux and macOS
 
-For this fork, run its matching source builder below; the v0.6.3 release has no
+For this fork, run its matching source builder below; the v0.6.4 release has no
 standalone macOS package. The upstream web builder is a separate option for upstream releases.
 
 #### Run the builder from source (Linux and macOS)
@@ -152,7 +154,7 @@ standalone macOS package. The upstream web builder is a separate option for upst
    You only need its `payload/` folder; it works on every system.
 2. Download the **source code** of the same release (*Source code (zip)* or
    *(tar.gz)* under the release's assets, or
-   `git clone --branch v0.6.3 https://github.com/JiangHanAi/emerald-3ds`) and
+   `git clone --branch v0.6.4 https://github.com/JiangHanAi/emerald-3ds`) and
    extract it. The builder is its `builder/` folder. Use the source of the
    release you install: an older or newer builder does not match the payload.
 3. Install Python 3.11 or newer and Pillow, for example in a virtual

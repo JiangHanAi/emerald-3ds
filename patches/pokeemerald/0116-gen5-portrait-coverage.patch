@@ -1,0 +1,478 @@
+--- a/src/trainer_pokemon_sprites.c
++++ b/src/trainer_pokemon_sprites.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "sprite.h"
+ #include "window.h"
+ #include "malloc.h"
+@@ -191,6 +194,10 @@
+     sSpritePics[i].paletteTag = paletteTag;
+     sSpritePics[i].spriteId = spriteId;
+     sSpritePics[i].active = TRUE;
++#ifdef PORT_BRIDGE
++    if (!isTrainer)
++        CtrGen5Game_RegisterPortrait(spriteId, species, otId, personality, !isFrontPic, !ignoreDeoxys);
++#endif
+     return spriteId;
+ }
+
+@@ -276,6 +283,9 @@
+     sSpritePics[i].paletteTag = paletteTag;
+     sSpritePics[i].spriteId = spriteId;
+     sSpritePics[i].active = TRUE;
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(spriteId, species, otId, personality, flags == MON_PIC_AFFINE_BACK, TRUE);
++#endif
+     return spriteId;
+ }
+
+--- a/src/pokemon_summary_screen.c
++++ b/src/pokemon_summary_screen.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #ifdef PLATFORM_3DS
+ #include "3ds_extras.h" // optional settings (OPTIONS pages)
+ #endif
+@@ -2166,6 +2169,11 @@
+     view->isEgg = sum->isEgg;
+     view->species = sum->species;
+     view->picSpecies = sum->species2;
++#ifdef PORT_BRIDGE
++    view->deoxysSpeed = gMain.inBattle ? !ShouldIgnoreDeoxysForm(3, sMonSummaryScreen->curMonIndex)
++        : (sMonSummaryScreen->monList.mons == gPlayerParty || sMonSummaryScreen->mode == SUMMARY_MODE_BOX
++           || sMonSummaryScreen->handleDeoxys);
++#endif
+     view->pid = sum->pid;
+     view->shiny = IsMonShiny(mon);
+     CtrSummary_ViewPic(view);
+@@ -5052,6 +5060,12 @@
+ {
+     struct PokeSummary *summary = &sMonSummaryScreen->summary;
+     u8 spriteId = CreateSprite(&gMultiuseSpriteTemplate, 40, 64, 5);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(spriteId, summary->species2, summary->OTID, summary->pid, FALSE,
++        gMain.inBattle ? !ShouldIgnoreDeoxysForm(3, sMonSummaryScreen->curMonIndex)
++        : (sMonSummaryScreen->monList.mons == gPlayerParty || sMonSummaryScreen->mode == SUMMARY_MODE_BOX
++           || sMonSummaryScreen->handleDeoxys));
++#endif
+
+     FreeSpriteOamMatrix(&gSprites[spriteId]);
+     gSprites[spriteId].data[0] = summary->species2;
+--- a/src/pokemon_storage_system.c
++++ b/src/pokemon_storage_system.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "malloc.h"
+ #include "bg.h"
+ #include "data.h"
+@@ -504,6 +507,9 @@
+     u8 cursorPalNums[2];
+     const u32 *displayMonPalette;
+     u32 displayMonPersonality;
++#ifdef PORT_BRIDGE
++    u32 ctrDisplayOtId;
++#endif
+     u16 displayMonSpecies;
+     u16 displayMonItemId;
+     u16 displayUnusedVar;
+@@ -4093,10 +4099,17 @@
+         CpuCopy32(sStorage->tileBuffer, sStorage->displayMonTilePtr, MON_PIC_SIZE);
+         LoadPalette(sStorage->displayMonPalBuffer, sStorage->displayMonPalOffset, PLTT_SIZE_4BPP);
+         sStorage->displayMonSprite->invisible = FALSE;
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(sStorage->displayMonSprite - gSprites, species,
++                                    sStorage->ctrDisplayOtId, pid, FALSE, TRUE);
++#endif
+     }
+     else
+     {
+         sStorage->displayMonSprite->invisible = TRUE;
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(sStorage->displayMonSprite - gSprites, SPECIES_NONE, 0, 0, FALSE, FALSE);
++#endif
+     }
+ }
+
+@@ -7014,6 +7027,9 @@
+             sStorage->displayMonLevel = GetMonData(mon, MON_DATA_LEVEL);
+             sStorage->displayMonMarkings = GetMonData(mon, MON_DATA_MARKINGS);
+             sStorage->displayMonPersonality = GetMonData(mon, MON_DATA_PERSONALITY);
++#ifdef PORT_BRIDGE
++            sStorage->ctrDisplayOtId = GetMonData(mon, MON_DATA_OT_ID);
++#endif
+             sStorage->displayMonPalette = GetMonFrontSpritePal(mon);
+             gender = GetMonGender(mon);
+             sStorage->displayMonItemId = GetMonData(mon, MON_DATA_HELD_ITEM);
+@@ -7039,6 +7055,9 @@
+             sStorage->displayMonLevel = GetLevelFromBoxMonExp(boxMon);
+             sStorage->displayMonMarkings = GetBoxMonData(boxMon, MON_DATA_MARKINGS);
+             sStorage->displayMonPersonality = GetBoxMonData(boxMon, MON_DATA_PERSONALITY);
++#ifdef PORT_BRIDGE
++            sStorage->ctrDisplayOtId = otId;
++#endif
+             sStorage->displayMonPalette = GetMonSpritePalFromSpeciesAndPersonality(sStorage->displayMonSpecies, otId, sStorage->displayMonPersonality);
+             gender = GetGenderFromSpeciesAndPersonality(sStorage->displayMonSpecies, sStorage->displayMonPersonality);
+             sStorage->displayMonItemId = GetBoxMonData(boxMon, MON_DATA_HELD_ITEM);
+--- a/src/egg_hatch.c
++++ b/src/egg_hatch.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "pokemon.h"
+ #include "egg_hatch.h"
+ #include "pokedex.h"
+@@ -458,6 +461,10 @@
+         // Create mon sprite
+         SetMultiuseSpriteTemplateToPokemon(GetMonSpritePalStruct(mon)->tag, position);
+         spriteId = CreateSprite(&gMultiuseSpriteTemplate, EGG_X, EGG_Y, 6);
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(spriteId, GetMonData(mon, MON_DATA_SPECIES),
++            GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, FALSE);
++#endif
+         gSprites[spriteId].invisible = TRUE;
+         gSprites[spriteId].callback = SpriteCallbackDummy;
+         break;
+--- a/src/evolution_scene.c
++++ b/src/evolution_scene.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #ifdef PLATFORM_3DS
+ #include "3ds_extras.h" // optional settings (OPTIONS pages)
+ #endif
+@@ -291,6 +294,9 @@
+     SetMultiuseSpriteTemplateToPokemon(currSpecies, B_POSITION_OPPONENT_LEFT);
+     gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+     sEvoStructPtr->preEvoSpriteId = id = CreateSprite(&gMultiuseSpriteTemplate, 120, 64, 30);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(id, currSpecies, trainerId, personality, FALSE, FALSE);
++#endif
+
+     gSprites[id].callback = SpriteCallbackDummy_2;
+     gSprites[id].oam.paletteNum = 1;
+@@ -306,6 +312,9 @@
+     SetMultiuseSpriteTemplateToPokemon(postEvoSpecies, B_POSITION_OPPONENT_RIGHT);
+     gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+     sEvoStructPtr->postEvoSpriteId = id = CreateSprite(&gMultiuseSpriteTemplate, 120, 64, 30);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(id, postEvoSpecies, GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, FALSE);
++#endif
+     gSprites[id].callback = SpriteCallbackDummy_2;
+     gSprites[id].oam.paletteNum = 2;
+     gSprites[id].invisible = TRUE;
+@@ -387,6 +396,9 @@
+     SetMultiuseSpriteTemplateToPokemon(postEvoSpecies, B_POSITION_OPPONENT_RIGHT);
+     gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+     sEvoStructPtr->postEvoSpriteId = id = CreateSprite(&gMultiuseSpriteTemplate, 120, 64, 30);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(id, postEvoSpecies, GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, FALSE);
++#endif
+
+     gSprites[id].callback = SpriteCallbackDummy_2;
+     gSprites[id].oam.paletteNum = 2;
+@@ -464,6 +476,9 @@
+             SetMultiuseSpriteTemplateToPokemon(postEvoSpecies, B_POSITION_OPPONENT_LEFT);
+             gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+             sEvoStructPtr->postEvoSpriteId = id = CreateSprite(&gMultiuseSpriteTemplate, 120, 64, 30);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(id, postEvoSpecies, GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, FALSE);
++#endif
+
+             gSprites[id].callback = SpriteCallbackDummy_2;
+             gSprites[id].oam.paletteNum = 2;
+@@ -523,6 +538,9 @@
+     SetMultiuseSpriteTemplateToPokemon(postEvoSpecies, B_POSITION_OPPONENT_LEFT);
+     gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+     sEvoStructPtr->postEvoSpriteId = id = CreateSprite(&gMultiuseSpriteTemplate, 120, 64, 30);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(id, postEvoSpecies, GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, FALSE);
++#endif
+
+     gSprites[id].callback = SpriteCallbackDummy_2;
+     gSprites[id].oam.paletteNum = 2;
+--- a/src/trade.c
++++ b/src/trade.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "malloc.h"
+ #include "battle_anim.h"
+ #include "battle_interface.h"
+@@ -2915,6 +2918,11 @@
+     case 1:
+         SetMultiuseSpriteTemplateToPokemon(GetMonSpritePalStruct(mon)->tag, pos);
+         sTradeAnim->monSpriteIds[whichParty] = CreateSprite(&gMultiuseSpriteTemplate, 120, 60, 6);
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(sTradeAnim->monSpriteIds[whichParty],
++            GetMonData(mon, MON_DATA_SPECIES_OR_EGG), GetMonData(mon, MON_DATA_OT_ID),
++            GetMonData(mon, MON_DATA_PERSONALITY), FALSE, whichParty == TRADE_PLAYER);
++#endif
+         gSprites[sTradeAnim->monSpriteIds[whichParty]].invisible = TRUE;
+         gSprites[sTradeAnim->monSpriteIds[whichParty]].callback = SpriteCallbackDummy;
+         break;
+@@ -3910,6 +3918,9 @@
+         break;
+     case STATE_SHOW_NEW_MON:
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].x = 120;
++#ifdef PORT_BRIDGE
++        CtrGen5Game_UpdatePortraitForm(sTradeAnim->monSpriteIds[TRADE_PARTNER], TRUE);
++#endif
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].y = gMonFrontPicCoords[sTradeAnim->monSpecies[TRADE_PARTNER]].y_offset + 60;
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].x2 = 0;
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].y2 = 0;
+@@ -4407,6 +4418,9 @@
+         break;
+     case STATE_SHOW_NEW_MON:
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].x = 120;
++#ifdef PORT_BRIDGE
++        CtrGen5Game_UpdatePortraitForm(sTradeAnim->monSpriteIds[TRADE_PARTNER], TRUE);
++#endif
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].y = gMonFrontPicCoords[sTradeAnim->monSpecies[TRADE_PARTNER]].y_offset + 60;
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].x2 = 0;
+         gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].y2 = 0;
+--- a/src/contest.c
++++ b/src/contest.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "gpu_regs.h"
+ #include "bg.h"
+ #include "malloc.h"
+@@ -3201,6 +3204,9 @@
+     spriteId = CreateSprite(&gMultiuseSpriteTemplate, 0x70, GetBattlerSpriteFinal_Y(2, species, FALSE), 30);
+ #endif
+     gSprites[spriteId].oam.paletteNum = 2;
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(spriteId, species, otId, personality, TRUE, index == gContestPlayerMonIndex);
++#endif
+     gSprites[spriteId].oam.priority = 2;
+     gSprites[spriteId].subpriority = GetBattlerSpriteSubpriority(2);
+     gSprites[spriteId].callback = SpriteCallbackDummy;
+--- a/src/contest_util.c
++++ b/src/contest_util.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "malloc.h"
+ #include "battle.h"
+ #include "battle_gfx_sfx_util.h"
+@@ -921,6 +924,9 @@
+         SetMultiuseSpriteTemplateToPokemon(species, B_POSITION_OPPONENT_LEFT);
+         gMultiuseSpriteTemplate.paletteTag = pokePal->tag;
+         spriteId = CreateSprite(&gMultiuseSpriteTemplate, DISPLAY_WIDTH + 32, DISPLAY_HEIGHT / 2, 10);
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(spriteId, species, otId, personality, FALSE, i == gContestPlayerMonIndex);
++#endif
+         gSprites[spriteId].data[1] = species;
+         gSprites[spriteId].oam.priority = 0;
+         gSprites[spriteId].callback = SpriteCB_WinnerMonSlideIn;
+@@ -2671,6 +2677,9 @@
+         SetMultiuseSpriteTemplateToPokemon(species, B_POSITION_OPPONENT_LEFT);
+         gMultiuseSpriteTemplate.paletteTag = palette->tag;
+         spriteId = CreateSprite(&gMultiuseSpriteTemplate, (left + 1) * 8 + 32, (top * 8) + 40, 0);
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(spriteId, species, otId, personality, FALSE, gSpecialVar_0x8006 == gContestPlayerMonIndex);
++#endif
+
+         if (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
+         {
+--- a/src/pokeblock_feed.c
++++ b/src/pokeblock_feed.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "malloc.h"
+ #include "battle.h"
+ #include "bg.h"
+@@ -909,6 +912,9 @@
+ {
+     u16 species = GetMonData(mon, MON_DATA_SPECIES_OR_EGG);
+     u8 spriteId = CreateSprite(&gMultiuseSpriteTemplate, MON_X, MON_Y, 2);
++#ifdef PORT_BRIDGE
++    CtrGen5Game_RegisterPortrait(spriteId, species, GetMonData(mon, MON_DATA_OT_ID), GetMonData(mon, MON_DATA_PERSONALITY), FALSE, TRUE);
++#endif
+
+     sPokeblockFeed->species = species;
+     sPokeblockFeed->monSpriteId_ = spriteId;
+--- a/src/pokemon_jump.c
++++ b/src/pokemon_jump.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "malloc.h"
+ #include "battle_anim.h"
+ #include "bg.h"
+@@ -2744,6 +2747,9 @@
+         spriteTemplate.tileTag += multiplayerId;
+         spriteTemplate.paletteTag += multiplayerId;
+         spriteId = CreateSprite(&spriteTemplate, x, y, subpriority);
++#ifdef PORT_BRIDGE
++        CtrGen5Game_RegisterPortrait(spriteId, monInfo->species, monInfo->otId, monInfo->personality, FALSE, TRUE);
++#endif
+         if (spriteId != MAX_SPRITES)
+         {
+             jumpGfx->monSprites[multiplayerId] = &gSprites[spriteId];
+--- a/src/pokenav_conditions.c
++++ b/src/pokenav_conditions.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "data.h"
+ #include "decompress.h"
+ #include "main.h"
+@@ -18,6 +21,10 @@
+ struct Pokenav_ConditionMenu
+ {
+     u32 monPal[CONDITION_MONS_LOADED][0x20];
++#ifdef PORT_BRIDGE
++    u16 ctrSpecies[CONDITION_MONS_LOADED];
++    u32 ctrOt[CONDITION_MONS_LOADED], ctrPid[CONDITION_MONS_LOADED];
++#endif
+     u8 fill[0x180];
+     u32 monPicGfx[CONDITION_MONS_LOADED][MON_PIC_SIZE];
+     bool8 inSearchMode;
+@@ -527,16 +534,36 @@
+     struct PokenavMonList *monListPtr = GetSubstructPtr(POKENAV_SUBSTRUCT_MON_LIST);
+
+     if (listId == (IsConditionMenuSearchMode() ? monListPtr->listCount : monListPtr->listCount - 1))
++    {
++#ifdef PORT_BRIDGE
++        menu->ctrSpecies[loadId] = SPECIES_NONE;
++#endif
+         return;
++    }
+
+     boxId = monListPtr->monData[listId].boxId;
+     monId = monListPtr->monData[listId].monId;
+     species = GetBoxOrPartyMonData(boxId, monId, MON_DATA_SPECIES_OR_EGG, NULL);
+     tid = GetBoxOrPartyMonData(boxId, monId, MON_DATA_OT_ID, NULL);
+     personality = GetBoxOrPartyMonData(boxId, monId, MON_DATA_PERSONALITY, NULL);
++#ifdef PORT_BRIDGE
++    menu->ctrSpecies[loadId] = species;
++    menu->ctrOt[loadId] = tid;
++    menu->ctrPid[loadId] = personality;
++#endif
+     LoadSpecialPokePic(&gMonFrontPicTable[species], menu->monPicGfx[loadId], species, personality, TRUE);
+     LZ77UnCompWram(GetMonSpritePalFromSpeciesAndPersonality(species, tid, personality), menu->monPal[loadId]);
+ }
++
++#ifdef PORT_BRIDGE
++void CtrCondition_RegisterPortrait(unsigned spriteId, unsigned loadId)
++{
++    struct Pokenav_ConditionMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU);
++    if (loadId < CONDITION_MONS_LOADED)
++        CtrGen5Game_RegisterPortrait(spriteId, menu->ctrSpecies[loadId], menu->ctrOt[loadId],
++                                    menu->ctrPid[loadId], FALSE, TRUE);
++}
++#endif
+
+ u16 GetMonListCount(void)
+ {
+--- a/src/pokenav_conditions_gfx.c
++++ b/src/pokenav_conditions_gfx.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "bg.h"
+ #include "window.h"
+ #include "pokenav.h"
+@@ -808,6 +811,9 @@
+     struct SpritePalette sprPal;
+     u8 spriteId;
+     struct Pokenav_ConditionMenuGfx *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
++#ifdef PORT_BRIDGE
++    extern void CtrCondition_RegisterPortrait(unsigned spriteId, unsigned loadId);
++#endif
+
+     if (menu->monPicSpriteId == SPRITE_NONE)
+     {
+@@ -837,6 +843,10 @@
+         DmaCopy16Defvars(3, GetConditionMonPicGfx(id), menu->monGfxPtr, MON_PIC_SIZE);
+         LoadPalette(GetConditionMonPal(id), menu->monPalIndex, PLTT_SIZE_4BPP);
+     }
++#ifdef PORT_BRIDGE
++    if (menu->monPicSpriteId != SPRITE_NONE)
++        CtrCondition_RegisterPortrait(menu->monPicSpriteId, id);
++#endif
+ }
+
+ static void VBlankCB_PokenavConditionGraph(void)
+--- a/src/use_pokeblock.c
++++ b/src/use_pokeblock.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#ifdef PORT_BRIDGE
++#include "3ds_gen5_sprite.h"
++#endif
+ #include "main.h"
+ #include "dma3.h"
+ #include "pokeblock.h"
+@@ -1196,6 +1199,10 @@
+     LoadMonInfo(prevSelection, 2);
+ }
+
++#ifdef PORT_BRIDGE
++static u16 sCtrBlockSpecies[3];
++static u32 sCtrBlockOt[3], sCtrBlockPid[3];
++#endif
+ static void LoadMonInfo(s16 partyId, u8 loadId)
+ {
+     u8 boxId = sMenu->party[partyId].boxId;
+@@ -1206,6 +1213,18 @@
+     GetConditionMenuMonNameAndLocString(sMenu->locationStrings[loadId], sMenu->monNameStrings[loadId], boxId, monId, partyId, numSelections, excludesCancel);
+     GetConditionMenuMonConditions(&sMenu->graph, sMenu->numSparkles, boxId, monId, partyId, loadId, numSelections, excludesCancel);
+     GetConditionMenuMonGfx(sMenu->partySheets[loadId], sMenu->partyPalettes[loadId], boxId, monId, partyId, numSelections, excludesCancel);
++#ifdef PORT_BRIDGE
++    if (loadId < 3)
++    {
++        sCtrBlockSpecies[loadId] = partyId == numSelections-1 ? SPECIES_NONE
++            : GetBoxOrPartyMonData(boxId,monId,MON_DATA_SPECIES_OR_EGG,NULL);
++        if (sCtrBlockSpecies[loadId] != SPECIES_NONE)
++        {
++            sCtrBlockOt[loadId] = GetBoxOrPartyMonData(boxId,monId,MON_DATA_OT_ID,NULL);
++            sCtrBlockPid[loadId] = GetBoxOrPartyMonData(boxId,monId,MON_DATA_PERSONALITY,NULL);
++        }
++    }
++#endif
+ }
+
+ static void UpdateMonPic(u8 loadId)
+@@ -1244,6 +1263,11 @@
+         Dma3CopyLarge16_(sMenu->partySheets[loadId], sMenu->curMonTileStart, MON_PIC_SIZE);
+         LoadPalette(sMenu->partyPalettes[loadId], sMenu->curMonPalette, PLTT_SIZE_4BPP);
+     }
++#ifdef PORT_BRIDGE
++    if (loadId < 3 && sMenu->curMonSpriteId != SPRITE_NONE)
++        CtrGen5Game_RegisterPortrait(sMenu->curMonSpriteId, sCtrBlockSpecies[loadId], sCtrBlockOt[loadId],
++                                    sCtrBlockPid[loadId], FALSE, TRUE);
++#endif
+ }
+
+ static void LoadAndCreateSelectionIcons(void)

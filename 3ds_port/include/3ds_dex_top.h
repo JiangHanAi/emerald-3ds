@@ -39,7 +39,7 @@ void CtrDexTopGame_Frame(void);
  * RGBA5551 frames (rows top to bottom, 0 = transparent), copied here, and
  * `name` the species' name in ASCII.
  */
-void CtrDexTop_Show(uint16_t national, const uint16_t *picture, unsigned frames, const char *name);
+void CtrDexTop_Show(uint16_t national, uint8_t form, const uint16_t *picture, unsigned frames, const char *name);
 /* The backdrop for the Pokémon just shown, row by row (RGBA5551), after
  * Begin; used once all its rows are in. Show keeps the last one: Begin
  * drops it (a Pokémon of another terrain). */

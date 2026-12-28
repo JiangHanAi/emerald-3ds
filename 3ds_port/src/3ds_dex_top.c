@@ -69,6 +69,7 @@
 /* What the game side handed over. */
 static bool sActive;
 static uint16_t sNational;
+static uint8_t sGen5Form;
 static unsigned sFrames;
 static uint16_t sPicture[FRAMES][DIM * DIM];
 static char sName[CTR_DEX_TOP_NAME];
@@ -205,11 +206,12 @@ static void PlanesUpdate(void)
 }
 #endif
 
-void CtrDexTop_Show(uint16_t national, const uint16_t *picture, unsigned frames, const char *name)
+void CtrDexTop_Show(uint16_t national, uint8_t form, const uint16_t *picture, unsigned frames, const char *name)
 {
     if (!sActive) sTick = 0;
     sActive = true;
     sNational = picture != NULL && frames > 0 ? national : 0;
+    sGen5Form = form;
     sFrames = sNational ? (frames > FRAMES ? FRAMES : frames) : 0;
     if (sFrames) memcpy(sPicture, picture, sFrames * sizeof(sPicture[0]));
     snprintf(sName, sizeof(sName), "%s", sNational && name ? name : "");
@@ -308,7 +310,7 @@ void CtrDexTop_Upload(void)
 #ifdef CTR_STEREO_BATTLE
     PlanesUpdate();
 #endif
-    sGen5Ready = (sNational != 0 && CtrGen5_PrepareDex((uint16_t)sNational, 0u, false));
+    sGen5Ready = (sNational != 0 && CtrGen5_PrepareDex(sNational, sGen5Form, false));
     if (sBackdropDirty)
     {
         uint16_t *texels = sBackdropTex.data;
@@ -611,7 +613,7 @@ void CtrDexTop_DrawEye(float sign, float slider)
         const float y = PICTURE_CY - DIM / 2 * PICTURE_SCALE;
 
 #ifdef CTR_STEREO_BATTLE
-        if (sPlanesGroups >= 2 && sPlanesTexAllocated && sPlanesNational == sNational && sign != 0.0f
+        if (!sGen5Ready && sPlanesGroups >= 2 && sPlanesTexAllocated && sPlanesNational == sNational && sign != 0.0f
          && slider > 0.0f && CtrStereoBattle_Enabled())
         {
             /* The stack of planes, each a whole screen pixel (half a GBA

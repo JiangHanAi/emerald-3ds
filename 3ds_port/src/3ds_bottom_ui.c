@@ -963,6 +963,9 @@ static u8 HitTest(int x, int y)
 #include "3ds_bottom_shell.inc"
 #include "3ds_bottom_field.inc"
 #include "3ds_bottom_options.inc"
+static bool8 sAreaRedraw;
+#include "3ds_gen5_sprite.h"
+#include "3ds_bottom_gen5.inc"
 #include "3ds_bottom_game.inc"
 #include "3ds_bottom_naming.inc"
 #include "3ds_bottom_chat.inc"
@@ -1501,6 +1504,9 @@ void CtrBottom_Frame(void)
     }
     else
         sIconsReady = sIconsIn = TRUE;
+    /* The CPU preview is prepared on the game thread, not in a draw call.
+     * Only a new frame (or ready/fallback transition) dirties the portrait. */
+    BottomGen5Update(&sState);
     /* The Rental Pokemon's panel on the top screen. */
     FactoryTopFrame(&sState);
     /* The main menu's saved game, as its trainer card on the top screen. */

@@ -1,6 +1,6 @@
 # Emerald 3DS 简体中文增强版技术说明文档
 
-本文档基于 `v0.6.3` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化与离线拼音命名**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
+本文档基于 `v0.6.4` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化与离线拼音命名**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
 
 ---
 
@@ -92,6 +92,7 @@
 - 支持外部目录 `sdmc:/3ds/emerald3ds/gen5_sprites/` 流式只读加载，也支持在打包阶段写入 `emerald3ds.pak` 或内嵌至单文件 `.3dsx` 的 `gen5_sprites/`。
 - 通过独立后台线程异步读盘解码；当文件缺失、尚未加载完成、检验失败或遇到训练家立绘、蛋、替身玩偶时，**自动静默无缝回退至原版 GBA 战斗贴图**。
 - **图鉴顶屏动态精灵渲染**：[`3ds_dex_top.c`](../3ds_port/src/3ds_dex_top.c) 在图鉴展开时调用 `CtrGen5_PrepareDex()` / `CtrGen5_DrawDex()`（按 `CtrGen5_ComputeDexScale()` 适配 2× 视窗与顶边钳制），直接复用既有 128 KiB 线性堆槽位图集（零新增 VRAM），并在 [`video/present.inc`](../3ds_port/src/video/present.inc) 中按 `CtrGen5_ConsumeTexDirty()` 触发 PICA200 纹理缓存失效；同时 [`3ds_gen5_sprite_game.c`](../3ds_port/src/3ds_gen5_sprite_game.c) 仅在退出战斗时清理战斗槽位，避免在图鉴等非战斗界面反复清空图集。
+- **v0.6.4 多界面动态大图覆盖**：图鉴底屏与原生详情使用 CPU-only 异步预览；经典菜单和演出经精灵身份登记，复用 128 KiB 图集中的 8 个 64×64 槽位，回战斗时恢复 4 个 128×128 槽位。修复图鉴异步结果丢弃与立体层优先级；普通/异色/形态按源身份确定。图片缺失、陈旧 OAM、特殊效果保留原版，不增加 VRAM。详见 [覆盖审计与验证边界](GEN5_PORTRAIT_COVERAGE.md)。
 - 底部触屏 `ENHANCEMENTS` 菜单提供 **`GEN 5 SPRITES`** 开关（键名 `battle_gen5`），由 `3ds_settings.c` 异步持久化至 `sdmc:/3ds/emerald3ds/settings.txt`。
 - 构建器侧（[`gen5.py`](../builder/emerald3ds_builder/gen5.py)）采用多进程并发转码，写入本机用户目录共享的原子 SHA-256 缓存（`g5s_v1`），并通过 `stats_progress` 回调实时向界面汇报缓存命中与新增下载进度，支持中断后断点续传。
 

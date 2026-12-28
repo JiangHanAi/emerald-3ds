@@ -106,6 +106,16 @@ typedef struct
 {
     Gen5Slot slots[CTR_GEN5_SLOTS];
     uint8_t scratchIndices[CTR_GEN5_PIXELS];
+    /* One CPU-only preview, independent of all four GPU battle slots. */
+    Gen5Slot preview;
+    /* 8 scene portraits use 64x64 subtiles of the existing atlas, never
+     * new GPU memory. Identity and exact OAM attributes are supplied by
+     * the game bridge; slot generations protect asynchronous results. */
+    Gen5Slot portraits[CTR_GEN5_PORTRAIT_SLOTS];
+    uint32_t portraitIdentity[CTR_GEN5_PORTRAIT_SLOTS];
+    unsigned portraitOam[CTR_GEN5_PORTRAIT_SLOTS];
+    uint16_t portraitAttrs[CTR_GEN5_PORTRAIT_SLOTS][3];
+    uint8_t previewIndices[CTR_GEN5_PIXELS];
 } Gen5Arena;
 
 typedef struct
@@ -134,6 +144,29 @@ static uint32_t sBgAnimVersion;
 
 static Gen5Arena *sArena;
 static int sDexSlot = -1;
+static uint32_t sPreviewVersion;
+#define GEN5_PREVIEW_SLOT CTR_GEN5_SLOTS
+#define GEN5_PORTRAIT_FIRST (GEN5_PREVIEW_SLOT + 1u)
+static bool sPortraitAtlas;
+
+static void InvalidateAtlas(void)
+{
+    if (sArena == NULL)
+        return;
+    for (unsigned i = 0; i < CTR_GEN5_SLOTS; ++i)
+        sArena->slots[i].composed = false;
+    for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+        sArena->portraits[i].composed = false;
+}
+
+static void AtlasMode(bool portrait)
+{
+    if (sPortraitAtlas != portrait)
+    {
+        InvalidateAtlas();
+        sPortraitAtlas = portrait;
+    }
+}
 static bool sDirMissing;
 static bool sLoggedCount;
 
@@ -211,11 +244,15 @@ static void DrainReadyQueue(void)
         if (!hasItem)
             break;
 
-        if (sArena != NULL && res.slot < CTR_GEN5_SLOTS)
+        if (sArena != NULL && res.slot < GEN5_PORTRAIT_FIRST + CTR_GEN5_PORTRAIT_SLOTS)
         {
-            Gen5Slot *s = &sArena->slots[res.slot];
+            Gen5Slot *s = res.slot < GEN5_PREVIEW_SLOT ? &sArena->slots[res.slot]
+                : res.slot == GEN5_PREVIEW_SLOT ? &sArena->preview
+                : &sArena->portraits[res.slot - GEN5_PORTRAIT_FIRST];
 
-            if (s->set && res.gen == s->reqGen && KeysEqual(res.key, s->wantedKey))
+            /* A dex request intentionally has no battler set. Match the
+             * outstanding request (including its generation), not set. */
+            if (s->requestSent && res.gen == s->reqGen && KeysEqual(res.key, s->wantedKey))
             {
                 FreeAsset(s->asset);
                 s->asset = res.ok ? res.asset : NULL;
@@ -565,6 +602,9 @@ void CtrGen5_Shutdown(void)
     {
         for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
             ClearSlotAsset(&sArena->slots[i]);
+        ClearSlotAsset(&sArena->preview);
+        for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+            ClearSlotAsset(&sArena->portraits[i]);
         free(sArena);
         sArena = NULL;
     }
@@ -573,6 +613,7 @@ void CtrGen5_Shutdown(void)
     memset(&sTex, 0, sizeof(sTex));
     sTexAllocated = false;
     sTexDirty = false;
+    sPortraitAtlas = false;
 }
 
 bool CtrGen5_Enabled(void)
@@ -587,10 +628,33 @@ void CtrGen5_OnSettingChanged(void)
     if (!CtrGen5_Enabled())
     {
         CtrGen5_ClearBattlers();
+        if (sArena != NULL)
+        {
+            ++sArena->preview.reqGen;
+            sArena->preview.requestSent = false;
+            sArena->preview.wantedKey = (Gen5Key){0};
+            ClearSlotAsset(&sArena->preview);
+            for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+            {
+                Gen5Slot *s = &sArena->portraits[i];
+                ++s->reqGen;
+                s->set = s->requestSent = false;
+                ClearSlotAsset(s);
+            }
+        }
         return;
     }
     if (sArena == NULL)
         return;
+    sArena->preview.assetMissing = false;
+    sArena->preview.requestSent = false;
+    ++sArena->preview.reqGen;
+    for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+    {
+        sArena->portraits[i].assetMissing = false;
+        sArena->portraits[i].requestSent = false;
+        ++sArena->portraits[i].reqGen;
+    }
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
     {
         Gen5Slot *s = &sArena->slots[i];
@@ -895,6 +959,8 @@ unsigned CtrGen5_Frame(const void *memory, bool battle, uint32_t skip[4])
     int matchedObjWin[CTR_GEN5_SLOTS];
 
     memset(skip, 0, 4u * sizeof(uint32_t));
+    if (battle)
+        AtlasMode(false);
     sBgMask = 0u;
     DrainReadyQueue();
     if (sArena != NULL)
@@ -1157,6 +1223,131 @@ bool CtrGen5_ConsumeTexDirty(void)
     return dirty;
 }
 
+void CtrGen5_SetPortraitSlot(unsigned slot, uint32_t identity, unsigned oam,
+                             uint16_t attr0, uint16_t attr1, uint16_t attr2,
+                             uint16_t national, uint8_t form, bool isBack, bool shiny)
+{
+    Gen5Slot *s;
+    Gen5Key key = {national, form, isBack, shiny};
+    if (slot >= CTR_GEN5_PORTRAIT_SLOTS || !CtrGen5_Enabled())
+        return;
+    if (sArena == NULL && !national)
+        return;
+    if (!EnsureArena())
+        return;
+    s = &sArena->portraits[slot];
+    if (!national || !identity || national > CTR_GEN5_MAX_SPECIES || form > 99u)
+    {
+        if (s->set)
+        {
+            ++s->reqGen;
+            s->set = s->requestSent = false;
+            ClearSlotAsset(s);
+        }
+        return;
+    }
+    if (!s->set || !KeysEqual(key, s->wantedKey) || sArena->portraitIdentity[slot] != identity)
+    {
+        ++s->reqGen;
+        ClearSlotAsset(s);
+        s->wantedKey = key;
+        s->set = true;
+        s->requestSent = false;
+        s->animSpeedPct = 100u;
+    }
+    sArena->portraitIdentity[slot] = identity;
+    sArena->portraitOam[slot] = oam;
+    sArena->portraitAttrs[slot][0] = attr0;
+    sArena->portraitAttrs[slot][1] = attr1;
+    sArena->portraitAttrs[slot][2] = attr2;
+    if (!s->requestSent && !s->assetMissing && s->asset == NULL)
+        QueueLoad(GEN5_PORTRAIT_FIRST + slot, s);
+}
+
+unsigned CtrGen5_PortraitFrame(const void *memory, bool active, uint32_t skip[4])
+{
+    const CtrVideoMemory *mem = memory;
+    unsigned found = 0;
+    bool written = false;
+    if (!active || !sArena || !mem || !sTexAllocated || !CtrGen5_Enabled()
+        || !(mem->regs[0] & 0x1000u) || !(mem->regs[0] & 0x40u))
+        return 0;
+    DrainReadyQueue();
+    for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+    {
+        Gen5Slot *s = &sArena->portraits[i];
+        unsigned o = sArena->portraitOam[i], frame;
+        const uint16_t *attr = sArena->portraitAttrs[i];
+        const CtrGen5FrameInfo *f;
+        unsigned tileX = (i % 4u) * 64u, tileY = (i / 4u) * 64u;
+        s->oam = -1;
+        if (!s->set || !s->asset || o >= 128u || (skip[o / 32u] & (1u << (o % 32u)))
+            || mem->oam[o * 4u] != attr[0] || mem->oam[o * 4u + 1u] != attr[1]
+            || mem->oam[o * 4u + 2u] != attr[2])
+            continue;
+        /* Special masks, mosaic transitions, 8bpp and non-64x64 sprites
+         * keep their authentic picture and effects. */
+        if ((attr[0] & 0xF800u) != 0u || (attr[1] >> 14) != 3u
+            || !CtrGen5_TileBaseValid(attr[2] & 1023u)
+            || (!(attr[0] & 0x100u) && (attr[0] & 0x200u)))
+            continue;
+        s->ma = s->md = 1.0f;
+        s->mb = s->mc = 0.0f;
+        if (attr[0] & 0x100u)
+        {
+            unsigned m = ((attr[1] >> 9) & 31u) * 16u;
+            s->ma = (int16_t)mem->oam[m+3u] / 256.0f;
+            s->mb = (int16_t)mem->oam[m+7u] / 256.0f;
+            s->mc = (int16_t)mem->oam[m+11u] / 256.0f;
+            s->md = (int16_t)mem->oam[m+15u] / 256.0f;
+            if (fabsf(s->ma*s->md - s->mb*s->mc) < 0.00001f)
+                continue;
+        }
+        AtlasMode(true);
+        AdvanceSlotClock(s, CtrPlatform_Milliseconds());
+        frame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
+                                    s->animAccumMs, s->asset->hdr.totalDurationMs);
+        f = &s->asset->frames[frame];
+        if (!s->composed || s->composedAsset != s->asset || s->composedFrame != frame)
+        {
+            uint16_t *texels = sTex.data;
+            bool invalid = false;
+            if (!CtrGen5_DecompressFrame(s->asset->fileData + f->offset, f->packedSize, f->codec,
+                                         sArena->scratchIndices, CTR_GEN5_PIXELS))
+                invalid = true;
+            for (unsigned j = 0; !invalid && j < CTR_GEN5_PIXELS; ++j)
+                if (sArena->scratchIndices[j] >= s->asset->hdr.paletteColors)
+                    invalid = true;
+            if (invalid)
+            {
+                ClearSlotAsset(s);
+                s->assetMissing = true;
+                continue;
+            }
+            for (unsigned y = 0; y < 64u; ++y)
+                for (unsigned x = 0; x < 64u; ++x)
+                {
+                    int sy = (int)y * 2 + (int)s->asset->hdr.baselineY - 120;
+                    uint8_t idx = sy >= 0 && sy < 128 ? sArena->scratchIndices[sy*128u+x*2u] : 0;
+                    texels[CtrVideo_Texel(tileX+x, tileY+y, CTR_GEN5_ATLAS_DIM)] = s->asset->palette[idx];
+                }
+            s->composed = true;
+            s->composedAsset = s->asset;
+            s->composedFrame = frame;
+            written = true;
+        }
+        s->oam = (int)o;
+        skip[o/32u] |= 1u << (o%32u);
+        ++found;
+    }
+    if (written)
+    {
+        C3D_TexFlush(&sTex);
+        sTexDirty = true;
+    }
+    return found;
+}
+
 static void DrawTexTransformed(Tex3DS_SubTexture sub, float drawX, float drawY, float scale,
                                bool effFlipX, bool effFlipY, bool useAffine,
                                float ma, float mb, float mc, float md,
@@ -1305,6 +1496,31 @@ static void DrawSlotInternal(unsigned slotIdx, const Gen5Slot *s, float x, float
 void CtrGen5_Draw(unsigned oam, float x, float y, bool flipX, bool flipY,
                   const void *tintPtr, float paletteFade, uint16_t paletteFadeColor)
 {
+    if (sPortraitAtlas && sArena != NULL)
+    {
+        for (unsigned i = 0; i < CTR_GEN5_PORTRAIT_SLOTS; ++i)
+        {
+            const Gen5Slot *s = &sArena->portraits[i];
+            if (s->oam == (int)oam && s->composed)
+            {
+                float tx = (float)((i%4u)*64u), ty = (float)((i/4u)*64u);
+                Tex3DS_SubTexture sub = {64,64,tx/256.0f,1.0f-ty/256.0f,
+                                                (tx+64.0f)/256.0f,1.0f-(ty+64.0f)/256.0f};
+                C2D_ImageTint fade;
+                const C2D_ImageTint *tint = tintPtr;
+                if (paletteFade > 0.0f && (!tint || tint->corners[0].blend == 0.0f))
+                {
+                    uint32_t rgba = CtrVideo_RGBA8(paletteFadeColor, true);
+                    C2D_PlainImageTint(&fade, C2D_Color32(rgba>>24,rgba>>16,rgba>>8,255),paletteFade);
+                    tint = &fade;
+                }
+                DrawTexTransformed(sub, x, y, 1.0f, flipX, flipY, true,
+                                   s->ma,s->mb,s->mc,s->md,x+32.0f,y+32.0f,tint);
+                return;
+            }
+        }
+        return;
+    }
     if (!sTexAllocated || sArena == NULL || oam >= 128u)
         return;
     for (unsigned i = 0u; i < CTR_GEN5_SLOTS; ++i)
@@ -1395,6 +1611,68 @@ void CtrGen5_DrawBg(unsigned bg, float viewX, float viewY,
         }
 }
 
+bool CtrGen5_PreviewFrame(uint16_t national, uint8_t formId, bool isShiny,
+                          CtrGen5Preview *out)
+{
+    Gen5Slot *s;
+    Gen5Key key = {national, formId, false, isShiny};
+    unsigned frame;
+    if (out == NULL)
+        return false;
+    memset(out, 0, sizeof(*out));
+    if (!CtrGen5_Enabled() || national > CTR_GEN5_MAX_SPECIES || formId > 99u)
+        return false;
+    if (national == 0u && sArena == NULL)
+        return false;
+    if (!EnsureArena())
+        return false;
+    DrainReadyQueue();
+    s = &sArena->preview;
+    if (!KeysEqual(s->wantedKey, key))
+    {
+        ++s->reqGen;
+        ClearSlotAsset(s);
+        s->wantedKey = key;
+        s->requestSent = false;
+        s->animSpeedPct = 100u;
+        s->animAccumMs = s->animSubMs = 0u;
+        s->animLastMs = CtrPlatform_Milliseconds();
+    }
+    if (national == 0u)
+        return false;
+    if (!s->requestSent && !s->assetMissing && s->asset == NULL)
+        QueueLoad(GEN5_PREVIEW_SLOT, s);
+    if (s->asset == NULL)
+        return false;
+    AdvanceSlotClock(s, CtrPlatform_Milliseconds());
+    frame = CtrGen5_FrameAtTime(s->asset->frames, s->asset->hdr.frameCount,
+                                s->animAccumMs, s->asset->hdr.totalDurationMs);
+    if (!s->composed || s->composedAsset != s->asset || s->composedFrame != frame)
+    {
+        const CtrGen5FrameInfo *f = &s->asset->frames[frame];
+        if (!CtrGen5_DecompressFrame(s->asset->fileData + f->offset, f->packedSize,
+                                   f->codec, sArena->previewIndices, CTR_GEN5_PIXELS))
+            goto invalid;
+        for (unsigned i = 0; i < CTR_GEN5_PIXELS; ++i)
+            if (sArena->previewIndices[i] >= s->asset->hdr.paletteColors)
+                goto invalid;
+        s->composed = true;
+        s->composedAsset = s->asset;
+        s->composedFrame = frame;
+        if (++sPreviewVersion == 0u)
+            ++sPreviewVersion;
+    }
+    out->indices = sArena->previewIndices;
+    out->palette = s->asset->palette;
+    out->baselineY = s->asset->hdr.baselineY;
+    out->version = sPreviewVersion;
+    return true;
+invalid:
+    ClearSlotAsset(s);
+    s->assetMissing = true;
+    return false;
+}
+
 bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
 {
     Gen5Key key;
@@ -1403,6 +1681,7 @@ bool CtrGen5_PrepareDex(uint16_t national, uint8_t formId, bool isShiny)
     bool texWritten = false;
 
     sDexSlot = -1;
+    AtlasMode(false);
     if (!CtrGen5_Enabled() || !sTexAllocated || national == 0u || !EnsureArena())
         return false;
 
