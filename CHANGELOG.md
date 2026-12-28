@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.6.4 — 2026-12-28
+
+- Gen 5 animation: fix Pokédex async portrait loading and stereo layer priority.
+- Cover native and classic large Pokémon portraits: Dex, Summary, PC, nickname,
+  starter choice, evolution, hatch, trade, contest, PokéNav, Hall of Fame and
+  other registered scene portraits. Preserve shiny and form identity.
+- Reuse the existing 128 KiB atlas and asynchronous load path; keep small icons,
+  silhouettes, non-Pokémon art and unsupported effect/sprite modes unchanged.
+- Rebase five locale source indexes without altering referenced text/ROM offsets.
+- See the [coverage audit](docs/GEN5_PORTRAIT_COVERAGE.md) and
+  [candidate CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52305615849).
+  Rebuild the data pack or embedded executable with the matching new builder.
+  Real-hardware visual acceptance has not been completed.
+
 ## 0.6.3 — 2026-12-28
 
 [Published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) · [CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247258825) · [Release build](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247302138).

@@ -17,7 +17,11 @@ contains a ROM, a data pack or anything extracted from the game.
 | `web-manifest.json` | the same manifest on its own, read by the website without downloading the payload |
 | `SHA256SUMS.txt` | SHA-256 of every asset above |
 
-## Fork release workflow (v0.6.3)
+## Fork release workflow
+
+For v0.6.4 run the workflow with `version=0.6.4`, `chinese=true` and `publish_release=false` to validate the exact candidate before publishing seven audited engine-only and builder assets. Retain previous tags. Compare both manifest ABIs to the previous release; require a full regeneration in the matching builder.
+
+### Historical v0.6.3 evidence
 
 This fork's [v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) uses the `Build Release` workflow from `main` with `version=0.6.3`, `chinese=true`, and strict Windows/WebPayload audits. Its seven assets are the Windows ZIP, WebPayload ZIP, English and Chinese engine-only 3DSX, SMDH, manifest and SHA256SUMS. No macOS package, ROM, generated game data pack or CIA is included in this release.
 
