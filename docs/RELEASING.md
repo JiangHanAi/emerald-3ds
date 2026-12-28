@@ -21,6 +21,10 @@ contains a ROM, a data pack or anything extracted from the game.
 
 For v0.6.4 run the workflow with `version=0.6.4`, `chinese=true` and `publish_release=false` to validate the exact candidate before publishing seven audited engine-only and builder assets. Retain previous tags. Compare both manifest ABIs to the previous release; require a full regeneration in the matching builder.
 
+### Published v0.6.4 evidence
+
+[Release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4) · [main CI 5/5](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314117453) · [release build 2/2](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314130208). Exact source `05b48f950a0f98d0db6f7afd333035060a45e63d`; the final artifact `18061518399` SHA-256 `0ce582599b68a37e50fb5b3d0a0af48e9a532c80c5419e5d8998828419fe9d81`. Seven release assets and 37 Windows payload hashes independently verified. Full regeneration required: English `584086c6` → `6270d1cb`, Simplified Chinese `f45befa6` → `c7966dc6`; pack schema 1. No macOS or CIA package; real hardware visual acceptance still pending.
+
 ### Historical v0.6.3 evidence
 
 This fork's [v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3) uses the `Build Release` workflow from `main` with `version=0.6.3`, `chinese=true`, and strict Windows/WebPayload audits. Its seven assets are the Windows ZIP, WebPayload ZIP, English and Chinese engine-only 3DSX, SMDH, manifest and SHA256SUMS. No macOS package, ROM, generated game data pack or CIA is included in this release.

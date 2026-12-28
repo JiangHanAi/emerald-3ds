@@ -127,7 +127,11 @@
   - [`release.yml`](../.github/workflows/release.yml)：手动触发 `Build Release` 时在锁定 Docker 环境编译英文与 `--chinese` 中文引擎、配方与预编译体素，再在 Windows Runner 打包 `Emerald3DS-Builder.exe`，执行携带真实基准 ROM 的 `release_audit.py --strict --rom` 审计并输出 `SHA256SUMS.txt` 与 GitHub Release 资产。
 
 
-### 5.1 v0.6.3 发布与升级验收
+### 5.1 v0.6.4 发布与升级验收
+
+- [正式 Release v0.6.4](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4)，发行源码 `05b48f950a0f98d0db6f7afd333035060a45e63d`。[主线 CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314117453) 5/5、[发行构建](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314130208) 2/2；7 个附件及 37 个 Windows payload 哈希校验通过。英文 ABI `584086c6` → `6270d1cb`，简体中文 `f45befa6` → `c7966dc6`（pack schema 1），必须全量重新生成数据；真机画面尚未独立验收。
+
+#### v0.6.3
 
 - [正式 Release v0.6.3](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.3)，发行源码 `0e84308a1baeadfb909e01485872f1d668483300`。附英文、简体中文的 engine-only 3DSX、Windows Builder、WebPayload、SMDH、manifest、SHA256SUMS；未发布 macOS 包或新 CIA。
 - [主线 CI 52247258825](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247258825) 5/5、[发行构建 52247302138](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52247302138) 2/2 通过；Windows ZIP 120 文件、WebPayload 55 文件的严格 ROM 审计均零问题；正式发行 7 个附件和 37 个 Windows payload 哈希校验通过。实际真机／模拟器画面仍待单独验收。

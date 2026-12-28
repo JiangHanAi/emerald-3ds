@@ -21,7 +21,7 @@
 
 本仓库基于上游 **[ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds)** 构建，在原版双屏 3D 体素、昼夜光照与触屏交互特性之外，重点新增并维护以下内容：
 
-**发行版本：[最新正式版本](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** · [v0.6.4 更新日志](CHANGELOG.md#064--2026-12-28) · [Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/latest)
+**发行版本：[v0.6.4 正式版本](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4)** · [v0.6.4 更新日志](CHANGELOG.md#064--2026-12-28) · [Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.4/Emerald3DS-v0.6.4-Windows.zip)
 
 - **离线中文拼音输入法（v0.6.3）**：中文命名界面默认打开下屏拼音页，支持触屏 QWERTY、候选字翻页、退格、光标编辑及双字节汉字预览。沿用原版存档字节预算：主角名 7B、箱子名 8B、宝可梦昵称 10B（汉字占 2B）。
 - **译名与异常状态（v0.6.3）**：审校已确认的 154 项术语及关联对白，保留指定译名例外及已有字库编码；战斗、队伍、详情页的中毒、麻痹、睡眠、冰冻、烧伤、病毒、濒死等状态标识根据界面汉化，血量统一保留 `HP`。
@@ -34,7 +34,7 @@
 
 ### 中文版安装与打包步骤
 
-新版同时提供英语和简体中文引擎。升级到 v0.6.4 时，请使用对应版本的构建器**完整重新生成游戏数据包或单文件版**，不要混用旧数据包及新引擎。安装器会备份现有存档及相关进度；建议先备份 SD 卡存档。[详细安装与升级指南](docs/INSTALLATION.md)
+新版同时提供英语和简体中文引擎。升级到 v0.6.4 时，请使用对应版本的构建器**完整重新生成游戏数据包或单文件版**，不要混用旧数据包及新引擎。安装器会备份现有存档及相关进度；建议先备份 SD 卡存档。英文数据 ABI `584086c6` → `6270d1cb`，简体中文 `f45befa6` → `c7966dc6`（pack schema 1）。[详细安装与升级指南](docs/INSTALLATION.md)
 
 1. 前往 **[Releases 下载页面](https://github.com/JiangHanAi/emerald-3ds/releases/latest)** 下载最新的 **`Emerald3DS-vX.Y.Z-Windows.zip`** 并完整解压到同一文件夹。
 2. 自行准备合法提取的原版美/欧版《宝可梦 绿宝石》GBA ROM（`Pokémon Emerald (USA, Europe)`，SHA-1：`f3ae088181bf583e55daf962a92bb46f4f1d07b7`）。

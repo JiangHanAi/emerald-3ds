@@ -2,6 +2,10 @@
 
 ## 0.6.4 — 2026-12-28
 
+[Published release](https://github.com/JiangHanAi/emerald-3ds/releases/tag/v0.6.4) · [main CI](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314117453) · [release build](https://github.com/JiangHanAi/emerald-3ds/actions/runs/52314130208).
+
+**Full update required from v0.6.3:** English `584086c6` → `6270d1cb`, Simplified Chinese `f45befa6` → `c7966dc6`; pack schema 1. Seven release assets and 37 Windows payload hashes verified; no independent real-hardware visual acceptance.
+
 - Gen 5 animation: fix Pokédex async portrait loading and stereo layer priority.
 - Cover native and classic large Pokémon portraits: Dex, Summary, PC, nickname,
   starter choice, evolution, hatch, trade, contest, PokéNav, Hall of Fame and

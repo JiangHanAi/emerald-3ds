@@ -18,7 +18,7 @@ only needed for optional follower and Gen 5 sprite downloads.
 
 ## 简体中文安装与升级速查
 
-- 下载 [v0.6.4 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/latest)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
+- 下载 [v0.6.4 Windows 构建器](https://github.com/JiangHanAi/emerald-3ds/releases/download/v0.6.4/Emerald3DS-v0.6.4-Windows.zip)，完整解压；选择自行合法提取的美欧版 BPEE ROM，游戏语言设为简体中文。
 - 选择标准拆分包或单文件直玩版，以 SD 卡根目录或输出目录安装。已有 v0.6.2 时必须重新生成数据；保留存档，建议先备份 SD 卡，不能只替换 `.3dsx`。
 - 进入命名界面，下屏拼音页输入拼音并点击候选字，支持翻页、退格及英文/数字符号页；汉字占两个字节，主角名最多 7B、箱子名 8B、宝可梦昵称 10B。异常状态已汉化，HP 字样不变。
 - 发布包不含游戏 ROM、已生成的游戏数据或存档；连接网络仅用于可选精灵资源。无 `dspfirm.cdc` 时使用内置 OpenDSP 兜底。
@@ -84,7 +84,7 @@ first without loading the fallback image.
 
 ## Update an existing installation
 
-**For v0.6.4, use the matching full builder to regenerate the data pack or embedded executable in the same game language.** Never assume ABI compatibility with older versions; back up your save first.
+**For v0.6.4, use the matching full builder to regenerate the data pack or embedded executable in the same game language.** From v0.6.3 the data ABI changed: English `584086c6` → `6270d1cb`, Simplified Chinese `f45befa6` → `c7966dc6`; pack schema 1. Back up your save first.
 
 Previous release: **v0.6.2 → v0.6.3 requires a full update in both bundled languages.** The English
 ABI changes from `dc1e4098` to `584086c6`, and the Chinese ABI changes from
