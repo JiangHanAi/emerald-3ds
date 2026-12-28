@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.6.3 — 2026-12-28
+
+- Simplified Chinese: add offline Pinyin input and candidate paging for naming
+  screens, with double-byte entry, editing and top-screen preview. Existing
+  name encoding remains compatible; primary readings lead candidate order.
 
 - Simplified Chinese: reviewed the approved terminology and associated dialogue,
   including project-specific naming exceptions. Preserve existing save-name byte

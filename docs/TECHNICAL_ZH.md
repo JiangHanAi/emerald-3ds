@@ -1,6 +1,6 @@
 # Emerald 3DS 简体中文增强版技术说明文档
 
-本文档基于 `v0.6.2` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
+本文档基于 `v0.6.3` 代码库实况整理，全面说明本分支在 [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) 原版 3DS 移植基础上实现的 **简体中文完整汉化**、**五代动态战斗精灵（`.g5s`）**、**OpenDSP 开源音频兜底** 与 **双语桌面构建器 / 单文件直玩版（`Emerald3DS.3dsx`）** 的核心架构与开发规范。
 
 ---
 
